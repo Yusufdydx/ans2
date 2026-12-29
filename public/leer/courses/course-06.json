@@ -1,0 +1,2463 @@
+{
+  "courseId": "06",
+  "courseNumber": "Course 06",
+  "title": "Sales Presentations, Negotiation & Closing",
+  "certificationTier": "Certification 3 · LEER Certified Professional Sales Executive",
+  "version": "1.0",
+  "objective": "Equip learners to turn verified discovery findings into compelling value propositions, run collaborative sales presentations and demonstrations, write clear proposals and quotations, negotiate commercial trade offs with discipline, and close agreements smoothly into a reliable customer handover.",
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "Value Propositions & Solution Positioning",
+      "estimatedReadMinutes": 14,
+      "learningObjective": "Connect product and service capabilities directly to verified buyer needs, translate features into commercial value, differentiate from realistic alternatives, and build credible return on investment and substantiation cases.",
+      "expectedOutcomes": [
+        "Separate product features, functional advantages, and concrete business outcomes clearly.",
+        "Build a positioning argument using the five cases sellers must make to drive change.",
+        "Quantify value responsibly using transparent assumptions the buyer owns and trusts.",
+        "Pair return on investment projections with credible proof so buyers believe the result is achievable here."
+      ],
+      "lessonRoadmap": [
+        {
+          "step": "01",
+          "targetId": "sec-story",
+          "title": "Opening story",
+          "summary": "Why a feature tour stalled until value took centre stage"
+        },
+        {
+          "step": "02",
+          "targetId": "sec-0",
+          "title": "Features versus business value",
+          "summary": "Linking discovery facts to outcomes buyers fund"
+        },
+        {
+          "step": "03",
+          "targetId": "sec-1",
+          "title": "The five cases to drive change",
+          "summary": "Priorities, approaches, ROI, decisions, and partners"
+        },
+        {
+          "step": "04",
+          "targetId": "sec-2",
+          "title": "Positioning against alternatives",
+          "summary": "Competing with rivals and the quiet status quo"
+        },
+        {
+          "step": "05",
+          "targetId": "sec-3",
+          "title": "Return on investment fundamentals",
+          "summary": "Simple maths, anchoring effect, and executive relevance"
+        },
+        {
+          "step": "06",
+          "targetId": "sec-4",
+          "title": "Substantiation and proof",
+          "summary": "Why buyers walk away when reward lacks belief"
+        },
+        {
+          "step": "07",
+          "targetId": "sec-scenario",
+          "title": "Sample scenario",
+          "summary": "Reframing an inbox pitch for a clinic director"
+        },
+        {
+          "step": "08",
+          "targetId": "sec-case",
+          "title": "Case study",
+          "summary": "Turning a software list into a revenue recovery case"
+        },
+        {
+          "step": "09",
+          "targetId": "sec-exercise",
+          "title": "Practical exercise",
+          "summary": "Draft a five case value proposition card"
+        },
+        {
+          "step": "10",
+          "targetId": "sec-quiz",
+          "title": "Knowledge check",
+          "summary": "Five questions testing value positioning judgement"
+        }
+      ],
+      "openingStory": {
+        "title": "The brochure that impressed nobody in the boardroom",
+        "setup": [
+          "Tobi walked into a boardroom review with a twelve branch automotive service group after two strong discovery calls with the operations head. When the finance director joined unexpectedly, compare a feature heavy slide pitch against a clear commercial value proposition."
+        ],
+        "sceneLabel": "Case conversation · Feature pitch · Automotive group boardroom",
+        "dialogue": [
+          {
+            "speaker": "Tobi",
+            "role": "Sales Representative",
+            "side": "other",
+            "text": "Thank you everyone for joining. I prepared twenty slides covering our shared inbox architecture, smart routing rules, automation toggles, custom colour tags, and our artificial intelligence voice module. If you look at slide twelve, you can see every dashboard widget we released this quarter."
+          },
+          {
+            "speaker": "Finance Director",
+            "role": "Automotive Service Group",
+            "side": "buyer",
+            "text": "Hold on, Tobi. Your software clearly looks clever and well built. Still, I am looking at next quarter’s operating budget. Why should our board approve a brand new software bill instead of simply asking our twelve branch managers to check their phones more often?"
+          },
+          {
+            "speaker": "Tobi",
+            "role": "Sales Representative",
+            "side": "other",
+            "text": "Well, because our dashboards update in real time and you get unlimited automated tags across WhatsApp, Instagram, and Facebook in one login. Plus our reporting module won two design awards last year."
+          },
+          {
+            "speaker": "Finance Director",
+            "role": "Automotive Service Group",
+            "side": "buyer",
+            "text": "That still sounds like a nice convenience rather than a board priority. Send us the deck by email and we will revisit later in the year."
+          },
+          {
+            "type": "divider",
+            "label": "Same boardroom · Same twelve branches · Tobi leads with business value"
+          },
+          {
+            "speaker": "Tobi",
+            "role": "Sales Representative",
+            "side": "rep",
+            "text": "Thank you for making time, especially with finance joining us today. Before I open any slides, may I briefly test three numbers your operations head shared last week? Across twelve branches, front desk teams juggle five enquiry channels, roughly nineteen morning service enquiries wait past lunch, and staff spend close to ninety minutes a day copying phone numbers between screens."
+          },
+          {
+            "speaker": "Finance Director",
+            "role": "Automotive Service Group",
+            "side": "buyer",
+            "text": "Those numbers match our internal branch audits fairly closely. What I care about is simple: why pay for software rather than tell our managers to reply faster?"
+          },
+          {
+            "speaker": "Tobi",
+            "role": "Sales Representative",
+            "side": "rep",
+            "text": "Asking busy managers to juggle five separate apps faster only shifts the stress around. If we consolidate those five channels and automatically return missed service calls within two minutes, even recovering four lost bookings per branch each month represents meaningful revenue protection, far exceeding the subscription fee. Would it help to walk through your exact average job value on one single page so we can verify whether the payback holds up?"
+          },
+          {
+            "speaker": "Finance Director",
+            "role": "Automotive Service Group",
+            "side": "buyer",
+            "text": "Now we are speaking the same language. Put that one page payback model on screen using our £145 average service ticket and let us stress test the assumptions together."
+          }
+        ],
+        "conclusionTitle": "What just happened, and why this lesson starts here",
+        "conclusion": [
+          "Tobi lost the first room because he presented product brochures to an executive evaluating financial return. Features answer what a tool contains; a value proposition answers why a business should act, why now, why choose you, and why trust your estimate.",
+          "In the second conversation, Tobi led with the buyer’s own operational facts, contrasted software investment against doing nothing, and invited finance to verify the arithmetic openly. This lesson shows you how to craft value propositions that resonate, differentiate, and substantiate."
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Connecting capabilities to verified customer needs",
+          "paragraphs": [
+            "A value proposition is not a slogan printed on a homepage. In business to business selling, a value proposition is a clear, evidence backed statement explaining why a specific buyer should change how they work today, what measurable result they can gain, and why your approach fits their reality better than any alternative.",
+            "Every strong value proposition begins with discovery findings from Course 04. When you explain a capability without attaching it to a documented operational problem, buyers mentally file it as optional overhead. When you attach the exact same capability to an urgent cost, delay, revenue leak, or risk the buyer already acknowledged, you move from selling software or services to solving a business priority.",
+            "A disciplined seller separates three layers whenever explaining a solution: the feature (what it is), the advantage (what it enables compared with ordinary tools), and the business value (what changes financially or operationally inside the buyer's organisation)."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "Table 1. Translating features into commercial value",
+            "subtitle": "Moving from product descriptions to outcomes leaders actually fund",
+            "headers": [
+              "Product feature",
+              "Operational advantage",
+              "Verified business value"
+            ],
+            "rows": [
+              [
+                "Shared omnichannel inbox",
+                "Combines WhatsApp, web chat, and social messages in one queue with clear ownership",
+                "Stops leads falling between personal phones and speeds reply time during busy hours"
+              ],
+              [
+                "Automated AI voice answering",
+                "Answers missed and after hours calls immediately and logs caller intent",
+                "Captures urgent bookings that previously went to competitors who answered first"
+              ],
+              [
+                "Assignment and escalation alerts",
+                "Flags unanswered enquiries after an agreed time window",
+                "Gives managers daily visibility without manually checking every staff account"
+              ],
+              [
+                "Central conversation history",
+                "Shows prior messages, quotes, and promises inside one customer record",
+                "Eliminates repeated questions and protects service quality when staff change shifts"
+              ]
+            ],
+            "caption": "Source: ANASORT LEER Sales Academy commercial positioning standard."
+          }
+        },
+        {
+          "heading": "The five cases sellers must make to drive change",
+          "paragraphs": [
+            "In How to Make the Most Persuasive Sales Presentations, RAIN Group highlights a practical discipline used by effective insight sellers: winning a meaningful decision requires building five connected cases rather than pitching a single product claim. Missing even one link leaves room for hesitation.",
+            "First comes the case for Priorities: helping buyers see why tackling this issue matters more than competing projects competing for attention. Second is Approaches: demonstrating why a breakthrough method beats older workarounds. Third is Return on Investment: proving the financial and operational payoff justifies the cost and disruption. Fourth is Decisions: clarifying why acting soon beats waiting another quarter. Fifth is Partners: establishing why your team is the safest guide to deliver the change.",
+            "When sellers jump straight to Partners and pricing before establishing Priorities and Approaches, buyers often agree politely and then drift into delay. Sequencing all five cases builds a coherent commercial argument that stakeholders can repeat internally when you are not in the room."
+          ],
+          "visual": {
+            "type": "flow",
+            "title": "Fig. 1. The five cases that support a winning value proposition",
+            "subtitle": "Each case answers a distinct doubt inside the buying group",
+            "steps": [
+              {
+                "label": "Case 1",
+                "title": "Priorities",
+                "detail": "Do this, not something else competing for time and attention"
+              },
+              {
+                "label": "Case 2",
+                "title": "Approaches",
+                "detail": "This way, not the outdated method that fell short before"
+              },
+              {
+                "label": "Case 3",
+                "title": "Return on investment",
+                "detail": "Because the measurable upside outweighs effort and cost"
+              },
+              {
+                "label": "Case 4",
+                "title": "Decisions",
+                "detail": "Act now, not later, while stakes and losses continue growing"
+              }
+            ],
+            "caption": "Source: Adapted from RAIN Group, How to Make the Most Persuasive Sales Presentations (p. 13), adding Case 5: Partners (With us, not them)."
+          },
+          "subheadings": [
+            {
+              "heading": "Bringing Case 5 (Partners) in at the right moment",
+              "paragraphs": [
+                "Buyers care about your company track record, implementation plan, and culture only after they agree the problem deserves action and your approach makes sense. Save detailed company history until the conversation has established why change matters. Once priorities and impact are clear, positioning your team as the reliable partner turns conviction into vendor preference."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Differentiating solutions from rivals and the status quo",
+          "paragraphs": [
+            "Most sellers assume their fiercest competitor is another supplier submitting a rival quotation. In practice, your toughest competitor is frequently the status quo: leaving spreadsheets, personal mobile phones, and manual callbacks untouched because change feels inconvenient.",
+            "To differentiate cleanly without criticising competitors, anchor comparisons on buyer priorities and clear trade offs. Explain calmly what happens under the current setup, why a conventional patch repeats familiar failures, and what makes your recommended approach structurally different. RAIN Group calls this contrast establishing your \"this way, not that\" position.",
+            "True differentiation rarely comes from having one extra button on a feature checklist. It comes from combining insight into the buyer's workflow, clear implementation discipline, and proof that similar teams kept using the solution long after launch."
+          ],
+          "comparison": {
+            "left": {
+              "title": "Weak generic positioning",
+              "items": [
+                "Lists ten product features before naming one buyer problem",
+                "Attacks competing suppliers by name instead of comparing approaches",
+                "Claims to be faster, better, and cheaper with no verifiable evidence",
+                "Assumes the buyer already understands why doing nothing is costly"
+              ]
+            },
+            "right": {
+              "title": "Strong solution positioning",
+              "items": [
+                "Opens with a verified operational bottleneck discovered in conversation",
+                "Contrasts the current workaround against a clear new way of operating",
+                "Names specific trade offs and honestly notes who the solution does not fit",
+                "Connects every differentiator to a measurable outcome or reduced risk"
+              ]
+            }
+          }
+        },
+        {
+          "heading": "Return on investment fundamentals and executive relevance",
+          "paragraphs": [
+            "Senior leaders evaluate investments through risk, effort, and measurable return. Research cited in Course 02 from Gartner shows that 83% of software buyers decide as a team, and 36% of buying groups include C level executives. Meanwhile, RAIN Group's Virtual Selling Skills and Challenges study found that 89% of sellers struggle to change a buyer's view of what is possible or how to solve a problem.",
+            "Building a credible return on investment case does not require complicated finance jargon. Keep the maths transparent, bottom up, and built around conservative inputs the buyer supplies or confirms. For example, RAIN Group illustrates simple early calculation logic clearly: multiplying an estimated annual saving per employee by headcount immediately translates an abstract benefit into a figure executives can examine and test together.",
+            "Just as important is understanding the anchoring effect described in the persuasive presentations guide. Setting a bold yet plausible stretch outcome early encourages buyers to reconsider what is achievable. Even if they internally discount an ambitious target by half, the remaining gain still often justifies serious action."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "Table 2. Simple bottom up value calculation structure",
+            "subtitle": "Always ask buyers to choose or confirm each input so they own the result",
+            "headers": [
+              "Value lever",
+              "Formula to walk through together",
+              "Worked ANASORT clinic example"
+            ],
+            "rows": [
+              [
+                "Recovered missed enquiries",
+                "Missed calls or messages monthly × booking conversion × average value",
+                "40 missed enquiries × 25% booked × £180 = £1,800 monthly (£21,600 yearly)"
+              ],
+              [
+                "Staff time reclaimed",
+                "Hours spent checking separate channels weekly × hourly cost × 50 weeks",
+                "8 hours weekly × £16 × 50 weeks = £6,400 yearly team capacity saved"
+              ],
+              [
+                "Faster response lift",
+                "Incremental bookings won by answering inside 5 minutes vs next day",
+                "Conservative estimate validated during a 30 day pilot before scaling"
+              ],
+              [
+                "Avoided reputation loss",
+                "Qualitative risk: negative reviews from ignored messages or lost quotes",
+                "Flagged alongside numeric ROI without inflating artificial figures"
+              ]
+            ],
+            "caption": "Note: Illustrative calculation pattern only. Always replace placeholders with buyer supplied numbers during discovery."
+          }
+        },
+        {
+          "heading": "Why substantiation turns promised reward into belief",
+          "paragraphs": [
+            "A startling lesson from RAIN Group's loss analysis reveals why strong return on investment numbers still lose deals. In one review, a seller insisted the buyer would have captured a 25x return within six months. When researchers asked the prospect why they declined, the answer was blunt: they saw the maths and liked the reward, yet they did not believe it would actually happen for them.",
+            "Buyers do not only weigh upside. They weigh the personal and organisational risk of being wrong. That is why every value proposition needs substantiation: named case studies where permitted, anonymous operational examples when confidentiality applies, short video testimonials, live walkthroughs showing how results are produced, and willing client references.",
+            "Published client proof carries remarkable weight when tied to measurable change. In RAIN Group's own persuasive presentation case studies, cStor reported a 15.2% increase in deals closed year on year, a 12.2% lift in gross profit margin, and 10.4% fewer average days to close. Bright Horizons reported a 38% increase in average sale size alongside a 50% reduction in service terminations. Specific, relevant proof quietly answers the buyer's unspoken fear: \"Will it actually work here?\""
+          ],
+          "visual": {
+            "type": "barChart",
+            "title": "Fig. 2. Examples of substantiated client outcomes in B2B selling",
+            "subtitle": "Concrete before and after metrics cited in RAIN Group presentation materials",
+            "ariaLabel": "Horizontal bar chart of substantiated percentage improvements from Bright Horizons and cStor case studies",
+            "maxValue": 65,
+            "unit": "%",
+            "items": [
+              {
+                "label": "Primary service sales (Bright Horizons)",
+                "value": 60,
+                "display": "+60%",
+                "tone": "forest"
+              },
+              {
+                "label": "Service terminations cut (Bright Horizons)",
+                "value": 50,
+                "display": "50% drop",
+                "tone": "forest"
+              },
+              {
+                "label": "Average sale size (Bright Horizons)",
+                "value": 38,
+                "display": "+38%"
+              },
+              {
+                "label": "Saved downgrades (Bright Horizons)",
+                "value": 35,
+                "display": "+35%"
+              },
+              {
+                "label": "Deals closed YoY (cStor)",
+                "value": 15.2,
+                "display": "+15.2%"
+              },
+              {
+                "label": "Gross profit margin (cStor)",
+                "value": 12.2,
+                "display": "+12.2%"
+              }
+            ],
+            "caption": "Source: RAIN Group, How to Make the Most Persuasive Sales Presentations (pp. 11 and 14)."
+          }
+        }
+      ],
+      "sampleScenario": {
+        "title": "Reframing a feature pitch for a regional dental director",
+        "context": "A seller has ten minutes with a dental group director after earlier discovery confirmed 30 to 40 missed calls and late WhatsApp replies each week.",
+        "dialogue": [
+          {
+            "speaker": "Seller",
+            "line": "Before showing any screen, may I check if one priority still matters most? Your front desk managers noted that about 35 enquiries each week go unanswered until the following morning."
+          },
+          {
+            "speaker": "Director",
+            "line": "Yes, that sounds about right, especially on Mondays and late afternoons."
+          },
+          {
+            "speaker": "Seller",
+            "line": "Even conservatively, if one in four of those enquiries were a routine treatment worth £180, that represents around £1,575 a week in bookings quietly slipping to the clinic down the road. Does that maths feel fair to test?"
+          },
+          {
+            "speaker": "Director",
+            "line": "Actually, hygiene and restorative plans average higher, though I would still want proof my receptionists would not hate a new system."
+          },
+          {
+            "speaker": "Seller",
+            "line": "Fair concern. That is why we suggest starting with one busy branch using one shared queue and automated after hours call capture, so we measure recovered bookings and receptionist workload before expanding anywhere else."
+          }
+        ],
+        "takeaway": "The seller positioned a small, verifiable operational outcome first, invited the buyer to validate the maths, and directly addressed risk of adoption instead of listing technical features."
+      },
+      "caseStudy": {
+        "context": "ANASORT commercial team review · Logistics & courier operator",
+        "title": "Shifting from inbox features to dispatch cost recovery",
+        "paragraphs": [
+          "A regional parcel courier evaluated ANASORT Unified Inbox alongside two cheaper messaging tools. Early outreach had emphasised unified chat screens, quick reply templates, and modern design. Unsurprisingly, the buyer compared monthly licence fees side by side and hesitated to pay more than the lowest quote.",
+          "The account lead stepped back and rebuilt the positioning around the five cases to drive change. Discovery notes revealed three dispatch clerks spent nearly two hours every morning reconciling missing delivery updates scattered across WhatsApp threads and email chains, causing avoidable reattempts and penalty credits.",
+          "Using conservative figures supplied by the operations manager, the seller built a one page impact sheet contrasting the status quo against a single tracked queue with automated voice status calls. Adding a reference call with a comparable service business gave the finance director confidence the team could adopt the workflow inside three weeks. The courier selected ANASORT at full proposed pricing because the commercial case proved far stronger than chasing the cheapest licence."
+        ]
+      },
+      "practicalExercise": {
+        "title": "Build a five case value proposition card",
+        "prompt": "Select one real or realistic B2B prospect (for example a private clinic, estate agency, automotive workshop, or distributor) and convert three product features into an evidence backed commercial positioning card.",
+        "steps": [
+          "List three features of ANASORT Unified Inbox or AI voice calling and rewrite each into advantage plus verified business value.",
+          "Draft one concise sentence for each of the five cases: Priorities, Approaches, Return on Investment, Decisions, and Partners.",
+          "Create a simple bottom up ROI table leaving blanks for the buyer to confirm every conservative number.",
+          "Attach two realistic forms of substantiation (a relevant example, pilot design, live demonstration, or reference offer) that reduce fear of failure.",
+          "Review every line and remove vague adjectives such as best, leading, or cutting edge."
+        ],
+        "deliverable": "A one page value proposition card ready to brief an executive buyer or internal champion."
+      },
+      "knowledgeCheck": [
+        {
+          "question": "Which statement best captures business value rather than a feature or advantage?",
+          "options": [
+            "The system runs on resilient cloud servers with strong annual uptime.",
+            "Capturing missed after hours bookings reduces confirmed lost revenue.",
+            "Messages from four social channels appear inside one unified dashboard.",
+            "The platform offers automated call routing with flexible custom rules."
+          ],
+          "correctIndex": 1,
+          "explanation": "Business value expresses the concrete commercial or operational outcome inside the buyer's organisation, tied directly to a verified need."
+        },
+        {
+          "question": "In RAIN Group's five cases to drive change, which question does Case 4 (Decisions) answer?",
+          "options": [
+            "Why act now rather than postponing until next year?",
+            "How does the system connect safely to our database?",
+            "Which similar firms inside our sector use this tool?",
+            "Why pick this supplier over an entrenched competitor?"
+          ],
+          "correctIndex": 0,
+          "explanation": "Decisions establishes urgency — why acting now beats continuing with the status quo or delaying."
+        },
+        {
+          "question": "Why should sellers invite the buyer to supply or validate inputs inside an ROI calculation?",
+          "options": [
+            "Buyers trust and defend numbers they helped verify themselves.",
+            "It allows commercial teams to double quoted fees automatically.",
+            "Senior executives rarely check basic payback arithmetic on calls.",
+            "It saves sellers from researching how the buyer sector operates."
+          ],
+          "correctIndex": 0,
+          "explanation": "Co built conservative calculations earn ownership and credibility during internal approvals."
+        },
+        {
+          "question": "What did RAIN Group's loss analysis of a 25x ROI proposal reveal about buyer psychology?",
+          "options": [
+            "The buyer saw the ROI yet doubted it would actually come true.",
+            "Executives ignore financial projections before approving vendors.",
+            "The seller forgot to attach a formal invoice to the proposal deck.",
+            "The buyer disliked aggressive returns and wanted slower payback."
+          ],
+          "correctIndex": 0,
+          "explanation": "Lack of substantiation triggers fear of failure. Buyers must believe the promised outcome is achievable in their own environment."
+        },
+        {
+          "question": "What is typically the strongest hidden competitor in a B2B value proposition conversation?",
+          "options": [
+            "A smaller vendor with fewer features",
+            "The status quo and choosing to do nothing",
+            "A rival quoting a slightly lower fee",
+            "The standard procurement review sheet"
+          ],
+          "correctIndex": 1,
+          "explanation": "Doing nothing feels safer and simpler unless the seller clearly establishes why maintaining the current state carries unacceptable cost or risk."
+        }
+      ],
+      "summary": "Strong value propositions link product capabilities directly to verified needs, sequence all five cases to drive change, differentiate cleanly against the status quo, present conservative buyer validated ROI maths, and back every promise with believable proof."
+    },
+    {
+      "lessonNumber": 2,
+      "title": "Sales Presentations & Demonstrations",
+      "estimatedReadMinutes": 16,
+      "learningObjective": "Structure persuasive sales presentations and product demonstrations around the five component Convincing Story framework, plan Learn, Feel, and Do outcomes, turn monologues into collaborative conversations, and adapt delivery across sales cycle stages and formats.",
+      "expectedOutcomes": [
+        "Build a presentation flow using the five components of the Convincing Story framework.",
+        "Apply dissatisfaction layering carefully so buyers feel urgency without exaggeration.",
+        "Run live demonstrations and meetings as two way collaborative conversations rather than scripted monologues.",
+        "Tailor preparation, visuals, team roles, and delivery across early, middle, and late sales stages."
+      ],
+      "lessonRoadmap": [
+        {
+          "step": "01",
+          "targetId": "sec-story",
+          "title": "Opening story",
+          "summary": "Why a twenty minute slide monologue lost an engaged room"
+        },
+        {
+          "step": "02",
+          "targetId": "sec-0",
+          "title": "The Convincing Story framework",
+          "summary": "Five components answering why act, now, us, and trust"
+        },
+        {
+          "step": "03",
+          "targetId": "sec-1",
+          "title": "Dissatisfaction layering",
+          "summary": "Moving thoughtfully between aspiration and status quo risk"
+        },
+        {
+          "step": "04",
+          "targetId": "sec-2",
+          "title": "Learn, Feel, and Do outcomes",
+          "summary": "Designing every meeting around three deliberate shifts"
+        },
+        {
+          "step": "05",
+          "targetId": "sec-3",
+          "title": "Presenting as a conversation",
+          "summary": "Eight habits and incisive questions that spark ownership"
+        },
+        {
+          "step": "06",
+          "targetId": "sec-4",
+          "title": "Adapting by stage and format",
+          "summary": "Early versus late stories, virtual delivery, and team roles"
+        },
+        {
+          "step": "07",
+          "targetId": "sec-scenario",
+          "title": "Sample scenario",
+          "summary": "Running a collaborative product demo on a video call"
+        },
+        {
+          "step": "08",
+          "targetId": "sec-case",
+          "title": "Case study",
+          "summary": "Turning a finalist deck into a co authored plan"
+        },
+        {
+          "step": "09",
+          "targetId": "sec-exercise",
+          "title": "Practical exercise",
+          "summary": "Outline a Convincing Story and Learn, Feel, Do sheet"
+        },
+        {
+          "step": "10",
+          "targetId": "sec-quiz",
+          "title": "Knowledge check",
+          "summary": "Five questions on persuasive presentations and demos"
+        }
+      ],
+      "openingStory": {
+        "title": "The quiet virtual call with four cameras turned off",
+        "setup": [
+          "Hannah prepared thirty two polished slides for a Monday morning presentation to a property management company. When four attendees joined online with two cameras switched off, compare a continuous monologue with an interactive, story driven virtual presentation."
+        ],
+        "sceneLabel": "Case conversation · One way monologue · Monday virtual demo",
+        "dialogue": [
+          {
+            "speaker": "Hannah",
+            "role": "Account Executive",
+            "side": "other",
+            "text": "Good morning everyone! I have a lot to cover in thirty minutes so I will jump straight in. First here is our company timeline since founding, then our server architecture diagram, followed by twelve product screenshots showing inbox filters, calendar reminders, and permission settings. Stop me anytime if you have questions."
+          },
+          {
+            "speaker": "Operations Manager",
+            "role": "Property Management Group",
+            "side": "buyer",
+            "text": "Go ahead, we are listening."
+          },
+          {
+            "speaker": "Hannah",
+            "role": "Account Executive",
+            "side": "other",
+            "text": "Great, so on slide twenty four you can see the export button and our bulk archiving rules, and on slide twenty nine here are three pricing tiers... alright, that brings me to the end! Any questions?"
+          },
+          {
+            "speaker": "Operations Manager",
+            "role": "Property Management Group",
+            "side": "buyer",
+            "text": "No, everything was very clear and thorough, thank you. We will discuss internally with the team and circle back when we have had a chance to review."
+          },
+          {
+            "type": "divider",
+            "label": "Contrast · Same Monday meeting · Hannah opens with interaction and story"
+          },
+          {
+            "speaker": "Hannah",
+            "role": "Account Executive",
+            "side": "rep",
+            "text": "Good morning everyone, lovely to have four perspectives here today. Rather than march through thirty slides, I have boiled this down to three short screens tied directly to tenant repair calls and lease renewals. Before I share, may I check quickly: what is the one thing each of you hopes looks noticeably better by the end of our twenty five minutes?"
+          },
+          {
+            "speaker": "Maintenance Lead",
+            "role": "Property Management Group",
+            "side": "buyer",
+            "text": "I will turn my camera on for that! Honestly, I just want to stop emergency boiler messages getting buried underneath routine rent questions on Friday evenings."
+          },
+          {
+            "speaker": "Hannah",
+            "role": "Account Executive",
+            "side": "rep",
+            "text": "That is a brilliant place to start, thank you. Let me show you a ninety second walkthrough of how urgent words like leak or boiler route straight to the on call engineer while routine requests wait politely for Monday morning. As you watch this single workflow, tell me straight away if anything would feel awkward for your evening rota."
+          },
+          {
+            "speaker": "Operations Manager",
+            "role": "Property Management Group",
+            "side": "buyer",
+            "text": "Actually, wait right there — that handover would stop tenants ringing my personal mobile at midnight. How does your rota alert know when a contractor swaps shifts at short notice?"
+          },
+          {
+            "speaker": "Hannah",
+            "role": "Account Executive",
+            "side": "rep",
+            "text": "Great question! It takes ten seconds inside one calendar dropdown without touching IT. If that matches how your weekend team actually works, would it make sense to test one live emergency message together before we talk commercials?"
+          }
+        ],
+        "conclusionTitle": "What just happened, and why this lesson starts here",
+        "conclusion": [
+          "On the first call, twenty four minutes of uninterrupted talking invited passive silence and polite exit lines. Saying stop me anytime rarely engages executives whose cameras are off and whose minds sit half in their inbox.",
+          "On the second call, Hannah opened by earning voices within sixty seconds, anchored everything to one tangible problem, and paused regularly for real reactions. This lesson teaches RAIN Group’s Convincing Story framework and practical delivery habits for persuasive live and virtual presentations."
+        ]
+      },
+      "sections": [
+        {
+          "heading": "The five components of a Convincing Story",
+          "paragraphs": [
+            "Drawing from the uploaded RAIN Group eBook How to Make the Most Persuasive Sales Presentations, the strongest presentations follow a timeless narrative arc called the Convincing Story. Instead of opening with your company history and clicking through product menus, you guide buyers through five deliberate steps that answer four underlying questions: Why act? Why now? Why us? Why trust?",
+            "Step 1 is Change Is Undeniable. Open with a clear external or internal shift making the old way harder to sustain — just as simple before and after visuals show old habits giving way to new expectations. Step 2 is It's Success or Failure. Establish that the middle ground has disappeared and name the true enemy: the status quo. Step 3 is The Opportunity Is Tantalizing. Show exciting, concrete possibilities and real impact others achieved, inviting both rational curiosity and emotional desire.",
+            "Step 4 is A Breakthrough Approach Is the Answer. Introduce a genuinely different path so buyers do not dismiss your proposal as a repeat of past failed attempts, while staying candid about real pitfalls. Step 5 is It'll Work. Build confidence through substantiation and invite collaboration on how the idea would succeed inside their specific organisation."
+          ],
+          "visual": {
+            "type": "flow",
+            "title": "Fig. 1. Five component Convincing Story architecture",
+            "subtitle": "Mapping persuasive storytelling to the buyer's four core decisions",
+            "steps": [
+              {
+                "label": "Step 1 · Why act?",
+                "title": "Change is undeniable",
+                "detail": "Show how buyer expectations or market conditions already shifted"
+              },
+              {
+                "label": "Step 2 · Why now?",
+                "title": "Success or failure",
+                "detail": "Establish high stakes and expose the status quo as the real enemy"
+              },
+              {
+                "label": "Step 3 · Opportunity",
+                "title": "Tantalising upside",
+                "detail": "Share concrete results and anchor what becomes possible"
+              },
+              {
+                "label": "Step 4–5 · Why us & trust?",
+                "title": "Breakthrough & proof",
+                "detail": "Present a different path, prove it works, and co create next steps"
+              }
+            ],
+            "caption": "Source: RAIN Group, How to Tell a Convincing Story framework and eBook (pp. 3–4)."
+          }
+        },
+        {
+          "heading": "Using dissatisfaction layering without manipulation",
+          "paragraphs": [
+            "Most average presenters explain only what buyers should run towards — new features, attractive dashboards, or tidy metrics. Persuasive presenters clarify both sides: what buyers should run away from and what they should run towards. RAIN Group calls this deliberate rhythm dissatisfaction layering.",
+            "Rather than overwhelming listeners with doom or rushing straight to cheerful promises, you move calmly back and forth between failure and success. Help buyers picture a better future using grounded language such as \"imagine if your Monday morning queue opened with every overnight call already logged and prioritised.\" Then contrast that image with the familiar cost of doing nothing, or explain why earlier half measures failed because implementation lacked ownership.",
+            "Keep your focus on \"why\" before spending heavy time on \"how.\" Early in a presentation, \"how\" messages belong mostly to warning buyers how others tried similar changes poorly. Save the detailed walkthrough of your own execution until the buyer actually wants to know how to avoid those pitfalls."
+          ],
+          "comparison": {
+            "left": {
+              "title": "One sided product walkthrough",
+              "items": [
+                "Opens immediately with company logo, awards, and slide count",
+                "Clicks through every menu item regardless of buyer priority",
+                "Talks mostly about how the software works before proving why change matters",
+                "Leaves the audience mildly impressed yet comfortable staying as they are"
+              ]
+            },
+            "right": {
+              "title": "Layered Convincing Story demo",
+              "items": [
+                "Opens with a verified shift affecting the buyer's exact industry today",
+                "Contrasts the cost of the status quo against a vivid, reachable improvement",
+                "Demonstrates only the three workflows tied directly to agreed problems",
+                "Notes real implementation pitfalls honestly to earn immediate credibility"
+              ]
+            }
+          }
+        },
+        {
+          "heading": "Planning Learn, Feel, and Do outcomes before opening slides",
+          "paragraphs": [
+            "Before creating a single slide or loading a demonstration account, pause with the uploaded checklist The 3 Outcomes of a Convincing Story. Every persuasive presentation needs clarity on three distinct outcomes: what buyers must learn rationally, what they must feel emotionally, and what concrete action you want them to do next.",
+            "Learn covers facts and logic: understanding why the current state falls short, grasping the ROI case, seeing why a different path is required, and trusting your company capability. Feel covers emotional drivers: feeling the real frustration of current bottlenecks, desiring a better reality, wanting to keep pace with peers, and feeling confident the result is worth the effort and risk. Do covers commitment: agreeing to collaborate on an impact analysis, test a workflow, involve another stakeholder, or move to a tailored proposal.",
+            "When sellers prepare only Learn items, meetings feel like academic lectures. When they chase Do items without Learn and Feel, closing requests feel pushy. Balancing all three creates momentum that feels natural to everyone in the room."
+          ],
+          "visual": {
+            "type": "triad",
+            "title": "Fig. 2. The three outcomes of a Convincing Story",
+            "subtitle": "All three dimensions must align before a buyer commits to change",
+            "cards": [
+              {
+                "title": "Learn (rational clarity)",
+                "description": "Current state is untenable, ROI logic is clear, urgency is real, and your breakthrough approach differs meaningfully from alternatives.",
+                "missingResult": "Without Learn: buyers feel intrigued yet cannot justify investment internally."
+              },
+              {
+                "title": "Feel (emotional conviction)",
+                "description": "Frustration with manual workarounds, desire for the new reality, confidence in your team, and reassurance that risk is manageable.",
+                "missingResult": "Without Feel: buyers understand the numbers yet still default to safe inaction."
+              },
+              {
+                "title": "Do (collaborative action)",
+                "description": "A crystal clear stepping stone: reviewing an impact sheet, looping in stakeholders, running a scoped pilot, or shaping a final proposal.",
+                "missingResult": "Without Do: meetings end warmly with vague promises to stay in touch."
+              }
+            ],
+            "caption": "Source: RAIN Group, The 3 Outcomes of a Convincing Story checklist (p. 3)."
+          }
+        },
+        {
+          "heading": "Turning presentations into collaborative conversations",
+          "paragraphs": [
+            "The uploaded eBook states a truth that transforms delivery overnight: the most persuasive presentations are conversations, not one way pitches. When buyers participate actively in shaping how the solution applies to their team, the story becomes their story rather than yours — and people naturally invest in ideas they helped build.",
+            "Start by building genuine rapport, confirming available time, setting a concise agenda, and asking attendees what would make the session truly worthwhile for them. Explicitly invite interruptions before you begin, and repeat that invitation once you share your opening story. Plan short stopping points every few minutes to check reactions rather than waiting for the final five minutes.",
+            "RAIN Group recommends incisive collaborative questions once your story shifts into discussion: \"How would this work here?\" \"Why wouldn't it work here, and what would get in the way?\" \"Do you believe this kind of return is possible?\" \"Have you tried something like this before and run into difficulty?\" \"How would we need to adapt our approach to make this fit your team?\" Listening closely to the answers reveals hidden objections while demonstrating peer level partnership."
+          ],
+          "subheadings": [
+            {
+              "heading": "Handling questions and interruptions calmly",
+              "paragraphs": [
+                "Treat interruptions as engagement signals, never as derailments. If a question fits the topic in front of you, answer briefly and check whether that satisfied the attendee before moving on. If a question belongs to a later section such as technical security or contract pricing, acknowledge it openly, write it down where everyone can see it, agree when you will address it, and honour that promise before closing the meeting."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Adapting presentations across stages, stakeholders, and formats",
+          "paragraphs": [
+            "A presentation early in the sales cycle has a very different job from a finalist presentation right before signature. Early on, buyers often have not asked for your new idea yet; peppering them with twenty discovery questions feels awkward until you spark interest with a brief, insight led Convincing Story that introduces a fresh vision. In the middle of the cycle, walk champions through a preliminary draft straw man to invite edits and build shared ownership. At the end, present a tight, vetted, customised story built with your champion's input.",
+            "Preparation also determines delivery quality across in person and virtual rooms. Using the Prepare Your Convincing Story checklist alongside RAIN Group's 13 Tips to Master Your Next Proposal Presentation, confirm logistics ahead of time, test audio and screen sharing on your own platform where possible, match attire to the buyer's environment, and clarify every team member's speaking role so one person does not dominate while colleagues stay silent.",
+            "Finally, consider scheduling strategically in competitive selections. When all shortlisted presentations occur on the same day, presenting first sets the benchmark (the primacy effect). When presentations stretch across several days, presenting last improves recall and emotional connection (the recency effect). Whatever slot you hold, rehearse transitions and tough questions beforehand so mistakes are solved in practice rather than in front of the buyer."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "Table 3. Adapting the Convincing Story across the sales cycle",
+            "subtitle": "Matching purpose, depth, and demonstration style to buyer readiness",
+            "headers": [
+              "Sales cycle stage",
+              "Primary objective",
+              "Presentation format",
+              "Ideal call to action"
+            ],
+            "rows": [
+              [
+                "Early stage (define vision)",
+                "Introduce a new priority or different approach; spark curiosity",
+                "Brief visual story, industry contrast, and peer outcome examples",
+                "Agree to investigate whether the issue exists internally"
+              ],
+              [
+                "Mid cycle (solution crafting)",
+                "Test fit and invite buyer feedback on how it works here",
+                "Preliminary draft straw man and targeted three workflow demo",
+                "Co edit the plan and bring in missing stakeholders"
+              ],
+              [
+                "Late stage (finalist review)",
+                "Make the full customised case across impact, risk, and partnership",
+                "Vetted story, custom ROI sheet, live proof, and rollout milestones",
+                "Confirm commercial path, approvals, and mutual next step"
+              ]
+            ],
+            "caption": "Source: Adapted from RAIN Group, How to Make the Most Persuasive Sales Presentations (pp. 17–18)."
+          }
+        }
+      ],
+      "sampleScenario": {
+        "title": "Opening a virtual ANASORT demo so executives participate",
+        "context": "A thirty minute video demonstration with an operations head, a branch manager, and an IT lead reviewing ANASORT Unified Inbox.",
+        "dialogue": [
+          {
+            "speaker": "Seller",
+            "line": "Thanks for making time, and I confirm we have a firm stop at half past. For the first ten minutes I would like to share one short view of what we heard is happening with missed enquiries across your three branches, then show just the three workflows that address it, leaving half our time for discussion. Before we begin, what would make this half hour most worthwhile for each of you?"
+          },
+          {
+            "speaker": "Branch Manager",
+            "line": "Honestly, I need to see how my team avoids losing WhatsApp messages when someone is off shift."
+          },
+          {
+            "speaker": "IT Lead",
+            "line": "And I want clarity on setup effort and how user permissions work."
+          },
+          {
+            "speaker": "Seller",
+            "line": "Helpful — we will hit shift handover first and keep five clear minutes for permissions and rollout. Please jump in anytime rather than holding questions until the end. Sound fair?"
+          }
+        ],
+        "takeaway": "Setting time boundaries, asking each stakeholder what matters most, and inviting interruption turns a passive video call into a focused, high engagement working session."
+      },
+      "caseStudy": {
+        "context": "Competitive finalist presentation · Regional training academy",
+        "title": "Co authoring the finalist story before stepping into the room",
+        "paragraphs": [
+          "A multi campus training academy shortlisted three communication software providers to manage student admissions enquiries across WhatsApp, web forms, and incoming telephone lines. Two rivals sent polished thirty slide decks packed with technical architecture charts and general company praise.",
+          "The LEER trained seller used a different sequence. Five days before the finalist meeting, she shared a draft five step Convincing Story with her internal champion — the admissions manager — and asked where assumptions felt off or where the principal might push back. The champion pointed out that the principal worried most about peak enrolment week overwhelm and staff turnover.",
+          "During the live session, the seller spent only four minutes on background, contrasted peak week failure against calm routed queues, showed exactly how a new adviser could pick up a thread in seconds, and invited the team to critique the rollout plan on screen. Because the story reflected their exact reality and included every team member in defined roles, the committee unanimously recommended moving forward."
+        ]
+      },
+      "practicalExercise": {
+        "title": "Design a collaborative Convincing Story plan",
+        "prompt": "Prepare a ten minute presentation outline for one prospect you researched or simulated, structuring every section as a conversation rather than a script.",
+        "steps": [
+          "Write one bullet for each of the five Convincing Story components, naming the exact status quo risk in Step 2.",
+          "Complete a brief Learn, Feel, and Do table listing at least two points per outcome.",
+          "Select only three product screens or service steps to demonstrate, deleting everything unrelated to verified needs.",
+          "Draft three incisive discussion questions to pause and ask during the session.",
+          "Note speaker roles, virtual or in person logistics checks, and your fallback plan if a key attendee leaves early."
+        ],
+        "deliverable": "A structured presentation prep sheet plus a three workflow live demo plan ready for rehearsal."
+      },
+      "knowledgeCheck": [
+        {
+          "question": "What is the main goal of Step 2 (It's Success or Failure) in the Convincing Story framework?",
+          "options": [
+            "Highlight company awards, history, and founder press mentions.",
+            "Reveal final discounted pricing before completing discovery.",
+            "List every product feature neatly in strict alphabetical order.",
+            "Show high stakes so keeping the status quo feels untenable."
+          ],
+          "correctIndex": 3,
+          "explanation": "Step 2 removes the comfortable middle ground by exposing why doing nothing leads to growing loss or missed opportunity."
+        },
+        {
+          "question": "What does dissatisfaction layering mean during a sales presentation?",
+          "options": [
+            "Shifting thoughtfully between future upside and status quo pain.",
+            "Reading slides aloud rapidly so buyers lose track of questions.",
+            "Displaying five competing vendor price sheets side by side live.",
+            "Criticising the buyer's past mistakes bluntly to force urgency."
+          ],
+          "correctIndex": 0,
+          "explanation": "Dissatisfaction layering weaves aspiration and affliction together so buyers feel both the stakes of inaction and the appeal of change."
+        },
+        {
+          "question": "In the Learn, Feel, and Do checklist, what typically happens if a presentation achieves Learn without Feel?",
+          "options": [
+            "They ask to bypass phased rollout planning and start immediately.",
+            "They route the proposal straight into final purchasing approval.",
+            "They agree verbally and sign contracts before the call concludes.",
+            "They understand the logic yet lack conviction to change habits."
+          ],
+          "correctIndex": 3,
+          "explanation": "People justify decisions rationally yet commit to change when they genuinely feel the frustration of staying put and confidence in moving forward."
+        },
+        {
+          "question": "How should a seller use a Convincing Story in the middle of the sales cycle?",
+          "options": [
+            "Repeat a broad first call industry overview slide word for word.",
+            "Share a draft story early to gather input and build ownership.",
+            "Present a locked final deck and defer questions until the end.",
+            "Skip straight to contract terms without testing joint alignment."
+          ],
+          "correctIndex": 1,
+          "explanation": "Mid cycle draft stories invite collaboration, turning the recommendation into the buyer's own vision before finalist review."
+        },
+        {
+          "question": "Why should every attending member of a selling team play a defined, active role in a presentation?",
+          "options": [
+            "Silent members and messy handoffs weaken confidence in your team.",
+            "Buyers expect large supplier teams to recite detailed company history.",
+            "It fills unused meeting minutes whenever preparation ran short earlier.",
+            "Central purchasing guidelines mandate equal speaking time per attendee."
+          ],
+          "correctIndex": 0,
+          "explanation": "Defined roles and meaningful participation signal teamwork, preparation, and smooth post sale delivery."
+        }
+      ],
+      "summary": "Persuasive presentations behave like guided conversations built around the five component Convincing Story, deliberate Learn, Feel, and Do outcomes, stage appropriate collaboration, and disciplined preparation across virtual and in person rooms."
+    },
+    {
+      "lessonNumber": 3,
+      "title": "Proposals, Quotations & Commercial Documentation",
+      "estimatedReadMinutes": 14,
+      "learningObjective": "Structure clear, persuasive business proposals and accurate quotations that capture scope, deliverables, exclusions, pricing options, payment terms, stakeholder needs, and foundational contract awareness ready for approval.",
+      "expectedOutcomes": [
+        "Distinguish quotations, business proposals, statements of work, tenders, and basic contract terms.",
+        "Draft a concise proposal structured around the buyer's challenge, change path, proof, options, and next steps.",
+        "Protect clarity and margin by defining deliverables, assumptions, exclusions, and payment conditions explicitly.",
+        "Tailor commercial documents for multiple stakeholders and present proposals live instead of emailing them blindly."
+      ],
+      "lessonRoadmap": [
+        {
+          "step": "01",
+          "targetId": "sec-story",
+          "title": "Opening story",
+          "summary": "How an ambiguous quote triggered costly scope arguments"
+        },
+        {
+          "step": "02",
+          "targetId": "sec-0",
+          "title": "Commercial document types",
+          "summary": "Matching quotes, proposals, SOWs, and tenders correctly"
+        },
+        {
+          "step": "03",
+          "targetId": "sec-1",
+          "title": "Structuring a winning proposal",
+          "summary": "Following a Buyer Change Blueprint rather than boilerplate"
+        },
+        {
+          "step": "04",
+          "targetId": "sec-2",
+          "title": "Scope, pricing, and terms",
+          "summary": "Deliverables, options, exclusions, and payment conditions"
+        },
+        {
+          "step": "05",
+          "targetId": "sec-3",
+          "title": "Writing for buying committees",
+          "summary": "Giving executives, ops, IT, and finance what they read"
+        },
+        {
+          "step": "06",
+          "targetId": "sec-4",
+          "title": "Contract basics and walkthroughs",
+          "summary": "Presenting live and preparing clean approval packs"
+        },
+        {
+          "step": "07",
+          "targetId": "sec-scenario",
+          "title": "Sample scenario",
+          "summary": "Refusing to email a naked quote without a walkthrough"
+        },
+        {
+          "step": "08",
+          "targetId": "sec-case",
+          "title": "Case study",
+          "summary": "How three clear options won higher margin cleanly"
+        },
+        {
+          "step": "09",
+          "targetId": "sec-exercise",
+          "title": "Practical exercise",
+          "summary": "Draft a one page executive summary and option sheet"
+        },
+        {
+          "step": "10",
+          "targetId": "sec-quiz",
+          "title": "Knowledge check",
+          "summary": "Five questions on proposals, quotes, and commercial terms"
+        }
+      ],
+      "openingStory": {
+        "title": "The one page quote that turned into three months of friction",
+        "setup": [
+          "David celebrated when a wholesale distributor signed a super short quotation sent in under an hour. Two weeks after kickoff, expectations collided sharply. Compare a rushed lump sum quote with clear, protective commercial documentation."
+        ],
+        "sceneLabel": "Case conversation · Vague lump sum quote · Week two kickoff clash",
+        "dialogue": [
+          {
+            "speaker": "Distributor Director",
+            "role": "Wholesale Distribution",
+            "side": "buyer",
+            "text": "David, your delivery lead just refused to migrate our three years of historic WhatsApp chat logs and told us twelve custom call scripts are out of scope. Your quote said Unified Inbox Setup and Voice Integration — surely a complete setup covers all of that?"
+          },
+          {
+            "speaker": "David",
+            "role": "Sales Representative",
+            "side": "other",
+            "text": "Oh, I kept the quote brief because I knew you wanted to get moving fast! When I wrote Unified Inbox Setup, I assumed you knew that just meant connecting the live channels plus one two hour team session. I never thought I needed to list everything we do not include."
+          },
+          {
+            "speaker": "Distributor Director",
+            "role": "Wholesale Distribution",
+            "side": "buyer",
+            "text": "I am not paying extra for work we honestly assumed was inside the signed price. We budgeted zero allowance for surprise add ons, and if we have to tell our directors that setup slipped, nobody will be happy."
+          },
+          {
+            "speaker": "David",
+            "role": "Sales Representative",
+            "side": "other",
+            "text": "Please leave it with me. I will talk to my manager about absorbing those extra hours somehow so we do not lose the relationship."
+          },
+          {
+            "type": "divider",
+            "label": "Next client · David walks through scope, exclusions, and assumptions before signature"
+          },
+          {
+            "speaker": "David",
+            "role": "Sales Representative",
+            "side": "rep",
+            "text": "Before we send the signature link, let us take four quiet minutes to walk through page two of the proposal together so there are zero surprises after kickoff. Under included deliverables, we connect your live WhatsApp, email, and voice lines, configure three priority routing queues, and run one two hour live onboarding workshop."
+          },
+          {
+            "speaker": "Operations Head",
+            "role": "Wholesale Distribution",
+            "side": "buyer",
+            "text": "That looks clear. Just to check, does it cover migrating three years of older chat records or building separate scripts for our weekend dispatch desk?"
+          },
+          {
+            "speaker": "David",
+            "role": "Sales Representative",
+            "side": "rep",
+            "text": "I am so glad we paused to check that line! Right beneath inclusions, we explicitly list historic chat migration and custom call scripts outside the base fee, since they require separate engineering time. If historic records matter this quarter, I can add them as an optional line item today so you choose knowingly before signing."
+          },
+          {
+            "speaker": "Operations Head",
+            "role": "Wholesale Distribution",
+            "side": "buyer",
+            "text": "Actually, keeping historic logs archived in our old inbox for ninety days costs nothing, so let us leave migration out and add just the weekend script workshop as an approved option. Appreciate how upfront you made that."
+          }
+        ],
+        "conclusionTitle": "What just happened, and why this lesson starts here",
+        "conclusion": [
+          "David’s first quote won speed at the cost of nearly £3,000 in unpaid extra hours and damaged goodwill. Unwritten assumptions are almost never interpreted identically by seller and buyer once money changes hands.",
+          "In the second walkthrough, plain written inclusions, explicit exclusions, and optional add ons transformed a potential dispute into instant trust and a higher value order. This lesson teaches you to write commercial proposals and quotations that win cleanly and protect delivery."
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Understanding commercial document types",
+          "paragraphs": [
+            "Commercial documents serve distinct jobs at different points in the buying journey. Sending a formal twenty page proposal when a buyer only needs a quick budgetary range slows momentum unnecessarily. Conversely, sending a bare price line for a complex rollout exposes both parties to confusion and dispute.",
+            "Every seller should recognise the everyday documents moving a deal from interest to signature, confirm which format the buyer's approval team actually requires, and verify version numbers and validity dates before releasing any figure."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "Table 1. Core B2B commercial documents and their purpose",
+            "subtitle": "Using the right document at the right approval stage",
+            "headers": [
+              "Document",
+              "Best used when",
+              "Essential contents"
+            ],
+            "rows": [
+              [
+                "Budgetary estimate",
+                "Early discovery when buyer is testing feasibility",
+                "Non binding investment range, core assumptions, rough rollout window"
+              ],
+              [
+                "Quotation",
+                "Standardised product or repeat order with agreed scope",
+                "Itemised units, quantities, tax, currency, validity window, payment terms"
+              ],
+              [
+                "Business proposal",
+                "Consultative sale requiring executive approval",
+                "Problem summary, change case, options, proof, scope, commercial terms, next steps"
+              ],
+              [
+                "Statement of work (SOW)",
+                "Implementation or tailored service delivery",
+                "Exact deliverables, milestones, buyer duties, exclusions, acceptance rules"
+              ],
+              [
+                "Master services agreement",
+                "Legal foundation for ongoing commercial relationship",
+                "Liability, confidentiality, data handling, renewal, termination, dispute rules"
+              ]
+            ],
+            "caption": "Note: Sellers coordinate commercial accuracy and escalate non standard legal wording to authorised management or legal counsel."
+          }
+        },
+        {
+          "heading": "Structuring proposals around a Buyer Change Blueprint",
+          "paragraphs": [
+            "As RAIN Group explains in 13 Tips to Master Your Next Proposal Presentation, a winning proposal should never feel like a recycled brochure stitched onto a price table. It should read as a crisp written echo of the Buyer Change Blueprint you already explored together during discovery.",
+            "Open with a sharp executive summary written strictly in the buyer's world: their verified challenge, the cost of staying with the status quo, the target business outcome, and your recommended path. Follow immediately with proposed scope and approach, relevant case studies or proof, transparent investment options and terms, key assumptions and timeline, and a concrete approval checklist.",
+            "Keep sentences plain, active, and uncluttered. Remember a useful test before sending any document: if a senior executive read only the first page during a five minute break between meetings, would they understand the problem, the payoff, the investment, and the next step without phoning your champion for translation?"
+          ],
+          "subheadings": [
+            {
+              "heading": "Avoid dumping raw boilerplate ahead of the recommendation",
+              "paragraphs": [
+                "Move detailed company profiles, long security appendices, and generic feature lists to the back as optional reference pages. Place the buyer's goals and your tailored recommendation right up front where attention is highest."
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Scope, deliverables, pricing options, and commercial terms",
+          "paragraphs": [
+            "Clear scope protects both buyer and seller. State specifically what is included (channels connected, seats licensed, onboarding sessions, reporting templates), what assumptions apply (timely admin access, existing phone numbers, designated project owner), and what is explicitly excluded (legacy data cleaning, bespoke third party connectors, out of hours support outside the selected tier).",
+            "When presenting pricing, avoid offering a single take it or leave it figure whenever legitimate flexibility exists. Structuring two or three clear tiers — such as Essential Launch, Recommended Growth, and Full Scale — shifts buyer psychology from \"yes or no on price\" to \"which level of value fits our priorities right now?\" State currency, tax treatment (such as VAT), billing cycle (monthly, quarterly, or annual), invoice due dates, and quote validity clearly so finance encounters zero surprises.",
+            "Recall an essential rule carried forward from Course 05: never break pricing down into internal cost structures such as hourly wages, server hosting pennies, or internal margin percentages. Price reflects value delivered and scope agreed, never a debate over your private ledger."
+          ],
+          "comparison": {
+            "left": {
+              "title": "Risky quotation habits",
+              "items": [
+                "Uses vague phrases like \"full setup\" or \"ongoing support as needed\"",
+                "Omits quote expiry date, taxes, or currency symbols",
+                "Breaks down internal labour hours and cost structure defensively",
+                "Presents one bare price with no link back to expected outcomes"
+              ]
+            },
+            "right": {
+              "title": "Disciplined commercial documentation",
+              "items": [
+                "Lists measurable deliverables, buyer inputs, milestones, and exclusions",
+                "Specifies exact currency, VAT/tax status, billing schedule, and validity date",
+                "Frames price alongside expected outcomes and optional scope tiers",
+                "Notes renewal notice periods, service levels, and change request rules plainly"
+              ]
+            }
+          }
+        },
+        {
+          "heading": "Writing proposals for multiple stakeholders",
+          "paragraphs": [
+            "Once your proposal leaves your inbox, it travels into rooms you may never enter. An executive director scans for risk and payback; an operations manager inspects daily workflow disruption; an IT lead examines permissions, reliability, and data privacy; and procurement checks compliance, payment terms, and apples to apples comparison.",
+            "Designing one readable document with clearly labelled short sections helps your internal champion defend the recommendation without having to rewrite your material. Never send conflicting numbers or verbal side promises to different individuals inside the same buying group."
+          ],
+          "visual": {
+            "type": "stakeholderMap",
+            "title": "Fig. 1. How different stakeholders read the same proposal",
+            "subtitle": "Ensure one cohesive document answers every reader's first question",
+            "roles": [
+              {
+                "role": "Executive sponsor (CEO / Director)",
+                "focus": "Strategic fit, measurable ROI, speed to payoff, and low reputational risk",
+                "worry": "Approving a visible project that stalls or fails to move core revenue"
+              },
+              {
+                "role": "Operations manager",
+                "focus": "Simple rollout steps, team training effort, and daily queue accountability",
+                "worry": "Overloading busy staff or losing enquiries during transition week"
+              },
+              {
+                "role": "IT and security lead",
+                "focus": "Access controls, channel integrations, data protection, and backup support",
+                "worry": "Unplanned maintenance work or weak customer data governance"
+              },
+              {
+                "role": "Finance and procurement",
+                "focus": "Total cost, tax clarity, payment timing, renewal rules, and exit terms",
+                "worry": "Hidden fees, unclear scope, or rigid long term lock in"
+              }
+            ],
+            "caption": "Source: ANASORT LEER Sales Academy multi stakeholder proposal guide."
+          }
+        },
+        {
+          "heading": "Contract basics and walking proposals through live",
+          "paragraphs": [
+            "Salespeople do not practise law, yet every commercial seller must understand basic contractual terms well enough to flag unusual requests early: term length, automatic renewal notices, payment default remedies, confidentiality, data protection obligations (such as UK GDPR where applicable), intellectual property, and liability caps. Never alter standard contract clauses verbally or promise custom terms in an email without written sign off from management or legal.",
+            "Equally vital is how the proposal is delivered. A proposal sent cold as an email attachment almost always gets judged purely on the bottom line figure. Whenever possible, schedule a fifteen to twenty minute live walkthrough — in person or on video — to revisit agreed outcomes, walk through options together, answer questions immediately, and confirm the approval path before leaving the document behind as a clean reference copy."
+          ],
+          "visual": {
+            "type": "flow",
+            "title": "Fig. 2. Proposal preparation and live approval sequence",
+            "subtitle": "Keep momentum visible from discovery recap to signed commercial pack",
+            "steps": [
+              {
+                "label": "Step 1",
+                "title": "Align verbally",
+                "detail": "Confirm scope, rough investment range, and approvers before drafting"
+              },
+              {
+                "label": "Step 2",
+                "title": "Draft and check",
+                "detail": "Verify figures, taxes, dates, exclusions, and buyer company legal name"
+              },
+              {
+                "label": "Step 3",
+                "title": "Walk through live",
+                "detail": "Review summary, options, and terms together instead of emailing cold"
+              },
+              {
+                "label": "Step 4",
+                "title": "Track approval",
+                "detail": "Leave clean PDF plus agreed review date, owner, and contract contact"
+              }
+            ],
+            "caption": "Source: Synthesised from RAIN Group, 13 Tips to Master Your Next Proposal Presentation and LEER commercial practice."
+          }
+        }
+      ],
+      "sampleScenario": {
+        "title": "Securing a live walkthrough instead of emailing a blind quote",
+        "context": "A prospective clinic manager finishes a discovery call and asks the seller to just email over pricing so she can show the partners.",
+        "dialogue": [
+          {
+            "speaker": "Manager",
+            "line": "Everything sounds useful. Just email me a quote this afternoon and I will pass it to the partners."
+          },
+          {
+            "speaker": "Seller",
+            "line": "Happy to put a clear document in your inbox so the partners have everything they need. So I do not send you options that miss what they care about, could we put fifteen minutes on Thursday morning to walk through the two scope choices together? Then I will send the exact final PDF right after."
+          },
+          {
+            "speaker": "Manager",
+            "line": "Thursday at 10 works — can you include rough range beforehand so they are not surprised?"
+          },
+          {
+            "speaker": "Seller",
+            "line": "Of course. Based on two branches and automated after hours call handling, typical launch sits between £450 and £750 monthly depending on onboarding level. We will confirm the exact fit on Thursday."
+          }
+        ],
+        "takeaway": "Giving an honest budgetary range preserves trust while anchoring the full commercial document to a live review conversation."
+      },
+      "caseStudy": {
+        "context": "Multi option commercial proposal · Regional estate agency",
+        "title": "How three structured options lifted deal value without discounting",
+        "paragraphs": [
+          "An estate agency with four offices wanted faster responses to weekend property portal enquiries. Historically, the seller emailed a single £650 monthly proposal, which frequently triggered immediate pushback asking for £150 off.",
+          "Following LEER proposal standards, the seller revised the document to open with a half page executive summary anchored on weekend viewing bookings missed. Pricing moved to a simple three column sheet: Essential (£480/month for shared inbox only), Recommended (£680/month adding AI after hours call capture and escalation rules), and Complete (£920/month adding priority custom reporting and quarterly team coaching).",
+          "During the live walkthrough, the managing director ruled out Essential because missed phone calls drove the original complaint, briefly compared Complete, and selected Recommended cleanly at full price. Providing structured choice protected margin and made the approval straightforward."
+        ]
+      },
+      "practicalExercise": {
+        "title": "Draft a one page proposal summary and option table",
+        "prompt": "Using your value proposition card from Lesson 1, create a clean client ready executive summary and commercial terms block for a prospective B2B buyer.",
+        "steps": [
+          "Write a 150 word executive summary covering verified challenge, status quo cost, recommended solution, and target outcome.",
+          "Build a three tier option table (Essential, Recommended, Complete) clearly separating included deliverables.",
+          "Add an explicit Assumptions and Exclusions list containing at least three items each.",
+          "Write the commercial terms line specifying currency, tax status, billing cycle, payment window, validity date, and cancellation notice.",
+          "Proofread for exact company legal name, spelling, and consistent figures across every line."
+        ],
+        "deliverable": "A polished one page commercial summary and quotation sheet ready for a live walkthrough."
+      },
+      "knowledgeCheck": [
+        {
+          "question": "Why should sellers avoid emailing a detailed final proposal completely cold whenever possible?",
+          "options": [
+            "Email gateways routinely strip commercial fee tables automatically.",
+            "Formal quotations must legally be delivered verbally in person.",
+            "Cold documents get skimmed straight to price without context.",
+            "Most corporate buyers refuse to open external PDF attachments."
+          ],
+          "correctIndex": 2,
+          "explanation": "A live walkthrough lets you reinforce outcomes, address questions immediately, and shape terms together before leaving the PDF behind."
+        },
+        {
+          "question": "Which item belongs under Exclusions inside a Statement of Work?",
+          "options": [
+            "The account manager's direct mobile number and working hours.",
+            "The client's main annual revenue growth and retention goal.",
+            "Items outside the fee, such as legacy data migration work.",
+            "Your company mission statement and general service charter."
+          ],
+          "correctIndex": 2,
+          "explanation": "Explicit exclusions prevent misunderstandings, unpaid extra work, and post signature disputes."
+        },
+        {
+          "question": "What is the key advantage of offering three structured scope options instead of one bare fee?",
+          "options": [
+            "It guarantees clients always pick the highest priced package.",
+            "It shifts focus from accept or reject to choosing value fit.",
+            "It confuses buyers enough to halt rival quote comparisons.",
+            "It helps commercial teams obscure tax and billing milestones."
+          ],
+          "correctIndex": 1,
+          "explanation": "Clear Good, Better, Best tiers create healthy choice while protecting pricing integrity."
+        },
+        {
+          "question": "What should a salesperson do if a buyer asks to alter a liability or data privacy clause inside a standard agreement?",
+          "options": [
+            "Ignore the markup silently and issue the opening invoice anyway.",
+            "Log the request and escalate to management or legal counsel.",
+            "Agree verbally on the call to preserve buying momentum fast.",
+            "Edit the clause privately yourself without telling leadership."
+          ],
+          "correctIndex": 1,
+          "explanation": "Salespeople never unilaterally modify legal obligations or make side promises outside written approval."
+        },
+        {
+          "question": "Why should a seller never break pricing down into internal hourly costs or margin percentages?",
+          "options": [
+            "Internal overhead allocations shift randomly every afternoon.",
+            "Buyers strongly prefer seeing single rounded invoice totals.",
+            "Cost debates distract from value and invite arbitrary cuts.",
+            "Accounting standards forbid listing separate monthly fees."
+          ],
+          "correctIndex": 2,
+          "explanation": "Commercial pricing reflects agreed deliverables and buyer outcomes, not an invitation to negotiate your internal cost ledger."
+        }
+      ],
+      "summary": "Reliable commercial documentation matches document format to buying stage, opens with the buyer's change story, sets unambiguous scope and exclusions, offers sensible options, addresses every stakeholder clearly, and is walked through live before approval."
+    },
+    {
+      "lessonNumber": 4,
+      "title": "Negotiation & Commercial Agreements",
+      "estimatedReadMinutes": 16,
+      "learningObjective": "Apply the six essential rules of sales negotiation, calculate and strengthen your BATNA, plan firm bargaining boundaries and tradables, handle procurement tactics calmly, and confirm balanced commercial agreements without caving on price.",
+      "expectedOutcomes": [
+        "Apply ABLE To Prevail (the six essential rules of sales negotiation) during live discussions.",
+        "Calculate your Best Alternative to a Negotiated Agreement (BATNA) and evaluate when to move forward or walk away.",
+        "Separate ideal, target, and walk away positions alongside high value, low cost tradable variables.",
+        "Trade concessions conditionally under buyer and procurement pressure instead of granting pure discounts."
+      ],
+      "lessonRoadmap": [
+        {
+          "step": "01",
+          "targetId": "sec-story",
+          "title": "Opening story",
+          "summary": "What happened when a rushed seller traded nothing for a discount"
+        },
+        {
+          "step": "02",
+          "targetId": "sec-0",
+          "title": "ABLE To Prevail rules",
+          "summary": "The six essential habits separating top negotiators"
+        },
+        {
+          "step": "03",
+          "targetId": "sec-1",
+          "title": "BATNA and willingness to walk",
+          "summary": "Calculating Plan B calmly with a worked example"
+        },
+        {
+          "step": "04",
+          "targetId": "sec-2",
+          "title": "Boundaries and tradables",
+          "summary": "Preparing ideal, target, walk away, and give get trades"
+        },
+        {
+          "step": "05",
+          "targetId": "sec-3",
+          "title": "Handling procurement tactics",
+          "summary": "Staying steady against hardball price and time pressure"
+        },
+        {
+          "step": "06",
+          "targetId": "sec-4",
+          "title": "Confirming balanced terms",
+          "summary": "Locking every trade in writing before final signature"
+        },
+        {
+          "step": "07",
+          "targetId": "sec-scenario",
+          "title": "Sample scenario",
+          "summary": "Responding calmly to a procurement demand for 15% off"
+        },
+        {
+          "step": "08",
+          "targetId": "sec-case",
+          "title": "Case study",
+          "summary": "Trading payment timing and a case study instead of margin"
+        },
+        {
+          "step": "09",
+          "targetId": "sec-exercise",
+          "title": "Practical exercise",
+          "summary": "Complete a one page negotiation prep planner"
+        },
+        {
+          "step": "10",
+          "targetId": "sec-quiz",
+          "title": "Knowledge check",
+          "summary": "Five questions on negotiation rules, BATNA, and trades"
+        }
+      ],
+      "openingStory": {
+        "title": "The discount that invited a second discount",
+        "setup": [
+          "After seven weeks working a mid market opportunity, Amir received a two line message from procurement requesting 12% off to close before month end. Compare panicked unilateral discounting against disciplined give and get negotiation."
+        ],
+        "sceneLabel": "Case conversation · Reactive concession · Month end procurement message",
+        "dialogue": [
+          {
+            "speaker": "Procurement Buyer",
+            "role": "Mid Market Buyer",
+            "side": "buyer",
+            "text": "Thanks for the final proposal, Amir. If you can take 12% off the annual fee today, I can move the paperwork toward signature before month end."
+          },
+          {
+            "speaker": "Amir",
+            "role": "Account Executive",
+            "side": "other",
+            "text": "I really want to earn your business this month! I spoke to myself and stretched as far as possible — I can knock 10% straight off the top right now with everything still included. Does that get us signed today?"
+          },
+          {
+            "speaker": "Procurement Buyer",
+            "role": "Mid Market Buyer",
+            "side": "buyer",
+            "text": "Appreciate your flexibility, Amir! That actually helps a lot. One quick thing before legal signs: they also want ninety day payment terms and free custom onboarding for two additional regional offices."
+          },
+          {
+            "speaker": "Amir",
+            "role": "Account Executive",
+            "side": "other",
+            "text": "Wait, ninety days and two extra offices too? I already gave away 10% thinking that closed everything..."
+          },
+          {
+            "type": "divider",
+            "label": "Contrast · Same procurement request · Amir probes first and trades conditionally"
+          },
+          {
+            "speaker": "Procurement Buyer",
+            "role": "Mid Market Buyer",
+            "side": "buyer",
+            "text": "Thanks for the final proposal, Amir. If you can take 12% off the annual fee today, I can move the paperwork toward signature before month end."
+          },
+          {
+            "speaker": "Amir",
+            "role": "Account Executive",
+            "side": "rep",
+            "text": "I appreciate you being direct with us. Before I talk numbers, could I ask two quick things? First, is our solution now your clear preferred choice technically, and second, is there anything else outside price — such as payment terms, rollout dates, or legal clauses — still open before signature?"
+          },
+          {
+            "speaker": "Procurement Buyer",
+            "role": "Mid Market Buyer",
+            "side": "buyer",
+            "text": "Yes, operations selected your platform yesterday. Legal would also prefer quarterly billing rather than annual upfront, and I simply have a remit to ask whether better pricing is available."
+          },
+          {
+            "speaker": "Amir",
+            "role": "Account Executive",
+            "side": "rep",
+            "text": "That gives us everything on one table, thank you. Our standard fee reflects dedicated launch support across your core offices, so I cannot drop 12% on a one year term without trimming scope. However, if you commit to a twenty four month agreement signed by Thursday and allow us to publish an anonymised result summary once live, I can seek approval for an 8% multi year rate alongside semi annual billing. Does that structure work for both teams?"
+          },
+          {
+            "speaker": "Procurement Buyer",
+            "role": "Mid Market Buyer",
+            "side": "buyer",
+            "text": "A two year commitment with semi annual billing is actually much easier for our cash flow approval. Put that clean trade in writing and send it over for review."
+          }
+        ],
+        "conclusionTitle": "What just happened, and why this lesson starts here",
+        "conclusion": [
+          "Giving 10% in twenty minutes taught the buyer two costly lessons: Amir’s first price held hidden padding, and asking loudly earns free concessions. Once a buyer sees unconditioned flexibility, a second squeeze almost always follows.",
+          "In the second exchange, Amir exposed every open request upfront before quoting a single trade, then exchanged price movement strictly for measurable buyer value: multi year commitment, signature deadline, and proof. This lesson equips you with RAIN Group’s negotiation rules and buyer tactic counters."
+        ]
+      },
+      "sections": [
+        {
+          "heading": "The six essential rules of sales negotiation",
+          "paragraphs": [
+            "Across RAIN Group's Top Performance in Sales Negotiation study of 713 buyers and sellers, 55% of sales leaders doubt their sellers hold the negotiation skills needed to win consistently, 6 out of 10 sellers cave on pure price under pressure, and 88% of buyers receive a discount. Yet Top Performing Sales Negotiators tell a dramatically different story: they are 12.5x more likely to feel satisfied with negotiation outcomes, 3.1x more likely to achieve target pricing, 3.5x more likely to feel extremely confident, and 9.3x more likely to receive extremely effective negotiation training.",
+            "Those top performers follow six disciplined habits captured in the acronym ABLE To Prevail: Always Be Willing to Walk, Build Value, Lead the Negotiation, Effect Emotions, Trade Don't Cave, and Plan to Win. Master these six rules and negotiation stops feeling like tense improvisation — it becomes calm commercial problem solving."
+          ],
+          "visual": {
+            "type": "shieldLayers",
+            "title": "Fig. 1. ABLE To Prevail — Six Essential Rules of Sales Negotiation",
+            "subtitle": "Core discipline confirmed by RAIN Group global negotiation research",
+            "layers": [
+              {
+                "label": "A · Rule 1",
+                "title": "Always be willing to walk",
+                "detail": "You may want the sale, yet never need it. Knowing Plan B levels the playing field."
+              },
+              {
+                "label": "B · Rule 2",
+                "title": "Build value",
+                "detail": "Return to buyer objectives and brainstorm fresh ideas before debating price."
+              },
+              {
+                "label": "L · Rule 3",
+                "title": "Lead the negotiation",
+                "detail": "Set the agenda, share pricing anchors first, and guide process calmly."
+              },
+              {
+                "label": "E · Rule 4",
+                "title": "Effect emotions",
+                "detail": "Keep your own anxiety steady while helping buyers feel respected and heard."
+              },
+              {
+                "label": "T · Rule 5",
+                "title": "Trade, don't cave",
+                "detail": "Never drop price in a vacuum. Always exchange value or scope conditionally."
+              },
+              {
+                "label": "P · Rule 6",
+                "title": "Plan to win",
+                "detail": "Prepare goals, buyer motives, likely tactics, and trades before discussions start."
+              }
+            ],
+            "caption": "Source: RAIN Group, The 5 Most Effective Negotiation Tactics Buyers Use on Sellers (pp. 8–9) and 6 Essential Rules infographic."
+          }
+        },
+        {
+          "heading": "Knowing your BATNA and when to walk away",
+          "paragraphs": [
+            "Anxiety is the most common emotion in negotiation, and anxious negotiators make poor concessions. As RAIN Group founder Mike Schultz explains in How to Manage a Sales Negotiation to Your BATNA, the antidote to anxiety is understanding your Best Alternative to a Negotiated Agreement — your Plan B if no deal happens.",
+            "Estimate your BATNA in three deliberate steps: first list realistic alternatives (other active deals, new prospecting capacity, expanding existing accounts); second pick the strongest alternative aligned with your commercial goals; third strengthen it where possible before walking into the room. Never ignore the buyer's likely BATNA either. Move forward only when the value of agreement beats no agreement for both sides; walk politely when no agreement is better.",
+            "Consider RAIN Group's real consultant example showing why intuition fools anxious sellers. Consultant A normally charged $30,000 for a full month project. Facing a $10,000 offer with no other work booked, she assumed something beat nothing and accepted — suffering a $20,000 loss versus normal value while risking lower future rates. Consultant B recognised her best alternative was spending that month prospecting: 15 meetings normally produced two clients worth $120,000. She valued her BATNA at $25,000, offered $25,000 in exchange for a named case study, and calmly walked when the buyer declined — booking a $0 loss and preserving full rate integrity."
+          ],
+          "visual": {
+            "type": "groupedBarChart",
+            "title": "Fig. 2. Factors behind willingness to walk away",
+            "subtitle": "Top performing negotiators prepare leverage far more thoroughly than the rest",
+            "ariaLabel": "Grouped bar chart comparing Top Performers and The Rest on leverage, BATNA, and willingness to walk",
+            "maxValue": 60,
+            "unit": "%",
+            "seriesLabels": [
+              "Top Performers",
+              "The Rest"
+            ],
+            "colourA": "#14532D",
+            "colourB": "#8A3A18",
+            "groups": [
+              {
+                "label": "Understood power and leverage",
+                "a": 50,
+                "b": 13,
+                "aLabel": "50%",
+                "bLabel": "13%"
+              },
+              {
+                "label": "Knew our own BATNA",
+                "a": 38,
+                "b": 19,
+                "aLabel": "38%",
+                "bLabel": "19%"
+              },
+              {
+                "label": "Knew the buyer's BATNA",
+                "a": 33,
+                "b": 12,
+                "aLabel": "33%",
+                "bLabel": "12%"
+              },
+              {
+                "label": "Willing to walk away",
+                "a": 28,
+                "b": 13,
+                "aLabel": "28%",
+                "bLabel": "13%"
+              }
+            ],
+            "caption": "Source: Top Performance in Sales Negotiation, RAIN Group Center for Sales Research."
+          }
+        },
+        {
+          "heading": "Preparing bargaining positions and conditional trade offs",
+          "paragraphs": [
+            "Walking into negotiation knowing only your list price invites rushed concessions. Before every serious commercial conversation, write down three explicit boundaries: your Ideal outcome (best realistic terms), your Target outcome (fair planned agreement), and your Walk Away floor (below which terms harm margin, delivery quality, or fairness).",
+            "Next, prepare a give and get menu of tradable variables. Strong negotiators remember that different terms carry unequal value across parties: an annual upfront payment may cost the buyer little while protecting your cash flow; a named case study or reference call may cost the buyer thirty minutes while generating significant sales credibility for you; adjusting onboarding pace or reducing scope keeps your unit rate intact when budget truly is tight."
+          ],
+          "visual": {
+            "type": "impactBoard",
+            "title": "Fig. 3. Pre negotiation bargaining sheet",
+            "subtitle": "Plan boundaries and creative trades before any buyer asks for a discount",
+            "columns": [
+              {
+                "title": "Position boundaries",
+                "highlight": false,
+                "items": [
+                  {
+                    "label": "Ideal outcome",
+                    "value": "Full price + annual term"
+                  },
+                  {
+                    "label": "Target outcome",
+                    "value": "Core rate + 12 month plan"
+                  },
+                  {
+                    "label": "Walk away floor",
+                    "value": "Pre approved minimum"
+                  }
+                ]
+              },
+              {
+                "title": "High value gets (buyer gives)",
+                "highlight": true,
+                "items": [
+                  {
+                    "label": "Contract length",
+                    "value": "12 to 24 month commit"
+                  },
+                  {
+                    "label": "Payment speed",
+                    "value": "Annual or upfront deposit"
+                  },
+                  {
+                    "label": "Social proof",
+                    "value": "Named case study / ref"
+                  }
+                ]
+              },
+              {
+                "title": "Low cost gives (you adjust)",
+                "highlight": false,
+                "items": [
+                  {
+                    "label": "Scope phasing",
+                    "value": "Start with core branch"
+                  },
+                  {
+                    "label": "Support format",
+                    "value": "Virtual vs on site kickoff"
+                  },
+                  {
+                    "label": "Timing flex",
+                    "value": "Staggered billing start"
+                  }
+                ]
+              }
+            ],
+            "caption": "Rule of thumb: Never grant a give without attaching a documented, fair get in return."
+          }
+        },
+        {
+          "heading": "Navigating procurement negotiations and buyer tactics",
+          "paragraphs": [
+            "Procurement professionals are measured on risk reduction, compliance, predictable terms, and savings documented for their leadership. Respect their mandate rather than treating them as obstacles. Remember Course 05's research on the five most effective buyer tactics (from 449 business and procurement buyers managing $2.59B in spend): One Last Thing (85% effective), Whack Back (83%), Split the Difference (79%), Anchoring with a low budget (76%), and Closing Window / Going Going Gone (75%).",
+            "When a buyer uses any of these tactics, respond with calm curiosity and conditional language: \"If we explore adjusting X, would your team be able to commit to Y so we can finalise today?\" Remember that 62% of buyers say they had flexibility to pay more when the seller demonstrated clear worth, and only 20% to 30% are truly highly price sensitive. Hold firm on unit value, re anchor when needed, and resist splitting the difference blindly unless the gap is genuinely tiny and resolves the final open item."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "Table 1. Practical responses to common procurement pressures",
+            "subtitle": "Connecting Course 05's research directly to commercial execution",
+            "headers": [
+              "Buyer move",
+              "What to avoid",
+              "Balanced commercial response"
+            ],
+            "rows": [
+              [
+                "Whack Back (\"Need a better price\")",
+                "Dropping 10% immediately before asking why",
+                "Ask \"Compared with what?\" and rebuild value or adjust deliverables cleanly"
+              ],
+              [
+                "One Last Thing before signing",
+                "Caving quickly just to protect month end target",
+                "Counter with a reciprocal trade: \"If we include X, are we fully agreed to sign?\""
+              ],
+              [
+                "Split the Difference",
+                "Assuming halfway between two anchors is fair",
+                "Test whether scope changed; only agree if the spread is minor and closes the deal"
+              ],
+              [
+                "Artificial deadline / rival bluff",
+                "Panicking into unapproved discounts",
+                "Check your BATNA, ask for realistic review time, or issue a crisp Best and Final offer"
+              ]
+            ],
+            "caption": "Source: RAIN Group, The 5 Most Effective Negotiation Tactics Buyers Use on Sellers (pp. 10–14)."
+          }
+        },
+        {
+          "heading": "Reaching and confirming mutually beneficial agreements",
+          "paragraphs": [
+            "Great negotiators protect long term relationships. Squeezing the last pound off the table with sharp tricks creates resentment during implementation and threatens renewal revenue later. Seek agreements where both organisations can proudly explain the logic to their respective leaders.",
+            "The moment verbal alignment happens, recap every agreed commercial point clearly before ending the meeting: exact scope and exclusions, final pricing and tax status, contract duration, payment schedule, every traded condition (such as a case study window or annual billing), start date, and who signs next. Follow immediately with a crisp written confirmation email so selective memory never reopens settled items during legal review."
+          ]
+        }
+      ],
+      "sampleScenario": {
+        "title": "Trading annual billing and scope instead of granting a flat discount",
+        "context": "A procurement manager loves the proposal for four branches (£2,400 monthly) yet requests 15% off with no change to deliverables.",
+        "dialogue": [
+          {
+            "speaker": "Procurement",
+            "line": "We are ready to proceed with your team, though corporate requires a 15% reduction from your quoted monthly fee."
+          },
+          {
+            "speaker": "Seller",
+            "line": "Thank you for being straight with me. Just to understand clearly, is that driven by a fixed annual budget ceiling or a standard supplier target?"
+          },
+          {
+            "speaker": "Procurement",
+            "line": "Both — our approved annual line is slightly below £29,000 and my manager wants savings documented."
+          },
+          {
+            "speaker": "Seller",
+            "line": "We cannot drop 15% with identical terms and service, because delivery quality would suffer. I can offer two fair options: keep all four branches at full monthly service with a 7% annual upfront payment saving — putting you right at £26,784 — or phase Branch 4 into Quarter 3. Which better supports your rollout?"
+          }
+        ],
+        "takeaway": "The seller uncovered the true constraint, protected core unit pricing, gave procurement a real documented saving tied to upfront cash flow, and offered a clean scope option."
+      },
+      "caseStudy": {
+        "context": "Rate integrity protection · ANASORT mid market renewal and expansion",
+        "title": "Walking calmly from a bad fit freed time for two full rate wins",
+        "paragraphs": [
+          "During a busy quarter, a regional retailer demanded a 40% price cut plus bespoke overnight engineering support on a new messaging deployment. The seller calculated her BATNA accurately using historical pipeline figures: spending three weeks accommodating that unprofitable contract would crowd out four qualified clinic opportunities already in mid cycle discovery.",
+          "Rather than sounding defensive, she set out clear boundaries, offered a scaled standard package that stayed inside budget, and stated kindly that bespoke terms fell outside the sustainable floor. The retailer declined politely.",
+          "Two weeks later the freed capacity helped close two well matched accounts at full target margin, proving why knowing Plan B beats chasing every loud revenue headline."
+        ]
+      },
+      "practicalExercise": {
+        "title": "Complete a one page negotiation prep planner",
+        "prompt": "Prepare for a realistic negotiation where a buyer requests 15% off a £12,000 annual ANASORT deployment and asks for sixty day payment terms.",
+        "steps": [
+          "Write down your Ideal, Target, and Walk Away commercial boundaries.",
+          "Estimate your BATNA using three realistic steps (alternatives, best pick, how to strengthen it) and make one informed guess at the buyer's BATNA.",
+          "List four high value Gets you would ask the buyer to trade and four low cost Gives you are authorised to adjust.",
+          "Draft two exact conditional trade sentences starting with \"If we are able to...\"",
+          "Write a five line verbal recap script confirming every agreed trade before issuing final paperwork."
+        ],
+        "deliverable": "A completed pre negotiation planner showing clear boundaries, BATNA logic, and conditional trade scripts."
+      },
+      "knowledgeCheck": [
+        {
+          "question": "In the ABLE To Prevail acronym, what does the letter T remind negotiators to do?",
+          "options": [
+            "Talk faster whenever procurement raises lower rival quotes.",
+            "Trade concessions conditionally instead of caving on price.",
+            "Transfer tough pricing discussions straight over to finance.",
+            "Take the buyer's very first counter offer without hesitation."
+          ],
+          "correctIndex": 1,
+          "explanation": "Rule 5 is Trade, Don't Cave: always protect margin and fairness by pairing adjustments with reciprocal value."
+        },
+        {
+          "question": "What does BATNA stand for?",
+          "options": [
+            "Best Alternative to a Negotiated Agreement",
+            "Buyer Approved Total Negotiation Allowance",
+            "Basic Agreement Terms for New Arrivals",
+            "Best Annual Target for New Accounts"
+          ],
+          "correctIndex": 0,
+          "explanation": "Knowing your BATNA (Plan B) reduces anxiety and clarifies whether signing or walking serves you better."
+        },
+        {
+          "question": "In RAIN Group's Consultant A versus Consultant B example, why did Consultant B avoid a $20,000 mistake?",
+          "options": [
+            "She accepted the $10,000 offer fast and absorbed extra hours.",
+            "She threatened legal action over broken verbal expectations.",
+            "She refused to discuss any scope or fee flexibility at all.",
+            "She priced her alternative honestly and stayed ready to walk."
+          ],
+          "correctIndex": 3,
+          "explanation": "Evaluating realistic Plan B value showed accepting $10,000 was worse than spending the month creating $120,000 in normal pipeline."
+        },
+        {
+          "question": "What percentage of buyers in RAIN Group's study reported having flexibility to pay more if the seller proved it was worth it?",
+          "options": [
+            "95%",
+            "Only 12%",
+            "25%",
+            "62%"
+          ],
+          "correctIndex": 3,
+          "explanation": "62% of buyers agreed they had flexibility to pay more when worth was demonstrated, and only 20% to 30% are truly highly price sensitive."
+        },
+        {
+          "question": "What should happen immediately after verbal agreement is reached in a negotiation?",
+          "options": [
+            "Celebrate the handshake and skip documenting smaller trades.",
+            "Wait two full weeks before circulating updated contract terms.",
+            "Request one fresh pricing concession directly after agreement.",
+            "Recap every agreed trade and confirm in writing right away."
+          ],
+          "correctIndex": 3,
+          "explanation": "Immediate written confirmation protects clarity and prevents selective memory from reopening closed points."
+        }
+      ],
+      "summary": "Calm, profitable negotiation rests on ABLE To Prevail habits, realistic BATNA analysis, clear boundaries with pre planned tradables, composed responses to procurement tactics, and immediate written confirmation of every balanced agreement."
+    },
+    {
+      "lessonNumber": 5,
+      "title": "Closing Sales & Securing Commitments",
+      "estimatedReadMinutes": 14,
+      "learningObjective": "Spot genuine buying signals, choose natural consultative closing approaches, resolve last minute hesitation calmly, navigate purchase orders and approvals reliably, and execute a thorough commercial handover into onboarding.",
+      "expectedOutcomes": [
+        "Distinguish authentic buying signals and purchase readiness from polite warmth.",
+        "Ask for commitment naturally using stepping stone, summary, option, assumptive, or direct closing approaches.",
+        "Diagnose last minute hesitation calmly before pushing for signatures.",
+        "Track purchase orders, signatures, payment steps, and complete a clear commercial handover pack."
+      ],
+      "lessonRoadmap": [
+        {
+          "step": "01",
+          "targetId": "sec-story",
+          "title": "Opening story",
+          "summary": "How an enthusiastic verbal yes slipped away without a plan"
+        },
+        {
+          "step": "02",
+          "targetId": "sec-0",
+          "title": "Recognising buying signals",
+          "summary": "Verbal, behavioural, and stakeholder clues of readiness"
+        },
+        {
+          "step": "03",
+          "targetId": "sec-1",
+          "title": "Ethical closing approaches",
+          "summary": "Asking clearly without gimmicks or artificial pressure"
+        },
+        {
+          "step": "04",
+          "targetId": "sec-2",
+          "title": "Resolving final hesitation",
+          "summary": "Addressing last minute doubt and fear of failure"
+        },
+        {
+          "step": "05",
+          "targetId": "sec-3",
+          "title": "POs, approvals, and payment",
+          "summary": "Moving cleanly from verbal yes to live active contract"
+        },
+        {
+          "step": "06",
+          "targetId": "sec-4",
+          "title": "The commercial handover",
+          "summary": "Protecting every sales promise during onboarding"
+        },
+        {
+          "step": "07",
+          "targetId": "sec-scenario",
+          "title": "Sample scenario",
+          "summary": "Asking for the close and mapping exact sign off steps"
+        },
+        {
+          "step": "08",
+          "targetId": "sec-case",
+          "title": "Case study",
+          "summary": "How a crisp handover prevented early buyer regret"
+        },
+        {
+          "step": "09",
+          "targetId": "sec-exercise",
+          "title": "Practical exercise",
+          "summary": "Draft a closing mutual action plan and handover brief"
+        },
+        {
+          "step": "10",
+          "targetId": "sec-quiz",
+          "title": "Knowledge check",
+          "summary": "Five questions on closing signals, approvals, and handover"
+        }
+      ],
+      "openingStory": {
+        "title": "The deal celebrated two weeks too early",
+        "setup": [
+          "During a final review, a smiling clinic owner shook Priya’s hand and said, \"This looks great — let us get moving!\" Compare celebrating a warm nod against closing cleanly through clear questions, paperwork verification, and handover discipline."
+        ],
+        "sceneLabel": "Case conversation · Assumed verbal close · Clinic owner review",
+        "dialogue": [
+          {
+            "speaker": "Clinic Owner",
+            "role": "Private Clinic Partner",
+            "side": "buyer",
+            "text": "Honestly, Priya, this looks great — I really like what your team built. Let us definitely get moving!"
+          },
+          {
+            "speaker": "Priya",
+            "role": "Sales Representative",
+            "side": "other",
+            "text": "Brilliant news, thank you so much! I will go ahead and mark this closed won right now, tell our onboarding team you are starting Monday, and email your invoice through later today."
+          },
+          {
+            "speaker": "Clinic Owner",
+            "role": "Private Clinic Partner",
+            "side": "buyer",
+            "text": "Sounds lovely, speak soon!"
+          },
+          {
+            "speaker": "Priya",
+            "role": "Sales Representative",
+            "side": "other",
+            "text": "Following up Wednesday: wait, nobody replied to the invoice... oh, you needed a second partner’s signature above £5,000, a purchase order number, and the reception supervisor still wants holiday coverage confirmed?"
+          },
+          {
+            "type": "divider",
+            "label": "Contrast · Same warm smile · Priya turns enthusiasm into verified commitment"
+          },
+          {
+            "speaker": "Clinic Owner",
+            "role": "Private Clinic Partner",
+            "side": "buyer",
+            "text": "Honestly, Priya, this looks great — I really like what your team built. Let us definitely get moving!"
+          },
+          {
+            "speaker": "Priya",
+            "role": "Sales Representative",
+            "side": "rep",
+            "text": "That is wonderful to hear, thank you. Before I celebrate too soon or book our engineers for Monday, may I take three minutes to map the exact final steps so nothing surprises either of us? Who else needs to co sign an order above £5,000, and will your finance desk require a formal purchase order number before our invoice is released?"
+          },
+          {
+            "speaker": "Clinic Owner",
+            "role": "Private Clinic Partner",
+            "side": "buyer",
+            "text": "Good catch! Yes, Dr. Ade needs to co sign anything over £5,000, and our administrator generates purchase orders every Thursday. Also, our reception supervisor briefly asked how bank holiday phone cover works."
+          },
+          {
+            "speaker": "Priya",
+            "role": "Sales Representative",
+            "side": "rep",
+            "text": "Catching all three right now saves us weeks. Let me send Dr. Ade a crisp five line approval summary today, include our bank holiday forwarding screenshot directly for your reception supervisor, and pencil a ten minute handover call with our onboarding lead next Friday once Thursday’s purchase order clears. Shall we put that Friday call on the calendar together before we wrap?"
+          },
+          {
+            "speaker": "Clinic Owner",
+            "role": "Private Clinic Partner",
+            "side": "buyer",
+            "text": "Yes, send the invite for Friday at ten thirty. I feel much more confident handing this across now that every detail is actually nailed down."
+          }
+        ],
+        "conclusionTitle": "What just happened, and why this lesson starts here",
+        "conclusion": [
+          "A warm smile is a buying signal, not a completed sale. In the first exchange, Priya confused enthusiasm with execution, leaving hidden signatories, missing purchase orders, and an unspoken operational objection to stall the launch.",
+          "In the second exchange, Priya stayed calm, asked three respectful closing verification questions, resolved final friction while everyone sat together, and scheduled the delivery handover. Closing completes the promise cleanly rather than pressuring the buyer."
+        ]
+      },
+      "sections": [
+        {
+          "heading": "Recognising buying signals and genuine purchase readiness",
+          "paragraphs": [
+            "Closing feels awkward only when sellers ask prematurely before the buyer is ready, or wait endlessly after the buyer already wants to move forward. Listening closely reveals signals telling you when to transition from exploring to confirming.",
+            "Remember the nuance: polite warmth (\"very impressive presentation\") is not readiness. Genuine readiness shows up when buyers shift from asking \"whether\" your solution works to asking \"how\" implementation, onboarding, billing, contracts, and team participation will actually happen."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "Table 1. Buying signals versus polite interest",
+            "subtitle": "Respond to genuine readiness with calm next step clarity",
+            "headers": [
+              "Signal category",
+              "What the buyer says or does",
+              "Calm seller response"
+            ],
+            "rows": [
+              [
+                "Operational logistics",
+                "\"How long until our receptionists are trained on live calls?\"",
+                "Answer concisely, then invite agreement on a target launch date"
+              ],
+              [
+                "Commercial mechanics",
+                "\"Do you accept bank transfer quarterly or need a PO first?\"",
+                "Confirm exact options and map who issues the purchase order"
+              ],
+              [
+                "Stakeholder expansion",
+                "\"I should bring our finance partner into Thursday's wrap up.\"",
+                "Welcome them and prepare a crisp one page decision summary"
+              ],
+              [
+                "Risk checking",
+                "\"What happens if one branch wants extra coaching in month two?\"",
+                "Clarify support scope cleanly and confirm comfort with the plan"
+              ],
+              [
+                "Polite warmth (not yet ready)",
+                "\"Lovely deck — keep me updated next quarter.\"",
+                "Do not push; gently verify priority, urgency, and hidden doubts"
+              ]
+            ],
+            "caption": "Source: ANASORT LEER Sales Academy closing readiness guide."
+          }
+        },
+        {
+          "heading": "Natural, ethical ways to ask for the business",
+          "paragraphs": [
+            "As Step 5 of the Convincing Story framework reminds us, jumping straight from a slide deck to a hard signature demand feels jarring. Great sellers shorten the leap with collaborative stepping stones when appropriate — and ask plainly and respectfully when every requirement is already satisfied.",
+            "Notice that none of these professional closing approaches rely on false scarcity, countdown timers, or manipulation. Each simply invites an honest, clear decision while keeping peer level dignity intact."
+          ],
+          "visual": {
+            "type": "impactBoard",
+            "title": "Fig. 1. Five consultative closing approaches",
+            "subtitle": "Choose the phrasing that fits buyer readiness honestly",
+            "columns": [
+              {
+                "title": "Collaborative closes",
+                "highlight": true,
+                "items": [
+                  {
+                    "label": "Stepping stone",
+                    "value": "Invite scoped next step"
+                  },
+                  {
+                    "label": "Summary close",
+                    "value": "Recap fit, then ask"
+                  },
+                  {
+                    "label": "Option close",
+                    "value": "Monthly vs annual tier"
+                  }
+                ]
+              },
+              {
+                "title": "Direct readiness closes",
+                "highlight": false,
+                "items": [
+                  {
+                    "label": "Assumptive launch",
+                    "value": "Start date backward plan"
+                  },
+                  {
+                    "label": "Direct question",
+                    "value": "Are you ready to proceed?"
+                  },
+                  {
+                    "label": "Silence rule",
+                    "value": "Pause and listen first"
+                  }
+                ]
+              },
+              {
+                "title": "Avoid completely",
+                "highlight": false,
+                "items": [
+                  {
+                    "label": "Fake deadlines",
+                    "value": "Erodes lasting trust"
+                  },
+                  {
+                    "label": "Pushing past doubt",
+                    "value": "Creates early churn"
+                  },
+                  {
+                    "label": "Skipping silence",
+                    "value": "Talks out of the yes"
+                  }
+                ]
+              }
+            ],
+            "caption": "Tip: After asking cleanly for commitment, stop talking and let the buyer think and answer."
+          }
+        },
+        {
+          "heading": "Overcoming last minute hesitation gracefully",
+          "paragraphs": [
+            "Last minute hesitation happens even in well qualified deals. Suddenly a confident sponsor says, \"Let me sleep on it\" or \"Can we revisit after the board call next Tuesday?\" The worst reaction is pushing harder or tossing an unrequested discount onto the table.",
+            "Instead, return quietly to Course 05's four step objection process: listen without tension, ask permission to explore what sits beneath the pause, recheck NUT$ (Need, Urgency, Trust, or Money), and confirm whether one concrete detail still feels risky. Very often, late hesitation is actually implementation anxiety — worrying the team will push back or launch week will feel chaotic — rather than doubts about your pricing.",
+            "Sometimes hesitation reveals a missing stakeholder or hidden buyer remorse beginning early. Calmly reassuring the buyer by summarising exact launch milestones, first month quick wins, and direct support contacts restores confidence without pressure."
+          ]
+        },
+        {
+          "heading": "From verbal yes to purchase orders and payment",
+          "paragraphs": [
+            "A sale is not commercially closed when the buyer smiles; it is closed when authorised signatures, purchase order details, legal clearance, and first payment mechanics are confirmed. Treat the final stretch like a shared project using a brief mutual action plan working backwards from the buyer's desired go live date.",
+            "Confirm five operational facts before leaving the closing call: the exact legal entity name on the contract, who holds formal signing authority, whether a purchase order number must appear on the invoice, vendor setup forms finance needs (tax ID, bank verification, insurance certificate), and the exact invoice due date. Catching those items openly removes embarrassing administrative delays weeks later."
+          ],
+          "visual": {
+            "type": "flow",
+            "title": "Fig. 2. From verbal agreement to verified active account",
+            "subtitle": "Keep momentum visible until signature, PO, and billing clear cleanly",
+            "steps": [
+              {
+                "label": "Step 1",
+                "title": "Confirm agreement",
+                "detail": "Recap scope, tier, trades, and desired go live date clearly"
+              },
+              {
+                "label": "Step 2",
+                "title": "Clear paperwork",
+                "detail": "Send final MSA/SOW and confirm exact signing authority"
+              },
+              {
+                "label": "Step 3",
+                "title": "Complete finance setup",
+                "detail": "Collect PO number, billing entity, tax ID, and vendor form"
+              },
+              {
+                "label": "Step 4",
+                "title": "Launch handover",
+                "detail": "Schedule kickoff call only once delivery pack is complete"
+              }
+            ],
+            "caption": "Source: ANASORT LEER Sales Academy commercial closing checklist."
+          }
+        },
+        {
+          "heading": "Completing a reliable commercial handover",
+          "paragraphs": [
+            "How a buyer experiences their first thirty days after signing defines whether they stay, renew, refer peers, and expand later — directly feeding Course 07 (Account Management). Yet too many sellers drop accounts abruptly at signature, forcing new customers to repeat discovery answers to an unprepared onboarding specialist.",
+            "Build a concise handover pack before introducing delivery colleagues: original business problem and agreed ROI goals, exact signed scope and exclusions, every stakeholder's name, role, and communication preference, any negotiated trades or special promises (such as a pilot milestone or case study date), known risks or nervous team members, and the agreed success metric for the first 30, 60, and 90 days.",
+            "Attend the kickoff call personally to bridge trust warmly, introduce your delivery colleague as an equal expert, confirm immediate milestones, and step back only once the customer feels completely looked after."
+          ],
+          "visual": {
+            "type": "loopDiagram",
+            "title": "Fig. 3. Continuity loop from sales promise to account growth",
+            "subtitle": "A crisp handover protects reputation, renewals, and future referrals",
+            "nodes": [
+              {
+                "title": "Discovery truth",
+                "detail": "Exact pain & goals",
+                "note": "No guesswork"
+              },
+              {
+                "title": "Handover brief",
+                "detail": "Scope & promises",
+                "note": "Signed & shared"
+              },
+              {
+                "title": "Early quick win",
+                "detail": "First 30 days live",
+                "note": "Proves belief"
+              },
+              {
+                "title": "Renewal & proof",
+                "detail": "Happy advocate",
+                "note": "Feeds next sale"
+              }
+            ],
+            "feedbackLabel": "Verified customer results become tomorrow's substantiation and case studies",
+            "caption": "Source: Synthesised from LEER Sales Academy programme lifecycle linking Courses 06 and 07."
+          }
+        }
+      ],
+      "sampleScenario": {
+        "title": "Closing warmly and locking in approval mechanics",
+        "context": "Every commercial question has been resolved with a dental group partner ready to launch on the first of next month.",
+        "dialogue": [
+          {
+            "speaker": "Seller",
+            "line": "Based on what we confirmed — two branches on the Recommended tier, virtual kickoff on the first, and quarterly invoicing — are we aligned to move forward together?"
+          },
+          {
+            "speaker": "Partner",
+            "line": "Yes, let us get this started. Send the agreement over."
+          },
+          {
+            "speaker": "Seller",
+            "line": "Wonderful, thank you. To keep your first week smooth, can I confirm three quick items right now: exact legal company name for the agreement, whether your accounts team needs a PO number before payment, and who joins our kickoff next week?"
+          },
+          {
+            "speaker": "Partner",
+            "line": "Put it under Northbridge Dental Care Ltd, no PO needed below £10,000, and copy Claire from reception plus our accounts inbox."
+          }
+        ],
+        "takeaway": "A calm direct question followed by three practical administrative checks eliminates the silent gap between verbal yes and active rollout."
+      },
+      "caseStudy": {
+        "context": "Commercial handover excellence · Multi site clinic rollout",
+        "title": "Turning a nervous launch into a named reference account",
+        "paragraphs": [
+          "Following a tight negotiation, a private clinic group signed for ANASORT Unified Inbox across three sites. The clinic manager had hesitated briefly right before signing because an earlier software supplier vanished after taking payment, leaving front desk teams frustrated.",
+          "The seller completed a thorough two page handover note highlighting the receptionist workflow fears, agreed training times outside peak morning hours, and promised first month response time metrics. He stayed on the kickoff call for twenty minutes to introduce the onboarding lead and validate the agreed 30 day milestone publicly.",
+          "Inside six weeks, morning call backlogs dropped sharply, the manager felt respected, and the clinic gladly participated in a short reference call that later helped close two new accounts."
+        ]
+      },
+      "practicalExercise": {
+        "title": "Draft a closing action plan and handover pack",
+        "prompt": "Take one deal from Lesson 3 or Lesson 4 right after verbal agreement and prepare both the final closing tracker and the internal handover brief for delivery.",
+        "steps": [
+          "Write three closing questions you could use naturally: one summary close, one option close, and one stepping stone close.",
+          "Draft a five line Mutual Action Plan working backwards from the buyer's target launch date (agreement, vendor form, PO, deposit/invoice, kickoff).",
+          "Complete a structured Handover Brief covering problem, ROI goal, signed scope, exclusions, stakeholders, traded promises, and launch risks.",
+          "Specify one measurable 30 day quick win the onboarding team should celebrate with the buyer.",
+          "Add a brief warm kickoff introduction script transferring trust smoothly to your onboarding colleague."
+        ],
+        "deliverable": "A complete closing mutual action plan and delivery handover brief ready for real customer use."
+      },
+      "knowledgeCheck": [
+        {
+          "question": "Which buyer comment is the clearest genuine buying signal?",
+          "options": [
+            "Complimenting the slide colours and typography during the demo.",
+            "Thanking you warmly because they review many suppliers monthly.",
+            "Asking whether a purchase order is needed before launch payment.",
+            "Suggesting you keep in touch and follow up again next summer."
+          ],
+          "correctIndex": 2,
+          "explanation": "Questions about payment mechanics, contracts, onboarding timing, and rollout logistics show mental transition toward buying."
+        },
+        {
+          "question": "What should you do right after asking a clear direct closing question?",
+          "options": [
+            "Jump back to explaining feature slides for five more minutes",
+            "Pause quietly and let the buyer think and answer",
+            "Change the subject to weekend plans",
+            "Immediately offer a small discount before they reply"
+          ],
+          "correctIndex": 1,
+          "explanation": "Respectful silence gives the buyer space to decide without feeling rushed or interrupted."
+        },
+        {
+          "question": "When a buyer expresses last minute hesitation right before signing, what is the smartest first move?",
+          "options": [
+            "Cut the quoted price automatically until the hesitation disappears.",
+            "Pressurise the buyer with an invented Friday expiry deadline.",
+            "Explore calmly whether Need, Urgency, Trust, or risk remains open.",
+            "Threaten to withdraw the proposal permanently unless signed today."
+          ],
+          "correctIndex": 2,
+          "explanation": "Late pauses usually mask fear of failure or an unanswered practical concern that calm questioning resolves honestly."
+        },
+        {
+          "question": "When is a B2B sale genuinely ready to hand over to onboarding and delivery?",
+          "options": [
+            "Whenever a seller needs extra credit toward monthly quota totals.",
+            "The moment a senior prospect smiles warmly during a live demo.",
+            "Immediately after emailing out an updated quotation attachment.",
+            "When signatures, scope, billing details, and contacts are verified."
+          ],
+          "correctIndex": 3,
+          "explanation": "Documented signatures, commercial clarity, and verified billing details prevent costly launch delays and disputes."
+        },
+        {
+          "question": "Which element is essential inside a commercial handover pack?",
+          "options": [
+            "Only the recurring monthly invoice amount and payment date.",
+            "Private guesses regarding rival account managers and bonuses.",
+            "Goals, scope, exclusions, stakeholders, promises, and launch risks.",
+            "Unedited historical calendar invitations spanning six months."
+          ],
+          "correctIndex": 2,
+          "explanation": "A complete handover brief ensures onboarding delivers on exact sales promises without making buyers repeat themselves."
+        }
+      ],
+      "summary": "Professional closing balances timing, warmth, and operational rigour: spot authentic readiness, ask cleanly without pressure, resolve late doubt respectfully, verify signatures and POs, and hand every promise smoothly into onboarding."
+    }
+  ],
+  "resources": {
+    "localPdfs": [
+      {
+        "title": "How to Make the Most Persuasive Sales Presentations (PDF)",
+        "category": "Uploaded RAIN Group eBook",
+        "pagesOrSize": "23 pages · PDF (stored in workspace)",
+        "description": "Uploaded full guide covering the five component Convincing Story, dissatisfaction layering, anchoring effect, five cases to drive change, Canvas/cStor/Bright Horizons examples, collaborative conversation steps, early versus late cycle tailoring, and ten takeaways.",
+        "path": "./resources/course-06/how-to-make-the-most-persuasive-sales-presentations.pdf"
+      },
+      {
+        "title": "Convincing Story Framework & Checklists Pack (PDF)",
+        "category": "Uploaded RAIN Group Framework & Checklists",
+        "pagesOrSize": "3 pages · PDF (stored in workspace)",
+        "description": "Combined printable pack containing How to Tell a Convincing Story framework diagram, Prepare Your Convincing Story checklist, and The 3 Outcomes of a Convincing Story (Learn, Feel, Do).",
+        "path": "./resources/course-06/convincing-story-framework-and-checklists.pdf"
+      },
+      {
+        "title": "13 Tips to Master Your Next Proposal Presentation (PDF)",
+        "category": "RAIN Group Proposal Guide",
+        "pagesOrSize": "PDF (downloaded & stored)",
+        "description": "Structured proposal presentation guide covering Buyer Change Blueprint layout, eight pre presentation checks (team roles, logistics, primacy versus recency scheduling), and five live delivery habits.",
+        "path": "./resources/course-06/13-tips-to-master-your-next-proposal-presentation.pdf"
+      },
+      {
+        "title": "6 Essential Rules of Sales Negotiation Infographic (PNG)",
+        "category": "RAIN Group Printable Visual",
+        "pagesOrSize": "Infographic · PNG (downloaded & stored)",
+        "description": "Visual summary of the ABLE To Prevail framework: Always Be Willing to Walk, Build Value, Lead the Negotiation, Effect Emotions, Trade Don't Cave, and Plan to Win.",
+        "path": "./resources/course-06/6-essential-rules-of-sales-negotiation-infographic.png"
+      },
+      {
+        "title": "The 5 Most Effective Negotiation Tactics Buyers Use on Sellers (PDF)",
+        "category": "RAIN Group Research White Paper",
+        "pagesOrSize": "19 pages · PDF (copied from Course 05)",
+        "description": "Global study of 713 buyers and sellers (449 buyers, $2.59B spend) detailing One Last Thing, Whack Back, Split the Difference, Anchoring, Closing Window, and ABLE To Prevail.",
+        "path": "./resources/course-06/the-5-most-effective-negotiation-tactics-buyers-use-on-sellers.pdf"
+      },
+      {
+        "title": "16 Tactics Buyers Use in Sales Negotiations (PDF)",
+        "category": "RAIN Group Infographic",
+        "pagesOrSize": "1 page · PDF (copied from Course 05)",
+        "description": "Quick reference poster listing sixteen buyer negotiation tactics with seller response cues.",
+        "path": "./resources/course-06/16-negotiation-tactics-buyers-use.pdf"
+      },
+      {
+        "title": "How to Change the Buyer Conversation with Insight (PDF)",
+        "category": "RAIN Group White Paper",
+        "pagesOrSize": "PDF (synced from repo Course 04)",
+        "description": "Insight selling companion explaining how to educate buyers with new perspectives and reshape how they define value.",
+        "path": "./resources/course-06/how-to-change-the-buyer-conversation-with-insight.pdf"
+      },
+      {
+        "title": "The C Suite Playbook (PDF)",
+        "category": "RAIN Group Executive Guide",
+        "pagesOrSize": "PDF (synced from repo Course 02)",
+        "description": "Executive engagement guide explaining how senior buyers assess business impact, risk, and strategic recommendations.",
+        "path": "./resources/course-06/the-c-suite-playbook.pdf"
+      },
+      {
+        "title": "9 Principles of Selling to Senior Executives (PDF)",
+        "category": "RAIN Group Executive Guide",
+        "pagesOrSize": "PDF (synced from repo Course 02)",
+        "description": "Executive buying team research and principles for preparing high impact commercial presentations to senior decision makers.",
+        "path": "./resources/course-06/9-principles-of-selling-to-senior-executives.pdf"
+      }
+    ],
+    "keyMetrics": [
+      {
+        "topic": "Persuasive presentations",
+        "metric": "Sellers challenged changing buyer views",
+        "value": "89%",
+        "comparison": "Find it challenging to shift what buyers think is possible",
+        "source": "Virtual Selling Skills and Challenges (RAIN Group)"
+      },
+      {
+        "topic": "Executive buying groups",
+        "metric": "Software purchased by teams",
+        "value": "83%",
+        "comparison": "Buying decisions involve multiple stakeholders",
+        "source": "Gartner 2023 (9 Principles p. 4)"
+      },
+      {
+        "topic": "Executive buying groups",
+        "metric": "C level participation",
+        "value": "36%",
+        "comparison": "Buying teams including C level executives",
+        "source": "Gartner 2023 (9 Principles p. 4)"
+      },
+      {
+        "topic": "Executive buying groups",
+        "metric": "Buyers influenced by new ideas",
+        "value": "64%",
+        "comparison": "Highly influenced by seller insights",
+        "source": "The C Suite Playbook (p. 20)"
+      },
+      {
+        "topic": "Finalist performance",
+        "metric": "Top performers leading finalist presentations",
+        "value": "+65%",
+        "comparison": "More likely to excel than The Rest",
+        "source": "Keys to Masterful Conversations (p. 12)"
+      },
+      {
+        "topic": "Finalist performance",
+        "metric": "Proposed opportunities won",
+        "value": "72%",
+        "comparison": "Versus 47% for The Rest",
+        "source": "Keys to Masterful Conversations (p. 4)"
+      },
+      {
+        "topic": "Value case skill",
+        "metric": "Strong ROI cases communicated",
+        "value": "+63%",
+        "comparison": "More likely than The Rest",
+        "source": "Keys to Masterful Conversations (p. 10)"
+      },
+      {
+        "topic": "Client proof: cStor",
+        "metric": "Deals closed YoY",
+        "value": "+15.2%",
+        "comparison": "Plus +12.2% gross profit margin",
+        "source": "How to Make Persuasive Presentations (p. 11)"
+      },
+      {
+        "topic": "Client proof: cStor",
+        "metric": "Days to close",
+        "value": "10.4% faster",
+        "comparison": "Plus 11.8% faster days to no",
+        "source": "How to Make Persuasive Presentations (p. 11)"
+      },
+      {
+        "topic": "Client proof: Bright Horizons",
+        "metric": "Average sale size",
+        "value": "+38%",
+        "comparison": "Alongside +60% primary service sales",
+        "source": "How to Make Persuasive Presentations (p. 14)"
+      },
+      {
+        "topic": "Client proof: Bright Horizons",
+        "metric": "Service terminations cut",
+        "value": "50% drop",
+        "comparison": "Plus +35% saved service downgrades",
+        "source": "How to Make Persuasive Presentations (p. 14)"
+      },
+      {
+        "topic": "Negotiation readiness",
+        "metric": "Leaders doubting negotiation skill",
+        "value": "55%",
+        "comparison": "Say sellers lack skills to win consistently",
+        "source": "Mastering Sales Negotiations toolkit page"
+      },
+      {
+        "topic": "Negotiation outcomes",
+        "metric": "Sellers caving on pure price",
+        "value": "6 in 10",
+        "comparison": "No material change to scope or terms",
+        "source": "The 5 Most Effective Tactics (p. 6)"
+      },
+      {
+        "topic": "Negotiation outcomes",
+        "metric": "Buyers receiving discounts",
+        "value": "88%",
+        "comparison": "Receive a price reduction during negotiation",
+        "source": "The 5 Most Effective Tactics (p. 6)"
+      },
+      {
+        "topic": "Top negotiators",
+        "metric": "Satisfied with outcome",
+        "value": "12.5x",
+        "comparison": "More likely than The Rest",
+        "source": "Mastering Sales Negotiations toolkit page"
+      },
+      {
+        "topic": "Top negotiators",
+        "metric": "Achieve target pricing",
+        "value": "3.1x",
+        "comparison": "More likely than The Rest",
+        "source": "Mastering Sales Negotiations toolkit page"
+      },
+      {
+        "topic": "Top negotiators",
+        "metric": "Extremely confident negotiating",
+        "value": "3.5x",
+        "comparison": "More likely than The Rest",
+        "source": "Mastering Sales Negotiations toolkit page"
+      },
+      {
+        "topic": "Top negotiators",
+        "metric": "Effective negotiation training",
+        "value": "9.3x",
+        "comparison": "More likely than The Rest",
+        "source": "The 5 Most Effective Tactics (pp. 3, 18)"
+      },
+      {
+        "topic": "BATNA & leverage",
+        "metric": "Understood power and leverage",
+        "value": "50%",
+        "comparison": "Top Performers vs 13% for The Rest",
+        "source": "How to Manage Negotiation to Your BATNA"
+      },
+      {
+        "topic": "BATNA & leverage",
+        "metric": "Knew own BATNA",
+        "value": "38%",
+        "comparison": "Top Performers vs 19% for The Rest",
+        "source": "How to Manage Negotiation to Your BATNA"
+      },
+      {
+        "topic": "BATNA & leverage",
+        "metric": "Knew buyer BATNA",
+        "value": "33%",
+        "comparison": "Top Performers vs 12% for The Rest",
+        "source": "How to Manage Negotiation to Your BATNA"
+      },
+      {
+        "topic": "BATNA & leverage",
+        "metric": "Willing to walk away",
+        "value": "28%",
+        "comparison": "Top Performers vs 13% for The Rest",
+        "source": "How to Manage Negotiation to Your BATNA"
+      },
+      {
+        "topic": "Price flexibility",
+        "metric": "Buyers flexible to pay more",
+        "value": "62%",
+        "comparison": "If worth was clearly demonstrated (16% disagree)",
+        "source": "The 5 Most Effective Tactics (p. 13)"
+      },
+      {
+        "topic": "Price sensitivity",
+        "metric": "Highly price sensitive buyers",
+        "value": "20% to 30%",
+        "comparison": "Despite widespread price pushback",
+        "source": "The 5 Most Effective Tactics (p. 13)"
+      }
+    ],
+    "externalReferences": [
+      {
+        "title": "How to Make the Most Persuasive Sales Presentations",
+        "source": "RAIN Group eBook & Toolkit (Uploaded & Stored)",
+        "mappedLessons": "Lessons 1, 2, 5",
+        "url": "https://www.rainsalestraining.com/resources/sales-white-papers/how-to-make-persuasive-sales-presentations",
+        "applicationNote": "Primary source for the five component Convincing Story, five cases to drive change, Learn Feel Do outcomes, preparation checklist, and collaborative conversation techniques."
+      },
+      {
+        "title": "13 Tips to Master Your Next Proposal Presentation",
+        "source": "RAIN Group Blog & PDF (Stored Locally)",
+        "mappedLessons": "Lessons 2, 3",
+        "url": "https://www.rainsalestraining.com/blog/13-tips-to-master-your-next-proposal-presentation",
+        "applicationNote": "Covers Buyer Change Blueprint proposal structure, team role clarity, logistics, primacy versus recency scheduling, and live presentation habits."
+      },
+      {
+        "title": "How to Manage a Sales Negotiation to Your BATNA",
+        "source": "RAIN Group Article",
+        "mappedLessons": "Lesson 4",
+        "url": "https://www.rainsalestraining.com/blog/how-to-manage-a-sales-negotiation-to-your-batna",
+        "applicationNote": "Source for the three step BATNA process, Consultant A versus Consultant B worked example, and the Move Forward versus Walk rule."
+      },
+      {
+        "title": "Toolkit: Mastering Sales Negotiations",
+        "source": "RAIN Group Resource Hub",
+        "mappedLessons": "Lesson 4",
+        "url": "https://www.rainsalestraining.com/resources/sales-white-papers/sales-negotiation-toolkit",
+        "applicationNote": "Source for ABLE To Prevail infographic summary and Top Performing Sales Negotiator benchmarks (12.5x satisfaction, 3.1x target pricing, 3.5x confidence)."
+      },
+      {
+        "title": "The 5 Most Effective Negotiation Tactics Buyers Use on Sellers",
+        "source": "RAIN Group White Paper (Stored Locally)",
+        "mappedLessons": "Lesson 4",
+        "url": "https://www.rainsalestraining.com/resources/sales-white-papers",
+        "applicationNote": "Full 19 page global research report backing buyer tactic counters, price flexibility data, and conditional trading discipline."
+      },
+      {
+        "title": "How to Change the Buyer Conversation with Insight",
+        "source": "RAIN Group Toolkit (Stored Locally)",
+        "mappedLessons": "Lessons 1, 2",
+        "url": "https://www.rainsalestraining.com/resources/sales-white-papers/insight-selling-toolkit",
+        "applicationNote": "Supports insight led positioning, framing new possibilities, and challenging status quo assumptions respectfully."
+      },
+      {
+        "title": "The C Suite Playbook & 9 Principles of Selling to Senior Executives",
+        "source": "RAIN Group Executive Guides (Stored Locally)",
+        "mappedLessons": "Lessons 1, 2, 3",
+        "url": "https://www.rainsalestraining.com/resources/sales-white-papers/c-suite-playbook",
+        "applicationNote": "Provides executive buying group metrics and guidance for tailoring proposals and presentations to senior leaders."
+      }
+    ]
+  }
+}

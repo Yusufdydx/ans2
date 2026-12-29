@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LEER Sales Academy</title>
+    <meta name="description" content="Plain HTML course viewer and per course JSON curriculum for the ANASORT LEER Complete Professional Sales and Business Development Programme." />
+    <meta property="og:title" content="LEER Sales Academy" />
+    <meta property="og:description" content="Plain HTML course viewer and per course JSON curriculum for the ANASORT LEER Complete Professional Sales and Business Development Programme." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,600&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/leer/styles.css" />
+  </head>
+  <body>
+    <header class="topbar" role="banner">
+      <a class="brand" href="#/">LEER Sales Academy</a>
+      <nav class="topnav" aria-label="Primary navigation">
+        <a href="#/" data-nav="catalogue">Courses</a>
+        <a href="#/certifications" data-nav="certifications">Certifications</a>
+        <a href="#/course/01/resources" data-nav="resources">Resources</a>
+        <a href="#/toolkit" data-nav="toolkit">Toolkit</a>
+        <a href="#/json-files" data-nav="json">JSON Files</a>
+      </nav>
+      <div class="top-action">
+        <a class="btn-primary" href="#/course/01">Open Course 01</a>
+      </div>
+    </header>
+
+    <main id="app" class="app-shell" aria-live="polite">
+      <div class="state-box">
+        <p class="muted">Loading LEER Sales Academy catalogue…</p>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span>ANASORT LEER Sales Academy</span>
+        <span class="sep" aria-hidden="true">·</span>
+        <span>Complete Professional Sales and Business Development Programme</span>
+        <span class="footer-right">
+          <button type="button" class="text-btn" id="btn-print-view">Print current page</button>
+        </span>
+      </div>
+    </footer>
+
+    <script>
+      window.LEER_BASE_PATH = "/leer";
+    </script>
+    <script src="/leer/app.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,127 @@
+{
+  "programmeTitle": "ANASORT LEER Sales Academy",
+  "subtitle": "Learn, Equip, Employ, Reward",
+  "programmeObjective": "ANASORT's commercial training pathway built to teach core B2B selling craft, equip learners around our unified omnichannel inbox and automated AI voice calling platform, employ capable sellers to grow real SaaS revenue, and reward consistent performance.",
+  "certifications": [
+    {
+      "id": "cert-1",
+      "level": "Certification 1",
+      "title": "LEER Certified Sales Foundations Professional",
+      "requiredCourses": "Course 01",
+      "summary": "Confirms mastery of professional selling fundamentals, business operations, buyer behaviour, ethics, workplace readiness, and personal productivity."
+    },
+    {
+      "id": "cert-2",
+      "level": "Certification 2",
+      "title": "LEER Certified Sales Development Professional",
+      "requiredCourses": "Courses 01 to 03",
+      "summary": "Confirms competence in market research, ideal customer profiles, prospect verification, cold outreach, and multichannel communication."
+    },
+    {
+      "id": "cert-3",
+      "level": "Certification 3",
+      "title": "LEER Certified Professional Sales Executive",
+      "requiredCourses": "Courses 01 to 06",
+      "summary": "Confirms full cycle commercial competence through structured discovery, qualification, objection handling, presentations, negotiation, and closing."
+    },
+    {
+      "id": "cert-4",
+      "level": "Certification 4",
+      "title": "LEER Certified Sales and Business Development Professional",
+      "requiredCourses": "Courses 01 to 09",
+      "summary": "Confirms complete programme mastery including CRM operations, account management, strategic partnerships, business development planning, and the practical capstone simulation."
+    }
+  ],
+  "courses": [
+    {
+      "courseId": "01",
+      "courseNumber": "Course 01",
+      "title": "Sales Foundations & Professional Excellence",
+      "status": "ready",
+      "lessonCount": 5,
+      "jsonFile": "./courses/course-01.json",
+      "certification": "Certification 1",
+      "description": "Establishes a strong understanding of professional selling, business operations, commercial environments, buyer behaviour, ethics, workplace expectations, sales capability assessment, and personal productivity."
+    },
+    {
+      "courseId": "02",
+      "courseNumber": "Course 02",
+      "title": "B2B Market Research & Prospect Identification",
+      "status": "ready",
+      "lessonCount": 5,
+      "jsonFile": "./courses/course-02.json",
+      "certification": "Certification 2",
+      "description": "Equips learners to research markets, build ideal customer profiles, investigate companies before outreach, map decision makers, and verify prospect records."
+    },
+    {
+      "courseId": "03",
+      "courseNumber": "Course 03",
+      "title": "Prospecting & Multichannel Outreach",
+      "status": "ready",
+      "lessonCount": 5,
+      "jsonFile": "./courses/course-03.json",
+      "certification": "Certification 2",
+      "description": "Develops practical ability to initiate relevant business conversations across telephone, email, LinkedIn, WhatsApp, and coordinated multichannel campaigns."
+    },
+    {
+      "courseId": "04",
+      "courseNumber": "Course 04",
+      "title": "Sales Conversations, Discovery & Qualification",
+      "status": "ready",
+      "lessonCount": 5,
+      "jsonFile": "./courses/course-04.json",
+      "certification": "Certification 3",
+      "description": "Teaches structured business conversations, active listening, operational needs discovery, procurement understanding, qualification frameworks, and discovery documentation."
+    },
+    {
+      "courseId": "05",
+      "courseNumber": "Course 05",
+      "title": "Objection Handling & Sales Engagement",
+      "status": "ready",
+      "lessonCount": 5,
+      "jsonFile": "./courses/course-05.json",
+      "certification": "Certification 3",
+      "description": "Prepares learners to uncover underlying concerns, reframe buyer resistance calmly, manage thoughtful follow up, protect momentum, and recover stalled deals."
+    },
+    {
+      "courseId": "06",
+      "courseNumber": "Course 06",
+      "title": "Sales Presentations, Negotiation & Closing",
+      "status": "ready",
+      "lessonCount": 5,
+      "jsonFile": "./courses/course-06.json",
+      "certification": "Certification 3",
+      "description": "Equips learners to connect solutions to verified needs, deliver persuasive presentations, write clear proposals and quotations, negotiate trade offs, and secure commitments."
+    },
+    {
+      "courseId": "07",
+      "courseNumber": "Course 07",
+      "title": "CRM, Sales Operations & Account Management",
+      "status": "ready",
+      "lessonCount": 5,
+      "jsonFile": "./courses/course-07.json",
+      "certification": "Certification 4",
+      "description": "Develops operational discipline in customer records, pipeline stages, sales mathematics, forecasting, digital productivity, onboarding, retention, and account care."
+    },
+    {
+      "courseId": "08",
+      "courseNumber": "Course 08",
+      "title": "Business Development & Strategic Growth",
+      "status": "ready",
+      "lessonCount": 5,
+      "jsonFile": "./courses/course-08.json",
+      "certification": "Certification 4",
+      "description": "Builds capability in opportunity identification, strategic partnerships, account expansion, territory planning, market entry, and commercial growth planning."
+    },
+    {
+      "courseId": "09",
+      "courseNumber": "Course 09",
+      "title": "Professional Sales Certification & Capstone",
+      "status": "ready",
+      "lessonCount": 5,
+      "jsonFile": "./courses/course-09.json",
+      "certification": "Certification 4",
+      "description": "Integrates all programme competencies through practical research, outreach, commercial engagement, CRM operations, and a final simulated sales project."
+    }
+  ]
+}

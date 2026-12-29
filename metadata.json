@@ -1,0 +1,6 @@
+{
+  "name": "LEER Sales Academy",
+  "description": "Plain HTML course viewer and per course JSON curriculum for the ANASORT LEER Complete Professional Sales and Business Development Programme.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

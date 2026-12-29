@@ -1,0 +1,2787 @@
+{
+  "courseId": "03",
+  "courseNumber": "Course 03",
+  "title": "Prospecting & Multichannel Outreach",
+  "certificationTier": "Certification 2 · LEER Certified Sales Development Professional",
+  "version": "1.0",
+  "objective": "Develop practical ability to initiate relevant business conversations with potential customers across telephone, email, LinkedIn, WhatsApp, and coordinated multichannel attraction campaigns grounded in real research and buyer value.",
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "Prospecting Strategy & Preparation",
+      "estimatedReadMinutes": 17,
+      "learningObjective": "Build a disciplined, value led prospecting strategy by separating buyer reality from common myths, applying the four step WAVE model, structuring the Four Whys, and scheduling protected daily prospecting blocks.",
+      "expectedOutcomes": [
+        "Replace common prospecting myths with verified buyer openness data.",
+        "Plan a prospecting sequence using Winner's Mindset, Attraction Campaign, Value, and Execution.",
+        "Write a clear value hypothesis covering Why Act, Why Now, Why Us, and Why Trust.",
+        "Protect daily Investment Time so prospecting produces quality pipeline instead of busywork."
+      ],
+      "lessonRoadmap": [
+        {
+          "step": "Start",
+          "title": "The quiet pipeline trap",
+          "summary": "See why a busy calendar still misses quarterly targets.",
+          "targetId": "sec-story"
+        },
+        {
+          "step": "Part 1",
+          "title": "When buyers want sellers",
+          "summary": "Challenge the myth that modern buyers ignore outreach.",
+          "targetId": "sec-0"
+        },
+        {
+          "step": "Part 2",
+          "title": "The four step WAVE model",
+          "summary": "Connect mindset, campaigns, buyer value, and daily rhythm.",
+          "targetId": "sec-1"
+        },
+        {
+          "step": "Part 3",
+          "title": "What separates top performers",
+          "summary": "Compare conversion, goal attainment, and win rate gaps.",
+          "targetId": "sec-2"
+        },
+        {
+          "step": "Part 4",
+          "title": "Answering the Four Whys",
+          "summary": "Draft outreach messages buyers genuinely want to read.",
+          "targetId": "sec-3"
+        },
+        {
+          "step": "Part 5",
+          "title": "Daily routine & reluctance",
+          "summary": "Turn procrastination into focused prospecting sprints.",
+          "targetId": "sec-4"
+        },
+        {
+          "step": "Apply",
+          "title": "Scenario & case study",
+          "summary": "Test value led planning on ANASORT clinics and retail firms.",
+          "targetId": "sec-scenario"
+        },
+        {
+          "step": "Practice",
+          "title": "Exercise & 5 question quiz",
+          "summary": "Draft a weekly plan and confirm your understanding.",
+          "targetId": "sec-exercise"
+        }
+      ],
+      "openingStory": {
+        "title": "Two reps chasing the same twenty target accounts",
+        "setup": [
+          "At the start of the quarter, Musa and Zainab each received twenty multi branch retail and clinic accounts across Abuja and Lagos. Compare uncoordinated high volume activity with disciplined prospecting strategy and preparation."
+        ],
+        "sceneLabel": "Case conversation · Activity without preparation · Friday review with Musa",
+        "dialogue": [
+          {
+            "speaker": "Manager",
+            "role": "Sales Team Lead",
+            "side": "buyer",
+            "text": "How did your first week go with those twenty target accounts, Musa?"
+          },
+          {
+            "speaker": "Musa",
+            "role": "Sales Representative",
+            "side": "other",
+            "text": "Flat out! I called forty random extensions and blasted one copy paste email to all twenty accounts on Monday morning. Nobody had time to talk, though I left plenty of voicemails and hit my dial count."
+          },
+          {
+            "speaker": "Manager",
+            "role": "Sales Team Lead",
+            "side": "buyer",
+            "text": "Out of those twenty accounts, how many conversations turned into a real scheduled next step?"
+          },
+          {
+            "speaker": "Musa",
+            "role": "Sales Representative",
+            "side": "other",
+            "text": "Zero so far. Honestly, it feels like buyers just hate cold outreach this quarter."
+          },
+          {
+            "type": "divider",
+            "label": "Same manager · Ten minutes later · Checking in with Zainab"
+          },
+          {
+            "speaker": "Manager",
+            "role": "Sales Team Lead",
+            "side": "buyer",
+            "text": "How did you approach the exact same twenty target accounts, Zainab?"
+          },
+          {
+            "speaker": "Zainab",
+            "role": "Sales Representative",
+            "side": "rep",
+            "text": "I ranked the top eight showing clear growth signals — new branch announcements, evening opening hours, and open customer care roles — and spent Monday afternoon writing one tailored reason to reach out for each. I ran a calm sequence mixing one short email, one LinkedIn note, and a midweek phone call referencing that exact note."
+          },
+          {
+            "speaker": "Manager",
+            "role": "Sales Team Lead",
+            "side": "buyer",
+            "text": "And what came back before Friday lunch?"
+          },
+          {
+            "speaker": "Zainab",
+            "role": "Sales Representative",
+            "side": "rep",
+            "text": "Two politely told me they are settled this year, which keeps my focus clean, and three operations managers actually replied agreeing to brief fifteen minute introductory calls next week. I never had to push or trick anyone."
+          }
+        ],
+        "conclusionTitle": "What just happened, and why this lesson starts here",
+        "conclusion": [
+          "Musa chased raw activity numbers and burned through twenty valuable accounts in one afternoon with copy paste outreach. Zainab treated prospecting as preparation first, outreach second, and won three honest meetings from the same list.",
+          "This lesson teaches you how to prioritise accounts, write a clear outreach plan, and structure consistent daily prospecting blocks that create predictable pipeline."
+        ]
+      },
+      "sections": [
+        {
+          "partLabel": "Part 1 of 5 · Challenging old myths",
+          "h2": "Why modern buyers still welcome early, thoughtful outreach",
+          "shortLabel": "When buyers want sellers",
+          "whyItMatters": "If you secretly believe buyers hate hearing from sellers, you hesitate before every call and send timid messages that get ignored.",
+          "paragraphs": [
+            "Many sales teams repeat slogans claiming buyers finish most of their journey alone and never want calls. RAIN Group research with 488 B2B buyers representing $4.2 billion in purchases proves the opposite. Eighty two percent of buyers say they accept meetings with sellers who reach out to them, and only 2 percent say they prefer not to engage providers at all.",
+            "Timing matters just as much as attitude. Buyers are most open early on when they are searching for fresh ideas to improve results, not solely after publishing a formal request for proposal. When you arrive early with helpful thinking, you shape the buyer's view before competitors even notice the opportunity."
+          ],
+          "visual": {
+            "type": "barChart",
+            "title": "Fig. 1. When buyers want to hear from sellers across the buying process",
+            "subtitle": "Share of 488 B2B buyers open to seller conversations at each stage.",
+            "ariaLabel": "Horizontal bar chart showing buyers open to sellers: 71 percent looking for new ideas, 62 percent actively seeking a solution, 54 percent evaluating providers, 49 percent analysing causes, 30 percent after RFP response, 2 percent never want to engage",
+            "maxValue": 100,
+            "unit": "%",
+            "items": [
+              {
+                "label": "Looking for new ideas and results",
+                "value": 71,
+                "display": "71%",
+                "tone": "forest"
+              },
+              {
+                "label": "Actively seeking a solution",
+                "value": 62,
+                "display": "62%"
+              },
+              {
+                "label": "Identifying and evaluating providers",
+                "value": 54,
+                "display": "54%"
+              },
+              {
+                "label": "Analysing situation and causes",
+                "value": 49,
+                "display": "49%"
+              },
+              {
+                "label": "After RFP or quote response",
+                "value": 30,
+                "display": "30%"
+              },
+              {
+                "label": "Never want to engage providers",
+                "value": 2,
+                "display": "2%",
+                "tone": "rust"
+              }
+            ],
+            "caption": "Source: RAIN Group Center for Sales Research, 5 Sales Prospecting Myths Debunked, page 3 (82% accept meetings overall)."
+          },
+          "leadsTo": "Knowing buyers are open is only step one. Next, see how the four part WAVE model turns openness into steady pipeline."
+        },
+        {
+          "partLabel": "Part 2 of 5 · New section · The WAVE model",
+          "h2": "Organising prospecting around four connected pillars",
+          "shortLabel": "The four step WAVE model",
+          "whyItMatters": "Random outreach burns out your prospect list. A simple repeatable framework ensures every campaign earns quality meetings that advance.",
+          "paragraphs": [
+            "In 4 Steps to Build a Sales Pipeline That Converts, RAIN Group notes that 47.2 percent of surveyed firms grew qualified pipeline while 48.4 percent saw sales cycles lengthen. Bigger lists alone did not lift closed revenue because activity without relevance stalls in no decision.",
+            "The WAVE model fixes that disconnect by joining four habits in order: adopt a Winner's Mindset, run an organised Attraction Campaign, centre every touch on buyer Value, and protect daily Execution. Treat each step as a checkpoint before scaling volume."
+          ],
+          "visual": {
+            "type": "flow",
+            "title": "Fig. 2. The four step WAVE approach to quality pipeline",
+            "subtitle": "Each pillar strengthens the next so outreach creates genuine opportunities.",
+            "steps": [
+              {
+                "label": "W · Step 1",
+                "title": "Winner's Mindset",
+                "detail": "Set clear goals and view outreach as sharing useful ideas, never bothering strangers."
+              },
+              {
+                "label": "A · Step 2",
+                "title": "Attraction Campaign",
+                "detail": "Coordinate targeted, multi touch messages across channels around one clear offer."
+              },
+              {
+                "label": "V · Step 3",
+                "title": "Value",
+                "detail": "Tailor every note to answer why the issue matters now and why you deserve trust."
+              },
+              {
+                "label": "E · Step 4",
+                "title": "Execution",
+                "detail": "Calendar protected focus blocks and track conversion, not raw message count."
+              }
+            ],
+            "caption": "Source: RAIN Group, 4 Steps to Build a Sales Pipeline That Converts, pages 2 to 3."
+          },
+          "leadsTo": "What happens when a sales team actually executes WAVE consistently? Look at the verified gap between top performers and everyone else."
+        },
+        {
+          "partLabel": "Part 3 of 5 · Performance benchmarks",
+          "h2": "How value driven prospecting separates top performers",
+          "shortLabel": "What separates top performers",
+          "whyItMatters": "Understanding the benchmark gap shows where small improvements in relevance and follow through compound into dramatically higher wins.",
+          "paragraphs": [
+            "Across RAIN Group's prospecting benchmark study, Top Performers do not just book more meetings; they book better ones. They generate 2.7 times more conversions than peers, reach 100 percent high quality outcomes versus 55 percent, and achieve a 48 percent win rate compared with 37 percent among everyone else.",
+            "Two habits drive that gap. First, they stay persistent: Top Performers average five touches to spark a conversion versus eight for everyone else, and 53 percent of Top Performers still need five or more touches for new accounts. Second, they bring strategic ideas early. While 75 percent of purchases are strategic, ordinary sellers propose strategic ideas only 14 percent of the time, leaving an enormous opening for prepared reps."
+          ],
+          "visual": {
+            "type": "groupedBarChart",
+            "title": "Fig. 3. Top Performers versus peers on key prospecting outcomes",
+            "subtitle": "Higher quality preparation produces stronger goals, win rates, and meeting ratings.",
+            "ariaLabel": "Grouped bar chart comparing Top Performers against The Rest across high quality outcomes 100 vs 55 percent, firms meeting goals 81 vs 56 percent, win rate 48 vs 37 percent, and value driven rating 62 vs 39 percent",
+            "seriesLabels": [
+              "Top Performers / Value driven",
+              "The Rest / Non value driven"
+            ],
+            "maxValue": 100,
+            "unit": "%",
+            "groups": [
+              {
+                "label": "High quality outcomes",
+                "a": 100,
+                "b": 55,
+                "aLabel": "100%",
+                "bLabel": "55%"
+              },
+              {
+                "label": "Met or exceeded goal",
+                "a": 81,
+                "b": 56,
+                "aLabel": "81%",
+                "bLabel": "56%"
+              },
+              {
+                "label": "Value driven rating",
+                "a": 62,
+                "b": 39,
+                "aLabel": "62%",
+                "bLabel": "39%"
+              },
+              {
+                "label": "Opportunity win rate",
+                "a": 48,
+                "b": 37,
+                "aLabel": "48%",
+                "bLabel": "37%"
+              }
+            ],
+            "caption": "Sources: RAIN Group, 30 Must Know Sales Prospecting Stats Infographic and 5 Sales Prospecting Myths Debunked, page 7."
+          },
+          "leadsTo": "Value driven sellers earn replies because their outreach answers four buyer questions before pitching anything."
+        },
+        {
+          "partLabel": "Part 4 of 5 · Designing value logic",
+          "h2": "Answering the Four Whys before you draft a single message",
+          "shortLabel": "Answering the Four Whys",
+          "whyItMatters": "Most cold messages only answer Why Us, listing company awards nobody asked about. Buyers act when you address urgency and proof first.",
+          "paragraphs": [
+            "Whenever a busy owner or operations head opens an unexpected note, they silently test four questions. Does this issue deserve action? Is waiting risky? Do you understand my world? Can I trust your claim? Before writing an email or placing a call, test your idea against the table below.",
+            "You can also use approved artificial intelligence assistants carefully as a preparation partner to separate verified facts from assumptions and pressure test which of your Four Whys is weakest. Never paste confidential customer data into unapproved tools, and always verify every trigger event yourself before pressing send."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "Fig. 4. The Four Whys of buyer focused prospecting value",
+            "subtitle": "Contrast weak seller centred claims with strong buyer focused hypotheses.",
+            "headers": [
+              "Question",
+              "What the buyer needs to see",
+              "Weak message",
+              "Stronger message"
+            ],
+            "rows": [
+              [
+                "Why Act?",
+                "An issue, risk, or upside worth attention.",
+                "We help firms improve customer service.",
+                "Missed evening enquiries often push clinic patients to rivals."
+              ],
+              [
+                "Why Now?",
+                "A real cost or risk of waiting.",
+                "Let us talk whenever you have spare time.",
+                "With festive demand opening next month, delays multiply fast."
+              ],
+              [
+                "Why Us?",
+                "Relevant insight or capability tied to their issue.",
+                "We are a fast growing software platform.",
+                "We help multi branch teams unite chat replies into one queue."
+              ],
+              [
+                "Why Trust?",
+                "Credible proof, preparation, or peer example.",
+                "Trust us, our clients love our product.",
+                "Saw your new Lekki branch post; here is our three point audit."
+              ]
+            ],
+            "caption": "Source: Adapted from RAIN Group, 4 Steps to Build a Sales Pipeline That Converts, pages 13 to 16."
+          },
+          "leadsTo": "Even with sharp messaging, most reps still stall when starting the day. Let us tackle prospecting reluctance and daily focus next."
+        },
+        {
+          "partLabel": "Part 5 of 5 · Habits & daily routine",
+          "h2": "Overcoming prospecting reluctance with protected focus blocks",
+          "shortLabel": "Daily routine & reluctance",
+          "whyItMatters": "Without a scheduled daily block, urgent admin and internal chats push new business creation to tomorrow, every single week.",
+          "paragraphs": [
+            "Research highlighted in RAIN Group's prospecting guidance shows how common hesitation really is: 66 percent of respondents agree their team fails to give prospecting enough time, 66 percent call it the least appealing part of sales, 56 percent admit procrastinating, and 50 percent struggle simply to get into prospecting mode.",
+            "Top performers break that friction by treating prospecting as Investment Time rather than leftover time. Set one concrete weekly plan listing priority accounts, trigger events, and target touches. Block twenty to forty five minute focused sprints where you do just one task at a time, such as researching ten accounts or drafting five customised notes, with alerts silenced."
+          ],
+          "visual": {
+            "type": "balance",
+            "title": "Fig. 5. Shifting from activity volume to value led preparation",
+            "subtitle": "Small mindset shifts make daily prospecting calmer and far more effective.",
+            "pivotLabel": "shift to",
+            "left": {
+              "title": "Old activity mindset",
+              "items": [
+                "I need to blast out more messages today.",
+                "Buyers probably hate hearing from me.",
+                "My only job is to force a meeting booking.",
+                "I follow up simply because the calendar says so."
+              ]
+            },
+            "right": {
+              "title": "Value led preparation mindset",
+              "items": [
+                "I need stronger reasons worth a reply.",
+                "Buyers welcome useful ideas tied to priorities.",
+                "I aim to spark a conversation worth continuing.",
+                "Every follow up adds one fresh insight or step."
+              ]
+            },
+            "caption": "Source: Adapted from RAIN Group, 4 Steps to Build a Sales Pipeline That Converts, page 6."
+          },
+          "leadsTo": "Now apply this strategy to a real morning planning scenario and a Nigerian clinic prospecting example."
+        }
+      ],
+      "sampleScenario": {
+        "title": "Prioritising ten ANASORT target accounts on Monday morning",
+        "context": "A business development representative sorts ten new target accounts using the WAVE filter with her team lead before launching her morning sprints.",
+        "dialogue": [
+          {
+            "speaker": "BDR",
+            "side": "buyer",
+            "line": "My Monday list mixes four multi branch dental clinics advertising heavily online, three solo lawyers, two logistics hubs hiring support staff, and one quiet local bakery."
+          },
+          {
+            "speaker": "Sales Lead",
+            "side": "rep",
+            "line": "Run the WAVE trigger check. Which of those ten face visible growth pressure right now?"
+          },
+          {
+            "speaker": "BDR",
+            "side": "buyer",
+            "line": "The four dental clinics are driving paid enquiry traffic across branches, and both logistics hubs are actively recruiting support agents. Those six belong in tier one."
+          },
+          {
+            "speaker": "Sales Lead",
+            "side": "rep",
+            "line": "Agreed. Write one sharp Four Whys hypothesis for each tier one group, block two uninterrupted forty minute morning sprints, and park the low urgency accounts for later review."
+          }
+        ],
+        "takeaway": "Concentrate your best outreach hours on accounts displaying real hiring, marketing, or expansion triggers."
+      },
+      "caseStudy": {
+        "context": "ANASORT commercial team · Abuja & Lagos",
+        "title": "Replacing generic blasts with an organised morning block",
+        "paragraphs": [
+          "For two months, a four person outreach pod judged success solely by sending eighty messages per day. Meetings booked remained erratic, and 58 percent of first calls turned into polite dead ends because prospects felt no real urgency.",
+          "The manager rebuilt the weekly routine around WAVE: thirty minutes of trigger verification each afternoon, a single twenty five account focus list per rep, mandatory Four Whys review before emailing, and protected ninety minute morning sprints. Within six weeks, daily message counts dropped by nearly half while qualified conversations more than doubled because every note arrived prepared."
+        ]
+      },
+      "practicalExercise": {
+        "title": "Design your weekly WAVE prospecting sheet",
+        "prompt": "Pick five real B2B businesses you could approach responsibly this week and prepare them before sending any message.",
+        "steps": [
+          "List each company alongside one verified trigger event, such as a new branch, active hiring, or public expansion.",
+          "Write one sentence answering Why Act, Why Now, Why Us, and Why Trust for your top two accounts.",
+          "Choose three uninterrupted focus blocks on your weekly calendar, separating research from outreach writing.",
+          "Note one metric beyond message volume you will inspect on Friday, such as buyer replies or confirmed next steps."
+        ],
+        "deliverable": "A one page weekly prospecting plan covering five prioritised targets, completed Four Whys notes, and scheduled focus blocks."
+      },
+      "knowledgeCheck": [
+        {
+          "question": "According to RAIN Group research with 488 B2B buyers, what percentage say they accept meetings with sellers who reach out?",
+          "options": [
+            "30%",
+            "54%",
+            "62%",
+            "82%"
+          ],
+          "correctIndex": 3,
+          "explanation": "Eighty two percent of surveyed buyers accept meetings with sellers who reach out, and 71 percent want early conversations when looking for new ideas."
+        },
+        {
+          "question": "What do the four letters of the WAVE prospecting model stand for?",
+          "options": [
+            "Websites, Calls, Video, Email inside outreach sequences",
+            "Weekly Actions, Value, Escalation, Closing checkpoints",
+            "Winner's Mindset, Attraction Campaign, Value, Execution",
+            "Warmth, Authority, Volume, Energy across outbound teams"
+          ],
+          "correctIndex": 2,
+          "explanation": "WAVE connects Winner's Mindset, Attraction Campaign, Value, and Execution into one repeatable pipeline system."
+        },
+        {
+          "question": "How many touches do Top Performers average to generate a conversion compared with everyone else?",
+          "options": [
+            "2 versus 4",
+            "1 versus 5",
+            "5 versus 8",
+            "10 versus 14"
+          ],
+          "correctIndex": 2,
+          "explanation": "Top Performers average five touches while The Rest average eight, and 53 percent of Top Performers still need five or more touches for new accounts."
+        },
+        {
+          "question": "Which of the Four Whys explains the credible cost or risk of delaying action?",
+          "options": [
+            "Why Us?",
+            "Why Act?",
+            "Why Now?",
+            "Why Trust?"
+          ],
+          "correctIndex": 2,
+          "explanation": "Why Now addresses timing and helps the buyer see the real consequence of postponing an important decision."
+        },
+        {
+          "question": "In prospecting reluctance research, what percentage of respondents say their team does not dedicate enough time or energy to prospecting?",
+          "options": [
+            "66%",
+            "25%",
+            "41%",
+            "92%"
+          ],
+          "correctIndex": 0,
+          "explanation": "Sixty six percent agree teams fail to dedicate enough time and energy, which is why scheduling protected Investment Time sprints is essential."
+        }
+      ],
+      "summary": "Great prospecting starts long before you dial or hit send. Buyers are far more open early than myths suggest, provided you bring prepared value. Anchor every week around WAVE, test your message against the Four Whys, and defend quiet daily focus blocks."
+    },
+    {
+      "lessonNumber": 2,
+      "title": "Cold Calling & Telephone Prospecting",
+      "estimatedReadMinutes": 16,
+      "learningObjective": "Plan and lead calm, respectful outbound telephone calls by understanding verified channel preference data, opening with clarity, securing permission to continue, leaving tight voicemails, and booking clear next steps.",
+      "expectedOutcomes": [
+        "Explain why the telephone remains vital especially with senior executives and existing clients.",
+        "Compare how buyers prefer to be contacted against how sellers actually reach out.",
+        "Deliver a calm five step cold call opening that earns five to ten minutes of attention.",
+        "Leave concise fifteen to thirty second voicemails that reinforce your email research."
+      ],
+      "lessonRoadmap": [
+        {
+          "step": "Start",
+          "title": "The ringing phone hesitation",
+          "summary": "Notice how tone and preparation change call confidence.",
+          "targetId": "sec-story"
+        },
+        {
+          "step": "Part 1",
+          "title": "Preferred vs actual channels",
+          "summary": "Read verified gaps across email, phone, mail, and social.",
+          "targetId": "sec-0"
+        },
+        {
+          "step": "Part 2",
+          "title": "Who welcomes phone calls",
+          "summary": "See why C level leaders prefer phone more than managers.",
+          "targetId": "sec-1"
+        },
+        {
+          "step": "Part 3",
+          "title": "Five part call structure",
+          "summary": "Follow a respectful sequence from greeting to calendar hold.",
+          "targetId": "sec-2"
+        },
+        {
+          "step": "Part 4",
+          "title": "Etiquette & call poise",
+          "summary": "Apply four habits that protect trust and composure.",
+          "targetId": "sec-3"
+        },
+        {
+          "step": "Part 5",
+          "title": "Openers & tight voicemails",
+          "summary": "Compare call hooks for new, referral, and existing accounts.",
+          "targetId": "sec-4"
+        },
+        {
+          "step": "Apply",
+          "title": "Scenario & case study",
+          "summary": "Hear a calm call turn a busy clinic manager into a booking.",
+          "targetId": "sec-scenario"
+        },
+        {
+          "step": "Practice",
+          "title": "Exercise & 5 question quiz",
+          "summary": "Write your call card and check every metric.",
+          "targetId": "sec-exercise"
+        }
+      ],
+      "openingStory": {
+        "title": "Thirty seconds that sounded completely different",
+        "setup": [
+          "Chidi disliked cold calling because his early script pushed him to talk fast before a busy listener could react. After listening back to one recording with his team lead, he tried a calmer opening on his very next call."
+        ],
+        "sceneLabel": "Case conversation · Earlier scripted call",
+        "dialogue": [
+          {
+            "speaker": "Chidi",
+            "role": "Sales representative",
+            "side": "other",
+            "text": "Hi, I am Chidi calling from our sales team, we help growing firms streamline messaging and save time every week with flexible plans, do you have ten minutes to talk?"
+          },
+          {
+            "speaker": "Prospect",
+            "role": "Operations Manager",
+            "side": "buyer",
+            "text": "Sorry, I am right in the middle of something. Send an email."
+          },
+          {
+            "type": "divider",
+            "label": "After coaching · Calmer opening on the next call"
+          },
+          {
+            "speaker": "Chidi",
+            "role": "Sales representative",
+            "side": "rep",
+            "text": "Good morning, Mr. Okeke. This is Chidi Nwosu calling from our Abuja office. I noticed your depot opened a second pickup desk last week. Have I caught you at an awkward moment, or do you have thirty seconds?"
+          },
+          {
+            "speaker": "Mr. Okeke",
+            "role": "Operations Manager",
+            "side": "buyer",
+            "text": "I am walking to my next stop, so thirty seconds is fine. What are you calling about?"
+          },
+          {
+            "speaker": "Chidi",
+            "role": "Sales representative",
+            "side": "rep",
+            "text": "Thank you. I speak with a few local depots adjusting to extra pickup volume. I do not know whether extra desk enquiries have been smooth or bumpy for you yet, though I would be glad to share what others check during the first month if it is useful."
+          },
+          {
+            "speaker": "Mr. Okeke",
+            "role": "Operations Manager",
+            "side": "buyer",
+            "text": "It is early days, really, though we are figuring out handovers. Go ahead, you have a couple of minutes."
+          }
+        ],
+        "conclusionTitle": "What just happened, and why this matters",
+        "conclusion": [
+          "Nothing changed about Chidi's product or his prospect's busy morning. By slowing down, naming himself plainly, mentioning one real fact, and respecting the listener's time without assuming a problem, he earned a genuine six minute conversation.",
+          "In this lesson, we cover natural phone openings, calm pacing, concise voicemails, and how to handle busy reactions politely."
+        ]
+      },
+      "sections": [
+        {
+          "partLabel": "Part 1 of 5 · Debunking the dead phone myth",
+          "h2": "How buyers prefer to be reached versus seller habits",
+          "shortLabel": "Preferred vs actual channels",
+          "whyItMatters": "Relying only on silent messages leaves human trust on the table. Knowing channel gaps helps you blend phone thoughtfully with email.",
+          "paragraphs": [
+            "Every year someone declares cold calling dead, yet the buyer data tells a far more balanced story. In RAIN Group's 488 buyer study, email leads preferred contact at 80 percent, while phone calls sit clearly second at 49 percent preferred and 70 percent actually generating connections. Buyers also report receiving more direct mail, voicemails, and LinkedIn notes than they strictly prefer, meaning quality and relevance decide who breaks through.",
+            "Rather than treating phone as an aggressive monologue, think of it as a warm human bridge that gives context to your written research."
+          ],
+          "visual": {
+            "type": "groupedBarChart",
+            "title": "Fig. 1. Preferred contact methods versus how sellers actually connect",
+            "subtitle": "Comparison across eight B2B outreach channels from 488 buyer responses.",
+            "ariaLabel": "Grouped bar chart comparing Preferred versus Actual contact methods: Email 80 vs 78, Phone call 49 vs 70, Direct mail 36 vs 50, Event speech 36 vs 32, LinkedIn 21 vs 32, Voicemail 21 vs 38, Text message 21 vs 27, Social comment 18 vs 24",
+            "seriesLabels": [
+              "Buyer preferred method",
+              "Actual method used"
+            ],
+            "maxValue": 100,
+            "unit": "%",
+            "groups": [
+              {
+                "label": "Email",
+                "a": 80,
+                "b": 78,
+                "aLabel": "80%",
+                "bLabel": "78%"
+              },
+              {
+                "label": "Phone call",
+                "a": 49,
+                "b": 70,
+                "aLabel": "49%",
+                "bLabel": "70%"
+              },
+              {
+                "label": "Direct mail",
+                "a": 36,
+                "b": 50,
+                "aLabel": "36%",
+                "bLabel": "50%"
+              },
+              {
+                "label": "Event speech",
+                "a": 36,
+                "b": 32,
+                "aLabel": "36%",
+                "bLabel": "32%"
+              },
+              {
+                "label": "Voicemail",
+                "a": 21,
+                "b": 38,
+                "aLabel": "21%",
+                "bLabel": "38%"
+              },
+              {
+                "label": "LinkedIn",
+                "a": 21,
+                "b": 32,
+                "aLabel": "21%",
+                "bLabel": "32%"
+              },
+              {
+                "label": "Text message",
+                "a": 21,
+                "b": 27,
+                "aLabel": "21%",
+                "bLabel": "27%"
+              },
+              {
+                "label": "Social comment",
+                "a": 18,
+                "b": 24,
+                "aLabel": "18%",
+                "bLabel": "24%"
+              }
+            ],
+            "caption": "Source: RAIN Group Center for Sales Research, 5 Sales Prospecting Myths Debunked, page 4."
+          },
+          "leadsTo": "Not every buyer dislikes phone calls. Look closer at which senior roles and sectors welcome them most."
+        },
+        {
+          "partLabel": "Part 2 of 5 · Seniority and sector insights",
+          "h2": "Why senior leaders and tech buyers still pick up the phone",
+          "shortLabel": "Who welcomes phone calls",
+          "whyItMatters": "Avoiding calls to directors and executives hands your fastest access directly to braver competitors.",
+          "paragraphs": [
+            "Contrary to popular belief, senior executives prefer phone outreach more often than junior colleagues: 57 percent of C level and VP buyers favour phone calls, compared with 51 percent of directors and 47 percent of managers. By sector, technology buyers welcome calls most (54 percent), ahead of professional services (50 percent) and financial services (40 percent).",
+            "Over the prior twelve months, 69 percent of buyers accepted phone calls from new providers. Calling existing customers remains the number one most effective prospecting tactic overall, even though only 27 percent of sellers rate cold calls to brand new contacts as very effective. Once connected, you typically have five to ten minutes to prove your call deserves continuation."
+          ],
+          "visual": {
+            "type": "barChart",
+            "title": "Fig. 2. Phone call openness by role, industry, and seller confidence",
+            "subtitle": "Key telephone prospecting figures across seniority and sector.",
+            "ariaLabel": "Horizontal bar chart: 69 percent accepted new provider calls, 57 percent C level prefer phone, 54 percent tech sector prefers phone, 51 percent directors prefer phone, 50 percent professional services prefer phone, 47 percent managers prefer phone, 40 percent financial services prefer phone, 27 percent sellers rate new cold calls very effective",
+            "maxValue": 100,
+            "unit": "%",
+            "items": [
+              {
+                "label": "Buyers accepted new provider calls",
+                "value": 69,
+                "display": "69%",
+                "tone": "forest"
+              },
+              {
+                "label": "C level and VP prefer phone",
+                "value": 57,
+                "display": "57%"
+              },
+              {
+                "label": "Tech buyers prefer phone",
+                "value": 54,
+                "display": "54%"
+              },
+              {
+                "label": "Directors prefer phone",
+                "value": 51,
+                "display": "51%"
+              },
+              {
+                "label": "Prof. services prefer phone",
+                "value": 50,
+                "display": "50%"
+              },
+              {
+                "label": "Managers prefer phone",
+                "value": 47,
+                "display": "47%"
+              },
+              {
+                "label": "Financial services prefer phone",
+                "value": 40,
+                "display": "40%"
+              },
+              {
+                "label": "Sellers rate cold calls effective",
+                "value": 27,
+                "display": "27%",
+                "tone": "rust"
+              }
+            ],
+            "caption": "Sources: RAIN Group, 5 Sales Prospecting Myths Debunked (p. 4) and 30 Must Know Sales Prospecting Stats Infographic."
+          },
+          "leadsTo": "With that confidence in place, walk through a calm five step structure built to respect busy people."
+        },
+        {
+          "partLabel": "Part 3 of 5 · New section · Call architecture",
+          "h2": "Structuring a calm, respectful five part business call",
+          "shortLabel": "Five part call structure",
+          "whyItMatters": "A clear outline prevents rambling and keeps your voice relaxed even when a busy buyer sounds abrupt.",
+          "paragraphs": [
+            "Great cold calls sound natural, never robotic. Keep a single one page call card beside your keyboard with your prospect's name, verified trigger, one concise value sentence, two diagnostic questions, and your proposed next step. Stand or sit upright, smile lightly to warm your vocal tone, and slow your speaking pace by ten percent.",
+            "Your goal on an initial call is rarely closing a contract; it is earning permission for a focused twenty minute discovery conversation or agreement on a helpful first step."
+          ],
+          "visual": {
+            "type": "flow",
+            "title": "Fig. 3. Five step flow of a professional outbound sales call",
+            "subtitle": "Keep the opening under thirty seconds and let the buyer speak early.",
+            "steps": [
+              {
+                "label": "Step 1",
+                "title": "Identify clearly",
+                "detail": "State your name and company warmly with zero fake familiarity."
+              },
+              {
+                "label": "Step 2",
+                "title": "Check timing",
+                "detail": "Ask openly for a brief moment instead of trapping them in a pitch."
+              },
+              {
+                "label": "Step 3",
+                "title": "Share trigger",
+                "detail": "Name one verified business reason you chose to call today."
+              },
+              {
+                "label": "Step 4",
+                "title": "Test relevance",
+                "detail": "Ask one crisp question about the issue to invite dialogue."
+              },
+              {
+                "label": "Step 5",
+                "title": "Propose next step",
+                "detail": "Offer two concrete times for a short follow up or summary note."
+              }
+            ],
+            "caption": "Practical telephone prospecting sequence designed to prove value within the first five to ten minutes."
+          },
+          "leadsTo": "Structure shines brightest when paired with steady poise and respect for the listener's day."
+        },
+        {
+          "partLabel": "Part 4 of 5 · Etiquette & discipline",
+          "h2": "Four telephone habits that build instant credibility",
+          "shortLabel": "Etiquette & call poise",
+          "whyItMatters": "Poor phone manners destroy months of brand goodwill in ten seconds. Small courtesy signals prove you are safe to talk to.",
+          "paragraphs": [
+            "Senior buyers judge your competence by how calmly you handle interruptions, gatekeepers, and pauses. Treat receptionists and executive assistants as respected teammates, never obstacles to trick. Call strictly during reasonable business hours in the prospect's local time zone, mute background traffic or office chatter, and keep pen and paper ready so you never ask a caller to repeat their name.",
+            "If a buyer says no firmly, thank them graciously, confirm no unwanted follow up will arrive, and log the outcome cleanly in your records."
+          ],
+          "visual": {
+            "type": "shieldLayers",
+            "title": "Fig. 4. Four safeguards for respectful outbound calling",
+            "subtitle": "Protect your personal reputation and your organisation's brand on every dial.",
+            "layers": [
+              {
+                "label": "Habit 1",
+                "title": "Honest identity",
+                "detail": "Say who you are and why you call plainly. Never hide behind vague trick lines."
+              },
+              {
+                "label": "Habit 2",
+                "title": "Respect for time",
+                "detail": "Call inside working hours, state your thirty second ask, and honour tight stops."
+              },
+              {
+                "label": "Habit 3",
+                "title": "Calm listening",
+                "detail": "Pause after asking a question. Let silence work instead of interrupting."
+              },
+              {
+                "label": "Habit 4",
+                "title": "Graceful exit",
+                "detail": "Close warmly whether booked or declined, then log notes straight away."
+              }
+            ],
+            "caption": "Essential professional telephone standards for B2B business development."
+          },
+          "leadsTo": "Now review four practical opening patterns and a tight voicemail template you can adapt right away."
+        },
+        {
+          "partLabel": "Part 5 of 5 · Practical openers & voicemails",
+          "h2": "Opening statements and voicemails tailored to call context",
+          "shortLabel": "Openers & tight voicemails",
+          "whyItMatters": "One rigid script fails across referrals, cold firms, and existing clients. Matching the opener to context lifts answer quality.",
+          "paragraphs": [
+            "Always match your first sentence to your relationship with the prospect. Calling an existing client to share an improvement is far easier than ringing a stranger, which is why sellers rank existing client calls first overall. When voicemail answers, resist reading a long brochure: keep it strictly between fifteen and thirty seconds, share one specific hook, and point cleanly to the email already sitting in their inbox."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "Fig. 5. Four practical call opening patterns and voicemail pacing",
+            "subtitle": "Use natural British English phrasing grounded in real buyer facts.",
+            "headers": [
+              "Call type",
+              "Opening cue",
+              "Length target",
+              "Sample natural line"
+            ],
+            "rows": [
+              [
+                "Existing client",
+                "Past result or new branch",
+                "15 sec opener",
+                "Hello Ada, it is Tunde from ANASORT. Since your Ikeja site grew, quick check on how weekend queues look?"
+              ],
+              [
+                "Referral call",
+                "Trusted shared name",
+                "15 sec opener",
+                "Hi Kemi, Dr Bello suggested I ring about streamlining front desk WhatsApp bookings. Have you got two minutes?"
+              ],
+              [
+                "Trigger cold call",
+                "Verified public event",
+                "20 sec opener",
+                "Good morning Emeka, I am calling because you are hiring three support staff and teams often hit inbox overload."
+              ],
+              [
+                "Voicemail",
+                "Tie directly to email",
+                "15 to 30 sec",
+                "Hi David, Tunde at ANASORT. Sent a brief note titled Weekend Replies; no rush, just calling to put a voice to it."
+              ]
+            ],
+            "caption": "Voicemail timing aligned with the Attraction Campaign Brief template (15 to 30 seconds)."
+          },
+          "leadsTo": "Step through a real cold call dialogue and see how permission turns scepticism into a scheduled meeting."
+        }
+      ],
+      "sampleScenario": {
+        "title": "Winning a booked slot with a rushed clinic manager",
+        "context": "At 10:15 AM on Wednesday, a clinic operations manager answers an outbound call sounding brisk and short on time.",
+        "dialogue": [
+          {
+            "speaker": "Clinic Manager",
+            "side": "buyer",
+            "line": "Yes, hello, I only have a minute right now."
+          },
+          {
+            "speaker": "ANASORT Rep",
+            "side": "rep",
+            "line": "Thank you for being straight with me. I am calling because your new Victoria Island page promotes instant WhatsApp booking. Clinics growing like yours often lose after hours enquiries between shift handovers. Is that something you are watching right now?"
+          },
+          {
+            "speaker": "Clinic Manager",
+            "side": "buyer",
+            "line": "Actually, yes, Monday mornings are chaotic when messages pile up across the weekend."
+          },
+          {
+            "speaker": "ANASORT Rep",
+            "side": "rep",
+            "line": "Rather than keep you standing now, could we hold fifteen minutes on Friday at 11:00 AM or Monday at 2:00 PM to compare how similar clinics organise that queue?"
+          },
+          {
+            "speaker": "Clinic Manager",
+            "side": "buyer",
+            "line": "Friday at eleven works well. Send me a short calendar invite with that agenda."
+          }
+        ],
+        "takeaway": "Respecting a busy prospect's time limit and offering two crisp diary slots converts rushed cold calls into committed meetings."
+      },
+      "caseStudy": {
+        "context": "Commercial equipment distributor · Port Harcourt",
+        "title": "Pairing focused morning dials with short voicemail reminders",
+        "paragraphs": [
+          "A field sales team stopped cold calling because reps felt embarrassed leaving long, awkward voicemails that drew zero callbacks. Their pipeline tilted heavily toward reactive website enquiries.",
+          "They introduced a disciplined sixty minute call block twice a week focused first on dormant accounts and warm referrals, using twenty second voicemails tied directly to brief follow up emails. Over two months, callback and email reply rates rose noticeably because prospects saw a calm human voice backing up concise written research.",
+          "Where teams also use scheduled outbound reminders or automated voice calling from uploaded contact lists, the same etiquette applies even more strictly: local business hours only, respectful retry caps, clear opt out handling, and reserving researched human calls for higher value conversations."
+        ]
+      },
+      "practicalExercise": {
+        "title": "Build and rehearse your one page telephone call card",
+        "prompt": "Prepare a natural call script and matching voicemail for one real target buyer without sounding scripted.",
+        "steps": [
+          "Write your plain two sentence opener stating your name, firm, verified trigger, and polite time check.",
+          "Draft two short open questions that test whether the issue matters right now.",
+          "Write a twenty second voicemail reading aloud with a timer to confirm it stays under thirty seconds.",
+          "Practise all three lines twice with a peer focusing purely on calm pace and clean pauses."
+        ],
+        "deliverable": "One concise call card containing an opener, two questions, a timed voicemail script, and a respectful exit line."
+      },
+      "knowledgeCheck": [
+        {
+          "question": "According to the 488 buyer study, what percentage of C level and VP buyers prefer phone calls as a contact method?",
+          "options": [
+            "57%",
+            "47%",
+            "38%",
+            "21%"
+          ],
+          "correctIndex": 0,
+          "explanation": "Fifty seven percent of C level and VP buyers prefer phone calls, higher than directors (51 percent) and managers (47 percent)."
+        },
+        {
+          "question": "Over the prior twelve months, what share of buyers accepted phone calls from new providers?",
+          "options": [
+            "27%",
+            "40%",
+            "69%",
+            "92%"
+          ],
+          "correctIndex": 2,
+          "explanation": "Sixty nine percent of buyers accepted phone calls from new providers in the last twelve months, proving the phone remains very alive."
+        },
+        {
+          "question": "Which telephone prospecting tactic ranks number one overall for effectiveness?",
+          "options": [
+            "Reading feature lists quickly",
+            "Calling existing customers",
+            "Calling random directory listings",
+            "Leaving five minute voicemails"
+          ],
+          "correctIndex": 1,
+          "explanation": "Making phone calls to existing customers ranks as the number one most effective prospecting tactic in RAIN Group research."
+        },
+        {
+          "question": "What is the recommended length for a professional prospecting voicemail according to the Attraction Campaign Brief template?",
+          "options": [
+            "45 to 60 seconds",
+            "Over three minutes",
+            "15 to 30 seconds",
+            "Two full minutes"
+          ],
+          "correctIndex": 2,
+          "explanation": "Keeping voicemails between fifteen and thirty seconds respects executive time and encourages callbacks when paired with a brief email."
+        },
+        {
+          "question": "Once connected on a cold call, roughly how many minutes do you typically have to prove value before losing attention?",
+          "options": [
+            "Five to ten minutes",
+            "About thirty minutes",
+            "Thirty seconds max",
+            "One complete hour"
+          ],
+          "correctIndex": 0,
+          "explanation": "The 30 Must Know Sales Prospecting Stats research highlights a five to ten minute window to prove your call deserves continuation."
+        }
+      ],
+      "summary": "Cold calling works best when stripped of shouting and scripts. Senior leaders still answer thoughtful calls, existing clients welcome proactive check ins, and calm permission checks turn hurried pick ups into scheduled discovery conversations. Keep voicemails tight and let your research earn the next minute."
+    },
+    {
+      "lessonNumber": 3,
+      "title": "Professional Email Prospecting",
+      "estimatedReadMinutes": 17,
+      "learningObjective": "Draft short, personalised B2B prospecting emails that respect inbox clutter by applying verified email effectiveness benchmarks, the Thirteen Golden Rules, six outreach angles, clean formatting, and responsible deliverability standards.",
+      "expectedOutcomes": [
+        "Explain why researched one to one emails vastly outperform generic bulk blasts.",
+        "Apply all Thirteen Golden Rules when writing subject lines, openings, bullets, and calls to action.",
+        "Match the right content offer and outreach angle to each buyer's awareness level.",
+        "Protect sender reputation, deliverability, and buyer consent in every email sequence."
+      ],
+      "lessonRoadmap": [
+        {
+          "step": "Start",
+          "title": "The deleted template",
+          "summary": "Watch two emails arrive in one busy director's inbox.",
+          "targetId": "sec-story"
+        },
+        {
+          "step": "Part 1",
+          "title": "One to one vs bulk blasts",
+          "summary": "Review verified buyer preferences and reply data.",
+          "targetId": "sec-0"
+        },
+        {
+          "step": "Part 2",
+          "title": "Thirteen golden email rules",
+          "summary": "Keep subject lines tiny, text plain, and asks unmistakable.",
+          "targetId": "sec-1"
+        },
+        {
+          "step": "Part 3",
+          "title": "Content that earns replies",
+          "summary": "See which research, ROI, and proof buyers actually value.",
+          "targetId": "sec-2"
+        },
+        {
+          "step": "Part 4",
+          "title": "Six outreach angles",
+          "summary": "Pick the sharpest angle for each buyer situation.",
+          "targetId": "sec-3"
+        },
+        {
+          "step": "Part 5",
+          "title": "Deliverability & respect",
+          "summary": "Keep emails landing in inboxes and honour opt outs fast.",
+          "targetId": "sec-4"
+        },
+        {
+          "step": "Apply",
+          "title": "Scenario & case study",
+          "summary": "Rewrite a bloated pitch into an eighty word reply magnet.",
+          "targetId": "sec-scenario"
+        },
+        {
+          "step": "Practice",
+          "title": "Exercise & 5 question quiz",
+          "summary": "Draft a sharp three email sequence and confirm mastery.",
+          "targetId": "sec-exercise"
+        }
+      ],
+      "openingStory": {
+        "title": "Two emails, one crowded Monday inbox",
+        "setup": [
+          "At 8:05 on a Monday morning, a finance director scanned forty unread emails on her phone before walking into the office. Compare a self centred wall of text against a crisp, human prospecting email that earns a reply."
+        ],
+        "sceneLabel": "Case conversation · Email 1 · Deleted in three seconds",
+        "dialogue": [
+          {
+            "speaker": "Vendor 1",
+            "role": "Software Sales Rep",
+            "side": "other",
+            "text": "Dear Sir or Madam, our global firm has spent twelve years delivering innovative, best in class communication solutions trusted across diverse industries! Our platform boasts forty five powerful features, seamless integrations, and flexible monthly pricing. I would love to grab thirty minutes on your calendar this Tuesday or Wednesday to demo everything we offer. Best regards!"
+          },
+          {
+            "speaker": "Finance Director",
+            "role": "Multi Branch Retail Group",
+            "side": "buyer",
+            "text": "Deletes without scrolling. Starts with Dear Sir or Madam, talks only about themselves for a full paragraph, and asks for thirty minutes without a single relevant reason."
+          },
+          {
+            "type": "divider",
+            "label": "Next message in inbox · Email 2 · Short, specific, and respectful"
+          },
+          {
+            "speaker": "Vendor 2",
+            "role": "Sales Representative",
+            "side": "rep",
+            "text": "Hi Amara — noticed your fifth store opened in Lekki last month, congrats! When retail teams expand past four sites, balancing phone and WhatsApp quotes across branches often creates duplicate callbacks. We put together a one page checklist other multi site managers used to spot handover leaks — worth me sending it over, or is everything running smoothly on your side?"
+          },
+          {
+            "speaker": "Finance Director",
+            "role": "Multi Branch Retail Group",
+            "side": "buyer",
+            "text": "Go ahead and send that one page checklist. I cannot promise meeting time this week with month end close, though I will pass it straight across to my operations lead to review."
+          },
+          {
+            "speaker": "Vendor 2",
+            "role": "Sales Representative",
+            "side": "rep",
+            "text": "Attached here — zero sales deck, just the five handover checkpoints. Wishing you a smooth month end close, and feel free to loop in your operations lead if anything sparks a quick question next week."
+          }
+        ],
+        "conclusionTitle": "What just happened, and why this lesson starts here",
+        "conclusion": [
+          "Busy executives scan emails on mobile screens in under five seconds looking for one thing: Is this written specifically for me, or copied to five hundred strangers? Vendor 1 died in the opening line.",
+          "Vendor 2 wrote in plain spoken English, used a real trigger, offered a tiny low pressure asset instead of demanding thirty minutes, and earned a direct referral to operations. This lesson shows you how to write emails buyers actually read and answer."
+        ]
+      },
+      "sections": [
+        {
+          "partLabel": "Part 1 of 5 · Email effectiveness data",
+          "h2": "Why researched one to one emails beat bulk blasts every time",
+          "shortLabel": "One to one vs bulk blasts",
+          "whyItMatters": "Sending thousands of copied templates looks efficient on paper while destroying reply rates and domain trust.",
+          "paragraphs": [
+            "Email remains the clear favourite channel of B2B decision makers: 80 percent prefer to be contacted by email, and 77 percent responded favourably to an email from a new provider during the prior twelve months. The catch sits in quality. While 31 percent of sellers rate manual, researched one to one emails as very or extremely effective, only 5 percent say bulk blasted emails work.",
+            "True customisation goes far beyond dropping a first name into a fixed template. Research shows 100 percent customised content strongly influences 83 percent of frequent meeting accepters, 61 percent of occasional accepters, and 40 percent of those who rarely accept meetings."
+          ],
+          "visual": {
+            "type": "barChart",
+            "title": "Fig. 1. Buyer email openness versus seller method effectiveness",
+            "subtitle": "Personalised emails earn replies; automated bulk noise gets ignored.",
+            "ariaLabel": "Horizontal bar chart: 80 percent buyers prefer email, 77 percent responded favourably to new sender, 31 percent manual 1 to 1 emails very effective, 5 percent bulk emails effective",
+            "maxValue": 100,
+            "unit": "%",
+            "items": [
+              {
+                "label": "Buyers prefer email contact",
+                "value": 80,
+                "display": "80%",
+                "tone": "forest"
+              },
+              {
+                "label": "Replied favourably to new sender",
+                "value": 77,
+                "display": "77%"
+              },
+              {
+                "label": "Manual 1 to 1 emails very effective",
+                "value": 31,
+                "display": "31%"
+              },
+              {
+                "label": "Bulk email blasts effective",
+                "value": 5,
+                "display": "5%",
+                "tone": "rust"
+              }
+            ],
+            "caption": "Source: RAIN Group, 30 Must Know Sales Prospecting Stats Infographic and 13 Tips for Email Prospecting."
+          },
+          "leadsTo": "To turn high email openness into actual replies, draft every note using thirteen straightforward rules."
+        },
+        {
+          "partLabel": "Part 2 of 5 · New section · Drafting rules",
+          "h2": "Applying the thirteen golden rules of prospecting email",
+          "shortLabel": "Thirteen golden email rules",
+          "whyItMatters": "Busy readers scan emails on phones in seconds. Discipline on length, structure, and wording separates replies from trash clicks.",
+          "paragraphs": [
+            "RAIN Group's Thirteen Golden Rules of Email Prospecting pair naturally with the exact length standards in the Attraction Campaign Brief template: write a crisp three to four word subject line, keep the entire body between fifty and one hundred twenty five words, write at a clean everyday reading level, and include one to three focused questions.",
+            "Read your draft out loud before sending. If any sentence sounds like a press release, strip it back to plain speech."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "Fig. 2. Thirteen golden rules organised for rapid email drafting",
+            "subtitle": "Target specs: 3 to 4 word subject · 50 to 125 word body · simple everyday readability.",
+            "headers": [
+              "Stage",
+              "Rules included",
+              "How to apply it in practice"
+            ],
+            "rows": [
+              [
+                "Opening",
+                "1. Lead with referrals · 2. Do not be a robot · 11. Say their name",
+                "Put any mutual contact first, write warmly like a real human, and use the buyer's name naturally."
+              ],
+              [
+                "Focus",
+                "3. Be buyer centric · 4. Keep it short · 5. Keep it simple",
+                "Lead with their world and cut jargon so the note reads cleanly in fifty to one hundred twenty five words."
+              ],
+              [
+                "Formatting",
+                "6. Use bullets · 7. Use the rule of 3 · 8. Use numerals",
+                "Break dense blocks into three tight bullet points and write figures like 15% or 3 days for easy scanning."
+              ],
+              [
+                "Engagement",
+                "9. Ask questions · 10. Give them a choice",
+                "Ask one to three thoughtful questions or offer two easy options instead of an awkward demand."
+              ],
+              [
+                "Close & team",
+                "12. CC stakeholders · 13. Clarify your CTA",
+                "Copy relevant colleagues only when appropriate and end with one unmistakable next action."
+              ]
+            ],
+            "caption": "Sources: RAIN Group blog (13 Tips for Crafting the Best Prospecting Emails) and Attraction Campaign Brief template."
+          },
+          "leadsTo": "Short structure only works if the idea inside matters. Next, inspect the exact content buyers reward with meetings."
+        },
+        {
+          "partLabel": "Part 3 of 5 · Content that opens doors",
+          "h2": "Which content types actually convince buyers to meet",
+          "shortLabel": "Content that earns replies",
+          "whyItMatters": "Offering empty 'quick catch ups' gives busy buyers nothing to gain. Real research, tailored ideas, and clear ROI earn calendar slots.",
+          "paragraphs": [
+            "Another persistent myth suggests buyers never want to hear about your capabilities. Survey data shows buyers actually welcome both insight and clear capability proof: primary research relevant to their business leads at 69 percent, followed closely by clear capability descriptions (67 percent) and content 100 percent customised to their exact situation (67 percent).",
+            "For senior executives, tailor even tighter: C level and VP buyers are strongly moved by ROI cases (75 percent versus 64 percent of directors and 59 percent of managers) and 100 percent customised briefs (75 percent versus 71 percent and 63 percent)."
+          ],
+          "visual": {
+            "type": "barChart",
+            "title": "Fig. 3. Content types that influence B2B buyers to accept a meeting",
+            "subtitle": "Share rating each offer extremely or very influential.",
+            "ariaLabel": "Horizontal bar chart: primary research 69, capability descriptions 67, 100% customised content 67, problem solving insight 66, best practice methodology 65, emerging trends 63, ROI justification 63, case studies 61, how to advice 56, testimonials 55, events 46",
+            "maxValue": 100,
+            "unit": "%",
+            "items": [
+              {
+                "label": "Primary research relevant to business",
+                "value": 69,
+                "display": "69%",
+                "tone": "forest"
+              },
+              {
+                "label": "Clear provider capability description",
+                "value": 67,
+                "display": "67%"
+              },
+              {
+                "label": "Content 100% customised to situation",
+                "value": 67,
+                "display": "67%"
+              },
+              {
+                "label": "Insight on solving business problems",
+                "value": 66,
+                "display": "66%"
+              },
+              {
+                "label": "Best practice methodology",
+                "value": 65,
+                "display": "65%"
+              },
+              {
+                "label": "Emerging issues or market trends",
+                "value": 63,
+                "display": "63%"
+              },
+              {
+                "label": "ROI or financial justification",
+                "value": 63,
+                "display": "63%"
+              },
+              {
+                "label": "Client case studies and stories",
+                "value": 61,
+                "display": "61%"
+              },
+              {
+                "label": "How to tips, tactics, and advice",
+                "value": 56,
+                "display": "56%"
+              },
+              {
+                "label": "Client testimonials",
+                "value": 55,
+                "display": "55%"
+              },
+              {
+                "label": "Invitation to events",
+                "value": 46,
+                "display": "46%",
+                "tone": "rust"
+              }
+            ],
+            "caption": "Source: RAIN Group Center for Sales Research, 5 Sales Prospecting Myths Debunked, page 6."
+          },
+          "leadsTo": "Match those offers to one of six proven outreach angles depending on what the buyer already knows."
+        },
+        {
+          "partLabel": "Part 4 of 5 · Matching the message angle",
+          "h2": "Choosing from six outreach angles to fit buyer readiness",
+          "shortLabel": "Six outreach angles",
+          "whyItMatters": "Sending a hard product demo pitch to someone who barely recognises the problem pushes them away immediately.",
+          "paragraphs": [
+            "Every sequence works better when you choose one primary angle based on buyer awareness. If a leader has not yet spotted the gap, lead with a fresh idea. If they already feel pain and love numbers, lead straight with substantiated results. If they are hesitant to book a call, offer an easy low friction first step such as a checklist or short diagnostic."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "Fig. 4. Six outreach approaches matched to buyer situations",
+            "subtitle": "Adapted from 4 Steps to Build a Sales Pipeline That Converts, pages 20 to 23.",
+            "headers": [
+              "If the buyer...",
+              "Use this angle",
+              "Core email promise"
+            ],
+            "rows": [
+              [
+                "Does not recognise the issue yet",
+                "New Ideas",
+                "Share a fresh trend, research point, or overlooked blind spot."
+              ],
+              [
+                "Wants to know what peers do",
+                "Best Practice",
+                "Offer a benchmark or concise checklist showing top team habits."
+              ],
+              [
+                "Cares most about hard numbers",
+                "Straight Results",
+                "Lead with one verified metric or efficiency gain you can defend."
+              ],
+              [
+                "Has a known need or live trigger",
+                "Capabilities",
+                "Connect one specific capability directly to their visible hiring or growth."
+              ],
+              [
+                "Needs proof they can see",
+                "Demonstration",
+                "Offer a short sample dashboard, preview, or diagnostic walkthrough."
+              ],
+              [
+                "Is not ready for a meeting yet",
+                "First Step",
+                "Send a crisp guide, audit, or tool requiring zero calendar commitment."
+              ]
+            ],
+            "caption": "Source: RAIN Group, 4 Steps to Build a Sales Pipeline That Converts, pages 20 to 23."
+          },
+          "leadsTo": "Even a brilliant draft fails if it lands in spam or breaks privacy rules. Check four deliverability essentials next."
+        },
+        {
+          "partLabel": "Part 5 of 5 · Deliverability & ethics",
+          "h2": "Protecting inbox placement and buyer trust in email sequences",
+          "shortLabel": "Deliverability & respect",
+          "whyItMatters": "Spam traps, broken links, and pushy follow ups hurt the entire company domain and alienate future customers.",
+          "paragraphs": [
+            "Email deliverability starts with simple hygiene: verify every address before sending, avoid flashy attachments or excessive images on first touch, space follow up emails thoughtfully so each note brings fresh value, and never disguise commercial emails with misleading 'Re:' subject lines.",
+            "Respect every opt out reply immediately by removing the contact and marking their preference permanently. In responsible B2B prospecting, protecting your sender reputation is just as important as booking this week's meeting."
+          ],
+          "visual": {
+            "type": "shieldLayers",
+            "title": "Fig. 5. Four essentials of clean, deliverable B2B email",
+            "subtitle": "Keep your domain healthy and your outreach respectful across every sequence.",
+            "layers": [
+              {
+                "label": "Check 1",
+                "title": "Clean verified lists",
+                "detail": "Verify work addresses first so bounce rates stay low and domain reputation stays strong."
+              },
+              {
+                "label": "Check 2",
+                "title": "Plain light formatting",
+                "detail": "Stick to simple text, zero heavy images, and no spammy all caps words or fake Re: tags."
+              },
+              {
+                "label": "Check 3",
+                "title": "Value added spacing",
+                "detail": "Space emails cleanly across days and add one fresh insight every time instead of 'just bumping'."
+              },
+              {
+                "label": "Check 4",
+                "title": "Instant opt out respect",
+                "detail": "Honour every unsubscribe request politely and never add reluctant contacts back later."
+              }
+            ],
+            "caption": "Practical B2B email deliverability and responsible outreach checklist."
+          },
+          "leadsTo": "Now watch a bloated email shrink into a sharp, high reply message built around an ANASORT clinic."
+        }
+      ],
+      "sampleScenario": {
+        "title": "Rewriting a 240 word pitch into an 82 word clinic email",
+        "context": "A sales manager helps a rep tighten a dense feature heavy outreach email into a focused, reply worthy note.",
+        "dialogue": [
+          {
+            "speaker": "ANASORT Rep",
+            "side": "buyer",
+            "line": "My draft subject line says Revolutionary AI Messaging Software Demo Request, followed by three paragraphs covering awards, integrations, and pricing tiers."
+          },
+          {
+            "speaker": "Sales Manager",
+            "side": "rep",
+            "line": "A clinic director will archive that in two seconds. Cut the subject to three plain words: After hours bookings."
+          },
+          {
+            "speaker": "ANASORT Rep",
+            "side": "buyer",
+            "line": "Should I mention their second branch and the common handover problem right in line one?"
+          },
+          {
+            "speaker": "Sales Manager",
+            "side": "rep",
+            "line": "Yes. Write: Hi Dr Adewale, I noticed SmileCare Ikeja promotes WhatsApp appointments across two branches. Many growing clinics lose patient bookings overnight when messages sit on separate phones. We see three quick fixes: one shared morning queue, clear staff ownership per chat, and instant reply reminders. Would our one page clinic checklist be useful, or is weekend follow up already smooth there? Best, Tunde."
+          },
+          {
+            "speaker": "ANASORT Rep",
+            "side": "buyer",
+            "line": "Eighty two words, zero buzzwords, and an easy low pressure question at the end."
+          }
+        ],
+        "takeaway": "Short, specific emails anchored in one real observation outperform long promotional brochures every time."
+      },
+      "caseStudy": {
+        "context": "B2B logistics software team · Lagos",
+        "title": "Cutting email length in half and tripling genuine replies",
+        "paragraphs": [
+          "An outbound pod copied a 260 word corporate introduction template to hundreds of supply chain leads, triggering high spam complaints and under 1 percent positive replies.",
+          "After switching to manual researched batches of fifteen accounts per day, capping subject lines at three to four words, highlighting one verified hiring or port delay trigger, and closing with low friction First Step checklists, positive replies rose steadily while domain health recovered completely."
+        ]
+      },
+      "practicalExercise": {
+        "title": "Draft a three email value sequence for one target buyer",
+        "prompt": "Choose one real ICP company and write three brief follow up emails that never repeat the same pitch.",
+        "steps": [
+          "Email 1 (First contact): 3 to 4 word subject, verified trigger, three short bullets, and one soft question (under 110 words).",
+          "Email 2 (Value add follow up): Share one concrete benchmark, checklist, or brief observation (under 90 words).",
+          "Email 3 (Graceful close): Ask clearly for a simple yes/no or offer a lightweight resource link with zero pressure.",
+          "Run a final check against all Thirteen Golden Rules, readability, and plain British English."
+        ],
+        "deliverable": "Three linked plain text email drafts plus the exact research trigger that justified each line."
+      },
+      "knowledgeCheck": [
+        {
+          "question": "What share of surveyed sellers rate bulk email blasts as effective compared with researched manual one to one emails?",
+          "options": [
+            "77% versus 80%",
+            "25% versus 45%",
+            "5% versus 31%",
+            "50% versus 52%"
+          ],
+          "correctIndex": 2,
+          "explanation": "Only 5 percent rate bulk emails effective, whereas 31 percent say manual researched one to one emails are very or extremely effective."
+        },
+        {
+          "question": "What email subject line and body length targets appear in the Attraction Campaign Brief template?",
+          "options": [
+            "12 word subject and 350 to 400 words",
+            "10 word subject and 220 to 260 words",
+            "3 to 4 word subject and 50 to 125 words",
+            "1 word subject and under 20 words"
+          ],
+          "correctIndex": 2,
+          "explanation": "Short three to four word subjects earn opens on mobile screens, and 50 to 125 word bodies respect busy decision makers."
+        },
+        {
+          "question": "Which content type ranks highest (69%) for influencing B2B buyers to accept a meeting?",
+          "options": [
+            "Detailed company history brochures and press clips",
+            "Primary research data relevant to their business",
+            "Generic trade show booth invitations sent quarterly",
+            "Standard corporate award badges and news mentions"
+          ],
+          "correctIndex": 1,
+          "explanation": "Primary research relevant to the buyer's business leads at 69 percent, ahead of clear capability descriptions and 100 percent customised content (67 percent each)."
+        },
+        {
+          "question": "Which of these is one of the Thirteen Golden Rules of Email Prospecting?",
+          "options": [
+            "Hide your call to action in a footnote",
+            "Use the rule of three and crisp numerals",
+            "Write five long paragraphs with zero bullets",
+            "Use fake Re: subject lines to force opens"
+          ],
+          "correctIndex": 1,
+          "explanation": "The Thirteen Golden Rules encourage clean bullets, the rule of three, numerals, simple wording, buyer focus, and one clear call to action."
+        },
+        {
+          "question": "If a prospect is not ready for a meeting yet, which outreach angle fits best?",
+          "options": [
+            "Urgency ultimatum",
+            "Hard closing pitch",
+            "Capabilities dump",
+            "First Step"
+          ],
+          "correctIndex": 3,
+          "explanation": "The First Step approach offers a useful low commitment asset like a checklist or benchmark brief to build trust before asking for calendar time."
+        }
+      ],
+      "summary": "Great prospecting emails look effortlessly simple because you did the research beforehand. Write human to human inside fifty to one hundred twenty five words, anchor every line in one real trigger, honour the Thirteen Golden Rules, and protect sender reputation like an asset."
+    },
+    {
+      "lessonNumber": 4,
+      "title": "LinkedIn & Social Prospecting",
+      "estimatedReadMinutes": 16,
+      "learningObjective": "Shift from passive social browsing to deliberate social selling by optimising your LinkedIn profile, understanding senior buyer connection rates, following four daily activities, joining targeted groups, and moving warm threads offline.",
+      "expectedOutcomes": [
+        "Build a credible buyer facing LinkedIn profile instead of a job seeker CV.",
+        "Explain why C level executives accept unknown connection requests more often than junior staff.",
+        "Execute the four core LinkedIn activities and a realistic fifteen minute daily habit.",
+        "Write concise under 100 word personalised connection messages that open real business dialogue."
+      ],
+      "lessonRoadmap": [
+        {
+          "step": "Start",
+          "title": "Checked before replying",
+          "summary": "See why a blank profile silently kills cold emails.",
+          "targetId": "sec-story"
+        },
+        {
+          "step": "Part 1",
+          "title": "Why buyers vet profiles",
+          "summary": "Read the 82% lookup figure and digital trust statistics.",
+          "targetId": "sec-0"
+        },
+        {
+          "step": "Part 2",
+          "title": "Who accepts connections",
+          "summary": "Compare C level, director, and manager acceptance rates.",
+          "targetId": "sec-1"
+        },
+        {
+          "step": "Part 3",
+          "title": "Four daily LinkedIn activities",
+          "summary": "Move from brand building to listening, connecting, and offline talks.",
+          "targetId": "sec-2"
+        },
+        {
+          "step": "Part 4",
+          "title": "Profile lifts & checklist",
+          "summary": "Apply photo, headline, experience, and network benchmarks.",
+          "targetId": "sec-3"
+        },
+        {
+          "step": "Part 5",
+          "title": "Three silent buyer checks",
+          "summary": "Pass the test every executive runs on your page.",
+          "targetId": "sec-4"
+        },
+        {
+          "step": "Apply",
+          "title": "Scenario & case study",
+          "summary": "Watch a short LinkedIn thread move smoothly to a meeting.",
+          "targetId": "sec-scenario"
+        },
+        {
+          "step": "Practice",
+          "title": "Exercise & 5 question quiz",
+          "summary": "Audit your profile and start a fifteen day sprint.",
+          "targetId": "sec-exercise"
+        }
+      ],
+      "openingStory": {
+        "title": "The silent click that happened before the reply",
+        "setup": [
+          "Funmi sent a polite, well researched email to a regional banking director and waited two days for an answer. Compare ignoring your public social profile with turning LinkedIn into quiet credibility before you even message."
+        ],
+        "sceneLabel": "Case conversation · Blank LinkedIn impression · Desk check",
+        "dialogue": [
+          {
+            "speaker": "Funmi",
+            "role": "Sales Representative",
+            "side": "other",
+            "text": "I spent twenty minutes researching that regional banking director and wrote a crisp five line email with a real trigger. Still nothing back after two days — maybe he simply never checks email."
+          },
+          {
+            "speaker": "Colleague",
+            "role": "Senior Seller",
+            "side": "rep",
+            "text": "Wait — did your LinkedIn show who viewed his profile, or have you opened your own profile recently as a stranger?"
+          },
+          {
+            "speaker": "Funmi",
+            "role": "Sales Representative",
+            "side": "other",
+            "text": "Oh, I barely touch LinkedIn! No photo yet, headline just says Account Executive seeking quota, and my last post was from three years ago. Does anyone actually click that after reading an email?"
+          },
+          {
+            "speaker": "Colleague",
+            "role": "Senior Seller",
+            "side": "rep",
+            "text": "Every single time. Most buyers never write back explaining why they passed — they silently Google your name and tap LinkedIn in five seconds to decide whether you look like a knowledgeable peer or another random pitch."
+          },
+          {
+            "type": "divider",
+            "label": "Two weeks later · Clean profile, thoughtful comment before outreach"
+          },
+          {
+            "speaker": "Funmi",
+            "role": "Sales Representative",
+            "side": "rep",
+            "text": "I updated my headline to state clearly who I help, added a clean headshot, and shared two practical notes about customer handover lessons without pitching our software once. Yesterday I left one thoughtful comment on the banking director’s post about branch waiting times before sending a short connection note."
+          },
+          {
+            "speaker": "Colleague",
+            "role": "Senior Seller",
+            "side": "buyer",
+            "text": "Did he accept or reply this time?"
+          },
+          {
+            "speaker": "Funmi",
+            "role": "Sales Representative",
+            "side": "rep",
+            "text": "Both! He wrote back saying thanks for the practical point on branch triage, and asked me to drop my one page handover guide into his direct messages. Zero cold pitch needed."
+          }
+        ],
+        "conclusionTitle": "What just happened, and why this lesson starts here",
+        "conclusion": [
+          "Before replying to an unfamiliar sender, almost every B2B buyer checks your LinkedIn silently. An empty or pitchy profile quietly kills even a brilliant cold email without leaving a clue why.",
+          "This lesson teaches you how to build a credible LinkedIn presence, engage thoughtfully without spammy automation, and move smoothly from social familiarity into respectful conversations."
+        ]
+      },
+      "sections": [
+        {
+          "partLabel": "Part 1 of 5 · Social trust reality",
+          "h2": "Why buyers check your LinkedIn profile before answering",
+          "shortLabel": "Why buyers vet profiles",
+          "whyItMatters": "Your LinkedIn page acts as your digital handshake across every channel, even when outreach starts by email or phone.",
+          "paragraphs": [
+            "RAIN Group's LinkedIn for Sales Guide reveals that 82 percent of B2B buyers look up a seller on LinkedIn before replying to outreach. Across the broader research, 92 percent of B2B buyers begin by searching the web, 84 percent of C level and VP executives use social media to inform buying decisions, and 50 percent avoid sellers with incomplete LinkedIn profiles.",
+            "Warm network paths amplify credibility further: 88 percent of B2B buyers accept connections introduced through someone inside their existing network, and 61 percent of frequent meeting accepters research providers on LinkedIn before purchasing."
+          ],
+          "visual": {
+            "type": "barChart",
+            "title": "Fig. 1. How B2B buyers use LinkedIn and web research before engaging",
+            "subtitle": "Key findings gathered in the LinkedIn for Sales Guide (pp. 2 and 17).",
+            "ariaLabel": "Horizontal bar chart: 92 percent start searching on web, 88 percent accept connections via network, 84 percent C level use social for buying, 82 percent look up seller before replying, 61 percent frequent accepters check LinkedIn before buying, 50 percent avoid incomplete profiles",
+            "maxValue": 100,
+            "unit": "%",
+            "items": [
+              {
+                "label": "Start buying search on the web",
+                "value": 92,
+                "display": "92%"
+              },
+              {
+                "label": "Accept connections via network",
+                "value": 88,
+                "display": "88%",
+                "tone": "forest"
+              },
+              {
+                "label": "C level use social to decide",
+                "value": 84,
+                "display": "84%"
+              },
+              {
+                "label": "Vet seller on LinkedIn pre reply",
+                "value": 82,
+                "display": "82%",
+                "tone": "forest"
+              },
+              {
+                "label": "Frequent accepters vet pre buy",
+                "value": 61,
+                "display": "61%"
+              },
+              {
+                "label": "Avoid incomplete seller profiles",
+                "value": 50,
+                "display": "50%",
+                "tone": "rust"
+              }
+            ],
+            "caption": "Sources: RAIN Group LinkedIn for Sales Guide (pp. 2, 17) and 30 Must Know Sales Prospecting Stats Infographic."
+          },
+          "leadsTo": "Many reps hesitate to connect with senior leaders, assuming executives ignore strangers. The next chart overturns that myth."
+        },
+        {
+          "partLabel": "Part 2 of 5 · Executive connection data",
+          "h2": "Why senior executives connect more readily than junior staff",
+          "shortLabel": "Who accepts connections",
+          "whyItMatters": "Understanding acceptance triggers lets you write personal connection notes that earn genuine senior access.",
+          "paragraphs": [
+            "In RAIN Group's study of close to 500 buyers, C level and VP executives were actually more likely than directors, managers, and individual contributors to connect with sellers they had never met, especially when the seller's profile or website showed clear relevance. Fifty eight percent of senior executives connect when a website clearly explains how the seller helps, and 50 percent accept when a clear reason to connect is communicated.",
+            "Mention shared connections, an article they published, an industry shift, or past employers. Keep the note under one hundred words and unmistakably human so LinkedIn never flags robotic spam."
+          ],
+          "visual": {
+            "type": "groupedBarChart",
+            "title": "Fig. 2. Buyer likelihood to connect with an unknown seller by seniority",
+            "subtitle": "C level and VP executives connect more often across all five situations.",
+            "ariaLabel": "Grouped bar chart comparing C level/VP against Managers across clear website idea 58 vs 54, product of interest 57 vs 54, industry of interest 56 vs 46, shared connections 50 vs 38, and communicated reason 50 vs 32",
+            "seriesLabels": [
+              "C level / VP buyers",
+              "Managers"
+            ],
+            "maxValue": 100,
+            "unit": "%",
+            "groups": [
+              {
+                "label": "Clear website value",
+                "a": 58,
+                "b": 54,
+                "aLabel": "58%",
+                "bLabel": "54%"
+              },
+              {
+                "label": "Product of interest",
+                "a": 57,
+                "b": 54,
+                "aLabel": "57%",
+                "bLabel": "54%"
+              },
+              {
+                "label": "Industry of interest",
+                "a": 56,
+                "b": 46,
+                "aLabel": "56%",
+                "bLabel": "46%"
+              },
+              {
+                "label": "Shared connections",
+                "a": 50,
+                "b": 38,
+                "aLabel": "50%",
+                "bLabel": "38%"
+              },
+              {
+                "label": "Clear reason given",
+                "a": 50,
+                "b": 32,
+                "aLabel": "50%",
+                "bLabel": "32%"
+              }
+            ],
+            "caption": "Source: RAIN Group, LinkedIn for Sales Guide, page 2 (Directors: 51%, 51%, 49%, 41%, 36%; ICs: 42%, 38%, 42%, 22%, 31%)."
+          },
+          "leadsTo": "To turn LinkedIn into pipeline in just fifteen minutes a day, organise your effort around four repeating activities."
+        },
+        {
+          "partLabel": "Part 3 of 5 · New section · Four core activities",
+          "h2": "Running the four step LinkedIn social selling cycle",
+          "shortLabel": "Four daily LinkedIn activities",
+          "whyItMatters": "Aimless scrolling wastes an hour with nothing to show. Four focused habits move connections steadily toward offline meetings.",
+          "paragraphs": [
+            "The LinkedIn for Sales Guide simplifies social selling into four repeating stages. First, polish your digital brand so visitors respect you immediately. Second, search and listen for buyer triggers, leaving profile visibility open so prospects see you did homework. Third, connect thoughtfully and join industry groups where you listen before contributing. Fourth, stay active through authentic comments and personal messages until moving naturally to an offline call or meeting.",
+            "Spend just fifteen minutes per day using the fifteen day challenge rhythm: update profile, add contacts, search targets, join groups, follow firms, send personal notes, check profile views, and measure results on day fifteen."
+          ],
+          "visual": {
+            "type": "loopDiagram",
+            "title": "Fig. 3. The four core LinkedIn activities for steady pipeline growth",
+            "subtitle": "Repeat in short fifteen minute daily sessions to stay visible without living online.",
+            "ariaLabel": "Four step cycle: Build digital brand through profile, Search and listen for triggers, Connect and join groups, Strengthen relationships and move offline, looping back to brand growth",
+            "nodes": [
+              {
+                "title": "1. Build brand",
+                "detail": "Value headline, clear photo, buyer proof",
+                "note": "Become credible"
+              },
+              {
+                "title": "2. Search & listen",
+                "detail": "Track targets, posts, and hiring signals",
+                "note": "Spot real triggers"
+              },
+              {
+                "title": "3. Connect & join",
+                "detail": "Personal invites under 100 words, groups",
+                "note": "Grow smart network"
+              },
+              {
+                "title": "4. Strengthen ties",
+                "detail": "Comment usefully, suggest offline talks",
+                "note": "Earn real meetings"
+              }
+            ],
+            "feedbackLabel": "Consistent 15 minute daily habit deepens trust and referrals",
+            "caption": "Source: Adapted from RAIN Group, LinkedIn for Sales Guide, pages 3 to 20."
+          },
+          "leadsTo": "Before connecting with another executive, check your profile against the verified lift benchmarks below."
+        },
+        {
+          "partLabel": "Part 4 of 5 · Profile optimisation benchmarks",
+          "h2": "Practical LinkedIn profile upgrades that multiply views and replies",
+          "shortLabel": "Profile lifts & checklist",
+          "whyItMatters": "A single afternoon upgrading your photo, headline, and experience can multiply incoming trust across every campaign.",
+          "paragraphs": [
+            "Write your headline using the buyer value formula rather than a dull job title: 'I help [type of buyer] achieve [outcome] by [how you help].' Aim for one hundred twenty characters or fewer, keep a clean 1400 by 425 pixel background banner, and add featured articles or case studies showing real value delivered. Request genuine client recommendations right after successful milestones, and remember to give recommendations generously too."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "Fig. 4. LinkedIn profile checklist targets and verified performance lifts",
+            "subtitle": "Summarised from the LinkedIn for Sales Guide (pages 5 to 22).",
+            "headers": [
+              "Profile element",
+              "Recommended target",
+              "Verified lift or note"
+            ],
+            "rows": [
+              [
+                "Profile photo",
+                "Clear daytime portrait, neutral background",
+                "Up to 9x requests, 21x views, and 36x messages."
+              ],
+              [
+                "Work experience",
+                "Client outcomes and figures for every role",
+                "Up to 5x requests and 8x profile views."
+              ],
+              [
+                "Headline",
+                "Value formula under 120 characters",
+                "Follows you beside every post and comment."
+              ],
+              [
+                "Background banner",
+                "1400 x 425 pixels, clean brand image",
+                "Reinforces authority above the fold."
+              ],
+              [
+                "Custom URL & summary",
+                "Clean /firstname lastname slug, buyer focus",
+                "Eliminates job seeker impressions."
+              ],
+              [
+                "Featured & proof",
+                "Case notes, guides, 15+ skill endorsements",
+                "Shows real competence before the first call."
+              ],
+              [
+                "Network & groups",
+                "500+ connections · up to 100 groups · 1,000 firms",
+                "Expands reach and enables group messaging."
+              ]
+            ],
+            "caption": "Source: RAIN Group, LinkedIn for Sales Guide, pages 5 to 8 and 21 to 22."
+          },
+          "leadsTo": "Every time a buyer opens your page, they run three quick unspoken checks. Make sure you pass all three."
+        },
+        {
+          "partLabel": "Part 5 of 5 · The buyer's silent test",
+          "h2": "Passing the three questions every visitor silently asks",
+          "shortLabel": "Three silent buyer checks",
+          "whyItMatters": "Winning attention on social media is never about bragging; it is about helping the buyer picture a useful conversation.",
+          "paragraphs": [
+            "Before typing back, busy buyers glance across your banner, photo, headline, featured work, and shared contacts to answer three rapid questions. Group etiquette matters just as much: observe a group's tone before commenting, share thoughtful observations rather than self promotional links, and keep activity broadcast settings thoughtful so bulk profile edits do not flood your network."
+          ],
+          "visual": {
+            "type": "triad",
+            "title": "Fig. 5. Three questions buyers ask when inspecting your LinkedIn profile",
+            "subtitle": "Adapted from the LinkedIn for Sales Guide, page 4.",
+            "cards": [
+              {
+                "title": "Do I want to engage?",
+                "description": "Warm portrait, clean proofreading, respectful tone, and human activity signal someone pleasant to talk with.",
+                "missingResult": "If weak: invite quietly ignored"
+              },
+              {
+                "title": "Is this person in my league?",
+                "description": "Industry vocabulary, real client results, featured insight, and peer connections prove executive credibility.",
+                "missingResult": "If weak: dismissed as junior pitch"
+              },
+              {
+                "title": "Am I intrigued to speak?",
+                "description": "A sharp buyer focused headline and relevant trigger note create curiosity about a fresh idea.",
+                "missingResult": "If weak: accepted, never answered"
+              }
+            ],
+            "caption": "Source: RAIN Group, LinkedIn for Sales Guide, page 4."
+          },
+          "leadsTo": "See how a brief, polite LinkedIn message exchange naturally shifts into a scheduled offline meeting."
+        }
+      ],
+      "sampleScenario": {
+        "title": "Turning a shared connection note into an offline booking",
+        "context": "A dental chain operations director accepts a LinkedIn connection request from an ANASORT representative.",
+        "dialogue": [
+          {
+            "speaker": "ANASORT Rep",
+            "side": "rep",
+            "line": "Thanks for connecting, Mrs Okonkwo. I noticed we share twelve connections including Dr Bello and saw your post on opening the Gwarinpa branch. Out of curiosity, what prompted the move to extend evening clinic hours?"
+          },
+          {
+            "speaker": "Operations Director",
+            "side": "buyer",
+            "line": "Patient demand from working families jumped sharply after our branch launch, and our weekend WhatsApp volume doubled overnight."
+          },
+          {
+            "speaker": "ANASORT Rep",
+            "side": "rep",
+            "line": "Congratulations on that demand. Most multi branch clinics find one triage checklist prevents evening messages slipping to Monday morning. Happy to email a one page weekend queue template, or walk through it in fifteen minutes on Thursday if easier."
+          },
+          {
+            "speaker": "Operations Director",
+            "side": "buyer",
+            "line": "Thursday morning sounds easier. My work email is bookings at oakdental dot org."
+          }
+        ],
+        "takeaway": "Curiosity and relevance build natural LinkedIn rapport before gently inviting the conversation offline."
+      },
+      "caseStudy": {
+        "context": "Professional services advisory team · Nairobi & Lagos",
+        "title": "Running the fifteen day LinkedIn challenge before Q3 outreach",
+        "paragraphs": [
+          "Consultants had neglected LinkedIn since leaving university, using it solely when changing jobs. Prospects routinely ignored cold emails and declined unknown invites.",
+          "Every consultant spent fifteen minutes each morning completing the fifteen day checklist: replacing casual selfies, rewriting headlines around buyer outcomes, uploading two research summaries, connecting with existing clients first, and commenting thoughtfully on target leaders' posts. Before the quarter closed, senior executives began replying directly to invitations and referencing the consultants' featured articles on discovery calls."
+        ]
+      },
+      "practicalExercise": {
+        "title": "Audit your LinkedIn profile and draft two personalised invites",
+        "prompt": "Score your own LinkedIn page as a sceptical B2B director would, then prepare two authentic outreach notes.",
+        "steps": [
+          "Check photo lighting, banner clarity, custom URL, headline value formula, buyer centred summary, and experience results.",
+          "Fix the two weakest elements immediately and note one past client you can thank and ask for a recommendation.",
+          "Identify two real target buyers and record one genuine commonality or recent post for each.",
+          "Draft a personalised connection note for each target under one hundred words with zero product pitching."
+        ],
+        "deliverable": "A completed profile audit checklist plus two tailored, human connection notes ready for review."
+      },
+      "knowledgeCheck": [
+        {
+          "question": "According to RAIN Group research, what percentage of buyers look up a seller on LinkedIn before replying to prospecting outreach?",
+          "options": [
+            "32%",
+            "50%",
+            "64%",
+            "82%"
+          ],
+          "correctIndex": 3,
+          "explanation": "Eighty two percent of B2B buyers check a seller on LinkedIn before replying, making your profile part of every outreach channel."
+        },
+        {
+          "question": "How much more likely are profiles with a professional photo to receive messages compared with profiles without one?",
+          "options": [
+            "Up to 21x",
+            "Up to 36x",
+            "Up to 5x",
+            "Up to 9x"
+          ],
+          "correctIndex": 1,
+          "explanation": "LinkedIn research cited in the guide reports up to 9x more connection requests, 21x more views, and 36x more messages with a clear photo."
+        },
+        {
+          "question": "Which seniority group is most likely to accept a LinkedIn connection from an unknown seller when value or relevance is clear?",
+          "options": [
+            "C level and VP executives",
+            "Junior individual staff",
+            "Departmental directors",
+            "Frontline team managers"
+          ],
+          "correctIndex": 0,
+          "explanation": "C level and VP buyers show the highest acceptance rates across all five scenarios, ranging from 50 percent to 58 percent."
+        },
+        {
+          "question": "What is the recommended maximum length for a prospecting message on LinkedIn according to the Attraction Campaign Brief template?",
+          "options": [
+            "Around 250 words",
+            "Under 100 words",
+            "Around 400 words",
+            "One printed page"
+          ],
+          "correctIndex": 1,
+          "explanation": "Keeping LinkedIn messages crisp and under 100 words makes them easy to scan on mobile without looking robotic."
+        },
+        {
+          "question": "What headline approach outperforms simply listing your job title?",
+          "options": [
+            "A clear buyer value formula under 120 characters",
+            "Writing Open to opportunities in bold capitals",
+            "Leaving the headline blank to spark curiosity",
+            "Listing internal acronyms familiar only to peers"
+          ],
+          "correctIndex": 0,
+          "explanation": "Stating who you help and the outcome you enable inside 120 characters turns your headline into a mini value pitch across LinkedIn."
+        }
+      ],
+      "summary": "Eight out of ten buyers inspect your LinkedIn profile before answering. Turn it into a warm, buyer focused storefront with a strong photo and value headline, run fifteen deliberate daily minutes across the four core activities, keep invitations human and brief, and move warm dialogue smoothly offline."
+    },
+    {
+      "lessonNumber": 5,
+      "title": "WhatsApp & Multichannel Communication",
+      "estimatedReadMinutes": 17,
+      "learningObjective": "Coordinate respectful multichannel attraction campaigns combining email, telephone, LinkedIn, and professional WhatsApp messaging while maintaining consistent messaging, consent discipline, voice note etiquette, and pipeline quality inspection.",
+      "expectedOutcomes": [
+        "Choose the best channel for each stage of a buyer conversation, including WhatsApp Business.",
+        "Apply concise messaging, working hours respect, voice note limits, and consent rules on WhatsApp.",
+        "Build a coordinated eight touch multichannel cadence where every touch adds fresh value.",
+        "Inspect campaign results beyond raw volume to ensure meetings turn into genuine pipeline."
+      ],
+      "lessonRoadmap": [
+        {
+          "step": "Start",
+          "title": "The Sunday voice note",
+          "summary": "See why a careless channel choice costs an eager buyer.",
+          "targetId": "sec-story"
+        },
+        {
+          "step": "Part 1",
+          "title": "Picking the right channel",
+          "summary": "Match WhatsApp, email, and phone/LinkedIn to message jobs.",
+          "targetId": "sec-0"
+        },
+        {
+          "step": "Part 2",
+          "title": "WhatsApp etiquette rules",
+          "summary": "Protect boundaries, consent, tone, and voice note length.",
+          "targetId": "sec-1"
+        },
+        {
+          "step": "Part 3",
+          "title": "Eight touch campaign cadence",
+          "summary": "Coordinate channels so every follow up adds new value.",
+          "targetId": "sec-2"
+        },
+        {
+          "step": "Part 4",
+          "title": "What drives meeting yeses",
+          "summary": "Review top buyer acceptance factors you control directly.",
+          "targetId": "sec-3"
+        },
+        {
+          "step": "Part 5",
+          "title": "Consistent voice & inspection",
+          "summary": "Keep tone unified and measure qualified pipeline quality.",
+          "targetId": "sec-4"
+        },
+        {
+          "step": "Apply",
+          "title": "Scenario & case study",
+          "summary": "Watch a disciplined four channel clinic campaign convert.",
+          "targetId": "sec-scenario"
+        },
+        {
+          "step": "Practice",
+          "title": "Exercise & 5 question quiz",
+          "summary": "Build your full Attraction Campaign brief and test mastery.",
+          "targetId": "sec-exercise"
+        }
+      ],
+      "openingStory": {
+        "title": "A three minute voice note sent at 9:40 PM",
+        "setup": [
+          "After a promising afternoon chat with a boutique hotel owner, one enthusiastic rep wanted to keep momentum going over the weekend. Compare crossing channel boundaries late at night against disciplined, respectful multichannel etiquette."
+        ],
+        "sceneLabel": "Case conversation · Poor channel judgement · Saturday 9:40 PM",
+        "dialogue": [
+          {
+            "speaker": "Rep 1",
+            "role": "Sales Representative",
+            "side": "other",
+            "text": "Hey again! Sorry for texting on Saturday night at 9:40 — the television is on behind me so I sent this three minute voice note instead of typing. Anyway, just wanted to ramble through our hotel packages and check if you fancy starting Monday. Call me tomorrow if you are free!"
+          },
+          {
+            "speaker": "Hotel Owner",
+            "role": "Boutique Hotel Group",
+            "side": "buyer",
+            "text": "Leaves the three minute voice note unplayed. Feels intruded on during family time and mentally removes the vendor from the shortlist."
+          },
+          {
+            "type": "divider",
+            "label": "Contrast · Same weekend · Rep 2 asks channel preference and respects hours"
+          },
+          {
+            "speaker": "Rep 2",
+            "role": "Sales Representative",
+            "side": "rep",
+            "text": "Lovely speaking this afternoon! Before we wrap up, so I never catch you at an awkward time: would you prefer our one page quote by email and brief scheduling updates on WhatsApp during business hours, or strictly email for everything?"
+          },
+          {
+            "speaker": "Hotel Owner",
+            "role": "Boutique Hotel Group",
+            "side": "buyer",
+            "text": "Email is best for documents and quotes, thanks, and short WhatsApp texts during weekday office hours work brilliantly for quick scheduling confirmations."
+          },
+          {
+            "speaker": "Rep 2",
+            "role": "Sales Representative",
+            "side": "rep",
+            "text": "Perfect — sent the crisp one page quote to your inbox right now at four o clock Friday, and I will drop you a one line WhatsApp text on Wednesday at ten to confirm our walkthrough. Have a restful weekend!"
+          },
+          {
+            "speaker": "Hotel Owner",
+            "role": "Boutique Hotel Group",
+            "side": "buyer",
+            "text": "Appreciate how respectful and clear that was. Speak on Wednesday at ten."
+          }
+        ],
+        "conclusionTitle": "What just happened, and why this lesson starts here",
+        "conclusion": [
+          "WhatsApp feels instant and personal, which makes boundary mistakes painfully easy. Late night voice notes and rambling weekend pitches turn warm goodwill into irritation overnight.",
+          "Asking a buyer’s channel preference takes ten seconds and signals instant professionalism. In this closing lesson of Course 03, you will master WhatsApp, telephone, email, and LinkedIn timing so every touch earns trust."
+        ]
+      },
+      "sections": [
+        {
+          "partLabel": "Part 1 of 5 · Smart channel selection",
+          "h2": "Matching every communication channel to the job it does best",
+          "shortLabel": "Picking the right channel",
+          "whyItMatters": "WhatsApp feels fast to the sender, yet formal proposals buried inside chat vanish quickly. Each channel plays a distinct commercial role.",
+          "paragraphs": [
+            "Across West Africa and many fast moving global markets, WhatsApp Business serves alongside email, phone, and LinkedIn as an everyday commercial tool. Note that RAIN Group's buyer research tracks text messaging as 21 percent preferred versus 27 percent actually used, reminding us that personal messaging feels intrusive when pushed cold onto strangers.",
+            "Reserve WhatsApp mostly for warm, consented, or quick operational updates, let email carry structured proof and searchable records, and let phone or LinkedIn provide human warmth and strategic context."
+          ],
+          "visual": {
+            "type": "triad",
+            "title": "Fig. 1. Matching three B2B channel families to their strongest job",
+            "subtitle": "Blend channels calmly so buyers experience convenience rather than pressure.",
+            "cards": [
+              {
+                "title": "WhatsApp & messaging",
+                "description": "Best for consented quick check ins, meeting reminders, directions, and rapid warm follow ups where speed helps.",
+                "missingResult": "Avoid: cold spam or long proposals"
+              },
+              {
+                "title": "Professional email",
+                "description": "Best for researched first outreach, bulleted value offers, checklists, ROI figures, and searchable written records.",
+                "missingResult": "Avoid: dense walls of sales copy"
+              },
+              {
+                "title": "Phone & LinkedIn",
+                "description": "Best for human warmth, permission checks, spotting live triggers, mutual contacts, and real time nuance.",
+                "missingResult": "Avoid: breathless scripts or bot notes"
+              }
+            ],
+            "caption": "Practical multichannel channel selection guide for ANASORT and broader B2B markets."
+          },
+          "leadsTo": "Whenever WhatsApp is part of your mix, four strict etiquette rules protect trust and privacy."
+        },
+        {
+          "partLabel": "Part 2 of 5 · New section · WhatsApp discipline",
+          "h2": "Four rules for respectful WhatsApp business messaging",
+          "shortLabel": "WhatsApp etiquette rules",
+          "whyItMatters": "WhatsApp sits next to family photos and personal chats. Clumsy etiquette crosses boundaries far faster than email ever does.",
+          "paragraphs": [
+            "Before sending a business WhatsApp message, ask whether the contact expects to hear from you there—for example, because they invited you during a call, clicked a WhatsApp enquiry link, or listed a public business WhatsApp line. State your full name and company in the opening line, keep messages concise (one short idea or question per bubble, never six rapid pings), and respect normal working hours.",
+            "Use voice notes sparingly and only once rapport exists. Ask if a voice note is convenient, stay inside quiet surroundings, cap it tightly under thirty to forty five seconds, and include a one line text summary so busy executives can read the point during a meeting without playing audio."
+          ],
+          "visual": {
+            "type": "shieldLayers",
+            "title": "Fig. 2. Four safeguards of professional WhatsApp communication",
+            "subtitle": "Keep business chats crisp, welcomed, and safe for company records.",
+            "layers": [
+              {
+                "label": "Rule 1",
+                "title": "Consent & clear ID",
+                "detail": "Message warm or opted in business numbers. Open clearly with your name and organisation."
+              },
+              {
+                "label": "Rule 2",
+                "title": "Concise single bubbles",
+                "detail": "Write one clean paragraph inside working hours instead of firing rapid fragmented texts."
+              },
+              {
+                "label": "Rule 3",
+                "title": "Disciplined voice notes",
+                "detail": "Use only with warm contacts, keep under 45 seconds, and add a short text summary line."
+              },
+              {
+                "label": "Rule 4",
+                "title": "Records & opt out",
+                "detail": "Log key decisions back into email or CRM and respect any request to switch channels immediately."
+              }
+            ],
+            "caption": "Professional messaging etiquette aligned with confidentiality and buyer consent principles."
+          },
+          "leadsTo": "Now bring email, phone, LinkedIn, referrals, and consented messaging together inside one structured eight touch sequence."
+        },
+        {
+          "partLabel": "Part 3 of 5 · Coordinated cadence",
+          "h2": "Running an eight touch attraction campaign without repeating yourself",
+          "shortLabel": "Eight touch campaign cadence",
+          "whyItMatters": "Shouting 'just checking in' across four apps annoys buyers. Each touch earns its place by contributing a fresh angle or proof point.",
+          "paragraphs": [
+            "RAIN Group's Attraction Campaign sequence stops the moment you book a real meeting. Until then, every touch assumes no reply yet and advances the story across varied channels—pairing email research with LinkedIn recognition, calm phone context, warm referrals, and low friction content offers.",
+            "Remember the benchmark reality: Top Performers average five touches to spark a conversion while everyone else averages eight. Keep spacing calm across two to four weeks so persistence feels thoughtful rather than desperate."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "Fig. 3. Sample eight touch multichannel attraction campaign",
+            "subtitle": "Adapted from 4 Steps to Build a Sales Pipeline That Converts (page 11) and Attraction Campaign Brief template.",
+            "headers": [
+              "Touch",
+              "Channel",
+              "Distinct purpose in the sequence"
+            ],
+            "rows": [
+              [
+                "1",
+                "Email",
+                "Lead with one timely trigger, business issue, or concise value hypothesis."
+              ],
+              [
+                "2",
+                "LinkedIn",
+                "Send a short personalised connection note referencing shared context or insight."
+              ],
+              [
+                "3",
+                "Phone / Voicemail",
+                "Add calm human context and point directly to Touch 1 without repeating it."
+              ],
+              [
+                "4",
+                "Email",
+                "Share one useful idea, peer benchmark, or sharp diagnostic question."
+              ],
+              [
+                "5",
+                "Referral request",
+                "Engage an internal contact or shared connection for warm credibility."
+              ],
+              [
+                "6",
+                "Insight share",
+                "Offer a low friction first step such as a checklist requiring no meeting yet."
+              ],
+              [
+                "7",
+                "Phone / Consented chat",
+                "Reconnect the value hypothesis to timing or confirm if email is preferred."
+              ],
+              [
+                "8",
+                "Email",
+                "Ask cleanly for one specific next step or politely close the loop."
+              ]
+            ],
+            "caption": "Source: RAIN Group, 4 Steps to Build a Sales Pipeline That Converts, page 11. Stop the sequence once a full meeting is agreed."
+          },
+          "leadsTo": "Which underlying factors actually convince buyers to say yes inside a sequence like this? Review the full ranking next."
+        },
+        {
+          "partLabel": "Part 4 of 5 · What wins meeting acceptance",
+          "h2": "Focusing effort on the meeting factors you can actually control",
+          "shortLabel": "What drives meeting yeses",
+          "whyItMatters": "You cannot invent a past purchase or instant budget, yet you completely control your value offer, credibility, tone, and shared contacts.",
+          "paragraphs": [
+            "In RAIN Group's 488 buyer study, fifteen distinct factors influence whether a buyer agrees to connect. Need (75 percent) and current budget (64 percent) sit high, while factors you directly control—offering something of value (63 percent), maintaining a credible profile (57 percent), posting useful content (55 percent), engaging peer to peer (54 percent), and not making buyers feel sold to (51 percent)—drive tremendous lift across every campaign."
+          ],
+          "visual": {
+            "type": "barChart",
+            "title": "Fig. 4. Top factors influencing whether a buyer connects with a seller",
+            "subtitle": "Colour highlights factors you control directly versus external or influenced conditions.",
+            "ariaLabel": "Horizontal bar chart: need 75, budget 64, offer value 63, pre existing relationship 61, bought previously 60, heard of firm 58, internal referral 57, credible profile 57, valuable online content 55, peer to peer 54, not feeling sold to 51, shared contacts 49, external referral 49, dissatisfied with current provider 45",
+            "maxValue": 100,
+            "unit": "%",
+            "items": [
+              {
+                "label": "Need now or future",
+                "value": 75,
+                "display": "75%"
+              },
+              {
+                "label": "Currently have budget",
+                "value": 64,
+                "display": "64%"
+              },
+              {
+                "label": "Offers something of value",
+                "value": 63,
+                "display": "63%",
+                "tone": "forest"
+              },
+              {
+                "label": "Pre existing relationship",
+                "value": 61,
+                "display": "61%"
+              },
+              {
+                "label": "Bought from firm previously",
+                "value": 60,
+                "display": "60%"
+              },
+              {
+                "label": "Heard of provider company",
+                "value": 58,
+                "display": "58%"
+              },
+              {
+                "label": "Referred internally",
+                "value": 57,
+                "display": "57%"
+              },
+              {
+                "label": "Credible online profile",
+                "value": 57,
+                "display": "57%",
+                "tone": "forest"
+              },
+              {
+                "label": "Posted valuable content online",
+                "value": 55,
+                "display": "55%",
+                "tone": "forest"
+              },
+              {
+                "label": "Engages peer to peer",
+                "value": 54,
+                "display": "54%",
+                "tone": "forest"
+              },
+              {
+                "label": "Does not feel sold to",
+                "value": 51,
+                "display": "51%",
+                "tone": "forest"
+              },
+              {
+                "label": "Know people in common",
+                "value": 49,
+                "display": "49%"
+              },
+              {
+                "label": "External referral",
+                "value": 49,
+                "display": "49%"
+              },
+              {
+                "label": "Dissatisfied with incumbent",
+                "value": 45,
+                "display": "45%",
+                "tone": "rust"
+              }
+            ],
+            "caption": "Source: RAIN Group Center for Sales Research, 5 Sales Prospecting Myths Debunked, page 5. Green bars represent factors sellers control directly."
+          },
+          "leadsTo": "Finally, align every channel around one consistent voice and measure whether meetings convert into real pipeline."
+        },
+        {
+          "partLabel": "Part 5 of 5 · Message consistency & quality checks",
+          "h2": "Keeping one trusted voice and inspecting pipeline quality",
+          "shortLabel": "Consistent voice & inspection",
+          "whyItMatters": "Sounding formal on email, pushy on phone, and sloppy on WhatsApp confuses buyers and makes outreach feel careless.",
+          "paragraphs": [
+            "Think of your buyer hearing one single story told in slightly different rhythms across every channel. Your tone stays respectful, your value hypothesis stays grounded in the same verified business issue, and your timing honours the buyer's stated preference. After any meeting is booked, measure quality—not merely touches completed. Confirm the buyer named a real business issue, identified who else must join, acknowledged consequence or urgency, and committed to a concrete next step.",
+            "When reviewing campaign results with approved analytics or AI tools, strip out sensitive personal records first and treat patterns as hypotheses to inspect rather than blind rules."
+          ],
+          "visual": {
+            "type": "vennDiagram",
+            "title": "Fig. 5. Three pillars of cohesive multichannel outreach",
+            "subtitle": "Consistent tone, value, and timing turn separate touches into recognisable trust.",
+            "ariaLabel": "Three overlapping circles labelled Tone, Value hypothesis, and Timing meeting at Buyer Trust",
+            "circles": [
+              {
+                "title": "Consistent tone",
+                "line1": "Calm, respectful,",
+                "line2": "human across apps"
+              },
+              {
+                "title": "Shared value",
+                "line1": "One verified issue",
+                "line2": "fresh angle each touch"
+              },
+              {
+                "title": "Respectful timing",
+                "line1": "Working hours &",
+                "line2": "chosen preference"
+              }
+            ],
+            "centreTop": "Buyer",
+            "centreBottom": "Trust",
+            "caption": "Cohesive multichannel discipline aligned with the Pipeline Quality Checklist in 4 Steps to Build a Sales Pipeline That Converts (p. 32)."
+          },
+          "leadsTo": "Walk through a complete four channel ANASORT outreach sequence and plan your own Attraction Campaign brief."
+        }
+      ],
+      "sampleScenario": {
+        "title": "Coordinating email, LinkedIn, phone, and WhatsApp with consent",
+        "context": "Across six days, an ANASORT rep runs a polite multichannel sequence targeting a diagnostic centre with a public WhatsApp booking line.",
+        "dialogue": [
+          {
+            "speaker": "ANASORT Rep",
+            "side": "rep",
+            "line": "Day 1 email sent regarding after hours patient bookings, followed on Day 3 by a brief LinkedIn note congratulating the team on the new imaging wing."
+          },
+          {
+            "speaker": "Operations Manager",
+            "side": "buyer",
+            "line": "Thanks for connecting on LinkedIn. I am tied up today, though feel free to ping me a quick reminder on our WhatsApp line Thursday morning."
+          },
+          {
+            "speaker": "ANASORT Rep",
+            "side": "rep",
+            "line": "Day 6 brief phone check completed to confirm context. With explicit consent now given, sending one neat two line WhatsApp note at 9:15 AM Thursday linking straight back to the same agenda."
+          },
+          {
+            "speaker": "Operations Manager",
+            "side": "buyer",
+            "line": "Received, thank you for keeping it concise and consistent across channels. Confirmed for 11:00 AM."
+          }
+        ],
+        "takeaway": "Never rush private messaging channels uninvited. Coordinate every touchpoint smoothly and only use WhatsApp after clear consent."
+      },
+      "caseStudy": {
+        "context": "Multi site facilities services firm · Lagos",
+        "title": "Replacing chaotic app hopping with one shared campaign brief",
+        "paragraphs": [
+          "Salespeople frequently sent cold WhatsApp messages, long emails, and repeated phone calls inside forty eight hours, irritating busy estate managers who asked to be removed.",
+          "Using the Attraction Campaign Brief template, the team mapped a calm three week, eight touch cadence led by email, LinkedIn, and phone, keeping WhatsApp strictly for warm consented confirmations. Opt out complaints fell sharply, managers began answering follow ups politely, and meeting to opportunity conversion climbed because every conversation entered with clear documented context.",
+          "For teams operating inside a unified messaging workspace, this also matches WhatsApp rules cleanly: approved templates handle re engagement outside the twenty four hour session window, while shared conversation history and internal notes keep two representatives from chasing the same contact twice."
+        ]
+      },
+      "practicalExercise": {
+        "title": "Complete your one page Attraction Campaign Brief",
+        "prompt": "Using the downloadable Attraction Campaign Brief template inside Course 03 resources, map one coherent multichannel sequence for a real target segment.",
+        "steps": [
+          "Define your target profile (decision maker, influencer, firm size, geography, and sector) plus one verified trigger.",
+          "Write your core value offer answering Why Act and Why Now clearly.",
+          "Map six to eight touches mixing email, LinkedIn, phone, and consented WhatsApp where appropriate—each with a distinct job.",
+          "Define two quality checks you will inspect after the first booked meeting (confirmed need, stakeholders, next step)."
+        ],
+        "deliverable": "A finished one page Attraction Campaign Brief ready to execute ethically and measure weekly."
+      },
+      "knowledgeCheck": [
+        {
+          "question": "When is the most appropriate time to use WhatsApp in B2B prospecting?",
+          "options": [
+            "Blasting cold scripts late at night to unverified mobile numbers",
+            "Replacing scheduled telephone discovery and executive reviews",
+            "Sending long formal commercial agreements with no email record",
+            "Warm, consented, or brief operational updates in business hours"
+          ],
+          "correctIndex": 3,
+          "explanation": "WhatsApp feels personal and intrusive when abused; save it for warm or opted in business exchanges inside normal working hours."
+        },
+        {
+          "question": "What is the best practice for WhatsApp voice notes in a professional conversation?",
+          "options": [
+            "Sending four minute unedited updates while commuting to work",
+            "Warm contacts only, under 45 seconds, with a short text summary",
+            "Posting long audio memos with zero written context underneath",
+            "Using voice notes as your very first cold touch to strangers"
+          ],
+          "correctIndex": 1,
+          "explanation": "Short, quiet voice notes accompanied by a quick summary line let busy buyers absorb your message even when they cannot play audio."
+        },
+        {
+          "question": "In the sample eight touch Attraction Campaign sequence, what should happen once a full meeting is secured?",
+          "options": [
+            "Stop the prospecting sequence immediately and shift to call prep.",
+            "Copy every executive across the firm on the final sequence note.",
+            "Switch the newly booked prospect onto cold WhatsApp broadcasts.",
+            "Keep sending the remaining automated nudges to preserve cadence."
+          ],
+          "correctIndex": 0,
+          "explanation": "The Attraction Campaign exists to earn a quality meeting; once booked, pause the sequence and prepare thoroughly for the conversation."
+        },
+        {
+          "question": "Among factors you control directly in the 488 buyer study, which ranks highest for influencing a buyer to connect?",
+          "options": [
+            "Highlighting company size alone",
+            "Being dissatisfied with a provider (45%)",
+            "Sending frequent reminders every morning",
+            "Offering something of value (63%)"
+          ],
+          "correctIndex": 3,
+          "explanation": "Offering something of value ranks at 63 percent, ahead of credible online profile (57 percent), useful content online (55 percent), and peer engagement (54 percent)."
+        },
+        {
+          "question": "Why should teams inspect meeting quality rather than raw message count alone?",
+          "options": [
+            "Counting outbound touches requires excessive spreadsheet admin time.",
+            "High outbound touch volume rarely produces replies on any channel.",
+            "Senior executive buyers dislike providers tracking activity metrics.",
+            "Busy calendars can mask weak pipeline lacking need or next steps."
+          ],
+          "correctIndex": 3,
+          "explanation": "The Pipeline Quality Checklist distinguishes busy activity from real commercial progress confirmed by buyer need, stakeholders, and committed next steps."
+        }
+      ],
+      "summary": "Multichannel outreach succeeds through restraint and coordination, never noise. Pair email for clear proof, phone and LinkedIn for human trust, and WhatsApp for quick consented coordination. Keep tone, value, and timing aligned across all eight touches—and judge success by genuine qualified conversations."
+    }
+  ],
+  "resources": {
+    "localPdfs": [
+      {
+        "title": "Course 03 Key Metrics & Frameworks (PDF)",
+        "category": "Companion Sheet",
+        "pagesOrSize": "3 pages · Generated PDF",
+        "description": "Printable reference gathering every verified Course 03 metric, the WAVE model, Four Whys, preferred versus actual channels, Thirteen Golden Rules, LinkedIn acceptance matrix, and eight touch sequence.",
+        "path": "./resources/course-03/leer-course-03-key-metrics.pdf"
+      },
+      {
+        "title": "4 Steps to Build a Sales Pipeline That Converts",
+        "category": "RAIN Group eBook",
+        "pagesOrSize": "34 pages · PDF",
+        "description": "Deep guide covering the WAVE model, Four Whys, six outreach approaches, eight touch Attraction Campaign cadence, productivity habits, and Pipeline Quality Checklist.",
+        "path": "./resources/course-03/4-steps-to-build-a-pipeline-that-converts.pdf"
+      },
+      {
+        "title": "5 Sales Prospecting Myths Debunked",
+        "category": "RAIN Group Research",
+        "pagesOrSize": "10 pages · PDF",
+        "description": "488 buyer and 489 seller research dismantling myths around early outreach, cold calling, access, capabilities, and value led conversion.",
+        "path": "./resources/course-03/5-sales-prospecting-myths-debunked.pdf"
+      },
+      {
+        "title": "LinkedIn for Sales Guide",
+        "category": "RAIN Group Guide",
+        "pagesOrSize": "24 pages · PDF",
+        "description": "Covers the 82 percent pre reply lookup benchmark, C level connection matrix, four core activities, 15 day LinkedIn challenge, and profile checklists.",
+        "path": "./resources/course-03/linkedin-for-sales-guide.pdf"
+      },
+      {
+        "title": "30 Must Know Sales Prospecting Stats Infographic",
+        "category": "RAIN Group Infographic",
+        "pagesOrSize": "1 page · PDF",
+        "description": "Single page visual summary of Top Performer conversion multiples, email effectiveness, phone stats, and LinkedIn lookup numbers.",
+        "path": "./resources/course-03/30-sales-prospecting-stats-infographic.pdf"
+      },
+      {
+        "title": "The 5 Ws of Connecting with B2B Buyers",
+        "category": "RAIN Group Infographic",
+        "pagesOrSize": "1 page · PDF",
+        "description": "Visual poster mapping Who, What, Where, When, and Why B2B buyers accept meetings across the buying journey.",
+        "path": "./resources/course-03/the-5-ws-of-connecting-with-b2b-buyers.pdf"
+      },
+      {
+        "title": "Attraction Campaign Brief Template",
+        "category": "Editable Template",
+        "pagesOrSize": "Word DOCX · 113 KB",
+        "description": "Ready to edit planner for target profiles, Why Act / Why Now offers, eight touch channel sequences, referral plans, and length targets.",
+        "path": "./resources/course-03/attraction-campaign-brief-template.docx"
+      }
+    ],
+    "keyMetrics": [
+      {
+        "topic": "Buyer openness",
+        "metric": "Accept meetings with sellers",
+        "value": "82%",
+        "comparison": "488 B2B buyers managing $4.2B",
+        "source": "5 Myths PDF (p.3)"
+      },
+      {
+        "topic": "Buyer openness",
+        "metric": "Open early for new ideas",
+        "value": "71%",
+        "comparison": "Versus 30% after RFP response",
+        "source": "5 Myths PDF (p.3)"
+      },
+      {
+        "topic": "Buyer openness",
+        "metric": "Open when seeking a solution",
+        "value": "62%",
+        "comparison": "Analysing causes 49%, Evaluating 54%",
+        "source": "5 Myths PDF (p.3)"
+      },
+      {
+        "topic": "Buyer openness",
+        "metric": "Do not want sellers at all",
+        "value": "2%",
+        "comparison": "Refutes myth that buyers block outreach",
+        "source": "5 Myths PDF (p.3)"
+      },
+      {
+        "topic": "Top performers",
+        "metric": "Conversion multiple",
+        "value": "2.7x",
+        "comparison": "Top Performers versus The Rest",
+        "source": "30 Stats Infographic"
+      },
+      {
+        "topic": "Top performers",
+        "metric": "High quality outcomes",
+        "value": "100%",
+        "comparison": "Versus 55% among The Rest",
+        "source": "30 Stats Infographic"
+      },
+      {
+        "topic": "Top performers",
+        "metric": "Goal attainment",
+        "value": "81%",
+        "comparison": "Versus 56% among The Rest",
+        "source": "30 Stats Infographic"
+      },
+      {
+        "topic": "Top performers",
+        "metric": "Opportunity win rate",
+        "value": "48%",
+        "comparison": "Versus 37% among The Rest",
+        "source": "30 Stats Infographic"
+      },
+      {
+        "topic": "Top performers",
+        "metric": "Average touches to convert",
+        "value": "5 vs 8",
+        "comparison": "53% of Top still need 5+ touches",
+        "source": "4 Steps PDF (p.10)"
+      },
+      {
+        "topic": "Pipeline gap",
+        "metric": "Qualified pipeline vs longer cycles",
+        "value": "47.2% / 48.4%",
+        "comparison": "Volume alone fails to fix conversion",
+        "source": "4 Steps PDF (p.2)"
+      },
+      {
+        "topic": "Strategic gap",
+        "metric": "Strategic purchases vs pitched",
+        "value": "75% / 14%",
+        "comparison": "Major upside for insight led outreach",
+        "source": "4 Steps PDF (p.4)"
+      },
+      {
+        "topic": "Value impact",
+        "metric": "Meetings not valuable to buyers",
+        "value": "58%",
+        "comparison": "Value driven rate success 62% vs 39%",
+        "source": "5 Myths PDF (p.7)"
+      },
+      {
+        "topic": "Value impact",
+        "metric": "Insight seller success lift",
+        "value": "3x",
+        "comparison": "More likely to report prospecting success",
+        "source": "30 Stats Infographic"
+      },
+      {
+        "topic": "Top value factors",
+        "metric": "Deliverable value / collaboration",
+        "value": "96% / 93%",
+        "comparison": "New ideas, insight, needs all 92%",
+        "source": "5 Myths PDF (p.7)"
+      },
+      {
+        "topic": "Reluctance",
+        "metric": "Insufficient team time & energy",
+        "value": "66%",
+        "comparison": "66% least appealing, 56% delay, 50% hard start",
+        "source": "17 Tips Blog"
+      },
+      {
+        "topic": "Campaign edge",
+        "metric": "Referrals / organised campaigns",
+        "value": "+63% / +44%",
+        "comparison": "Long term +50%, time +36%, personalise +32%",
+        "source": "4 Steps PDF (p.7)"
+      },
+      {
+        "topic": "Value edge",
+        "metric": "ROI case / overall value case",
+        "value": "+63% / +60%",
+        "comparison": "Differentiate +55%, confidence +51%, urgency +50%",
+        "source": "4 Steps PDF (p.17)"
+      },
+      {
+        "topic": "Focus edge",
+        "metric": "Agenda focus / high impact time",
+        "value": "+73% / +62%",
+        "comparison": "Most done +60%, no distract +49%, plan +41%",
+        "source": "4 Steps PDF (p.27)"
+      },
+      {
+        "topic": "Channels",
+        "metric": "Email preferred vs actual",
+        "value": "80% / 78%",
+        "comparison": "Top B2B contact channel",
+        "source": "5 Myths PDF (p.4)"
+      },
+      {
+        "topic": "Channels",
+        "metric": "Phone preferred vs actual",
+        "value": "49% / 70%",
+        "comparison": "Second strongest outreach channel",
+        "source": "5 Myths PDF (p.4)"
+      },
+      {
+        "topic": "Channels",
+        "metric": "LinkedIn preferred vs actual",
+        "value": "21% / 32%",
+        "comparison": "SMS 21%/27%, Voicemail 21%/38%",
+        "source": "5 Myths PDF (p.4)"
+      },
+      {
+        "topic": "Telephone",
+        "metric": "Accepted new provider calls",
+        "value": "69%",
+        "comparison": "Over prior 12 months",
+        "source": "30 Stats Infographic"
+      },
+      {
+        "topic": "Telephone",
+        "metric": "C level / VP phone preference",
+        "value": "57%",
+        "comparison": "Directors 51%, Managers 47%",
+        "source": "5 Myths PDF (p.4)"
+      },
+      {
+        "topic": "Telephone",
+        "metric": "Tech / Prof / Finance preference",
+        "value": "54% / 50% / 40%",
+        "comparison": "27% sellers rate new cold calls effective",
+        "source": "5 Myths PDF (p.4)"
+      },
+      {
+        "topic": "Telephone",
+        "metric": "Value window / voicemail target",
+        "value": "5 to 10 min / 15 to 30 sec",
+        "comparison": "Prove relevance fast on live calls",
+        "source": "30 Stats & Brief DOCX"
+      },
+      {
+        "topic": "Email",
+        "metric": "Replied favourably to new sender",
+        "value": "77%",
+        "comparison": "Over prior 12 months",
+        "source": "30 Stats Infographic"
+      },
+      {
+        "topic": "Email",
+        "metric": "Manual 1 to 1 vs bulk blast",
+        "value": "31% vs 5%",
+        "comparison": "Effectiveness rating by sellers",
+        "source": "30 Stats Infographic"
+      },
+      {
+        "topic": "Email",
+        "metric": "Subject / body / LinkedIn target",
+        "value": "3 to 4 w / 50 to 125 w / <100 w",
+        "comparison": "1 to 3 concise questions per note",
+        "source": "Brief Template DOCX"
+      },
+      {
+        "topic": "Content",
+        "metric": "Primary research / capabilities / custom",
+        "value": "69% / 67% / 67%",
+        "comparison": "Problem insight 66%, best practice 65%",
+        "source": "5 Myths PDF (p.6)"
+      },
+      {
+        "topic": "Content",
+        "metric": "Custom impact by frequency",
+        "value": "83% / 61% / 40%",
+        "comparison": "Frequent vs occasional vs rare accepters",
+        "source": "5 Myths PDF (p.6)"
+      },
+      {
+        "topic": "Acceptance",
+        "metric": "Need / budget / value offer",
+        "value": "75% / 64% / 63%",
+        "comparison": "Profile 57%, internal ref 57%, peer 54%",
+        "source": "5 Myths PDF (p.5)"
+      },
+      {
+        "topic": "LinkedIn",
+        "metric": "Look up seller pre reply",
+        "value": "82%",
+        "comparison": "61% frequent accepters check pre buy",
+        "source": "LinkedIn Guide (p.2)"
+      },
+      {
+        "topic": "LinkedIn",
+        "metric": "C level unknown connect rates",
+        "value": "50% to 58%",
+        "comparison": "Website 58%, product 57%, industry 56%",
+        "source": "LinkedIn Guide (p.2)"
+      },
+      {
+        "topic": "LinkedIn",
+        "metric": "Photo & experience lifts",
+        "value": "9x / 21x / 36x",
+        "comparison": "Photo: req/view/msg; Exp: 5x/8x",
+        "source": "LinkedIn Guide (pp.5,7)"
+      },
+      {
+        "topic": "LinkedIn",
+        "metric": "Web / social / network trust",
+        "value": "92% / 84% / 88%",
+        "comparison": "50% avoid incomplete profiles",
+        "source": "LinkedIn Guide (p.17)"
+      },
+      {
+        "topic": "LinkedIn",
+        "metric": "Daily network targets",
+        "value": "500+ / 100 / 1,000",
+        "comparison": "Contacts / groups / followed firms, 15 min/day",
+        "source": "LinkedIn Guide (pp.18 to 22)"
+      }
+    ],
+    "externalReferences": [
+      {
+        "title": "4 Steps to Build a Sales Pipeline That Converts",
+        "source": "RAIN Group eBook",
+        "mappedLessons": "Lessons 1, 3, 5",
+        "url": "https://www.rainsalestraining.com/resources/sales-white-papers/4-steps-to-build-a-pipeline-that-converts",
+        "applicationNote": "Primary framework for WAVE, Four Whys, six outreach angles, eight touch cadence, and Pipeline Quality Checklist."
+      },
+      {
+        "title": "5 Sales Prospecting Myths Debunked",
+        "source": "RAIN Group Center for Sales Research",
+        "mappedLessons": "Lessons 1, 2, 3, 5",
+        "url": "https://www.rainsalestraining.com/resources/sales-white-papers/5-sales-prospecting-myths-debunked",
+        "applicationNote": "Uploaded 488 buyer study establishing early openness, preferred versus actual channels, content influence, and value impact."
+      },
+      {
+        "title": "LinkedIn for Sales Guide",
+        "source": "RAIN Group Guide",
+        "mappedLessons": "Lesson 4",
+        "url": "https://www.rainsalestraining.com/resources/sales-white-papers/linkedin-for-sales-guide",
+        "applicationNote": "Uploaded guide covering buyer lookup habits, C level connection matrix, four activities, 15 day challenge, and checklists."
+      },
+      {
+        "title": "13 Tips for Crafting the Best Prospecting Emails",
+        "source": "RAIN Group Blog",
+        "mappedLessons": "Lesson 3",
+        "url": "https://www.rainsalestraining.com/blog/13-tips-for-email-prospecting-success",
+        "applicationNote": "Source of the Thirteen Golden Rules of email prospecting and manual versus bulk response data."
+      },
+      {
+        "title": "17 Tips to Take Your Prospecting Skills to the Next Level",
+        "source": "RAIN Group Blog",
+        "mappedLessons": "Lesson 1",
+        "url": "https://www.rainsalestraining.com/blog/17-tips-to-take-your-prospecting-skills-to-the-next-level",
+        "applicationNote": "Source of prospecting reluctance figures showing why scheduled focus blocks matter."
+      },
+      {
+        "title": "Using AI in Sales Prospecting: Tips & Prompts",
+        "source": "RAIN Group Blog",
+        "mappedLessons": "Lessons 1, 5",
+        "url": "https://www.rainsalestraining.com/blog/using-ai-in-sales-prospecting",
+        "applicationNote": "Supports ethical, fact checked use of approved AI tools for preparation and campaign pattern inspection."
+      }
+    ]
+  }
+}

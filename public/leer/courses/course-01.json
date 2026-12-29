@@ -1,0 +1,2893 @@
+{
+  "courseId": "01",
+  "courseNumber": "Course 01",
+  "title": "Sales Foundations & Professional Excellence",
+  "certificationTier": "Certification 1 · LEER Certified Sales Foundations Professional",
+  "version": "2.0",
+  "objective": "Introduce ANASORT and the LEER programme (Learn, Equip, Employ, Reward) while establishing strong foundations in professional selling, business operations, buyer behaviour, ethical conduct for messaging and automated calling, sales capability assessment, and personal productivity.",
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "Understanding Professional Sales",
+      "estimatedReadMinutes": 18,
+      "learningObjective": "Explain the purpose of ANASORT and the LEER programme (Learn, Equip, Employ, Reward), define professional selling, separate marketing, sales, and business development, match approaches to selling environments, and identify habits that separate sales winners from runners up.",
+      "expectedOutcomes": [
+        "Explain what ANASORT offers and how the Learn, Equip, Employ, Reward pathway turns training into real SaaS revenue.",
+        "Define professional selling in plain commercial language without sounding scripted or pushy.",
+        "Separate the daily work of marketing, sales, and business development inside any growing company.",
+        "Classify a business selling model across B2B or B2C, inbound or outbound, and transactional or consultative.",
+        "Identify the five buyer baseline expectations and the standout habits that win real deals."
+      ],
+      "lessonRoadmap": [
+        {
+          "step": "Start",
+          "title": "Two calls in Abuja",
+          "summary": "See the difference between pitching and listening in real life.",
+          "targetId": "sec-story"
+        },
+        {
+          "step": "Part 1",
+          "title": "About ANASORT & LEER",
+          "summary": "Meet the Learn, Equip, Employ, Reward pathway and our SaaS tools.",
+          "targetId": "sec-0"
+        },
+        {
+          "step": "Part 2",
+          "title": "What selling really is",
+          "summary": "Replace sales myths with the five traits buyers demand first.",
+          "targetId": "sec-1"
+        },
+        {
+          "step": "Part 3",
+          "title": "Three growth teams",
+          "summary": "Visualise how marketing, sales, and business development connect.",
+          "targetId": "sec-2"
+        },
+        {
+          "step": "Part 4",
+          "title": "How sales models differ",
+          "summary": "Match your approach to the buyer and market environment.",
+          "targetId": "sec-3"
+        },
+        {
+          "step": "Part 5",
+          "title": "Why winners pull ahead",
+          "summary": "Compare winning behaviours against second place habits.",
+          "targetId": "sec-4"
+        },
+        {
+          "step": "Part 6",
+          "title": "Your daily rhythm",
+          "summary": "Turn theory into dependable weekly commercial habits.",
+          "targetId": "sec-5"
+        },
+        {
+          "step": "Apply",
+          "title": "Scenario & case study",
+          "summary": "Walk through a clinic call and a multi branch pharmacy visit.",
+          "targetId": "sec-scenario"
+        },
+        {
+          "step": "Practice",
+          "title": "Exercise & 5 question quiz",
+          "summary": "Map a local business and test your recall.",
+          "targetId": "sec-exercise"
+        }
+      ],
+      "openingStory": {
+        "title": "Two calls to the same clinic on a rainy Tuesday",
+        "setup": [
+          "On a quiet Tuesday morning in Abuja, a dental clinic manager named Zainab answered two business calls before lunch. Neither caller quoted a price. Compare how each conversation unfolded once Zainab picked up the phone."
+        ],
+        "sceneLabel": "Case conversation · First call · Abuja dental clinic",
+        "dialogue": [
+          {
+            "speaker": "Caller 1",
+            "role": "Sales caller",
+            "side": "other",
+            "text": "Good morning! I am calling to tell you about our platform. We have forty features, award winning dashboards, and a special monthly plan available if you sign up this week."
+          },
+          {
+            "speaker": "Zainab",
+            "role": "Clinic Manager",
+            "side": "buyer",
+            "text": "Sorry, just to stop you for a second. We are in the middle of a busy week, and if I look at anything new, it really has to help with evening enquiries..."
+          },
+          {
+            "speaker": "Caller 1",
+            "role": "Sales caller",
+            "side": "other",
+            "text": "Absolutely, and that is why our reporting module won two awards last year. Plus you get custom colour themes and unlimited tags. Should I go ahead and send over the signup link?"
+          },
+          {
+            "speaker": "Zainab",
+            "role": "Clinic Manager",
+            "side": "buyer",
+            "text": "Please just send an email. I have someone at the desk waiting."
+          },
+          {
+            "type": "divider",
+            "label": "Half an hour later · Second call"
+          },
+          {
+            "speaker": "Caller 2",
+            "role": "Sales caller",
+            "side": "rep",
+            "text": "Good morning, Zainab. My name is Yusuf. I know clinic mornings move fast, so do you have three minutes right now, or would another time be better?"
+          },
+          {
+            "speaker": "Zainab",
+            "role": "Clinic Manager",
+            "side": "buyer",
+            "text": "Three minutes is fine. What is the call about?"
+          },
+          {
+            "speaker": "Caller 2",
+            "role": "Sales caller",
+            "side": "rep",
+            "text": "We work with a few busy clinics on how they organise incoming patient enquiries across phone, email, and chat. I am not sure whether that is even on your radar, so may I ask how your team keeps track of those today?"
+          },
+          {
+            "speaker": "Zainab",
+            "role": "Clinic Manager",
+            "side": "buyer",
+            "text": "Mostly through the reception desk phone and one WhatsApp handset. It works fine during quiet hours, though sometimes when three people share it in the evening, a message or callback takes a while to pick up."
+          },
+          {
+            "speaker": "Caller 2",
+            "role": "Sales caller",
+            "side": "rep",
+            "text": "That sounds fair enough, and quiet hours are easy to manage. We sometimes see clinics lose a repeat booking here and there when busy evenings overlap across staff, though every practice runs differently. Would it be useful to spend twenty minutes on Thursday comparing notes, or is everything settled for now?"
+          },
+          {
+            "speaker": "Zainab",
+            "role": "Clinic Manager",
+            "side": "buyer",
+            "text": "Thursday morning is actually lighter. Send me an invite for ten o clock and I will take a look."
+          }
+        ],
+        "conclusionTitle": "What just happened, and why this lesson starts here",
+        "conclusion": [
+          "Notice that neither caller assumed Zainab definitely had a crisis. Caller 1 simply talked over her to finish a rehearsed feature pitch, so she ended the call politely. Caller 2 asked for permission, asked a neutral question without assuming what was broken, listened patiently, and offered a calm observation before suggesting a brief next step.",
+          "That difference between pushing a script and having an honest business conversation is where professional selling begins. First, let us welcome you to ANASORT and the Learn, Equip, Employ, Reward pathway, then walk through the foundations of trustworthy selling."
+        ]
+      },
+      "sections": [
+        {
+          "partLabel": "Part 1 of 6 · Programme welcome",
+          "h2": "Welcome to ANASORT and the LEER programme",
+          "shortLabel": "About ANASORT & LEER",
+          "whyItMatters": "Before studying sales technique, you should know exactly what company you represent, what problems our software solves, and why this academy exists.",
+          "paragraphs": [
+            "LEER stands for Learn, Equip, Employ, Reward. It is ANASORT's structured pathway for developing confident commercial professionals rather than passive readers. You learn core B2B selling craft from proven research, get equipped with practical workflows and product fluency, put those skills to work winning real paying customers for ANASORT, and earn rewards, income, and career progression as your results grow.",
+            "ANASORT is a SaaS platform built for growing businesses that lose customers and bookings through scattered messages and unanswered calls. It brings two connected capabilities into one workspace. First, our unified team inbox gathers WhatsApp Business, Facebook Messenger, Instagram messages, SMS, and email into shared queues with clear ownership, private internal notes, canned replies, contact records, mobile app access, 24 hour WhatsApp window tracking with approved templates, and AI chat agents trained on company documents that hand complex threads cleanly to human staff.",
+            "Second, our automated AI voice calling tools help businesses accept incoming calls and run scheduled outbound calling campaigns across time zones. Teams can upload contact lists, manage concurrent queues and automatic retry rules, tailor natural voice behaviour, capture live call transcripts, qualify leads automatically, and pass outcomes straight into customer records. This course still teaches universal selling foundations first, because you win SaaS subscriptions by diagnosing business problems calmly, never by reciting software menus."
+          ],
+          "visual": {
+            "type": "flow",
+            "title": "Fig. 1. The ANASORT LEER pathway from learning to reward",
+            "subtitle": "Every lesson prepares you to apply real commercial skill and generate measurable SaaS revenue.",
+            "steps": [
+              {
+                "label": "L · Learn",
+                "title": "Master core sales craft",
+                "detail": "Build practical skill across research, outreach, discovery, ethics, and buyer psychology."
+              },
+              {
+                "label": "E · Equip",
+                "title": "Gain real tools and fluency",
+                "detail": "Pair sales judgement with clear mastery of ANASORT unified inbox and automated calling."
+              },
+              {
+                "label": "E · Employ",
+                "title": "Win paying SaaS clients",
+                "detail": "Work real business opportunities across clinics, schools, retail, and service teams."
+              },
+              {
+                "label": "R · Reward",
+                "title": "Earn income and growth",
+                "detail": "Build verifiable track records rewarded with commissions, placements, and advancement."
+              }
+            ],
+            "caption": "Strong SaaS sellers combine human curiosity with practical command of the problems their software removes."
+          },
+          "leadsTo": "With ANASORT and the LEER mission clear, let us step straight into what professional selling truly means for any real buyer."
+        },
+        {
+          "partLabel": "Part 2 of 6 · Core foundation",
+          "h2": "What professional selling actually means (and what buyers expect first)",
+          "shortLabel": "What selling really is",
+          "whyItMatters": "Until you drop the stereotype of pushy pitching, every call feels awkward. Buyers notice immediately whether you are trying to close them or trying to understand them.",
+          "paragraphs": [
+            "Many people picture selling as persuading someone to buy something they did not want. In real business life, professional selling is the exact opposite. It is the disciplined craft of discovering whether a real problem exists, helping a buyer understand what that problem costs them, and guiding them toward a fair decision that improves their business.",
+            "Sales is the commercial engine that turns useful products and services into sustainable revenue. Without steady sales, even the strongest product fails to pay salaries, fund research, or reach the customers who need it. Good selling serves the buyer and the company at the same time.",
+            "Research on business buyers published by RAIN Group confirms that professionalism alone is only the starting line. Buyers expect sellers to be professional, credible, good listeners, knowledgeable about the industry, and trustworthy before they even consider working with them. Those traits earn you a seat at the table, while deeper habits decide who wins the deal."
+          ],
+          "visual": {
+            "type": "barChart",
+            "title": "Fig. 2. Five baseline traits buyers expect before choosing a seller",
+            "subtitle": "Share of buyers naming each factor as essential price of entry.",
+            "ariaLabel": "Horizontal bar chart of five baseline buyer expectations: Professional 79.2 percent, Credible 76.4 percent, Listeners 75.4 percent, Experienced in industry 73.9 percent, Trustworthy 73.3 percent",
+            "maxValue": 100,
+            "unit": "%",
+            "items": [
+              {
+                "label": "Professional",
+                "value": 79.2,
+                "display": "79.2%"
+              },
+              {
+                "label": "Credible",
+                "value": 76.4,
+                "display": "76.4%"
+              },
+              {
+                "label": "Listeners",
+                "value": 75.4,
+                "display": "75.4%"
+              },
+              {
+                "label": "Experienced in industry",
+                "value": 73.9,
+                "display": "73.9%"
+              },
+              {
+                "label": "Trustworthy",
+                "value": 73.3,
+                "display": "73.3%",
+                "tone": "forest"
+              }
+            ],
+            "caption": "Source: RAIN Group, 10 Essential Selling Skills (based on What Sales Winners Do Differently research)."
+          },
+          "leadsTo": "Now that you know what buyers demand from an individual seller, let us zoom out to see how sales works alongside marketing and business development."
+        },
+        {
+          "partLabel": "Part 3 of 6 · New section · Commercial teamwork",
+          "h2": "How marketing, sales, and business development work together",
+          "shortLabel": "Three growth teams",
+          "whyItMatters": "In growing companies these roles overlap daily. Knowing where your job starts and ends prevents dropped leads, finger pointing, and wasted energy.",
+          "paragraphs": [
+            "Think of revenue growth as a relay race across three specialists. Marketing creates awareness, shapes how the public sees the brand, and attracts interest from groups of potential buyers through content, campaigns, and events.",
+            "Sales converts individual commercial opportunities into paying customers through structured conversations, discovery, proposals, and agreements. Business development looks slightly further ahead, building strategic relationships, opening new markets, arranging partnerships, and creating pathways for larger commercial growth."
+          ],
+          "visual": {
+            "type": "vennDiagram",
+            "title": "Fig. 3. Where marketing, sales, and business development overlap",
+            "subtitle": "Distinct daily ownership meeting around sustainable company revenue.",
+            "ariaLabel": "Three overlapping circles showing Marketing, Sales, and Business Development converging on Shared Revenue",
+            "circles": [
+              {
+                "title": "Marketing",
+                "line1": "Awareness and reach",
+                "line2": "Attracts inbound interest"
+              },
+              {
+                "title": "Sales",
+                "line1": "Discovery and deals",
+                "line2": "Converts named accounts"
+              },
+              {
+                "title": "Business Dev",
+                "line1": "Partnerships and growth",
+                "line2": "Opens new territories"
+              }
+            ],
+            "centreTop": "Shared",
+            "centreBottom": "Revenue",
+            "caption": "Aligned handovers turn public awareness into lasting commercial revenue."
+          },
+          "leadsTo": "Once the team boundaries are clear, the next step is recognising the type of selling environment you are actually walking into."
+        },
+        {
+          "partLabel": "Part 4 of 6 · New section · Commercial environments",
+          "h2": "Choosing the right approach for your selling environment",
+          "shortLabel": "How sales models differ",
+          "whyItMatters": "Using a fast retail script in a complex corporate sale ruins trust, just as running a six week discovery process for a simple purchase frustrates the buyer.",
+          "paragraphs": [
+            "Not every sales conversation follows the same rhythm. Before picking up the phone or writing a message, identify who is buying, who started the conversation, and how much thinking the purchase requires."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "Fig. 4. Four everyday sales environment contrasts",
+            "subtitle": "Match your speed, preparation, and tone to the commercial situation.",
+            "headers": [
+              "Contrast",
+              "First model",
+              "Second model",
+              "What changes for you"
+            ],
+            "rows": [
+              [
+                "Who buys",
+                "B2B sells to organisations such as clinics, schools, or logistics firms.",
+                "B2C sells to individuals buying for personal or household use.",
+                "B2B usually involves more stakeholders, clearer ROI proof, and longer review cycles."
+              ],
+              [
+                "Who starts",
+                "Inbound begins when a buyer contacts you via website, referral, or chat.",
+                "Outbound begins when you research a company and reach out first.",
+                "Inbound demands fast helpful response; outbound demands concise relevance."
+              ],
+              [
+                "Purchase depth",
+                "Transactional suits familiar items with quick comparison of price and stock.",
+                "Consultative suits problems needing diagnosis, fresh ideas, and tailored fit.",
+                "Consultative deals reward curiosity, listening, and clear outcome framing."
+              ],
+              [
+                "Deal horizon",
+                "Single purchase focuses on closing one clean order efficiently.",
+                "Account growth builds renewals, expansion, and long term trust over years.",
+                "Account growth puts delivery honesty ahead of quick closing tricks."
+              ]
+            ],
+            "caption": "Practical reference for matching your sales style to the market."
+          },
+          "subsections": [
+            {
+              "h3": "Balancing inbound speed with outbound focus",
+              "paragraphs": [
+                "Strong teams rarely rely on only one channel. Inbound leads bring warmth and immediate curiosity, while disciplined outbound outreach opens doors to ideal customers who have not heard of you yet."
+              ],
+              "visual": {
+                "type": "balance",
+                "title": "Fig. 5. Balancing inbound pull with outbound reach",
+                "subtitle": "Healthy pipelines protect both responsiveness and proactive prospecting.",
+                "pivotLabel": "paired with",
+                "left": {
+                  "title": "Inbound pull",
+                  "items": [
+                    "Buyer finds you through search, content, or referral.",
+                    "Warm curiosity already exists when they write.",
+                    "Speed and clarity turn interest into booked calls.",
+                    "Risk: waiting passively limits target account choice."
+                  ]
+                },
+                "right": {
+                  "title": "Outbound reach",
+                  "items": [
+                    "You select businesses that truly fit your solution.",
+                    "Short respectful outreach opens new conversations.",
+                    "Gives predictable control over pipeline quality.",
+                    "Risk: generic blasts irritate buyers and harm trust."
+                  ]
+                },
+                "caption": "Healthy B2B pipelines combine responsive inbound handling with focused outbound outreach."
+              }
+            }
+          ],
+          "leadsTo": "With the environment mapped out, let us examine the measured habits that separate first place winners from everyone who finishes second."
+        },
+        {
+          "partLabel": "Part 5 of 6 · Research evidence",
+          "h2": "What separates sales winners from second place finishers",
+          "shortLabel": "Why winners pull ahead",
+          "whyItMatters": "In commercial work there is rarely a silver medal. Understanding where runners up stumble lets you avoid the exact mistakes that quietly lose deals.",
+          "paragraphs": [
+            "Coming close in sales earns nothing. Research comparing sales winners with runners up highlights sharp behavioural gaps. Winners educate buyers with useful ideas and fresh perspectives 2.9 times more often than second place finishers. They practise two forms of insight: sharing a helpful opportunity idea the buyer may not have noticed, and creating new understanding together during the conversation itself.",
+            "Collaboration and listening widen the gap even further. Top performers are far more likely to run structured collaborative processes with customers, while buyers report that 40.3 percent of second place finishers simply failed to listen to them. In core consultative selling, sales winners are 2.5 times more likely to understand buyer needs accurately."
+          ],
+          "visual": {
+            "type": "groupedBarChart",
+            "title": "Fig. 6. Where top performers pull far ahead of the field",
+            "subtitle": "Effectiveness comparison across collaboration and core consultative selling.",
+            "ariaLabel": "Grouped bar chart comparing Top Performers versus Others on collaborative account process 51 vs 18 percent and core consultative selling 65 vs 41 percent",
+            "seriesLabels": [
+              "Top Performers",
+              "Others or The Rest"
+            ],
+            "maxValue": 100,
+            "unit": "%",
+            "groups": [
+              {
+                "label": "Collaborative process",
+                "a": 51,
+                "b": 18,
+                "aLabel": "51% (43%+8%)",
+                "bLabel": "18% (17%+1%)"
+              },
+              {
+                "label": "Core consultative selling",
+                "a": 65,
+                "b": 41,
+                "aLabel": "65% (2.5x winners)",
+                "bLabel": "41%"
+              }
+            ],
+            "caption": "Source: RAIN Group, 10 Essential Selling Skills and 5 Sales Skills to Differentiate Your Team (n=472)."
+          },
+          "quote": {
+            "text": "Educating buyers does not mean lecturing them. It means asking sharp questions, learning their world, and helping them see what is possible.",
+            "source": "Adapted from RAIN Group research on insight led selling"
+          },
+          "leadsTo": "Research only pays off when it shapes how you spend an ordinary Tuesday. Next we turn these principles into a repeatable daily rhythm."
+        },
+        {
+          "partLabel": "Part 6 of 6 · Practical habits",
+          "h2": "The everyday rhythm of a dependable sales professional",
+          "shortLabel": "Your daily rhythm",
+          "whyItMatters": "Talent wins an occasional call; steady habits win quarters. Buyers trust people whose preparation and follow up look effortless every single week.",
+          "paragraphs": [
+            "Across industries, dependable salespeople repeat the same four step cycle before, during, and after every conversation. They treat notes, follow up dates, and promises as part of the product they sell."
+          ],
+          "visual": {
+            "type": "flow",
+            "title": "Fig. 7. The daily rhythm of a trusted sales professional",
+            "subtitle": "Repeat this four step sequence on every prospect and customer conversation.",
+            "steps": [
+              {
+                "label": "Step 1",
+                "title": "Prepare calmly",
+                "detail": "Study the business model, website, and likely operational pressures before dialling."
+              },
+              {
+                "label": "Step 2",
+                "title": "Listen and diagnose",
+                "detail": "Ask open questions, note exact buyer words, and resist rushing to pitch features."
+              },
+              {
+                "label": "Step 3",
+                "title": "Guide with ideas",
+                "detail": "Share one practical perspective tied to cost, risk, speed, or missed revenue."
+              },
+              {
+                "label": "Step 4",
+                "title": "Record and follow up",
+                "detail": "Log clean notes inside the CRM, send clear next steps, and keep every promise."
+              }
+            ],
+            "caption": "Repeat these four steps before, during, and after every customer conversation."
+          },
+          "leadsTo": "Now see this entire lesson in action through a workplace scenario, an ANASORT clinic story, a short exercise, and five competency questions."
+        }
+      ],
+      "sampleScenario": {
+        "title": "Moving from script reading to consultative discovery",
+        "context": "An ANASORT rep calls a busy private medical clinic for the first time after reviewing its website and noticing it advertises walk in visits, phone bookings, and WhatsApp enquiries.",
+        "dialogue": [
+          {
+            "speaker": "Clinic Manager",
+            "side": "buyer",
+            "line": "Hello, I only have a couple of minutes before our morning briefing. Is this about software?"
+          },
+          {
+            "speaker": "ANASORT Rep",
+            "side": "rep",
+            "line": "Thank you for picking up. I am not calling to pitch a menu of features. I noticed your website promotes walk in visits, phone bookings, and WhatsApp enquiries all at once. How does reception usually keep track of overnight messages during peak morning handover?"
+          },
+          {
+            "speaker": "Clinic Manager",
+            "side": "buyer",
+            "line": "Honestly, it is a bit chaotic. Messages sit on two reception phones, so callers sometimes repeat themselves or wait hours for a confirmation."
+          },
+          {
+            "speaker": "ANASORT Rep",
+            "side": "rep",
+            "line": "That handover gap is very common when clinics grow fast. Would it be worth setting aside fifteen minutes on Thursday to compare how similar clinics organise one shared morning queue, even if you only borrow the process?"
+          },
+          {
+            "speaker": "Clinic Manager",
+            "side": "buyer",
+            "line": "Yes, Thursday at eleven works if we keep it focused on reception workflow rather than a broad demo."
+          }
+        ],
+        "takeaway": "Researching one real clue before dialling lets you earn trust with a sharp question before mentioning a single product feature."
+      },
+      "caseStudy": {
+        "context": "Light ANASORT application",
+        "title": "Listening first at a growing pharmacy group",
+        "paragraphs": [
+          "When a junior ANASORT business development representative visited a three branch pharmacy group, she expected to talk about speed and reporting. Instead, she asked how prescription refill enquiries moved between branches. The operations lead explained that customers frequently sent WhatsApp messages to an individual pharmacist phone during lunch breaks, causing missed refills whenever that pharmacist worked a different shift.",
+          "Because the representative stayed curious and explained how other multi branch teams organise incoming enquiries in one place without forcing an immediate pitch, the pharmacy invited her back with the managing director to review a shared workflow. Understanding the problem earned the conversation."
+        ]
+      },
+      "practicalExercise": {
+        "title": "Map the sales model around a real business",
+        "prompt": "Choose one local business you know well, such as a dental clinic, logistics company, private school, or wholesale supplier, and write a short one page commercial profile.",
+        "steps": [
+          "Identify whether the business sells mostly B2B, B2C, or both, and explain how customers usually find them.",
+          "Describe one activity belonging to marketing, one belonging to sales, and one belonging to business development inside that business.",
+          "Explain whether selling to that business should be transactional or consultative, and write three calm questions you would ask on a first call.",
+          "Review your own note against the five buyer expectations: professional, credible, listening, industry knowledge, and trustworthy."
+        ],
+        "deliverable": "A plain one page profile ready to discuss in peer review."
+      },
+      "knowledgeCheck": [
+        {
+          "question": "According to RAIN Group research, which percentage of second place finishers did buyers feel failed to listen to them?",
+          "options": [
+            "14.0%",
+            "40.3%",
+            "24.5%",
+            "66.7%"
+          ],
+          "correctIndex": 1,
+          "explanation": "Buyers reported that 40.3 percent of second place finishers did not listen to them, making attentive listening one of the clearest separators in sales."
+        },
+        {
+          "question": "How is business development different from everyday sales?",
+          "options": [
+            "It focuses on partnerships, new markets, and broader long term growth pathways.",
+            "It focuses solely on responding to inbound enquiries from existing website forms.",
+            "It serves individual retail consumers rather than commercial business accounts.",
+            "It replaces the need for written proposals, delivery teams, and account service."
+          ],
+          "correctIndex": 0,
+          "explanation": "While sales converts individual opportunities into customers, business development opens strategic growth paths such as partnerships, new territories, and expansion opportunities."
+        },
+        {
+          "question": "How much more often do sales winners educate buyers with new ideas and perspectives compared with second place finishers?",
+          "options": [
+            "5.3 times more often",
+            "2.0 times more often",
+            "2.9 times more often",
+            "1.2 times more often"
+          ],
+          "correctIndex": 2,
+          "explanation": "Sales winners educate buyers with fresh ideas and perspectives 2.9 times more often than runners up, turning the seller into a source of value."
+        },
+        {
+          "question": "Which baseline trait topped the RAIN Group list of expectations buyers require before choosing a seller?",
+          "options": [
+            "Trustworthy (73.3%)",
+            "Lowest quoted price (82.0%)",
+            "Experienced in industry (73.9%)",
+            "Professional (79.2%)"
+          ],
+          "correctIndex": 3,
+          "explanation": "Professionalism led the five baseline buyer requirements at 79.2 percent, ahead of credible (76.4%), listeners (75.4%), experienced in industry (73.9%), and trustworthy (73.3%)."
+        },
+        {
+          "question": "What does ANASORT's LEER programme stand for, and what commercial goal does it prepare learners to deliver?",
+          "options": [
+            "Listen, Engage, Evaluate, Report to replace frontline managers with dashboards.",
+            "Learn, Equip, Employ, Reward so learners build skill and win real ANASORT revenue.",
+            "Lead, Email, Escalate, Renew built specifically for software engineering teams.",
+            "List, Export, Execute, Repeat designed around rigid scripted cold call sheets."
+          ],
+          "correctIndex": 1,
+          "explanation": "LEER stands for Learn, Equip, Employ, Reward. Learners build real selling skills, gain fluency across ANASORT's inbox and automated calling tools, apply them to win business, and earn rewards for results."
+        }
+      ],
+      "summary": "ANASORT's LEER programme (Learn, Equip, Employ, Reward) equips you to build real commercial revenue around our unified omnichannel inbox and automated AI voice calling tools. Meeting baseline traits such as professionalism, credibility, listening, industry knowledge, and trust gets you considered, while educating buyers, collaborating openly, and understanding needs deeply win the work."
+    },
+    {
+      "lessonNumber": 2,
+      "title": "Understanding Businesses, Products & Services",
+      "estimatedReadMinutes": 15,
+      "learningObjective": "Explain how businesses earn revenue and create value, distinguish features from business outcomes, differentiate calmly against competitors, and connect small skill gains to believable financial impact.",
+      "expectedOutcomes": [
+        "Explain in plain words how a business turns invested resources into profit and why it buys.",
+        "Rewrite any technical feature into a clear capability, problem solved, and business outcome.",
+        "Defend value calmly instead of cutting price whenever a competitor is mentioned.",
+        "Walk through the 450 seller financial impact scenario showing how small conversion gains multiply revenue."
+      ],
+      "lessonRoadmap": [
+        {
+          "step": "Start",
+          "title": "The Friday shipping printer",
+          "summary": "Watch two suppliers quote for the same depot and why one won.",
+          "targetId": "sec-story"
+        },
+        {
+          "step": "Part 1",
+          "title": "How businesses make money",
+          "summary": "Follow the commercial loop from investment to reinvestment.",
+          "targetId": "sec-0"
+        },
+        {
+          "step": "Part 2",
+          "title": "Features into outcomes",
+          "summary": "Turn technical specs into results an owner actually funds.",
+          "targetId": "sec-1"
+        },
+        {
+          "step": "Part 3",
+          "title": "Price versus value",
+          "summary": "See why discounting shrinks trust while ROI clarity wins.",
+          "targetId": "sec-2"
+        },
+        {
+          "step": "Part 4",
+          "title": "Small gains, huge return",
+          "summary": "Inspect the exact 381x financial impact scenario.",
+          "targetId": "sec-3"
+        },
+        {
+          "step": "Part 5",
+          "title": "Growing existing accounts",
+          "summary": "Understand why revenue keeps growing after signature.",
+          "targetId": "sec-4"
+        },
+        {
+          "step": "Apply",
+          "title": "Scenario & case study",
+          "summary": "Rewrite a brochure email and review a clinic enquiry leak.",
+          "targetId": "sec-scenario"
+        },
+        {
+          "step": "Practice",
+          "title": "Exercise & 5 question quiz",
+          "summary": "Build a value bridge sheet and check your mastery.",
+          "targetId": "sec-exercise"
+        }
+      ],
+      "openingStory": {
+        "title": "The printer that saved a shipping desk every Friday",
+        "setup": [
+          "A regional courier depot asked two suppliers to quote for a faster label printing system. Both offered capable machines. Here is how differently each conversation went with the depot manager, Musa."
+        ],
+        "sceneLabel": "Case conversation · First quote · Regional courier depot",
+        "dialogue": [
+          {
+            "speaker": "Supplier 1",
+            "role": "Hardware supplier",
+            "side": "other",
+            "text": "Thanks for letting me stop by, Musa. Here is the brochure. This unit prints at high dot resolution, has upgraded memory, and runs a faster motor than our previous model."
+          },
+          {
+            "speaker": "Musa",
+            "role": "Depot Manager",
+            "side": "buyer",
+            "text": "Right, thank you. I will put it in the tray and review it when I compare quotes."
+          },
+          {
+            "type": "divider",
+            "label": "Two days later · After observing Friday dispatch"
+          },
+          {
+            "speaker": "Supplier 2",
+            "role": "Hardware supplier",
+            "side": "rep",
+            "text": "Musa, thanks for letting me stand at the back during the Friday rush. I noticed a couple of staff retyping smudged addresses by hand near four o clock. Does that happen most weeks, or was today unusual?"
+          },
+          {
+            "speaker": "Musa",
+            "role": "Depot Manager",
+            "side": "buyer",
+            "text": "Probably two or three Fridays a month when the batch size jumps. It slows the last two vans down enough that we sometimes miss the highway cutoff."
+          },
+          {
+            "speaker": "Supplier 2",
+            "role": "Hardware supplier",
+            "side": "rep",
+            "text": "That is helpful to know. I brought the specs if your team wants them later, though the main point of my quote is simpler: cleaner labels straight off the queue, fewer manual retypes, and keeping those vans ahead of the cutoff. Would that help when you speak with your director?"
+          },
+          {
+            "speaker": "Musa",
+            "role": "Depot Manager",
+            "side": "buyer",
+            "text": "Yes, that puts it in terms he actually looks at. Leave the one page summary with me."
+          }
+        ],
+        "conclusionTitle": "What just happened, and why this matters",
+        "conclusion": [
+          "Supplier 1 listed technical parts and got filed away in a tray. Supplier 2 observed first, checked whether what she saw was actually a recurring issue rather than assuming it, and then framed her proposal around real operational outcomes: vans leaving on time, fewer late fees, and saved staff hours.",
+          "In this lesson, you will learn how businesses create value, how to connect what a product does to outcomes a buyer genuinely cares about, and why listening comes before explaining."
+        ]
+      },
+      "sections": [
+        {
+          "partLabel": "Part 1 of 5 · Commercial mechanics",
+          "h2": "How businesses stay alive, earn surplus, and choose what to buy",
+          "shortLabel": "How businesses make money",
+          "whyItMatters": "Owners never spend money because a tool looks modern. They spend money when the return outweighs the cost, delay, or risk of staying as they are.",
+          "paragraphs": [
+            "Every healthy business follows a simple commercial exchange. It invests resources such as people, technology, materials, or expertise to deliver something customers value enough to pay more than the cost of creating it. That surplus funds growth, staff, improvements, and stability.",
+            "As a salesperson, you do not need to be an accountant, yet you must grasp how a prospect makes money, where delays or mistakes drain profit, and how they choose between competing uses of their budget. Businesses buy to increase revenue, protect existing revenue, cut wasted cost, save staff time, or lower risk."
+          ],
+          "visual": {
+            "type": "loopDiagram",
+            "title": "Fig. 1. How a business turns investment into sustainable value",
+            "subtitle": "Every commercial purchase aims to strengthen at least one node in this loop.",
+            "ariaLabel": "Four step business loop from Invest resources to Deliver customer value to Earn sustainable revenue to Reinvest surplus into growth, feeding back into Invest resources",
+            "nodes": [
+              {
+                "title": "1. Invest",
+                "detail": "People, tools, time",
+                "note": "Budget carefully spent"
+              },
+              {
+                "title": "2. Deliver value",
+                "detail": "Products or services",
+                "note": "Solves a real problem"
+              },
+              {
+                "title": "3. Earn revenue",
+                "detail": "Price beats cost",
+                "note": "Protects profit margin"
+              },
+              {
+                "title": "4. Reinvest",
+                "detail": "Growth and stability",
+                "note": "Better service next cycle"
+              }
+            ],
+            "feedbackLabel": "Healthy surplus funds stronger tools, hiring, and customer service",
+            "caption": "Every business purchase aims to strengthen at least one stage of this commercial cycle."
+          },
+          "leadsTo": "Now that you know why companies spend money, let us translate what you sell into the exact language owners care about."
+        },
+        {
+          "partLabel": "Part 2 of 5 · New section · Solution thinking",
+          "h2": "Turning features and services into believable business outcomes",
+          "shortLabel": "Features into outcomes",
+          "whyItMatters": "Listing features forces the buyer to do the mental work of figuring out why it matters. Most busy buyers simply move on instead.",
+          "paragraphs": [
+            "A product is something tangible or digital that a customer buys and uses, such as office equipment or software access. A service is work performed by skilled people, such as maintenance, delivery, training, or advisory guidance. A solution combines products, services, and practical setup to remove a specific operational problem.",
+            "Buyers rarely feel excited about a standalone feature. They care about whether the complete solution fits their workflow and delivers the outcome they promised their own leadership. In fact, RAIN Group buyer research shows that seven out of ten sales winners craft compelling solutions clearly tied to desired outcomes."
+          ],
+          "visual": {
+            "type": "flow",
+            "title": "Fig. 2. Translating product knowledge into commercial value",
+            "subtitle": "Move every explanation from technical capability to a measurable business result.",
+            "steps": [
+              {
+                "label": "Step 1",
+                "title": "Feature",
+                "detail": "What the platform contains, such as shared inbox routing, AI chat handoff, or automated voice call queues."
+              },
+              {
+                "label": "Step 2",
+                "title": "Capability",
+                "detail": "What a team can now do, such as handling social chats together or answering after hours phone calls automatically."
+              },
+              {
+                "label": "Step 3",
+                "title": "Problem solved",
+                "detail": "What operational pain stops, such as unanswered evening chats, busy signals, or double replies."
+              },
+              {
+                "label": "Step 4",
+                "title": "Business outcome",
+                "detail": "What improves for the owner, such as faster replies, qualified bookings captured, and lower missed revenue."
+              }
+            ],
+            "caption": "Strong positioning links product capability directly to measurable buyer outcomes."
+          },
+          "leadsTo": "Clear outcomes give you strength when a buyer compares you against cheaper alternatives. Let us look closely at price versus value."
+        },
+        {
+          "partLabel": "Part 3 of 5 · Competitive positioning",
+          "h2": "Why value differentiation beats chasing the lowest price",
+          "shortLabel": "Price versus value",
+          "whyItMatters": "Dropping price looks like an easy shortcut to winning a deal, yet it destroys profit and signals that your solution offers nothing unique.",
+          "paragraphs": [
+            "Deep product knowledge gives you calm confidence. You learn what your offering does well, where its boundaries sit, how long setup takes, and which types of customers benefit most. Being honest about what a product cannot do builds more trust than claiming it fixes everything.",
+            "Competitor awareness helps you differentiate on value rather than dropping price. Competing purely on the lowest price shrinks margins and attracts buyers who switch again for a small discount. Yet only 39 percent of sellers in RAIN Group research strongly agree they truly understand how their solution meets the business needs and financial return of buyers. That gap creates a huge advantage for professionals who do the work properly."
+          ],
+          "visual": {
+            "type": "balance",
+            "title": "Fig. 3. Competing on price versus differentiating on value",
+            "subtitle": "Notice the long term business effect of each selling posture.",
+            "pivotLabel": "versus",
+            "left": {
+              "title": "Competing on lowest price",
+              "items": [
+                "Focuses buyer attention strictly on upfront cost.",
+                "Forces painful discounts that shrink gross margin.",
+                "Attracts buyers ready to leave for a smaller quote.",
+                "Hides real differences in service, fit, and reliability."
+              ]
+            },
+            "right": {
+              "title": "Differentiating on value",
+              "items": [
+                "Anchors conversation on saved revenue and lowered risk.",
+                "Protects healthy pricing and funds better onboarding.",
+                "Builds respect around honesty, proof, and operational fit.",
+                "Turns sellers into trusted advisors rather than order takers."
+              ]
+            },
+            "caption": "Value led conversations protect margin and build lasting buyer confidence."
+          },
+          "leadsTo": "What does value actually look like in numbers? Next we walk through a concrete commercial return scenario from RAIN Group."
+        },
+        {
+          "partLabel": "Part 4 of 5 · New section · Financial proof",
+          "h2": "Seeing how small skill improvements multiply company revenue",
+          "shortLabel": "Small gains, huge return",
+          "whyItMatters": "Executives approve projects when the numbers make sense. Seeing this real math teaches you how modest percentage gains create massive impact.",
+          "paragraphs": [
+            "Senior leaders approve investments when they see a credible bridge between today and a better future state. Small improvements across a few commercial levers often create striking returns over one to three years.",
+            "The board below reproduces the exact financial impact model from the RAIN Group sales assessment guide. Notice how changing nothing about call volume, average deal size, discounting, margin, or churn still delivers massive revenue growth when just three skills improve by two percentage points each."
+          ],
+          "visual": {
+            "type": "impactBoard",
+            "title": "Fig. 4. Why act: illustrative financial impact scenario",
+            "subtitle": "Small two percentage point gains in qualification, proposals, and win rate across 450 sellers.",
+            "columns": [
+              {
+                "title": "Current state",
+                "items": [
+                  {
+                    "label": "Number of sellers",
+                    "value": "450"
+                  },
+                  {
+                    "label": "Average revenue per seller",
+                    "value": "$1,275,000"
+                  },
+                  {
+                    "label": "Total revenue in 1 year",
+                    "value": "$573,750,000"
+                  },
+                  {
+                    "label": "Total revenue in 3 years",
+                    "value": "$1,721,250,000"
+                  }
+                ]
+              },
+              {
+                "title": "Key levers changed",
+                "highlight": true,
+                "items": [
+                  {
+                    "label": "Qualified opportunities",
+                    "value": "+2 pp"
+                  },
+                  {
+                    "label": "Convert to proposal",
+                    "value": "+2 pp"
+                  },
+                  {
+                    "label": "Win rate",
+                    "value": "+2 pp"
+                  },
+                  {
+                    "label": "Average revenue gain",
+                    "value": "+11%"
+                  }
+                ]
+              },
+              {
+                "title": "New reality and return",
+                "items": [
+                  {
+                    "label": "Average revenue per seller",
+                    "value": "$1,425,000"
+                  },
+                  {
+                    "label": "1 year revenue increase",
+                    "value": "+$67,500,000"
+                  },
+                  {
+                    "label": "3 year revenue increase",
+                    "value": "+$202,500,000"
+                  },
+                  {
+                    "label": "Impact on $525,000 spend",
+                    "value": "381x"
+                  }
+                ]
+              }
+            ],
+            "caption": "Source: RAIN Group, Getting Started with Sales Skills Assessments, page 14. Other levers (initial conversations, deal size, discounting, margin, churn) stayed at zero change."
+          },
+          "leadsTo": "Winning the first deal creates the relationship, yet lasting companies protect and grow those existing customers year after year."
+        },
+        {
+          "partLabel": "Part 5 of 5 · Account expansion",
+          "h2": "Why value creation continues after the first signature",
+          "shortLabel": "Growing existing accounts",
+          "whyItMatters": "Keeping and expanding happy clients costs far less than replacing lost ones, and creates steady referrals.",
+          "paragraphs": [
+            "Value creation does not stop after the first sale. In RAIN Group research covering 472 sales executives and sellers, over four in ten respondents believed they should generate 50 percent or more of revenue from strategic existing accounts, and over seven in ten expected at least 25 percent from them.",
+            "Similarly, 65 percent of top performers say their teams have strong account growth skills compared with 43 percent of the rest, while 37 percent of top performers excel at cross selling and up selling compared with 22 percent of others (65 percent more likely)."
+          ],
+          "leadsTo": "Test these concepts right away with a brochure rewrite, an ANASORT clinic example, your value bridge exercise, and five quiz questions."
+        }
+      ],
+      "sampleScenario": {
+        "title": "Rewriting a feature heavy brochure sentence",
+        "context": "During a peer coaching review, a junior rep asks a senior colleague why her outreach email to private school admissions desks received zero replies.",
+        "dialogue": [
+          {
+            "speaker": "Junior Rep",
+            "side": "buyer",
+            "line": "I clearly explained that our platform includes automated conversation assignment, tagging, and supervisor reporting. Why would a school ignore that?"
+          },
+          {
+            "speaker": "Senior Rep",
+            "side": "rep",
+            "line": "Read that sentence through the eyes of a busy admissions officer during intake week. She does not wake up wanting automated tagging. She wakes up worried about losing prospective students."
+          },
+          {
+            "speaker": "Junior Rep",
+            "side": "buyer",
+            "line": "So how would you translate the exact same capability into her language?"
+          },
+          {
+            "speaker": "Senior Rep",
+            "side": "rep",
+            "line": "Try this: When parents message your admissions desk on WhatsApp, email, and web chat during intake week, every enquiry appears in one shared list with a clear owner so no prospective student waits two days for a reply."
+          },
+          {
+            "speaker": "Junior Rep",
+            "side": "buyer",
+            "line": "That sounds completely different. It describes the result she actually cares about rather than the software mechanics."
+          }
+        ],
+        "takeaway": "Every feature must be translated into the daily operational headache it removes for the buyer."
+      },
+      "caseStudy": {
+        "context": "Light ANASORT application",
+        "title": "Finding hidden cost inside missed enquiries",
+        "paragraphs": [
+          "A private physiotherapy clinic spent generously on local social ads to attract new patients. Yet front desk staff estimated that roughly a fifth of evening direct messages went unanswered until the next afternoon, and after hours calls rolled straight to voicemail, after patients had already booked elsewhere.",
+          "Instead of pitching ANASORT on technical features or price, the representative helped the clinic director compare the cost of losing several new patients each month with the cost of unifying messages into one accountable queue with AI replies and clean human handoff, paired with automated voice handling for overflow calls. Framing the solution around saved bookings made the value proposition clear and honest."
+        ]
+      },
+      "practicalExercise": {
+        "title": "Build a value bridge sheet",
+        "prompt": "Pick a real product or service (such as ANASORT's unified inbox, ANASORT's automated AI voice calling, business broadband, or commercial cleaning) and translate it into plain business value.",
+        "steps": [
+          "List four concrete features or capabilities of the offering.",
+          "Next to each feature, write the daily operational frustration it removes for a team.",
+          "Write the measurable outcome an owner cares about (revenue saved, hours recovered, errors reduced, or lower risk).",
+          "Name one realistic alternative or competitor a buyer might compare you with, and write one fair sentence explaining why your approach differs on value rather than price."
+        ],
+        "deliverable": "A four row feature to outcome value sheet."
+      },
+      "knowledgeCheck": [
+        {
+          "question": "In the RAIN Group sales skills research, what share of sellers strongly agree they understand how their solution meets buyer business needs and return on investment?",
+          "options": [
+            "65%",
+            "39%",
+            "79.2%",
+            "22%"
+          ],
+          "correctIndex": 1,
+          "explanation": "Only 39 percent of sellers strongly agree they understand how their solution connects to buyer business needs and return on investment, leaving huge room for stronger preparation."
+        },
+        {
+          "question": "In the illustrative financial impact scenario for 450 sellers, what was the 3 year revenue impact per dollar invested in training and coaching?",
+          "options": [
+            "16x",
+            "110x",
+            "381x",
+            "50x"
+          ],
+          "correctIndex": 2,
+          "explanation": "With a 525,000 dollar investment producing 202,500,000 dollars in added revenue over three years, the scenario calculates a 381x revenue impact per dollar invested."
+        },
+        {
+          "question": "Why should a professional seller avoid competing solely on price?",
+          "options": [
+            "Low price alone ignores value, shrinks margins, and weakens differentiation.",
+            "Steep initial discounts always secure higher renewal rates in year two.",
+            "Buyers rarely examine commercial budgets when comparing competing suppliers.",
+            "Competing products never differ in implementation quality or buyer support."
+          ],
+          "correctIndex": 0,
+          "explanation": "Competing only on price reduces profit and teaches buyers to judge purely by cost rather than fit, reliability, risk reduction, and business return."
+        },
+        {
+          "question": "In the value translation flow, which step immediately follows explaining a feature capability?",
+          "options": [
+            "Naming the daily problem solved for the team.",
+            "Quoting the maximum available annual discount.",
+            "Sending an unsigned commercial contract draft.",
+            "Listing company awards won during prior years."
+          ],
+          "correctIndex": 0,
+          "explanation": "Moving from Feature to Capability to Problem solved and finally Business outcome keeps the conversation grounded in what the buyer actually cares about."
+        },
+        {
+          "question": "In the 5 Sales Skills study of 472 sales executives and sellers, how many respondents expected at least 50 percent of revenue from strategic existing accounts?",
+          "options": [
+            "Fewer than 1 in 10",
+            "Over 4 in 10",
+            "About 2 in 10",
+            "9 in 10"
+          ],
+          "correctIndex": 1,
+          "explanation": "Over four in ten respondents targeted 50 percent or more of revenue from strategic existing accounts, and over seven in ten targeted at least 25 percent."
+        }
+      ],
+      "summary": "Businesses invest when an offering solves an expensive problem, creates measurable value, or lowers risk. Translate every feature into outcomes, understand the revenue math behind small commercial improvements, differentiate on insight and fit, and protect existing account value."
+    },
+    {
+      "lessonNumber": 3,
+      "title": "Buyer Behaviour & Business Decision Making",
+      "estimatedReadMinutes": 16,
+      "learningObjective": "Analyse why business buyers act, balance rational proof with emotional confidence, navigate multi role buying committees and executive priorities, and guide customers accurately through their purchasing journey.",
+      "expectedOutcomes": [
+        "Spot the commercial gap driving a buyer forward and the fears or friction holding them back.",
+        "Explain why rational spreadsheets justify a deal while human confidence moves someone to sign.",
+        "Map the priorities and worries of four distinct stakeholders inside a B2B buying committee.",
+        "Align every conversation cleanly to the stage of the customer buying journey."
+      ],
+      "lessonRoadmap": [
+        {
+          "step": "Start",
+          "title": "The missing decision maker",
+          "summary": "See why a thrilled champion can still produce silence.",
+          "targetId": "sec-story"
+        },
+        {
+          "step": "Part 1",
+          "title": "Why buyers act or stall",
+          "summary": "Spot the strategic opportunity buyers rarely hear from sellers.",
+          "targetId": "sec-0"
+        },
+        {
+          "step": "Part 2",
+          "title": "Logic meets human emotion",
+          "summary": "Balance financial justification with personal reassurance.",
+          "targetId": "sec-1"
+        },
+        {
+          "step": "Part 3",
+          "title": "Inside the buying committee",
+          "summary": "Meet the four voices shaping most B2B purchases.",
+          "targetId": "sec-2"
+        },
+        {
+          "step": "Part 4",
+          "title": "Executive access gaps",
+          "summary": "Compare top performers against peers on senior relationships.",
+          "targetId": "sec-3"
+        },
+        {
+          "step": "Part 5",
+          "title": "The five stage journey",
+          "summary": "Guide buyers calmly without rushing the decision.",
+          "targetId": "sec-4"
+        },
+        {
+          "step": "Apply",
+          "title": "Scenario & case study",
+          "summary": "Handle a school review call and a hesitant clinic lead.",
+          "targetId": "sec-scenario"
+        },
+        {
+          "step": "Practice",
+          "title": "Exercise & 5 question quiz",
+          "summary": "Map a four role committee and verify your grasp.",
+          "targetId": "sec-exercise"
+        }
+      ],
+      "openingStory": {
+        "title": "The deal that waited on someone nobody invited",
+        "setup": [
+          "Daniel felt confident he would win a contract with a regional hospitality group because the operations manager praised the demonstration. Compare speaking only with one friendly contact versus mapping the wider buying committee calmly before sending a proposal."
+        ],
+        "sceneLabel": "Case conversation · Single contact deal · Hospitality group follow up",
+        "dialogue": [
+          {
+            "speaker": "Daniel",
+            "role": "Sales Representative",
+            "side": "other",
+            "text": "Hi Grace, glad I caught you. Just calling to check whether you heard anything back on the proposal we sent earlier this month — I thought we were ready to kick off before quarter end."
+          },
+          {
+            "speaker": "Grace",
+            "role": "Operations Manager",
+            "side": "buyer",
+            "text": "Sorry for the quiet spell, Daniel. I really liked the setup myself and passed it across after our call, though it has been sitting on hold with our leadership team ever since."
+          },
+          {
+            "speaker": "Daniel",
+            "role": "Sales Representative",
+            "side": "other",
+            "text": "Oh, did something change about the features you needed?"
+          },
+          {
+            "speaker": "Grace",
+            "role": "Operations Manager",
+            "side": "buyer",
+            "text": "Not on my side. Our finance director wants a clearer return case before approving recurring spend, and our IT lead raised concerns about rollout disruption during holiday bookings. Neither of them saw the demo, so I could not really answer their questions properly."
+          },
+          {
+            "type": "divider",
+            "label": "Contrast · Same meeting stage · Daniel includes other voices respectfully early"
+          },
+          {
+            "speaker": "Daniel",
+            "role": "Sales Representative",
+            "side": "rep",
+            "text": "I am glad the operations workflow makes sense for your hotels, Grace. Before we put together a formal proposal, who else across finance, IT, or property leadership would normally weigh in on a change like this, and what question matters most to each of them?"
+          },
+          {
+            "speaker": "Grace",
+            "role": "Operations Manager",
+            "side": "buyer",
+            "text": "Good question — finance will definitely want a one page payback view, and IT will worry about switching systems during peak holiday bookings."
+          },
+          {
+            "speaker": "Daniel",
+            "role": "Sales Representative",
+            "side": "rep",
+            "text": "Asking now saves you playing messenger later. Would it help if we ran a focused twenty minute check with both of them next week — ten minutes purely on payback numbers for finance, and ten minutes walking IT through our off peak shadow launch? That way every concern gets answered directly while the timing still works."
+          },
+          {
+            "speaker": "Grace",
+            "role": "Operations Manager",
+            "side": "buyer",
+            "text": "Honestly, yes — I would much rather you handle those technical and budget questions directly with them than try to repeat it all myself. I will send an introduction this afternoon."
+          }
+        ],
+        "conclusionTitle": "What just happened, and why this lesson starts here",
+        "conclusion": [
+          "Grace genuinely wanted to buy, yet she was not the only person weighing risk. Finance cared about payback numbers; IT cared about holiday booking stability. Talking only to one enthusiastic fan leaves deals silently stuck in committees.",
+          "This lesson explains how business buying committees behave, why each role cares about different questions, and the exact respectful language to invite hidden stakeholders into the conversation early."
+        ]
+      },
+      "sections": [
+        {
+          "partLabel": "Part 1 of 5 · Buyer psychology",
+          "h2": "Why businesses buy (and what silently stalls good decisions)",
+          "shortLabel": "Why buyers act or stall",
+          "whyItMatters": "Most lost B2B deals do not lose to a rival vendor; they lose to hesitation, confusion, and internal fear of making the wrong call.",
+          "paragraphs": [
+            "Business buyers rarely wake up eager to speak with sellers. They buy to close a gap between where their organisation stands today and where it needs to be tomorrow. That gap might involve missed revenue, rising workload, customer complaints, compliance exposure, or an ambitious growth target.",
+            "Equally powerful are the barriers that keep buyers from acting. Uncertainty about switching, fear of looking foolish in front of colleagues, lack of internal consensus, tight budgets, and competing priorities often stall good decisions. In fact, RAIN Group reports that buyers view 75 percent of purchases as strategic opportunities rather than mandatory replacements, yet only 14 percent say they discovered those opportunities from sellers instead of personal research or peers."
+          ],
+          "leadsTo": "Because humans make these choices under uncertainty, next we look at how logic and emotion pull together inside every purchase."
+        },
+        {
+          "partLabel": "Part 2 of 5 · Decision drivers",
+          "h2": "Why logic justifies the deal while confidence gets it signed",
+          "shortLabel": "Logic meets human emotion",
+          "whyItMatters": "Presenting only dry numbers misses the personal risks a buyer feels. Sharing only enthusiasm leaves finance unconvinced. You need both.",
+          "paragraphs": [
+            "People like to believe corporate decisions are purely logical. In practice, logic justifies the choice while emotion drives the urgency and comfort required to sign. A buyer checks spreadsheets, payback timelines, and contract terms with their head. At the same time, they weigh personal stress, career reputation, confidence in the seller, and trust that delivery will succeed."
+          ],
+          "visual": {
+            "type": "balance",
+            "title": "Fig. 1. Balancing rational proof with emotional confidence",
+            "subtitle": "Every strong business case satisfies both the spreadsheet and the human buyer.",
+            "pivotLabel": "combined with",
+            "left": {
+              "title": "Rational justification",
+              "items": [
+                "Clear payback period and transparent total cost.",
+                "Measured hours saved or lost revenue recovered.",
+                "Contract limits, service terms, and delivery scope.",
+                "Proof from comparable organisations or pilots."
+              ]
+            },
+            "right": {
+              "title": "Emotional confidence",
+              "items": [
+                "Trust that rollout will not embarrass the champion.",
+                "Relief from daily staff overload and missed messages.",
+                "Feeling genuinely heard instead of pressured.",
+                "Confidence that support stays responsive after launch."
+              ]
+            },
+            "caption": "Strong commercial proposals satisfy both financial review and personal comfort."
+          },
+          "leadsTo": "Those rational and emotional priorities look very different depending on who is sitting across the table. Meet the typical buying committee next."
+        },
+        {
+          "partLabel": "Part 3 of 5 · New section · Group decisions",
+          "h2": "Four voices inside a typical B2B buying committee",
+          "shortLabel": "Inside the buying committee",
+          "whyItMatters": "Winning over only one friendly contact leaves you exposed when finance, leadership, or daily staff raise unanswered concerns behind closed doors.",
+          "paragraphs": [
+            "Inside a single organisation you will meet people with very different priorities. Because group purchases bring these perspectives together, your communication must adapt without losing honesty. Give senior executives concise commercial impact, give technical teams accurate limits and clarity, and give daily users calm reassurance that rollout will be supported."
+          ],
+          "visual": {
+            "type": "stakeholderMap",
+            "title": "Fig. 2. Four common roles inside a B2B buying committee",
+            "subtitle": "Tailor proof and reassurance to what each stakeholder protects.",
+            "roles": [
+              {
+                "role": "Owner or Executive",
+                "focus": "Growth targets, customer reputation, strategic edge, and clear return.",
+                "worry": "Wasting capital or losing focus on quarterly priorities."
+              },
+              {
+                "role": "Finance or Procurement",
+                "focus": "Predictable cost, contract clarity, payback math, and fair pricing.",
+                "worry": "Hidden fees, budget blowouts, or unproven vendor claims."
+              },
+              {
+                "role": "Operations Manager",
+                "focus": "Smooth workflow, team accountability, handover speed, and reliability.",
+                "worry": "Disruption during busy periods or chasing staff to use a new tool."
+              },
+              {
+                "role": "Daily User or Front Desk",
+                "focus": "Simple screens, fewer manual steps, fast training, and backup help.",
+                "worry": "Extra workload, confusing software, or blame when things break."
+              }
+            ],
+            "caption": "Map each role early so no hidden objection stalls approval late in the deal."
+          },
+          "leadsTo": "Knowing these roles explains why top sellers invest early energy reaching senior leaders and building genuine relationships."
+        },
+        {
+          "partLabel": "Part 4 of 5 · Research evidence",
+          "h2": "Where top performers outpace peers on access and relationships",
+          "shortLabel": "Executive access gaps",
+          "whyItMatters": "If you avoid senior decision makers or skip personal rapport, competitors who build those bridges will win deals even with similar products.",
+          "paragraphs": [
+            "Across three RAIN Group studies, executive access and human connection consistently separate winners from everyone else. Notice the steady double digit lead on all four measures below, alongside 62 percent of top performers balancing thoughtful questions and clear advocacy inside conversations (62 percent more likely than the rest)."
+          ],
+          "visual": {
+            "type": "groupedBarChart",
+            "title": "Fig. 3. Relationship and executive access gaps in B2B decisions",
+            "subtitle": "Comparison between winners or top performers and lower performing peers.",
+            "ariaLabel": "Grouped horizontal chart: Executive access 76 vs 51 percent, Executive relationships 73 vs 49 percent, Personal connection 62 vs 45 percent, Lasting relationships 57 vs 35 percent",
+            "seriesLabels": [
+              "Winners or Top Performers",
+              "Second place or The Rest"
+            ],
+            "maxValue": 100,
+            "unit": "%",
+            "groups": [
+              {
+                "label": "Executive access",
+                "a": 76,
+                "b": 51
+              },
+              {
+                "label": "Executive relationships",
+                "a": 73,
+                "b": 49
+              },
+              {
+                "label": "Personal connection",
+                "a": 62,
+                "b": 45
+              },
+              {
+                "label": "Lasting relationships",
+                "a": 57,
+                "b": 35
+              }
+            ],
+            "caption": "Source: RAIN Group, 10 Essential Selling Skills, 11 Sales Skills, and 5 Sales Skills to Differentiate Your Team."
+          },
+          "leadsTo": "Finally, let us map the sequence buyers actually travel so you match your pace to theirs."
+        },
+        {
+          "partLabel": "Part 5 of 5 · New section · Buying timeline",
+          "h2": "Guiding customers calmly through the five stage buying journey",
+          "shortLabel": "The five stage journey",
+          "whyItMatters": "Offering a contract before someone agrees a problem matters feels pushy. Showing the exact review steps builds instant trust.",
+          "paragraphs": [
+            "Understanding where a buyer stands prevents pushing too hard too early. Helping them navigate risk clearly earns respect. Notably, 66.7 percent of sales winners accurately depict the purchasing process so buyers know what to expect next."
+          ],
+          "visual": {
+            "type": "flow",
+            "title": "Fig. 4. Typical B2B customer buying journey",
+            "subtitle": "Align every sales conversation to the stage the customer is actually experiencing.",
+            "steps": [
+              {
+                "label": "Stage 1",
+                "title": "Recognise need",
+                "detail": "The team notices symptoms, wasted time, lost sales, or a new growth goal."
+              },
+              {
+                "label": "Stage 2",
+                "title": "Explore options",
+                "detail": "Stakeholders gather ideas, speak with peers, and compare ways to solve it."
+              },
+              {
+                "label": "Stage 3",
+                "title": "Evaluate fit",
+                "detail": "Shortlisted suppliers are tested for value, risk, delivery, and team comfort."
+              },
+              {
+                "label": "Stage 4",
+                "title": "Align and approve",
+                "detail": "Budget holders, finance, and leadership weigh proof and sign off terms."
+              },
+              {
+                "label": "Stage 5",
+                "title": "Adopt and renew",
+                "detail": "Teams implement the solution, measure results, and decide whether to expand."
+              }
+            ],
+            "caption": "Align your message and pace to the stage the customer is actually experiencing."
+          },
+          "leadsTo": "Put this stakeholder lens to work next in a school admissions call, a diagnostics centre case study, a mapping exercise, and five quiz questions."
+        }
+      ],
+      "sampleScenario": {
+        "title": "Adapting to three voices inside a school purchase",
+        "context": "A private academy reviews a shared enquiry platform ahead of next term. The proprietor, admissions officer, and bursar all join the same twenty minute evaluation call.",
+        "dialogue": [
+          {
+            "speaker": "Proprietor",
+            "side": "buyer",
+            "line": "Our priority is simple. Every parent enquiry this term needs to convert cleanly so we fill every class seat before September."
+          },
+          {
+            "speaker": "Admissions Officer",
+            "side": "buyer",
+            "line": "I agree in theory, though switching tools right before intake week worries me. My desk cannot afford downtime while learning something complicated."
+          },
+          {
+            "speaker": "Bursar",
+            "side": "buyer",
+            "line": "And from finance, I need predictable monthly costs with zero surprise setup fees halfway through the term."
+          },
+          {
+            "speaker": "ANASORT Rep",
+            "side": "rep",
+            "line": "That helps us tailor this properly. For filling seats, I will share how missed calls and unanswered parent chats convert once queued centrally. For intake week, rollout takes a single one hour guided session covering shared chat queues and peak hour routing. And for finance, I will send a one page written fee summary today confirming every cost upfront."
+          },
+          {
+            "speaker": "Proprietor",
+            "side": "buyer",
+            "line": "That addresses all three concerns cleanly. Let us review the written fee sheet tomorrow morning."
+          }
+        ],
+        "takeaway": "In group evaluations, answer each stakeholder through their own commercial lens instead of delivering one generic pitch."
+      },
+      "caseStudy": {
+        "context": "Light ANASORT application",
+        "title": "Helping a hesitant operations lead involve leadership calmly",
+        "paragraphs": [
+          "During discovery with a growing diagnostics centre, the ANASORT representative learned the client services manager liked the idea of unifying customer messages across branches, yet hesitated to raise it with the chief executive. Rather than pushing the manager to sign fast, the representative asked what concerns the chief executive cared about most.",
+          "Together they drafted a brief one page overview focused on response delays, private internal notes for shift handovers, 24 hour WhatsApp template follow ups, live call transcripts for quality checks, and a low risk pilot across a single branch. Depicting the exact review steps honestly helped the manager bring leadership into the conversation confidently."
+        ]
+      },
+      "practicalExercise": {
+        "title": "Create a buying committee map",
+        "prompt": "Think of a medium sized organisation buying a business service worth a full year contract and map the people who influence the decision.",
+        "steps": [
+          "List four distinct roles involved in the purchase (for example owner or director, finance lead, daily user, and technical reviewer).",
+          "For each role, write one rational question they will ask and one personal concern or risk they want to avoid.",
+          "Write one sentence explaining how you would describe the next step in the purchasing process honestly.",
+          "Note which stage of the buying journey each stakeholder cares about most."
+        ],
+        "deliverable": "A four role stakeholder decision table."
+      },
+      "knowledgeCheck": [
+        {
+          "question": "What percentage of business purchases do buyers view as strategic opportunities rather than forced replacements?",
+          "options": [
+            "62%",
+            "14%",
+            "35%",
+            "75%"
+          ],
+          "correctIndex": 3,
+          "explanation": "RAIN Group found buyers view 75 percent of purchases as strategic opportunities, yet only 14 percent discover those opportunities from sellers."
+        },
+        {
+          "question": "How do sales winners compare with second place finishers on connecting personally with buyers?",
+          "options": [
+            "79% vs 60%",
+            "50% vs 50%",
+            "37% vs 22%",
+            "62% vs 45%"
+          ],
+          "correctIndex": 3,
+          "explanation": "Sixty two percent of sales winners connect personally with buyers compared with 45 percent of second place finishers."
+        },
+        {
+          "question": "Why is accurately depicting the purchasing process valuable?",
+          "options": [
+            "It eliminates the need to ask discovery questions on future calls.",
+            "It speeds up discounts by removing finance reviewers from approval.",
+            "It delays sharing contract terms until after verbal approval occurs.",
+            "It sets clear expectations, lowers buyer uncertainty, and builds trust."
+          ],
+          "correctIndex": 3,
+          "explanation": "Setting clear expectations helps buyers avoid surprises and builds credibility; 66.7 percent of sales winners depict the purchasing process accurately."
+        },
+        {
+          "question": "Which top performer advantage measures direct access to senior decision makers?",
+          "options": [
+            "57% vs 35%",
+            "62% vs 45%",
+            "73% vs 49%",
+            "76% vs 51%"
+          ],
+          "correctIndex": 3,
+          "explanation": "Top performers hold a 76 percent versus 51 percent advantage on access to senior decision makers, and 73 percent versus 49 percent on executive relationships."
+        },
+        {
+          "question": "An operations lead loves your proposal, yet the finance director pauses it because nobody shared payback numbers. Which mistake occurred?",
+          "options": [
+            "Offering a bounded pilot scope to reduce adoption risk.",
+            "Listening too attentively during early discovery meetings.",
+            "Skipping stakeholder mapping across the buying committee.",
+            "Sharing transparent fee ranges before drafting proposals."
+          ],
+          "correctIndex": 2,
+          "explanation": "Business purchases usually involve multiple roles. Ignoring finance left rational payback questions unanswered and stalled the approval."
+        }
+      ],
+      "summary": "Business purchases mix rational proof with human emotion and usually involve several roles. Earn access to decision makers, tailor your message to each perspective, map the buying journey honestly, and balance curiosity with calm guidance."
+    },
+    {
+      "lessonNumber": 4,
+      "title": "Professional Conduct, Ethics & Compliance",
+      "estimatedReadMinutes": 14,
+      "learningObjective": "Apply clear workplace conduct, business etiquette, honesty, confidentiality, data protection, and ethical prospecting standards in everyday sales and assessment environments.",
+      "expectedOutcomes": [
+        "Practise the four ethical safeguards that protect buyer trust and company reputation.",
+        "Spot the difference between short term selling shortcuts and long term clean habits.",
+        "Handle private customer data, mistaken emails, and opt out requests cleanly and politely.",
+        "Distinguish the six sales assessment formats and explain why confidentiality keeps results honest."
+      ],
+      "lessonRoadmap": [
+        {
+          "step": "Start",
+          "title": "The borrowed USB drive",
+          "summary": "See why a tempting shortcut puts an entire career at risk.",
+          "targetId": "sec-story"
+        },
+        {
+          "step": "Part 1",
+          "title": "Four ethical safeguards",
+          "summary": "Anchor every action on honesty, consent, privacy, and ownership.",
+          "targetId": "sec-0"
+        },
+        {
+          "step": "Part 2",
+          "title": "Shortcuts versus trust",
+          "summary": "Compare tactics that burn goodwill with habits that compound.",
+          "targetId": "sec-1"
+        },
+        {
+          "step": "Part 3",
+          "title": "Privacy & clean prospecting",
+          "summary": "Protect customer records and respect buyer attention daily.",
+          "targetId": "sec-2"
+        },
+        {
+          "step": "Part 4",
+          "title": "Honesty in assessments",
+          "summary": "Inspect all six assessment formats and their privacy rules.",
+          "targetId": "sec-3"
+        },
+        {
+          "step": "Apply",
+          "title": "Scenario & case study",
+          "summary": "Handle a rival quote sent in error and run clean clinic demos.",
+          "targetId": "sec-scenario"
+        },
+        {
+          "step": "Practice",
+          "title": "Exercise & 5 question quiz",
+          "summary": "Audit your own data habits and complete five checks.",
+          "targetId": "sec-exercise"
+        }
+      ],
+      "openingStory": {
+        "title": "The spreadsheet left on a shared desk",
+        "setup": [
+          "In his second month on an inside sales team, Kemi was running slightly behind his weekly call target. Compare caving in to an easy shortcut versus declining cleanly and protecting both buyers and his own reputation."
+        ],
+        "sceneLabel": "Case conversation · Tempting shortcut · Late afternoon sales floor",
+        "dialogue": [
+          {
+            "speaker": "Colleague",
+            "role": "Experienced rep",
+            "side": "other",
+            "text": "Still short on calls for Friday? Take this USB drive. It holds two hundred mobile numbers and private notes I kept from my last employer. Just change a couple of words in your opener — nobody here will ever notice."
+          },
+          {
+            "speaker": "Kemi",
+            "role": "New sales rep",
+            "side": "rep",
+            "text": "Wait a second — did any of those people agree to hear from our company, or are they strictly your old employer’s confidential customer records?"
+          },
+          {
+            "speaker": "Colleague",
+            "role": "Experienced rep",
+            "side": "other",
+            "text": "Old employer list, mostly. Relax, everyone grabs shortcuts when targets get tight. It saves you two full days of boring research."
+          },
+          {
+            "speaker": "Kemi",
+            "role": "New sales rep",
+            "side": "rep",
+            "text": "I appreciate you wanting to help, though I am going to leave that drive untouched. If a director asks me straight out where I found their private mobile number or why I know internal renewal dates, I want an honest answer I can stand behind."
+          },
+          {
+            "speaker": "Colleague",
+            "role": "Experienced rep",
+            "side": "other",
+            "text": "Suit yourself — just hope you hit your target with fewer calls then."
+          },
+          {
+            "type": "divider",
+            "label": "Monday morning · Kemi talks honestly with his team lead"
+          },
+          {
+            "speaker": "Team Lead",
+            "role": "Sales Manager",
+            "side": "buyer",
+            "text": "Your call count was slightly below average last week, Kemi, though I noticed you booked two solid discovery chats. Walk me through how you built your list."
+          },
+          {
+            "speaker": "Kemi",
+            "role": "New sales rep",
+            "side": "rep",
+            "text": "I stuck strictly to official company websites, public directories, and verified LinkedIn profiles so every prospect has a clean, lawful source. It took longer to start, yet nobody hung up angrily asking how I got their number, and both discovery chats actually remembered my opening note."
+          },
+          {
+            "speaker": "Team Lead",
+            "role": "Sales Manager",
+            "side": "buyer",
+            "text": "You made the exact right call. One compliance complaint can lock our domain or lose a major account overnight. Keep building clean lists like that — volume will catch up fast, and your reputation stays spotless."
+          }
+        ],
+        "conclusionTitle": "What just happened, and why this lesson starts here",
+        "conclusion": [
+          "Kemi did not lecture or embarrass anyone; he asked one honest question, declined a risky shortcut politely, and kept building trust from clean public data. Months later, a compliance audit penalised teams caught using borrowed contact lists.",
+          "In this lesson, we walk through practical sales ethics, data privacy obligations, honesty rules, and the calm scripts that help you hold high standards under pressure."
+        ]
+      },
+      "sections": [
+        {
+          "partLabel": "Part 1 of 4 · Core standards",
+          "h2": "Four ethical safeguards that protect every commercial relationship",
+          "shortLabel": "Four ethical safeguards",
+          "whyItMatters": "In B2B selling, reputations travel quickly. One sloppy promise or careless leak undoes months of respectful work.",
+          "paragraphs": [
+            "Buyers remember whether you kept appointments, arrived prepared, spoke plainly about limitations, and respected their time. In the buyer expectations study reviewed in Lesson 1, 79.2 percent of buyers required professionalism, 76.4 percent required credibility, and 73.3 percent required trustworthiness as baseline conditions for doing business.",
+            "Professional conduct covers everyday habits that signal respect: clear written grammar, punctuality, calm tone under pressure, dressing appropriately for client meetings, honouring boundaries around working hours, and owning mistakes quickly instead of blaming teammates."
+          ],
+          "visual": {
+            "type": "shieldLayers",
+            "title": "Fig. 1. Four safeguards of ethical selling",
+            "subtitle": "Treat each layer as non negotiable regardless of monthly quota pressure.",
+            "layers": [
+              {
+                "label": "Layer 1",
+                "title": "Honesty and clarity",
+                "detail": "Never exaggerate features, hide limits, or invent fake expiring deadlines."
+              },
+              {
+                "label": "Layer 2",
+                "title": "Consent and respect",
+                "detail": "State who you are clearly, contact relevant businesses, and honour opt outs fast."
+              },
+              {
+                "label": "Layer 3",
+                "title": "Confidentiality",
+                "detail": "Keep client records, chats, and pricing strictly inside approved systems."
+              },
+              {
+                "label": "Layer 4",
+                "title": "Accountability",
+                "detail": "Admit errors promptly, correct records honestly, and protect teammates."
+              }
+            ],
+            "caption": "Every safeguard protects both the customer relationship and your long term reputation."
+          },
+          "leadsTo": "Under quarter end pressure, tempting shortcuts appear everywhere. Let us compare what shortcuts really cost versus clean habits."
+        },
+        {
+          "partLabel": "Part 2 of 4 · New section · Everyday judgement",
+          "h2": "Shortcuts that destroy trust versus clean habits that compound",
+          "shortLabel": "Shortcuts versus trust",
+          "whyItMatters": "Most ethical failures begin small: stretching one promise or sending one pushy follow up. Seeing both sides clearly keeps your compass steady.",
+          "paragraphs": [
+            "Some beginners worry that mentioning potential pitfalls will scare away a buyer. Research shows the exact opposite. Raising genuine risks early, explaining setup effort honestly, and setting fair expectations protect both the customer and your company from painful disputes later. When you do not know a technical answer, say you will check with a specialist and reply promptly."
+          ],
+          "visual": {
+            "type": "balance",
+            "title": "Fig. 2. Shortcuts that erode trust versus clean habits that compound it",
+            "subtitle": "Every conversation leaves your reputation slightly stronger or weaker.",
+            "pivotLabel": "versus",
+            "left": {
+              "title": "Shortcuts that erode trust",
+              "items": [
+                "Promising unbuilt features just to secure a signature.",
+                "Creating false urgency with fake expiring discounts.",
+                "Keeping messy prospect notes on personal phones.",
+                "Ignoring polite requests to pause outreach."
+              ]
+            },
+            "right": {
+              "title": "Clean habits that compound trust",
+              "items": [
+                "Explaining both strengths and setup limits plainly.",
+                "Giving buyers time and honest review milestones.",
+                "Storing customer records solely inside company tools.",
+                "Recording opt outs quickly with a courteous reply."
+              ]
+            },
+            "caption": "Small daily decisions quietly determine whether buyers refer or avoid you."
+          },
+          "leadsTo": "Next we zoom into the two areas where rookies slip most often: customer data protection and respectful prospecting."
+        },
+        {
+          "partLabel": "Part 3 of 4 · Data and outreach",
+          "h2": "Protecting customer data and respecting buyer attention",
+          "shortLabel": "Privacy & clean prospecting",
+          "whyItMatters": "Customer lists, chat transcripts, and quotes are borrowed property. Treating them carelessly breaks trust and privacy obligations.",
+          "paragraphs": [
+            "Sales professionals handle sensitive details every day: pricing proposals, customer complaints, private telephone numbers, financial figures, and internal notes. Collect only the business information you genuinely need, store records strictly inside approved company systems rather than personal phones or public notebooks, lock your screen when stepping away, avoid sharing prospect details across unrelated clients, and remove contacts promptly whenever someone asks not to be contacted again.",
+            "Good prospecting respects the human being on the other end of the line. Constant unsolicited blasting harms brand trust and violates communication rules in many markets. Confirm relevance before reaching out, state clearly who you are and why you are contacting the business, honour opt out requests immediately, and keep messages concise and respectful.",
+            "The same respect applies whenever teams automate communication. Whether sending approved WhatsApp templates or running scheduled AI voice calling campaigns across time zones, always honour calling window limits, state business identity transparently, process opt outs right away, and keep call transcripts and chat logs protected inside approved company workspaces."
+          ],
+          "leadsTo": "Integrity does not apply only outside the office. It also determines whether internal skills assessments give truthful, useful feedback."
+        },
+        {
+          "partLabel": "Part 4 of 4 · New section · Assessment integrity",
+          "h2": "Why confidentiality makes sales assessments honest and useful",
+          "shortLabel": "Honesty in assessments",
+          "whyItMatters": "When learners fear embarrassment or punishment, they answer to look good instead of answering truthfully. That ruins the chance to grow.",
+          "paragraphs": [
+            "In Getting Started with Sales Skills Assessments, RAIN Group explains why choosing the right assessment format and communicating confidentiality clearly determines whether people share honest answers. Anonymous or confidential feedback reduces exaggeration, embarrassment, social desirability bias, and posturing, giving managers and learners truthful insight they can actually use to improve."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "Fig. 3. Six assessment types and their proper use",
+            "subtitle": "Overview extracted directly from RAIN Group sales skills assessment guidance.",
+            "headers": [
+              "Assessment type",
+              "What it measures",
+              "Typical use and privacy note"
+            ],
+            "rows": [
+              [
+                "Behavioural assessments",
+                "Communication style, personality traits, and emotional intelligence (for example DiSC, MBTI, EQi).",
+                "Commonly used during hiring; keep results private to authorised reviewers."
+              ],
+              [
+                "180 degree feedback",
+                "Combines self ratings and manager ratings to reveal perception blind spots.",
+                "Best for coaching conversations where trust and clarity are established."
+              ],
+              [
+                "Situational judgement tests",
+                "Presents realistic sales scenarios and asks for the best course of action.",
+                "Strong hiring and readiness tool measuring decision making and awareness."
+              ],
+              [
+                "Individual self assessments",
+                "Helps one seller spot personal strengths and areas needing attention.",
+                "Useful private starting point for independent professional growth."
+              ],
+              [
+                "Knowledge based tests",
+                "Checks grasp of products, industry trends, competitors, and sales methods.",
+                "Objective check through multiple choice, true or false, or short answers."
+              ],
+              [
+                "360 degree with benchmarking",
+                "Adds manager, peer, and wider feedback compared with top performer data.",
+                "Reduces response manipulation and anchors fair development goals."
+              ]
+            ],
+            "caption": "Source: RAIN Group, Getting Started with Sales Skills Assessments, pages 4, 5, and 9."
+          },
+          "leadsTo": "Test these instincts next on an accidental rival email, a live clinic software demo, a personal privacy checklist, and five questions."
+        }
+      ],
+      "sampleScenario": {
+        "title": "When a prospect shares a rival's confidential quote",
+        "context": "Midway through a commercial review, a procurement assistant accidentally attaches a competitor confidential pricing sheet to an email thread with ANASORT.",
+        "dialogue": [
+          {
+            "speaker": "Procurement Assistant",
+            "side": "buyer",
+            "line": "Please find the updated vendor scope attached ahead of Friday afternoon."
+          },
+          {
+            "speaker": "ANASORT Rep",
+            "side": "rep",
+            "line": "Thank you for sending that over. I am letting you know immediately that the attachment appears to be a competitor's confidential quotation sent in error. I stopped reading as soon as I noticed and have flagged it for deletion."
+          },
+          {
+            "speaker": "Procurement Assistant",
+            "side": "buyer",
+            "line": "Oh goodness, thank you for flagging that so quickly. I meant to attach our blank checklist. I appreciate your honesty."
+          },
+          {
+            "speaker": "ANASORT Rep",
+            "side": "rep",
+            "line": "Of course. Whenever you resend the blank checklist, we will happily keep the review focused strictly on our own solution, service levels, and fair terms."
+          }
+        ],
+        "takeaway": "Integrity under pressure protects your reputation and builds far deeper executive trust than any short term pricing advantage."
+      },
+      "caseStudy": {
+        "context": "Light ANASORT application",
+        "title": "Handling customer message privacy during a clinic demonstration",
+        "paragraphs": [
+          "When demonstrating ANASORT Unified Inbox to a medical clinic, a new salesperson should never display live patient names, phone numbers, or treatment messages from another client on screen. Even a quick glance at another organisation's private chats breaks trust and data protection duties.",
+          "Instead, the representative prepares realistic sample conversations and fictional call transcripts inside a clean demonstration account, clearly states how staff permissions limit access by role, and explains what happens to recorded data if a client ever leaves. Respecting privacy during the sales process proves you will respect it after the contract is signed."
+        ]
+      },
+      "practicalExercise": {
+        "title": "Audit your workplace conduct habits",
+        "prompt": "Review how you handle messages, notes, and prospect details in your current study or work routine.",
+        "steps": [
+          "Write down three places where customer or prospect data might accidentally leak (for example unlocked laptops, personal chat backups, or forwarded screenshots).",
+          "Next to each risk, write one simple daily habit that prevents it.",
+          "Draft a polite two sentence reply to a prospect who emails saying Please remove me from your list.",
+          "Write one sentence explaining how you would respond honestly when a buyer asks about a feature your product does not yet offer."
+        ],
+        "deliverable": "A short personal ethics and data protection checklist."
+      },
+      "knowledgeCheck": [
+        {
+          "question": "Why does confidentiality matter when running team sales skills assessments?",
+          "options": [
+            "It ensures assessments take significantly longer for leaders to score.",
+            "It reduces posturing so feedback stays truthful and genuinely useful.",
+            "It prevents frontline managers from coaching sellers on weak habits.",
+            "It replaces structured training workshops with informal peer chats."
+          ],
+          "correctIndex": 1,
+          "explanation": "RAIN Group notes that confidential or anonymous handling encourages honest responses and minimises bias and posturing, making improvement plans accurate."
+        },
+        {
+          "question": "A prospect sends you a rival vendor's private quotation by mistake. What is the right action?",
+          "options": [
+            "Stop reading, inform the sender politely, and avoid misusing the file.",
+            "Forward the quote directly to the rival and request a referral fee.",
+            "Save the pricing figures privately in your notes for future leverage.",
+            "Share it with your team quickly so you can undercut the rival quote."
+          ],
+          "correctIndex": 0,
+          "explanation": "Respecting confidential material sent in error protects professional trust, prevents legal exposure, and demonstrates genuine integrity."
+        },
+        {
+          "question": "What should you do when a prospect asks you to stop contacting them?",
+          "options": [
+            "Thank them briefly, honour the request, and log the preference cleanly.",
+            "Send one final promotional brochure before removing their contact record.",
+            "Call them back from an unlisted telephone line the following Tuesday.",
+            "Leave the sequence running silently until the next commercial quarter."
+          ],
+          "correctIndex": 0,
+          "explanation": "Ethical prospecting honours contact preferences and opt out requests promptly while keeping records accurate."
+        },
+        {
+          "question": "Which assessment format combines manager, peer, and wider feedback benchmarked against top performers?",
+          "options": [
+            "360 degree assessment with benchmarking",
+            "Written product knowledge memory test",
+            "General behavioural personality profile",
+            "Individual self assessment reflection"
+          ],
+          "correctIndex": 0,
+          "explanation": "A 360 degree assessment with benchmarking reduces response manipulation by gathering multiple viewpoints and comparing results against top performer data."
+        },
+        {
+          "question": "During a product demo for a new clinic, which screen should you show?",
+          "options": [
+            "Live WhatsApp messages from a neighbouring clinic so they see real speed.",
+            "A clean demonstration workspace populated with fictional sample messages.",
+            "Screenshots downloaded to your personal phone gallery.",
+            "Another customer's pricing proposal with only the logo removed."
+          ],
+          "correctIndex": 1,
+          "explanation": "Showing real customer data violates confidentiality immediately. A realistic fictional demo account proves capability while protecting privacy."
+        }
+      ],
+      "summary": "Lasting commercial careers rest on honesty, clean conduct, respect for privacy, and fair treatment of buyer attention. Saying what is true, protecting sensitive records, and approaching assessments honestly build a reputation buyers trust."
+    },
+    {
+      "lessonNumber": 5,
+      "title": "Sales Careers & Workplace Readiness",
+      "estimatedReadMinutes": 20,
+      "learningObjective": "Distinguish core B2B sales roles and measures, map personal development against validated competency models, and apply the Productivity Code habits to control time, defeat distraction, fuel energy, and recover fast at work.",
+      "expectedOutcomes": [
+        "Map the five stage B2B sales career ladder from SDR through sales leadership.",
+        "Balance daily lead measures inside your control against eventual lag results.",
+        "Read the Top Performing Seller Model and the Productivity Code Model as practical growth guides.",
+        "Apply TIME buckets, Sprints, habit loops, activation catalysts, and energy recovery habits daily."
+      ],
+      "lessonRoadmap": [
+        {
+          "step": "Start",
+          "title": "Busy all day, zero progress",
+          "summary": "Watch Tunde swap ten scattered hours for focused impact.",
+          "targetId": "sec-story"
+        },
+        {
+          "step": "Part 1",
+          "title": "Sales career ladder",
+          "summary": "Compare SDR, BDR, AE, AM, and leadership roles clearly.",
+          "targetId": "sec-0"
+        },
+        {
+          "step": "Part 2",
+          "title": "Targets & lead versus lag",
+          "summary": "Separate controllable habits from quarterly outcomes.",
+          "targetId": "sec-1"
+        },
+        {
+          "step": "Part 3",
+          "title": "Competency model map",
+          "summary": "Inspect the 80 seller skills and 19 manager skills model.",
+          "targetId": "sec-2"
+        },
+        {
+          "step": "Part 4",
+          "title": "Productivity Code wheel",
+          "summary": "Explore the 3 keys and 9 habits backed by 5,000+ people.",
+          "targetId": "sec-3"
+        },
+        {
+          "step": "Part 5",
+          "title": "Motivation & habit loop",
+          "summary": "Insert conscious Thought between Trigger and Response.",
+          "targetId": "sec-4"
+        },
+        {
+          "step": "Part 6",
+          "title": "TIME & distraction control",
+          "summary": "Reclaim lost hours and stop 23 minute refocus penalties.",
+          "targetId": "sec-5"
+        },
+        {
+          "step": "Part 7",
+          "title": "Sprints, energy & recovery",
+          "summary": "Lower start barriers and protect mind, body, and spirit.",
+          "targetId": "sec-6"
+        },
+        {
+          "step": "Part 8",
+          "title": "Eleven skills gap table",
+          "summary": "See the complete Course 01 benchmark scorecard.",
+          "targetId": "sec-7"
+        },
+        {
+          "step": "Practice",
+          "title": "Exercise & 5 question quiz",
+          "summary": "Run a two day TIME audit and pass the final check.",
+          "targetId": "sec-exercise"
+        }
+      ],
+      "openingStory": {
+        "title": "Busy all day, finished nothing",
+        "setup": [
+          "At five thirty on a Friday evening, Tunde sat staring at his screen after a ten hour day of constant messages and meetings. Compare reactive busyness with a calm, focused selling schedule."
+        ],
+        "sceneLabel": "Case conversation · Reactive Friday check · End of week desk review",
+        "dialogue": [
+          {
+            "speaker": "Manager",
+            "role": "Sales Team Lead",
+            "side": "buyer",
+            "text": "You look completely wiped out, Tunde. How did you get on with the twenty target accounts we picked out on Monday morning?"
+          },
+          {
+            "speaker": "Tunde",
+            "role": "Sales Representative",
+            "side": "other",
+            "text": "Honestly, I have been flat out all week! I replied to about forty chat messages the moment they popped up, sat through three long team calls, re coloured my tracking spreadsheet twice, and kept my email tab open all day so nobody waited for a reply."
+          },
+          {
+            "speaker": "Manager",
+            "role": "Sales Team Lead",
+            "side": "buyer",
+            "text": "Fair enough — that clearly felt exhausting. Out of those twenty target accounts, though, how many did you actually research and message with a real opening note?"
+          },
+          {
+            "speaker": "Tunde",
+            "role": "Sales Representative",
+            "side": "other",
+            "text": "Only two. Every time I opened LinkedIn to research someone, another ping pulled me away and suddenly it was four o clock."
+          },
+          {
+            "type": "divider",
+            "label": "Two weeks later · Same desk · Tunde protects one morning focus block"
+          },
+          {
+            "speaker": "Manager",
+            "role": "Sales Team Lead",
+            "side": "buyer",
+            "text": "How did the new schedule feel this week, Tunde? You looked noticeably calmer walking out on Wednesday and Thursday."
+          },
+          {
+            "speaker": "Tunde",
+            "role": "Sales Representative",
+            "side": "rep",
+            "text": "Completely different! From eight thirty to ten o clock every morning I put my phone face down, closed email, silenced group chat, and finished four researched accounts before touching a single notification. I checked messages cleanly in two batch windows at noon and four o clock."
+          },
+          {
+            "speaker": "Manager",
+            "role": "Sales Team Lead",
+            "side": "buyer",
+            "text": "And how many of those twenty accounts did you actually move forward this week?"
+          },
+          {
+            "speaker": "Tunde",
+            "role": "Sales Representative",
+            "side": "rep",
+            "text": "All twenty researched properly, eighteen thoughtful messages sent, and four real reply threads already booked for Tuesday — plus I closed my laptop cleanly at five thirty instead of seven."
+          }
+        ],
+        "conclusionTitle": "What just happened, and why this lesson starts here",
+        "conclusion": [
+          "Tunde was never lazy; his week simply got hijacked by reactive alerts disguised as urgency. Looking busy in chat creates zero pipeline, while ninety protected minutes of deep selling moves an entire career forward.",
+          "In this closing lesson of Course 01, we map sales career pathways, daily time protection habits, and workplace readiness routines you can carry straight into your next role."
+        ]
+      },
+      "sections": [
+        {
+          "partLabel": "Part 1 of 8 · New section · Career progression",
+          "h2": "Navigating B2B sales roles from first job to team leadership",
+          "shortLabel": "Sales career ladder",
+          "whyItMatters": "Knowing what each job actually owns helps you read job adverts accurately, prepare for interviews, and plan your next promotion deliberately.",
+          "paragraphs": [
+            "Modern B2B commercial teams divide responsibilities clearly so specialists can excel. Rather than expecting one beginner to prospect, close, onboard, and manage accounts simultaneously, strong companies create clear progression rungs where each role sharpens distinct commercial skills.",
+            "Inside ANASORT's LEER programme (Learn, Equip, Employ, Reward), these same rungs show where steady results can take you: from qualifying inbound enquiries and running focused outbound campaigns to closing full SaaS accounts and guiding expanding teams. Automated tools take over repetitive routing and scheduled follow up calls so skilled sellers spend their energy on judgement, trust, and complex decisions."
+          ],
+          "visual": {
+            "type": "careerLadder",
+            "title": "Fig. 1. Typical B2B sales career progression",
+            "subtitle": "Core responsibilities and measures from entry role to sales management.",
+            "stages": [
+              {
+                "role": "SDR (Inbound)",
+                "level": "Entry · Stage 1",
+                "focus": "Qualifies website, chat, and referral enquiries and books structured first meetings.",
+                "metrics": "Response speed, qualified meetings, clean CRM."
+              },
+              {
+                "role": "BDR (Outbound)",
+                "level": "Early · Stage 2",
+                "focus": "Researches ideal accounts and opens fresh conversations via phone, email, and social.",
+                "metrics": "Target accounts engaged, booked discovery calls."
+              },
+              {
+                "role": "Account Executive",
+                "level": "Closing · Stage 3",
+                "focus": "Runs discovery, solution demos, proposals, negotiation, and closes new contracts.",
+                "metrics": "Revenue won, win rate, average deal size."
+              },
+              {
+                "role": "Account Manager",
+                "level": "Growth · Stage 4",
+                "focus": "Protects renewals, coordinates smooth onboarding, and expands existing accounts.",
+                "metrics": "Retention rate, expansion revenue, referrals."
+              },
+              {
+                "role": "Sales Leader",
+                "level": "Leadership · Stage 5",
+                "focus": "Coaches team habits, designs territory strategy, reviews pipeline, and hits team quota.",
+                "metrics": "75%+ of team hitting targets, forecast accuracy.",
+                "highlight": true
+              }
+            ],
+            "caption": "Each stage sharpens distinct commercial skills and performance responsibilities."
+          },
+          "leadsTo": "Every rung on that ladder is scored fairly using two kinds of targets. Let us separate what you control today from what arrives later."
+        },
+        {
+          "partLabel": "Part 2 of 8 · Performance measures",
+          "h2": "Balancing lead measures you control with lag measures you earn",
+          "shortLabel": "Targets & lead versus lag",
+          "whyItMatters": "Staring anxiously at monthly revenue targets drains confidence. Focusing on daily lead actions builds calm, predictable momentum.",
+          "paragraphs": [
+            "Compensation normally blends a steady base salary with performance pay such as commission (a percentage of closed revenue or profit margin) or milestone bonuses. Always read commission plans carefully so you understand payout timing, cancellation rules, discount effects, and team handover responsibilities. Remember too that strong sellers collaborate generously with managers, marketing, delivery, and finance."
+          ],
+          "visual": {
+            "type": "balance",
+            "title": "Fig. 2. Lead measures you control versus lag measures you earn",
+            "subtitle": "Manage the left side daily so the right side takes care of itself.",
+            "pivotLabel": "drives",
+            "left": {
+              "title": "Lead measures (inputs you control)",
+              "items": [
+                "Quality accounts researched each morning.",
+                "Relevant discovery conversations started weekly.",
+                "Pipeline progression and preparation notes.",
+                "Skill practice, role plays, and manager coaching."
+              ]
+            },
+            "right": {
+              "title": "Lag measures (results you earn)",
+              "items": [
+                "Win rate percentage across closed opportunities.",
+                "Average sale value and healthy gross margin.",
+                "Quarterly quota attainment and renewal rate.",
+                "Commission payouts and long term promotions."
+              ]
+            },
+            "caption": "Aligned with RAIN Group Getting Started with Sales Skills Assessments, page 12."
+          },
+          "leadsTo": "Once you know your targets, stop guessing which skills to practise. Next is the validated competency map behind top performers."
+        },
+        {
+          "partLabel": "Part 3 of 8 · Competency framework",
+          "h2": "Inside the Top Performing Seller competency model",
+          "shortLabel": "Competency model map",
+          "whyItMatters": "Professional readiness grows twice as fast when you see the entire skill system on one page instead of chasing random tips.",
+          "paragraphs": [
+            "In Getting Started with Sales Skills Assessments, RAIN Group shows that its validated Sales Capability Assessment evaluates 80 seller skills across 8 major competency areas, alongside 19 manager skills across 3 competency areas. Its Top Performer definition requires sellers to meet sales goals, hit challenging goals, hold a win rate above 50 percent, and protect premium pricing (for managers, 75 percent or more of the team meeting targets).",
+            "Notice in the model below how every capability reinforces the others around a single core: creating value. Strong sales training and coaching surround that system, while personal productivity keeps everything running reliably."
+          ],
+          "visual": {
+            "type": "concentricModel",
+            "title": "Fig. 3. The Top Performing Seller Model",
+            "subtitle": "Concentric map showing how opportunity skills, account work, people skills, and productivity surround value.",
+            "ariaLabel": "Concentric model with Value at the centre, surrounded by Opportunity Management cycle, Account Management ring, Relationships Conversations Influences and Productivity ring, inside the Sales Performance Environment",
+            "core": "Value",
+            "environment": [
+              "Sales Training",
+              "Sales Management and Coaching"
+            ],
+            "outerRing": [
+              "Productivity",
+              "Influences",
+              "Conversations",
+              "Relationships"
+            ],
+            "middleRing": "Account Management",
+            "innerTitle": "Opportunity Management",
+            "innerCycle": [
+              "Prospecting",
+              "Discover needs",
+              "Solution craft",
+              "Presenting",
+              "Negotiating",
+              "Winning"
+            ],
+            "caption": "Source: RAIN Group, Getting Started with Sales Skills Assessments, pages 2 and 7."
+          },
+          "leadsTo": "The outer ring of that model is Productivity, and for most sellers that is where talent leaks away. Let us open the Productivity Code next."
+        },
+        {
+          "partLabel": "Part 4 of 8 · New section · Extreme productivity",
+          "h2": "The three keys and nine habits that unlock extreme productivity",
+          "shortLabel": "Productivity Code wheel",
+          "whyItMatters": "Sixty four percent of companies doubt their sellers manage time and focus well. Mastering these nine habits instantly puts you ahead of the pack.",
+          "paragraphs": [
+            "Research across more than 5,000 participants (starting from 2,377 confidential assessments measuring 36 attributes) revealed that the Extremely Productive (XP) think and act very differently from everyone else. They are also happier, more satisfied with work, and far more likely to finish as top performers.",
+            "Teams who ran RAIN Group's ninety day Productivity Code Challenge reported concrete commercial gains: one client recorded a 31 percent jump in CRM sales activity and its best sales month ever; twenty partners at a leading accounting and consulting firm earned 16 times return on investment within four months; and a telecommunications division added 100 million dollars in new sales pipeline within six months."
+          ],
+          "visual": {
+            "type": "wheelModel",
+            "title": "Fig. 4. The Productivity Code Model: three keys and nine habits",
+            "subtitle": "A repeatable framework for building motivation, controlling time, and working in deep focus.",
+            "ariaLabel": "Three wedge wheel showing Key 1 Manufacture Motivation, Key 2 Control Your TIME, and Key 3 Execute in the Zone with nine numbered habits",
+            "centreTop": "The",
+            "centreLine1": "Productivity",
+            "centreLine2": "Code Model",
+            "keys": [
+              {
+                "title": "Key 1 · Manufacture Motivation",
+                "shortLabel": "Manufacture|Motivation",
+                "habits": [
+                  "1. Recruit your drive",
+                  "2. Ignite your proactivity",
+                  "3. Reengineer your habits"
+                ]
+              },
+              {
+                "title": "Key 2 · Control Your TIME",
+                "shortLabel": "Control|Your TIME",
+                "habits": [
+                  "4. Obsess over TIME",
+                  "5. Say no",
+                  "6. Play hard to get"
+                ]
+              },
+              {
+                "title": "Key 3 · Execute in the Zone",
+                "shortLabel": "Execute|in the Zone",
+                "habits": [
+                  "7. Sprint into the zone",
+                  "8. Fuel your energy",
+                  "9. Right the ship"
+                ]
+              }
+            ],
+            "footnote": "5,000+ participants · 36 productivity traits",
+            "caption": "Source: Erica and Mike Schultz, Unlocking the Productivity Code, pages 7 and 37."
+          },
+          "leadsTo": "Let us unpack Key 1 first: how to build drive intentionally and rewire automatic daily habits."
+        },
+        {
+          "partLabel": "Part 5 of 8 · Key 1 · Motivation & habits",
+          "h2": "Manufacturing motivation and rewiring your daily habit loop",
+          "shortLabel": "Motivation & habit loop",
+          "whyItMatters": "Waiting to feel motivated means busy work wins every morning. Building clear goals and conscious triggers creates action on demand.",
+          "paragraphs": [
+            "Motivation behaves like a skill you build intentionally. Among the Extremely Productive, 74 percent say they are very driven compared with 34 percent of the rest. Research across 450,000 salespeople found 82 percent of the top 10 percent have written goals compared with 34 percent of the bottom 10 percent. Adding weekly tracking with an accountability partner raised goal achievement from 43 percent to 76 percent in the Dominican University study.",
+            "Getting started requires lowering activation energy, especially because 20 percent of people are chronic procrastinators and everyone stalls periodically. Putting investment time directly on a calendar lifted weekly follow through to 91 percent compared with 38 percent in a control group (35 percent when given a pamphlet only). Positive third person self talk lifted Navy SEAL pass rates from 25 percent to one third (a 32 percent rise), and top productivity performers are 2.4 times more likely to practise it (happiest 2.3 times). Counting down three, two, one, go breaks hesitation before excuses take over.",
+            "Almost two thirds of the Extremely Productive say their daily habits drive their results, compared with just 12 percent of the rest. Using When I, Then I plans alongside asking Will I boosted medication adherence from 55 percent to 79 percent in cited research, and the Extremely Productive are 3.2 times more likely to plan responses to triggers in advance."
+          ],
+          "visual": {
+            "type": "loopDiagram",
+            "title": "Fig. 5. The four elements of habit",
+            "subtitle": "Inserting a deliberate thought between trigger and response lets you reshape daily routines.",
+            "ariaLabel": "Four box habit loop: Trigger leads to Thought leads to Response leads to Reward with feedback from Reward back to Thought",
+            "nodes": [
+              {
+                "title": "1. Trigger",
+                "detail": "A cue starts the loop",
+                "note": "(phone buzzes)"
+              },
+              {
+                "title": "2. Thought",
+                "detail": "The choice point",
+                "note": "(Will I check or focus?)"
+              },
+              {
+                "title": "3. Response",
+                "detail": "Action you choose",
+                "note": "(ignore or react)"
+              },
+              {
+                "title": "4. Reward",
+                "detail": "The payoff or gain",
+                "note": "(calm progress)"
+              }
+            ],
+            "feedbackLabel": "Reward and repeated response strengthen future thought",
+            "caption": "Source: Unlocking the Productivity Code, page 14."
+          },
+          "subsections": [
+            {
+              "h3": "Environment and morning routines",
+              "paragraphs": [
+                "Over half of the Extremely Productive shape their workspace to reduce distraction, compared with fewer than one in five of the rest. Even display setup matters: a Fujitsu Siemens study linked three screen workspaces to a 35.5 percent productivity boost. Over half also follow a steady morning routine (versus one in four of the rest), reviewing written goals, checking mindset, asking Will I for critical tasks, asking how to improve on yesterday, and starting immediately with their Greatest Impact Activity (which they are 4 times more likely to do first, and 2.7 times more likely to block on the calendar)."
+              ]
+            }
+          ],
+          "leadsTo": "Motivation sets the direction, yet Key 2 protects the calendar hours required to actually get important work finished."
+        },
+        {
+          "partLabel": "Part 6 of 8 · Key 2 · TIME & distractions",
+          "h2": "Controlling your TIME and refusing constant distraction",
+          "shortLabel": "TIME & distraction control",
+          "whyItMatters": "Every unguarded notification costs more than a glance. Average professionals lose nearly half a workday to low value activity and switching penalties.",
+          "paragraphs": [
+            "Productivity improves fastest when you sort every activity into four simple buckets: Treasured time you hold dear, Investment time that yields outsized future return, Mandatory time you feel required to spend, and Empty time that brings little gain. The rule is straightforward: take Treasured time, increase Investment time, minimise Mandatory time, and eliminate unnecessary Empty time.",
+            "Average workers lose 4.3 hours every workday to Mandatory and Empty tasks, roughly half the day. The Extremely Productive devote 46 percent more Investment time daily, are twice as likely to enjoy enough Treasured time, and are 5.5 times more likely to keep an active To Do Not list so low value requests stay parked. Happiest respondents spend a median of 3 hours on Mandatory and Empty work compared with 4 hours for everyone else, a 25 percent reduction."
+          ],
+          "visual": {
+            "type": "groupedBarChart",
+            "title": "Fig. 6. Daily hours lost to Mandatory and Empty activities",
+            "subtitle": "Comparison of current daily hours versus realistic target hours across three groups.",
+            "ariaLabel": "Grouped horizontal bar chart showing daily Mandatory and Empty hours now versus target: The Rest 4.3 down to 2.4 hours, The XP 3.4 down to 2.0 hours, XP TIME Champs 2.7 down to 1.6 hours",
+            "seriesLabels": [
+              "Hours spent now",
+              "Target hours possible"
+            ],
+            "colourA": "#8A3A18",
+            "colourB": "#1E3A8A",
+            "maxValue": 5,
+            "unit": "h",
+            "groups": [
+              {
+                "label": "The Rest",
+                "a": 4.3,
+                "b": 2.4,
+                "aLabel": "4.3h",
+                "bLabel": "2.4h"
+              },
+              {
+                "label": "The XP",
+                "a": 3.4,
+                "b": 2,
+                "aLabel": "3.4h",
+                "bLabel": "2.0h"
+              },
+              {
+                "label": "XP TIME Champs",
+                "a": 2.7,
+                "b": 1.6,
+                "aLabel": "2.7h",
+                "bLabel": "1.6h"
+              }
+            ],
+            "caption": "Source: Unlocking the Productivity Code, page 18."
+          },
+          "subsections": [
+            {
+              "h3": "The true price of modern alerts",
+              "paragraphs": [
+                "Deloitte (2017) found people check phones 47 times daily (ages 18 to 24 check 86 times). Research cited in the guide notes people face distractions every 11 minutes, lose sharpness by 20 percent under interruptions, double error rates after even three second breaks, and take an average of 23 minutes and 15 seconds to return to deep focus. Apple servers alone push 7.4 trillion notifications each year. No wonder the Extremely Productive are nearly 4 times more likely to refuse interruptions and almost 1 in 3 regularly signal do not disturb compared with fewer than 1 in 10 of the rest."
+              ]
+            }
+          ],
+          "leadsTo": "With your hours protected, Key 3 explains how to enter deep focus, sustain energy all week, and bounce back quickly after slip ups."
+        },
+        {
+          "partLabel": "Part 7 of 8 · Key 3 · Focus, energy & recovery",
+          "h2": "Working in the zone, fuelling stamina, and recovering fast",
+          "shortLabel": "Sprints, energy & recovery",
+          "whyItMatters": "Even brilliant plans fail when you run on an empty tank or beat yourself up after one distracted afternoon. Stamina and quick resets keep careers sustainable.",
+          "paragraphs": [
+            "Nearly half of the Extremely Productive (49 percent) deliberately work in the zone compared with 19 percent of the rest (2.6 times more likely to enter flow, 3.8 times more likely to sustain long concentration, and 2.6 times more likely to give undivided attention). They use focused Sprints lasting 20 to 90 minutes guided by a visual stopwatch counting upward. Four Sprints with short breaks of up to six minutes form a Relay, followed by at least 15 minutes of genuine rest (up to four Relays per workday). A simple notepad beside the desk captures stray thoughts so the brain stays calm until the break."
+          ],
+          "visual": {
+            "type": "curveCompare",
+            "title": "Fig. 7. Lowering activation energy with a small catalyst",
+            "subtitle": "Why a five minute start, calendar block, or single first call gets tough work moving.",
+            "ariaLabel": "Side by side curves comparing high activation energy needed without a catalyst versus lower activation energy when using a catalyst",
+            "leftTitle": "Without a catalyst",
+            "leftPeak": "High effort to start",
+            "rightTitle": "With a catalyst",
+            "rightPeak": "Lower start barrier",
+            "continueLabel": "Work continues",
+            "caption": "Source: Adapted from Unlocking the Productivity Code, page 10."
+          },
+          "subsections": [
+            {
+              "h3": "The energy triad for lasting stamina",
+              "paragraphs": [
+                "Over half of the Extremely Productive sustain energy across long stretches versus just 15 percent of the rest. Removing any single leg of the triad weakens performance immediately."
+              ],
+              "visual": {
+                "type": "triad",
+                "title": "Fig. 8. Productive stamina energy triad",
+                "subtitle": "Mind, body, and spirit must all remain supported for sustained excellence.",
+                "cards": [
+                  {
+                    "title": "Mind",
+                    "description": "Focus early while rested, cut unnecessary choices, practise positive self talk, and use mindfulness (XP are over 2x more likely; happiest nearly 3x).",
+                    "missingResult": "Without mind clarity: you feel aimless"
+                  },
+                  {
+                    "title": "Body",
+                    "description": "Protect sleep, steady nutrition, and physical fitness (XP are 2x more likely to stay active and fit; happiest 1.7x).",
+                    "missingResult": "Without body care: you feel fatigued"
+                  },
+                  {
+                    "title": "Spirit",
+                    "description": "Make time for treasured activities (over 2x more common among XP), step outside for 20 minutes, breathe steadily, and stay connected to purpose.",
+                    "missingResult": "Without spirit renewal: you feel empty"
+                  }
+                ],
+                "caption": "Source: Unlocking the Productivity Code, pages 30 to 32."
+              }
+            },
+            {
+              "h3": "Righting the ship when you drift off course",
+              "paragraphs": [
+                "Every professional gets derailed sometimes. What separates the best is speed of recovery: 42 percent of the Extremely Productive recover quickly compared with 8 percent of the rest, making them 5.3 times faster to reset. Saying three, two, one, stop interrupts bad impulses immediately. Shrinking a daunting sprint down to five minutes creates micro change that restores momentum. And for stubborn goals, commitment contracts studied across 400,000 cases lifted success rates up to 200 percent with a referee (61 percent average for finance, 47 percent for weight goals) and up to 300 percent when money was also at stake (87 percent for finance, 73 percent for weight)."
+              ]
+            }
+          ],
+          "leadsTo": "Before wrapping up Course 01, scan the eleven skills scorecard below to see exactly where your next eight courses build mastery."
+        },
+        {
+          "partLabel": "Part 8 of 8 · Course 01 benchmark wrap up",
+          "h2": "Seeing the full eleven skills gap map ahead of Course 02",
+          "shortLabel": "Eleven skills gap table",
+          "whyItMatters": "This single reference table connects everything in Course 01 to the practical selling skills waiting across the rest of the academy.",
+          "paragraphs": [
+            "Across 1,004 sellers and managers studied by RAIN Group, eleven skill gaps stood out sharply between Top Performers and everyone else. Remember that 80 percent of buyers say sellers lack presentation skills, and only 39 percent of sellers strongly agree they connect solutions to return on investment. Treating Course 01 through Course 09 as a practical gym lets you strengthen these abilities deliberately over time."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "Fig. 9. Core skill gaps between Top Performers and The Rest",
+            "subtitle": "Headline findings from RAIN Group global study of 1,004 sellers and sales managers.",
+            "headers": [
+              "Capability area",
+              "Headline finding"
+            ],
+            "rows": [
+              [
+                "Advanced consultative selling",
+                "44% of Top Performers inspire buyers to reach out for ideas vs 24% of The Rest (1.9x more likely)."
+              ],
+              [
+                "Focus",
+                "Top Performers are 73% more likely to stay focused on their own agenda."
+              ],
+              [
+                "Sales coaching",
+                "50% of Top Performers strongly agree managers motivate teams for high productivity and performance."
+              ],
+              [
+                "Productive habits",
+                "Top Performers are 1.7x more likely to change habits when needed; XP are 5.3x more likely to hold productive habits."
+              ],
+              [
+                "Account growth",
+                "37% of Top Performers excel at cross selling and up selling vs 22% of The Rest (65% more likely)."
+              ],
+              [
+                "Sales presentations",
+                "80% of buyers report that sellers lack presentation skills."
+              ],
+              [
+                "Referrals",
+                "Top Performers are 1.6x more likely to excel at winning referrals."
+              ],
+              [
+                "Relationship building",
+                "57% of Top Performers build strong lasting relationships vs 35% of The Rest."
+              ],
+              [
+                "Impact case",
+                "Only 39% of sellers strongly agree they understand how their solution drives buyer ROI."
+              ],
+              [
+                "Sales conversations",
+                "62% of Top Performers balance asking questions and talking well (62% more likely than The Rest)."
+              ],
+              [
+                "Time management",
+                "40% of Top Performers maximise high return activities; XP are 4.2x more likely to minimise non value add work."
+              ]
+            ],
+            "caption": "Source: RAIN Group, 11 Sales Skills to Help You Cross the Finish Line (PDF stored locally in Course 01 resources)."
+          },
+          "leadsTo": "Put Course 01 into motion with the BDR morning scenario, ANASORT activity tracking story, your two day TIME audit, and the final five questions."
+        }
+      ],
+      "sampleScenario": {
+        "title": "Designing a focused BDR morning block",
+        "context": "At 8:30 AM, a business development representative reviews her daily plan with her team lead to escape reactive inbox drift.",
+        "dialogue": [
+          {
+            "speaker": "New BDR",
+            "side": "buyer",
+            "line": "I usually open email first and end up answering small requests and joining optional catch ups until ten thirty. By lunchtime I have barely made five prospecting calls."
+          },
+          {
+            "speaker": "Team Lead",
+            "side": "rep",
+            "line": "That is classic inbox drift. Tomorrow morning, keep chat and email closed, put your phone inside a drawer, and open your written weekly plan before anything else."
+          },
+          {
+            "speaker": "New BDR",
+            "side": "buyer",
+            "line": "What if something pops into my head while researching target clinics?"
+          },
+          {
+            "speaker": "Team Lead",
+            "side": "rep",
+            "line": "Keep a capture pad beside your keyboard. Start a forty five minute stopwatch counting upward, research five target clinics, and make your first focused calls straight away. Anything distracting goes onto the pad for break time."
+          },
+          {
+            "speaker": "New BDR",
+            "side": "buyer",
+            "line": "Protecting ninety uninterrupted minutes before eleven could outperform two scattered afternoons."
+          }
+        ],
+        "takeaway": "Guard your sharpest morning energy for research and live outreach by batching email and distractions until later."
+      },
+      "caseStudy": {
+        "context": "Light ANASORT application",
+        "title": "Turning activity tracking into calm career growth",
+        "paragraphs": [
+          "An incoming ANASORT trainee tracks both lead and lag measures inside a clean weekly sheet. Her lead measures are ten researched businesses, twenty relevant outreach attempts, and two discovery role plays with her manager. Her lag measure is qualified meetings held that genuinely uncover a communication workflow issue.",
+          "During Friday review, she notices that switching between WhatsApp notifications and prospect research slowed her mornings down. Using a simple When I, Then I rule, she checks notifications strictly after each Sprint ends. Within three weeks her research accuracy and call confidence climb without working longer evenings."
+        ]
+      },
+      "practicalExercise": {
+        "title": "Run your own two day TIME audit and morning plan",
+        "prompt": "Apply the Productivity Code habits directly to your upcoming week of study or sales work.",
+        "steps": [
+          "Track your actual minutes for two full days and label each block Treasured, Investment, Mandatory, or Empty.",
+          "Identify your single Greatest Impact Activity for the week and schedule it first in the morning for at least three days.",
+          "Write one clear When I, Then I rule to break your most common phone or browser distraction, and pair it with a morning Will I check.",
+          "Pick one accountability partner and list three written goals you will review together in seven days."
+        ],
+        "deliverable": "A two day TIME log, one distraction rule, and three written weekly goals."
+      },
+      "knowledgeCheck": [
+        {
+          "question": "In the Dominican University goal study cited in Unlocking the Productivity Code, what percentage of participants achieved their objectives when writing them down and tracking progress weekly with a colleague?",
+          "options": [
+            "64%",
+            "43%",
+            "76%",
+            "34%"
+          ],
+          "correctIndex": 2,
+          "explanation": "Writing objectives and reviewing progress weekly with a colleague raised achievement to 76 percent compared with 43 percent for those who did not track weekly."
+        },
+        {
+          "question": "How long does the research report it takes on average to return fully to a task after an interruption?",
+          "options": [
+            "23 minutes 15 seconds",
+            "11 minutes 45 seconds",
+            "3 minutes 30 seconds",
+            "45 minutes 00 seconds"
+          ],
+          "correctIndex": 0,
+          "explanation": "Cited research shows interruptions cost an average of 23 minutes and 15 seconds to regain focus, and distractions occur roughly every 11 minutes."
+        },
+        {
+          "question": "Which combination makes up the Productive Stamina Energy Triad?",
+          "options": [
+            "Speed, software, and scripts",
+            "Email, calendar, and phone",
+            "Mind, body, and spirit",
+            "Quota, bonus, and territory"
+          ],
+          "correctIndex": 2,
+          "explanation": "Mind, body, and spirit together create productive stamina. Neglecting mind leaves you aimless, neglecting body leaves you fatigued, and neglecting spirit leaves you empty."
+        },
+        {
+          "question": "Which element does the Productivity Code add between Trigger and Response inside the habit loop?",
+          "options": [
+            "Deadline",
+            "Luck",
+            "Penalty",
+            "Thought"
+          ],
+          "correctIndex": 3,
+          "explanation": "Inserting conscious Thought between Trigger and Response gives you a choice point so you can practise When I, Then I rules instead of reacting blindly."
+        },
+        {
+          "question": "According to the 11 Sales Skills global study, which percentage of buyers say sellers lack presentation skills?",
+          "options": [
+            "40%",
+            "24%",
+            "80%",
+            "62%"
+          ],
+          "correctIndex": 2,
+          "explanation": "Eighty percent of buyers report that sellers lack presentation skills, making clear structured presenting one of the largest opportunities to stand out."
+        }
+      ],
+      "summary": "Success in a B2B sales career depends on clear role mastery, honest measurement of lead and lag indicators, structured skill building, and disciplined daily habits. Protect your morning investment time, block distractions fiercely, fuel your energy, and recover fast whenever you drift off course."
+    }
+  ],
+  "resources": {
+    "localPdfs": [
+      {
+        "title": "Course 01 Key Metrics and Study Summary (PDF)",
+        "category": "LEER Companion Sheet",
+        "pagesOrSize": "Generated PDF",
+        "description": "Compact printable reference sheet gathering every verified Course 01 statistic, formula, assessment type, and Productivity Code summary in one document.",
+        "path": "./resources/course-01/leer-course-01-key-metrics.pdf"
+      },
+      {
+        "title": "Unlocking the Productivity Code",
+        "category": "Uploaded RAIN Ebook",
+        "pagesOrSize": "42 pages · 1.6 MB",
+        "description": "Complete guide to the three keys, nine habits, twenty seven productivity practices, TIME framework, energy triad, and global research benchmarks.",
+        "path": "./resources/course-01/unlocking-the-productivity-code.pdf"
+      },
+      {
+        "title": "Getting Started with Sales Skills Assessments",
+        "category": "Uploaded RAIN Guide",
+        "pagesOrSize": "18 pages · 1.7 MB",
+        "description": "Practical overview of six assessment formats, the Top Performing Seller Model, lead and lag metrics, and the 450 seller financial impact scenario.",
+        "path": "./resources/course-01/getting-started-with-sales-skills-assessments.pdf"
+      },
+      {
+        "title": "11 Sales Skills to Help You Cross the Finish Line",
+        "category": "Downloaded RAIN PDF",
+        "pagesOrSize": "Infographic PDF · 368 KB",
+        "description": "Global study of 1,004 sellers and sales managers highlighting the eleven largest skill gaps separating Top Performers from The Rest.",
+        "path": "./resources/course-01/11-sales-skills-infographic.pdf"
+      },
+      {
+        "title": "10 Essential Selling Skills",
+        "category": "Downloaded RAIN PDF",
+        "pagesOrSize": "Infographic PDF · 5.8 MB",
+        "description": "Research infographic covering the five baseline buyer requirements and ten selling differentiators from What Sales Winners Do Differently.",
+        "path": "./resources/course-01/10-essential-selling-skills-infographic.pdf"
+      },
+      {
+        "title": "5 Sales Skills to Differentiate Your Team",
+        "category": "Downloaded RAIN PDF",
+        "pagesOrSize": "Infographic PDF · 7.8 MB",
+        "description": "Study of 472 sales executives and sellers detailing account growth, advanced consultative selling, opportunity winning, pipeline building, and core consultative skills.",
+        "path": "./resources/course-01/5-sales-skills-infographic.pdf"
+      }
+    ],
+    "keyMetrics": [
+      {
+        "topic": "Buyer baseline",
+        "metric": "Professionalism required",
+        "value": "79.2%",
+        "comparison": "Price of entry trait buyers expect",
+        "source": "10 Essential Selling Skills"
+      },
+      {
+        "topic": "Buyer baseline",
+        "metric": "Credibility required",
+        "value": "76.4%",
+        "comparison": "Price of entry trait buyers expect",
+        "source": "10 Essential Selling Skills"
+      },
+      {
+        "topic": "Buyer baseline",
+        "metric": "Active listeners required",
+        "value": "75.4%",
+        "comparison": "Price of entry trait buyers expect",
+        "source": "10 Essential Selling Skills"
+      },
+      {
+        "topic": "Buyer baseline",
+        "metric": "Industry experience required",
+        "value": "73.9%",
+        "comparison": "Price of entry trait buyers expect",
+        "source": "10 Essential Selling Skills"
+      },
+      {
+        "topic": "Buyer baseline",
+        "metric": "Trustworthiness required",
+        "value": "73.3%",
+        "comparison": "Price of entry trait buyers expect",
+        "source": "10 Essential Selling Skills"
+      },
+      {
+        "topic": "Winning deals",
+        "metric": "Educate with new ideas",
+        "value": "2.9x",
+        "comparison": "Sales winners vs second place finishers",
+        "source": "10 Essential Selling Skills"
+      },
+      {
+        "topic": "Winning deals",
+        "metric": "Collaborate effectively",
+        "value": "51% vs 18%",
+        "comparison": "Top Performers (43%+8%) vs Others (17%+1%)",
+        "source": "10 Essential Selling Skills"
+      },
+      {
+        "topic": "Winning deals",
+        "metric": "Failed to listen",
+        "value": "40.3%",
+        "comparison": "Second place finishers buyers felt did not listen",
+        "source": "10 Essential Selling Skills"
+      },
+      {
+        "topic": "Winning deals",
+        "metric": "Craft compelling solutions",
+        "value": "7 of 10",
+        "comparison": "Sales winners judged compelling by buyers",
+        "source": "10 Essential Selling Skills"
+      },
+      {
+        "topic": "Winning deals",
+        "metric": "Depict buying process accurately",
+        "value": "66.7%",
+        "comparison": "Share of sales winners setting clear expectations",
+        "source": "10 Essential Selling Skills"
+      },
+      {
+        "topic": "Winning deals",
+        "metric": "Connect personally",
+        "value": "62% vs 45%",
+        "comparison": "Sales winners vs second place finishers",
+        "source": "10 Essential Selling Skills"
+      },
+      {
+        "topic": "Differentiating skills",
+        "metric": "Account growth skills",
+        "value": "65% vs 43%",
+        "comparison": "Top Performers vs The Rest; 4 in 10 target 50%+ revenue",
+        "source": "5 Sales Skills PDF (n=472)"
+      },
+      {
+        "topic": "Differentiating skills",
+        "metric": "Advanced consultative gap",
+        "value": "64% vs 33%",
+        "comparison": "Buyers valuing insight vs Top Performers skilled",
+        "source": "5 Sales Skills PDF (n=472)"
+      },
+      {
+        "topic": "Differentiating skills",
+        "metric": "Strategic purchase view",
+        "value": "75% vs 14%",
+        "comparison": "Viewed strategic vs discovered from sellers",
+        "source": "5 Sales Skills PDF (n=472)"
+      },
+      {
+        "topic": "Differentiating skills",
+        "metric": "Executive decision maker access",
+        "value": "76% vs 51%",
+        "comparison": "Top Performers vs The Rest",
+        "source": "5 Sales Skills PDF (n=472)"
+      },
+      {
+        "topic": "Differentiating skills",
+        "metric": "Executive relationships",
+        "value": "73% vs 49%",
+        "comparison": "Top Performers vs The Rest",
+        "source": "5 Sales Skills PDF (n=472)"
+      },
+      {
+        "topic": "Differentiating skills",
+        "metric": "Core consultative selling",
+        "value": "2.5x",
+        "comparison": "Winners understanding needs; 65% vs 41% agreement",
+        "source": "5 Sales Skills PDF (n=472)"
+      },
+      {
+        "topic": "11 Sales Skills",
+        "metric": "Inspire buyers for ideas",
+        "value": "44% vs 24%",
+        "comparison": "Top Performers vs The Rest (1.9x more likely)",
+        "source": "11 Sales Skills PDF (n=1,004)"
+      },
+      {
+        "topic": "11 Sales Skills",
+        "metric": "Focus on own agenda",
+        "value": "+73%",
+        "comparison": "Top Performers more likely to protect focus",
+        "source": "11 Sales Skills PDF (n=1,004)"
+      },
+      {
+        "topic": "11 Sales Skills",
+        "metric": "Coaching for productivity",
+        "value": "50%",
+        "comparison": "Top Performers strongly agreeing managers motivate",
+        "source": "11 Sales Skills PDF (n=1,004)"
+      },
+      {
+        "topic": "11 Sales Skills",
+        "metric": "Change habits when needed",
+        "value": "1.7x",
+        "comparison": "Top Performers more adaptable; XP habits 5.3x",
+        "source": "11 Sales Skills PDF (n=1,004)"
+      },
+      {
+        "topic": "11 Sales Skills",
+        "metric": "Cross selling and up selling",
+        "value": "37% vs 22%",
+        "comparison": "Top Performers vs The Rest (65% more likely)",
+        "source": "11 Sales Skills PDF (n=1,004)"
+      },
+      {
+        "topic": "11 Sales Skills",
+        "metric": "Presentation skill gap",
+        "value": "80%",
+        "comparison": "Buyers saying sellers lack presentation skills",
+        "source": "11 Sales Skills PDF (n=1,004)"
+      },
+      {
+        "topic": "11 Sales Skills",
+        "metric": "Referral generation",
+        "value": "1.6x",
+        "comparison": "Top Performers more likely to excel at referrals",
+        "source": "11 Sales Skills PDF (n=1,004)"
+      },
+      {
+        "topic": "11 Sales Skills",
+        "metric": "Lasting buyer relationships",
+        "value": "57% vs 35%",
+        "comparison": "Top Performers vs The Rest",
+        "source": "11 Sales Skills PDF (n=1,004)"
+      },
+      {
+        "topic": "11 Sales Skills",
+        "metric": "ROI understanding gap",
+        "value": "39%",
+        "comparison": "Sellers strongly agreeing they prove buyer ROI",
+        "source": "11 Sales Skills PDF (n=1,004)"
+      },
+      {
+        "topic": "11 Sales Skills",
+        "metric": "Balanced conversations",
+        "value": "62%",
+        "comparison": "Top Performers balancing inquiry and talking (+62%)",
+        "source": "11 Sales Skills PDF (n=1,004)"
+      },
+      {
+        "topic": "11 Sales Skills",
+        "metric": "High return time use",
+        "value": "40%",
+        "comparison": "Top Performers maximising best activities (XP 4.2x)",
+        "source": "11 Sales Skills PDF (n=1,004)"
+      },
+      {
+        "topic": "Assessment model",
+        "metric": "Seller competency scope",
+        "value": "80 skills",
+        "comparison": "Across 8 major competency areas",
+        "source": "Sales Skills Assessments Guide"
+      },
+      {
+        "topic": "Assessment model",
+        "metric": "Manager competency scope",
+        "value": "19 skills",
+        "comparison": "Across 3 major competency areas",
+        "source": "Sales Skills Assessments Guide"
+      },
+      {
+        "topic": "Financial impact",
+        "metric": "3 year revenue scenario",
+        "value": "$202.5M / 381x",
+        "comparison": "450 sellers, +2pp on 3 levers, $525k spend",
+        "source": "Sales Skills Assessments Guide"
+      },
+      {
+        "topic": "Productivity Code",
+        "metric": "Global study sample",
+        "value": "5,000+",
+        "comparison": "Initial 2,377 assessments, 36 attributes",
+        "source": "Unlocking the Productivity Code"
+      },
+      {
+        "topic": "Productivity Code",
+        "metric": "Company time concern",
+        "value": "64%",
+        "comparison": "Companies doubting seller time and focus habits",
+        "source": "Unlocking the Productivity Code"
+      },
+      {
+        "topic": "Productivity Code",
+        "metric": "90 day challenge results",
+        "value": "31% / 16x / $100M",
+        "comparison": "CRM activity lift, partner ROI, telecom pipeline",
+        "source": "Unlocking the Productivity Code"
+      },
+      {
+        "topic": "Habit 1 Drive",
+        "metric": "Very driven",
+        "value": "74% vs 34%",
+        "comparison": "The XP vs The Rest",
+        "source": "Unlocking the Productivity Code"
+      },
+      {
+        "topic": "Habit 1 Drive",
+        "metric": "Written goals",
+        "value": "82% vs 34%",
+        "comparison": "Top 10% vs bottom 10% (450,000 sellers)",
+        "source": "Unlocking the Productivity Code"
+      },
+      {
+        "topic": "Habit 1 Drive",
+        "metric": "Weekly accountability",
+        "value": "76% vs 43%",
+        "comparison": "Dominican University partner tracking study",
+        "source": "Unlocking the Productivity Code"
+      },
+      {
+        "topic": "Habit 2 Proactivity",
+        "metric": "Scheduled exercise compliance",
+        "value": "91% vs 38%",
+        "comparison": "Calendar plan vs control group (35% pamphlet)",
+        "source": "Unlocking the Productivity Code"
+      },
+      {
+        "topic": "Habit 2 Proactivity",
+        "metric": "Block GIA calendar time",
+        "value": "2.7x",
+        "comparison": "The XP vs The Rest",
+        "source": "Unlocking the Productivity Code"
+      },
+      {
+        "topic": "Habit 2 Proactivity",
+        "metric": "Positive self talk impact",
+        "value": "+32% / 2.4x",
+        "comparison": "Navy SEAL pass 25% to 33%; XP use 2.4x",
+        "source": "Unlocking the Productivity Code"
+      },
+      {
+        "topic": "Habit 3 Habits",
+        "metric": "Habits drive results",
+        "value": "~67% vs 12%",
+        "comparison": "Nearly two thirds of XP vs 12% of The Rest",
+        "source": "Unlocking the Productivity Code"
+      },
+      {
+        "topic": "Habit 3 Habits",
+        "metric": "When I Then I adherence",
+        "value": "79% vs 55%",
+        "comparison": "Medication study; XP pre plan triggers 3.2x",
+        "source": "Unlocking the Productivity Code"
+      },
+      {
+        "topic": "Habit 3 Habits",
+        "metric": "Workspace and monitors",
+        "value": "+35.5%",
+        "comparison": "Three monitor productivity lift; XP setup >50% vs <20%",
+        "source": "Unlocking the Productivity Code"
+      },
+      {
+        "topic": "Habit 3 Habits",
+        "metric": "Morning routine and GIA first",
+        "value": "4x",
+        "comparison": "XP starting with GIA; routine >50% vs 25%",
+        "source": "Unlocking the Productivity Code"
+      },
+      {
+        "topic": "Habit 4 TIME",
+        "metric": "Non value add hours daily",
+        "value": "4.3h / 3.4h / 2.7h",
+        "comparison": "Rest (2.4h target), XP (2.0h), Champs (1.6h)",
+        "source": "Unlocking the Productivity Code"
+      },
+      {
+        "topic": "Habit 4 TIME",
+        "metric": "Investment time share",
+        "value": "+46%",
+        "comparison": "More daily Investment time for XP vs The Rest",
+        "source": "Unlocking the Productivity Code"
+      },
+      {
+        "topic": "Habit 5 Say No",
+        "metric": "Keep a To Do Not list",
+        "value": "5.5x",
+        "comparison": "The XP vs The Rest",
+        "source": "Unlocking the Productivity Code"
+      },
+      {
+        "topic": "Habit 6 Distraction",
+        "metric": "Phone checks per day",
+        "value": "47 / 86",
+        "comparison": "All adults vs ages 18 to 24 (Deloitte 2017)",
+        "source": "Unlocking the Productivity Code"
+      },
+      {
+        "topic": "Habit 6 Distraction",
+        "metric": "Interruption cost",
+        "value": "11m / 23m15s",
+        "comparison": "Distracted every 11m; 23m15s to refocus; 2x errors",
+        "source": "Unlocking the Productivity Code"
+      },
+      {
+        "topic": "Habit 6 Distraction",
+        "metric": "Signal do not disturb",
+        "value": "1 in 3 vs <1 in 10",
+        "comparison": "XP vs The Rest; nearly 4x block distractions",
+        "source": "Unlocking the Productivity Code"
+      },
+      {
+        "topic": "Habit 7 Zone",
+        "metric": "Work in the zone regularly",
+        "value": "49% vs 19%",
+        "comparison": "XP 2.6x more likely; 3.8x long concentration",
+        "source": "Unlocking the Productivity Code"
+      },
+      {
+        "topic": "Habit 8 Energy",
+        "metric": "Sustain long term energy",
+        "value": ">50% vs 15%",
+        "comparison": "XP mindfulness >2x; active/fit 2x; treasured >2x",
+        "source": "Unlocking the Productivity Code"
+      },
+      {
+        "topic": "Habit 9 Recovery",
+        "metric": "Recover quickly when derailed",
+        "value": "42% vs 8%",
+        "comparison": "The XP vs The Rest (5.3x faster)",
+        "source": "Unlocking the Productivity Code"
+      },
+      {
+        "topic": "Habit 9 Recovery",
+        "metric": "Commitment contracts",
+        "value": "61% / 87%",
+        "comparison": "Referee +200% odds; stake +300% (400k contracts)",
+        "source": "Unlocking the Productivity Code"
+      }
+    ],
+    "externalReferences": [
+      {
+        "title": "RAIN Group Free Sales Tools Library",
+        "source": "RAIN Group",
+        "mappedLessons": "All Course 01 lessons",
+        "url": "https://www.rainsalestraining.com/blog/free-sales-tools",
+        "applicationNote": "Primary source directory where all Course 01 guides, infographics, and white papers were verified."
+      },
+      {
+        "title": "10 Essential Selling Skills",
+        "source": "RAIN Group Blog",
+        "mappedLessons": "Lessons 1, 2, 3, 4",
+        "url": "https://www.rainsalestraining.com/blog/10-essential-selling-skills",
+        "applicationNote": "Source of the five baseline buyer requirements and ten selling differentiators."
+      },
+      {
+        "title": "11 Sales Skills to Help You Cross the Finish Line",
+        "source": "RAIN Group Infographic",
+        "mappedLessons": "Lesson 5",
+        "url": "https://www.rainsalestraining.com/blog/infographic-11-sales-skills",
+        "applicationNote": "Global study of 1,004 sellers and sales managers detailing top performer gaps."
+      },
+      {
+        "title": "Getting Started with Sales Skills Assessments",
+        "source": "RAIN Group Guide",
+        "mappedLessons": "Lessons 2, 4, 5",
+        "url": "https://www.rainsalestraining.com/resources/sales-white-papers/sales-skills-assessments-ebook",
+        "applicationNote": "Uploaded PDF supporting assessment types, confidentiality, Top Performing Seller Model, and ROI scenario."
+      },
+      {
+        "title": "Unlocking the Productivity Code",
+        "source": "RAIN Group Ebook",
+        "mappedLessons": "Lesson 5",
+        "url": "https://www.rainsalestraining.com/resources/sales-white-papers/unlocking-the-productivity-code",
+        "applicationNote": "Uploaded PDF supporting the three keys, nine habits, TIME framework, energy triad, and distraction metrics."
+      }
+    ]
+  }
+}

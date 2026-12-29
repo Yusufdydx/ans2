@@ -1,0 +1,2579 @@
+{
+  "courseId": "02",
+  "courseNumber": "Course 02",
+  "title": "B2B Market Research & Prospect Identification",
+  "certificationTier": "Certification 2 · LEER Certified Sales Development Professional",
+  "version": "1.0",
+  "objective": "Equip learners to research markets, define ideal customer profiles, investigate companies before outreach, understand organisational structures, map senior decision makers, formulate sharp discovery questions, and maintain verified prospect databases.",
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "Market Research & Industry Intelligence",
+      "estimatedReadMinutes": 16,
+      "learningObjective": "Explain how commercial market research guides prospecting, segment industries into practical customer groups, read external trends using PESTEL, and evaluate which markets merit focused sales effort.",
+      "expectedOutcomes": [
+        "Separate useful commercial market research from endless unfocused browsing.",
+        "Divide a broad sector into clear customer segments with shared needs and buying habits.",
+        "Apply the six PESTEL forces to spot industry shifts senior leaders already care about.",
+        "Score a target market calmly on demand, pain severity, budget readiness, and access."
+      ],
+      "lessonRoadmap": [
+        {
+          "step": "Start",
+          "title": "Two lists, same Monday",
+          "summary": "See why a researched sector list beats calling random firms.",
+          "targetId": "sec-story"
+        },
+        {
+          "step": "Part 1",
+          "title": "Why markets got harder",
+          "summary": "Review verified data on longer cycles and larger committees.",
+          "targetId": "sec-0"
+        },
+        {
+          "step": "Part 2",
+          "title": "Spotting external shifts",
+          "summary": "Use the six PESTEL lenses leaders track every quarter.",
+          "targetId": "sec-1"
+        },
+        {
+          "step": "Part 3",
+          "title": "Segmenting the market",
+          "summary": "Narrow a noisy city down to reachable buyer groups.",
+          "targetId": "sec-2"
+        },
+        {
+          "step": "Part 4",
+          "title": "Judging attractiveness",
+          "summary": "Contrast weak spray approaches with disciplined intelligence.",
+          "targetId": "sec-3"
+        },
+        {
+          "step": "Apply",
+          "title": "Scenario & case study",
+          "summary": "Test market selection on logistics firms and clinic groups.",
+          "targetId": "sec-scenario"
+        },
+        {
+          "step": "Practice",
+          "title": "Exercise & 5 question quiz",
+          "summary": "Score three local sectors and confirm your mastery.",
+          "targetId": "sec-exercise"
+        }
+      ],
+      "openingStory": {
+        "title": "Two Monday mornings, two very different prospect lists",
+        "setup": [
+          "On a Monday morning in Lagos, two sales representatives sat down with the same target: book ten qualified conversations that month. Listen to the difference between dialling a random directory and researching one sector before picking up the phone."
+        ],
+        "sceneLabel": "Case conversation · Random directory call · Lagos",
+        "dialogue": [
+          {
+            "speaker": "Rep 1",
+            "role": "Sales representative",
+            "side": "other",
+            "text": "Good morning! We help businesses of all types improve customer communication and grow revenue. Is that something you are looking at this quarter?"
+          },
+          {
+            "speaker": "Business Owner",
+            "role": "Car wash owner",
+            "side": "buyer",
+            "text": "We are just a small car wash with one phone at the counter. I do not think that is for us, thanks."
+          },
+          {
+            "type": "divider",
+            "label": "Same morning · Focused clinic list"
+          },
+          {
+            "speaker": "Rep 2",
+            "role": "Sales representative",
+            "side": "rep",
+            "text": "Good morning, Dr. Bello. I noticed your dental group now operates three clinics across Lagos. I speak with a few growing multi branch practices about keeping patient enquiries organised as demand rises. Do you have two minutes, or am I catching you between patients?"
+          },
+          {
+            "speaker": "Dr. Bello",
+            "role": "Clinic Owner",
+            "side": "buyer",
+            "text": "I have two minutes before my next appointment. Go ahead."
+          },
+          {
+            "speaker": "Rep 2",
+            "role": "Sales representative",
+            "side": "rep",
+            "text": "I am not assuming anything is broken on your side, as every practice handles things differently. How do your three branches currently share phone and WhatsApp bookings between shifts?"
+          },
+          {
+            "speaker": "Dr. Bello",
+            "role": "Clinic Owner",
+            "side": "buyer",
+            "text": "Mostly each front desk manages its own handset and writes notes in the diary. It gets a bit messy when someone calls in the evening or asks at another branch, though we make it work. Why do you ask?"
+          }
+        ],
+        "conclusionTitle": "What just happened, and why this matters",
+        "conclusion": [
+          "Rep 1 called unrelated businesses with a vague pitch, so sixty calls produced sixty polite noes. Rep 2 studied one sector first, avoided claiming the clinic definitely had a problem, and simply asked a calm, informed question that fit the clinic's real world.",
+          "Even when you ask the right question, a buyer may say things run smoothly today, and that is fine. Market research simply ensures you speak to relevant businesses rather than guessing blindly. Let us examine how to read markets and group prospects sensibly."
+        ]
+      },
+      "sections": [
+        {
+          "partLabel": "Part 1 of 4 · Why research matters now",
+          "h2": "Why B2B markets reward informed sellers more than loud ones",
+          "shortLabel": "Why markets got harder",
+          "whyItMatters": "Modern buyers do not need another generic caller repeating brochure lines. Research explains why deals take longer and involve more voices than ever.",
+          "paragraphs": [
+            "Before choosing which companies to contact, step back and read the environment buyers operate inside. RAIN Group research on sales challenges shows that 85 percent of sales leaders now face more decision makers in every deal, and 43 percent report longer sales cycles. In software buying specifically, Gartner (2023) reports that 83 percent of buyers decide as a team, with C level executives sitting on 36 percent of buying teams and presidents or chief executives on 30 percent.",
+            "At the same time, companies notice a capability gap inside their own teams: 54 percent say their sellers lack the core consultative skills needed to consistently win business, and 64 percent of buyers report that a seller who educates them with new ideas strongly shapes their buying decision. Stepping into a sector with genuine industry intelligence immediately sets you apart from crowded competitors."
+          ],
+          "visual": {
+            "type": "barChart",
+            "title": "Fig. 1. Market pressures reshaping B2B prospect research",
+            "subtitle": "Verified survey percentages showing why sellers must prepare before reaching out.",
+            "ariaLabel": "Horizontal bar chart: 85 percent more decision makers, 83 percent software team buying, 64 percent buyers value new ideas, 54 percent doubt consultative skills, 43 percent longer sales cycles, 36 percent C level on buying team, 30 percent CEO on buying team",
+            "maxValue": 100,
+            "unit": "%",
+            "items": [
+              {
+                "label": "More decision makers per deal",
+                "value": 85,
+                "display": "85%"
+              },
+              {
+                "label": "Software buyers deciding as a team",
+                "value": 83,
+                "display": "83%"
+              },
+              {
+                "label": "Buyers valuing new seller ideas",
+                "value": 64,
+                "display": "64%",
+                "tone": "forest"
+              },
+              {
+                "label": "Firms doubting consultative skills",
+                "value": 54,
+                "display": "54%",
+                "tone": "rust"
+              },
+              {
+                "label": "Leaders seeing longer cycles",
+                "value": 43,
+                "display": "43%"
+              },
+              {
+                "label": "C level execs on software teams",
+                "value": 36,
+                "display": "36%"
+              },
+              {
+                "label": "CEO or president on teams",
+                "value": 30,
+                "display": "30%"
+              }
+            ],
+            "caption": "Sources: RAIN Group 9 Principles of Selling to Senior Executives (pp. 3 to 4), The C Suite Playbook (p. 20), 50 Powerful Sales Questions (p. 18), and Gartner (2023)."
+          },
+          "leadsTo": "Now that you see why unprepared outreach struggles, let us examine the six external forces senior leaders monitor across their industries."
+        },
+        {
+          "partLabel": "Part 2 of 4 · New section · External forces",
+          "h2": "Reading industry trends through the six PESTEL lenses",
+          "shortLabel": "Spotting external shifts",
+          "whyItMatters": "Executives rarely buy products in isolation; they react to regulation, inflation, shifting customer habits, and new technology.",
+          "paragraphs": [
+            "In The C Suite Playbook, RAIN Group highlights external factors as the very first concern shaping executive decisions. Using a simple PESTEL scan helps you spot real industry pressures before you ever send an email. Instead of opening with what you sell, you connect your message to a force already sitting on the leader's desk."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "Fig. 2. Six external forces to scan inside any target industry",
+            "subtitle": "Adapted from the PESTEL overview in The C Suite Playbook (page 8).",
+            "headers": [
+              "Factor",
+              "What to investigate",
+              "Example commercial trigger"
+            ],
+            "rows": [
+              [
+                "Political",
+                "Business policy, tax rules, trade terms, or licensing.",
+                "New regional licensing raises reporting duties for importers."
+              ],
+              [
+                "Economic",
+                "Inflation, exchange rates, interest rates, or demand shifts.",
+                "Tighter margins force retail chains to stop leaking enquiries."
+              ],
+              [
+                "Social",
+                "Demographics, buyer habits, and cultural expectations.",
+                "Patients expect fast WhatsApp booking replies after working hours."
+              ],
+              [
+                "Technological",
+                "Automation, digital tools, online channels, and AI adoption.",
+                "Competitors adopt shared messaging queues and faster follow up."
+              ],
+              [
+                "Environmental",
+                "Sustainability rules, energy costs, or supply resilience.",
+                "Fuel price rises push courier firms toward tighter route scheduling."
+              ],
+              [
+                "Legal",
+                "Consumer law, labour rules, safety standards, and privacy.",
+                "Strict data protection pushes clinics off shared personal phones."
+              ]
+            ],
+            "caption": "Source: RAIN Group, The C Suite Playbook: Essential Strategies for Selling to Senior Executives, page 8."
+          },
+          "leadsTo": "Once you understand the wider pressures shaping an industry, the next step is breaking that broad market into clear, manageable customer segments."
+        },
+        {
+          "partLabel": "Part 3 of 4 · Market segmentation",
+          "h2": "Turning a broad industry into focused customer segments",
+          "shortLabel": "Segmenting the market",
+          "whyItMatters": "Trying to speak to every company at once weakens your message. Smaller segments share similar pain, jargon, and buying proof.",
+          "paragraphs": [
+            "Market segmentation groups businesses with common characteristics so your research, examples, and outreach stay sharp. You can segment by sector (private healthcare, logistics, education), by size (single site owner versus multi branch group), by geography (one commercial district or corridor), or by operational maturity (still tracking enquiries manually versus already using digital software).",
+            "Follow the four step funnel below whenever you enter a new commercial territory. Each stage trims distractions so your weekly hours go strictly toward realistic commercial opportunities."
+          ],
+          "visual": {
+            "type": "flow",
+            "title": "Fig. 3. From broad market observation to a focused prospect segment",
+            "subtitle": "Narrow down systematically before spending time researching individual contacts.",
+            "steps": [
+              {
+                "label": "Step 1",
+                "title": "Scan wide sectors",
+                "detail": "List three or four industries where your solution solves a costly daily problem."
+              },
+              {
+                "label": "Step 2",
+                "title": "Spot live trends",
+                "detail": "Check growth, customer complaints, digital shifts, and regulatory changes."
+              },
+              {
+                "label": "Step 3",
+                "title": "Group similar firms",
+                "detail": "Cluster companies by size, branch count, service model, and region."
+              },
+              {
+                "label": "Step 4",
+                "title": "Pick top segment",
+                "detail": "Choose one segment with clear urgency, reachable buyers, and strong fit."
+              }
+            ],
+            "caption": "Practical B2B market segmentation sequence for territory planning."
+          },
+          "leadsTo": "Picking the right segment still takes discipline. Compare random list building against real market intelligence next."
+        },
+        {
+          "partLabel": "Part 4 of 4 · Evaluating attractiveness",
+          "h2": "Judging whether a market segment deserves your selling time",
+          "shortLabel": "Judging attractiveness",
+          "whyItMatters": "Hours spent chasing slow, low budget sectors cannot be recovered. Comparing attractiveness early protects your monthly quota.",
+          "paragraphs": [
+            "A strong segment passes four simple checks: the pain happens frequently enough to matter, buyers possess realistic budgets to fix it, you can reach decision makers lawfully through known channels, and existing competitors leave room to differentiate on service or insight. Competitor awareness also keeps you honest about pricing, reputation, and where alternatives disappoint customers."
+          ],
+          "visual": {
+            "type": "balance",
+            "title": "Fig. 4. Shallow list buying versus genuine market intelligence",
+            "subtitle": "Notice how upfront research saves dozens of wasted prospecting hours.",
+            "pivotLabel": "versus",
+            "left": {
+              "title": "Shallow list grabbing",
+              "items": [
+                "Mixes unrelated sectors inside one noisy spreadsheet.",
+                "Ignores whether firms actually feel the problem today.",
+                "Produces generic scripts buyers delete immediately.",
+                "Drains confidence through high rejection rates."
+              ]
+            },
+            "right": {
+              "title": "Disciplined market intelligence",
+              "items": [
+                "Focuses on one clear segment with shared pressures.",
+                "Connects outreach to live industry or regulatory shifts.",
+                "Equips you with credible peer stories and benchmarks.",
+                "Creates warmer replies and shorter discovery calls."
+              ]
+            },
+            "caption": "Commercial comparison illustrating why preparation precedes outreach volume."
+          },
+          "leadsTo": "Apply this thinking right away in a logistics scenario, an ANASORT sector selection case, a short market scorecard exercise, and five quiz questions."
+        }
+      ],
+      "sampleScenario": {
+        "title": "Choosing between three competing city sectors",
+        "context": "A new BDR meets her sales manager to decide which local sector deserves first focus for digital dispatch and customer messaging software.",
+        "dialogue": [
+          {
+            "speaker": "Sales Manager",
+            "side": "buyer",
+            "line": "We have three possible segments this quarter: independent corner shops, mid sized courier firms handling daily ecommerce drops, or large national oil companies. Where do you start?"
+          },
+          {
+            "speaker": "ANASORT Rep",
+            "side": "rep",
+            "line": "Independent corner shops rarely hold budget or complex shift handovers. National oil companies bring multi year tender cycles that stall early pipeline."
+          },
+          {
+            "speaker": "Sales Manager",
+            "side": "buyer",
+            "line": "So why do mid sized courier firms win your priority slot?"
+          },
+          {
+            "speaker": "ANASORT Rep",
+            "side": "rep",
+            "line": "Recipients chase delivery updates on chat every single day, operations directors are reachable directly, and buying decisions close within weeks rather than years."
+          },
+          {
+            "speaker": "Sales Manager",
+            "side": "buyer",
+            "line": "Strong commercial judgement. Focus week one on twenty verified regional couriers and track every discovery trigger."
+          }
+        ],
+        "takeaway": "Score market attractiveness by urgency, budget reality, and decision speed so you invest effort where momentum is fastest."
+      },
+      "caseStudy": {
+        "context": "Light ANASORT application",
+        "title": "Spotting high enquiry pressure in multi branch healthcare",
+        "paragraphs": [
+          "When evaluating target sectors for ANASORT, the team reviewed service industries handling high volumes of daily WhatsApp messages, social enquiries, and incoming phone calls. Single chair salons answered most enquiries during quiet gaps, whereas multi branch dental, optical, and diagnostic clinics faced missed calls and unanswered bookings across rotating shifts, evening ads, and multiple locations.",
+          "Applying a simple social and legal scan highlighted two strong triggers: patients expecting instant mobile confirmation, and clinic owners worrying about patient details sitting inside individual staff handsets. That segment offered both sharp operational pain and clear executive urgency."
+        ]
+      },
+      "practicalExercise": {
+        "title": "Score three potential B2B sectors",
+        "prompt": "Pick three local business sectors you could realistically approach and evaluate each one calmly before making a single call.",
+        "steps": [
+          "Write two real external trends affecting each sector using any two PESTEL factors.",
+          "Rate each sector from one to five on pain frequency, budget readiness, reachability of leaders, and competitor crowding.",
+          "Choose the highest scoring sector and define one narrow segment (for example private schools with two or more campuses).",
+          "Write one concise sentence explaining why you selected that segment over the other two."
+        ],
+        "deliverable": "A short three sector market scorecard with one chosen priority segment."
+      },
+      "knowledgeCheck": [
+        {
+          "question": "According to RAIN Group research, what percentage of sales leaders face challenges due to more decision makers per deal?",
+          "options": [
+            "30%",
+            "43%",
+            "64%",
+            "85%"
+          ],
+          "correctIndex": 3,
+          "explanation": "Eighty five percent of sales leaders report challenges caused by a rising number of decision makers involved in each deal, while 43 percent report longer sales cycles."
+        },
+        {
+          "question": "Which letter in PESTEL covers data protection rules, labour regulations, and consumer compliance?",
+          "options": [
+            "Economic",
+            "Technological",
+            "Legal",
+            "Social"
+          ],
+          "correctIndex": 2,
+          "explanation": "Legal factors include consumer law, employment law, safety rules, and data protection standards that directly affect how organisations buy and store information."
+        },
+        {
+          "question": "What does Gartner (2023) report about how software buyers make purchasing decisions?",
+          "options": [
+            "CEOs are never involved in software purchases.",
+            "83 percent make purchasing decisions as a team.",
+            "Only 15 percent buy as a team.",
+            "Single managers approve 95 percent of software deals alone."
+          ],
+          "correctIndex": 1,
+          "explanation": "Gartner found 83 percent of software buyers purchase as a team, with C level executives on 36 percent of buying teams and presidents or CEOs on 30 percent."
+        },
+        {
+          "question": "What share of companies in the 50 Powerful Sales Questions guide say they doubt their sellers hold strong core consultative skills?",
+          "options": [
+            "75%",
+            "54%",
+            "36%",
+            "20%"
+          ],
+          "correctIndex": 1,
+          "explanation": "Fifty four percent of companies do not believe their sellers possess the core consultative selling skills needed to consistently find and win business."
+        },
+        {
+          "question": "Why is choosing one focused customer segment better than calling unrelated industries in one list?",
+          "options": [
+            "It eliminates rejections completely during first round cold telephone calls.",
+            "Shared pressures let you bring sharper insights, proof, and questions.",
+            "It removes the requirement to verify contact emails and job titles first.",
+            "It stops competing vendors from publishing transparent fee schedules online."
+          ],
+          "correctIndex": 1,
+          "explanation": "When prospects share similar daily problems and trends, your preparation compounds across every conversation instead of starting from scratch each time."
+        }
+      ],
+      "summary": "Smart B2B selling begins before the first call. Read industry pressures through PESTEL, respect how complex buying groups have become, divide broad markets into tight segments, and invest your hours where pain, budget, and buyer access align."
+    },
+    {
+      "lessonNumber": 2,
+      "title": "Ideal Customer Profiles & Targeting",
+      "estimatedReadMinutes": 16,
+      "learningObjective": "Build a practical Ideal Customer Profile (ICP), distinguish ideal fits from poor fits using clear exclusion criteria, tailor outreach to seniority levels, and judge commercial suitability against an executive hurdle rate.",
+      "expectedOutcomes": [
+        "Define every core building block of a clear, testable Ideal Customer Profile.",
+        "Use firm exclusion criteria to disqualify poor fit companies early without guilt.",
+        "Explain why customised relevance and ROI proof unlock more meetings as seniority rises.",
+        "Evaluate whether an opportunity meets a senior buyer's hurdle rate before investing weeks."
+      ],
+      "lessonRoadmap": [
+        {
+          "step": "Start",
+          "title": "The giant deal that drained Q2",
+          "summary": "See why chasing a famous wrong fit hurts more than hearing no.",
+          "targetId": "sec-story"
+        },
+        {
+          "step": "Part 1",
+          "title": "Building your ICP",
+          "summary": "Capture industry, size, maturity, location, and pain signals.",
+          "targetId": "sec-0"
+        },
+        {
+          "step": "Part 2",
+          "title": "Why tailoring wins meetings",
+          "summary": "Check buyer data across C level, directors, and managers.",
+          "targetId": "sec-1"
+        },
+        {
+          "step": "Part 3",
+          "title": "Disqualifying poor fits",
+          "summary": "Apply four clean filters before spending proposal time.",
+          "targetId": "sec-2"
+        },
+        {
+          "step": "Part 4",
+          "title": "The executive hurdle rate",
+          "summary": "See why a 10x ROI offer can still be politely declined.",
+          "targetId": "sec-3"
+        },
+        {
+          "step": "Apply",
+          "title": "Scenario & case study",
+          "summary": "Score two school enquiries and spot a bad fit early.",
+          "targetId": "sec-scenario"
+        },
+        {
+          "step": "Practice",
+          "title": "Exercise & 5 question quiz",
+          "summary": "Write a complete ICP card and test your judgement.",
+          "targetId": "sec-exercise"
+        }
+      ],
+      "openingStory": {
+        "title": "The famous logo that consumed an entire quarter",
+        "setup": [
+          "When a huge manufacturing conglomerate agreed to speak with a small business software team, everyone celebrated. Compare chasing a tempting mismatch for twelve weeks versus politely checking fit criteria in week one."
+        ],
+        "sceneLabel": "Case conversation · Week twelve rejection · Manufacturing conglomerate",
+        "dialogue": [
+          {
+            "speaker": "Procurement Lead",
+            "role": "Manufacturing Group",
+            "side": "buyer",
+            "text": "Thanks for putting the revised proposal together and flying out twice. Our committee reviewed everything yesterday, and I wanted to give you an honest final answer today."
+          },
+          {
+            "speaker": "Sales Rep",
+            "role": "Software Team",
+            "side": "other",
+            "text": "Of course! We customised three dashboards and knocked hours off the launch plan, so I hope we are ready to confirm the pilot."
+          },
+          {
+            "speaker": "Procurement Lead",
+            "role": "Manufacturing Group",
+            "side": "buyer",
+            "text": "Unfortunately not. Corporate policy requires twenty four hour onsite engineering support across four countries. Because your team operates remotely from one office, security cannot approve you under any pricing model."
+          },
+          {
+            "speaker": "Sales Rep",
+            "role": "Software Team",
+            "side": "other",
+            "text": "Oh no... we spent eleven weeks on this logo while twenty smaller regional firms sat waiting for follow ups."
+          },
+          {
+            "type": "divider",
+            "label": "Contrast · Next large enquiry · Fit checked politely inside the first fifteen minutes"
+          },
+          {
+            "speaker": "Sales Rep",
+            "role": "Software Team",
+            "side": "rep",
+            "text": "We are flattered you reached out, and I would love to see whether we can genuinely help. Before either side invests weeks in custom demos, may I check one quick fit requirement? We deliver best for remote friendly teams of ten to two hundred staff — does your policy require dedicated twenty four hour onsite engineers inside each country?"
+          },
+          {
+            "speaker": "Procurement Lead",
+            "role": "Manufacturing Group",
+            "side": "buyer",
+            "text": "Yes, for our core plants that is mandatory. We could not make an exception."
+          },
+          {
+            "speaker": "Sales Rep",
+            "role": "Software Team",
+            "side": "rep",
+            "text": "Thank you for saving us both months of meetings — honesty now helps everyone. Since we cannot meet that onsite requirement honestly, we are not the right fit for the core plants, though I am happy to suggest two providers who specialise in onsite global support. If your smaller regional spin off office ever needs a nimble remote inbox, let us reconnect then."
+          },
+          {
+            "speaker": "Procurement Lead",
+            "role": "Manufacturing Group",
+            "side": "buyer",
+            "text": "That honesty is genuinely refreshing. Most vendors hide limits until month three. I will actually forward your contact directly to our regional spin off director next week."
+          }
+        ],
+        "conclusionTitle": "What just happened, and why this lesson starts here",
+        "conclusion": [
+          "Nothing broke in week twelve — the fit was simply missing in week one. Famous logos tempt sellers into ignoring disqualifiers, silently starving twenty ideal mid sized buyers who actually needed them.",
+          "A sharp Ideal Customer Profile gives you the confidence to walk away politely from poor fits early and spend every week with accounts you can serve extraordinarily well."
+        ]
+      },
+      "sections": [
+        {
+          "partLabel": "Part 1 of 4 · ICP building blocks",
+          "h2": "What belongs inside a practical Ideal Customer Profile",
+          "shortLabel": "Building your ICP",
+          "whyItMatters": "Without written criteria, every company feels like a possible customer. An ICP turns vague intuition into clear targeting standards anyone on the team can follow.",
+          "paragraphs": [
+            "An Ideal Customer Profile describes the exact type of organisation most likely to gain strong value from what you sell, buy smoothly, stay loyal, and recommend you to peers. Notice that an ICP describes the company first, before you start naming individual contacts.",
+            "Build it using observable facts you can verify quickly from a website, directory, or public profile rather than wishful guesses. Include the indicators of operational pain that show a firm actually needs change right now."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "Fig. 1. Core building blocks of a B2B Ideal Customer Profile",
+            "subtitle": "Use verifiable company traits so prospecting lists stay sharp and consistent.",
+            "headers": [
+              "ICP dimension",
+              "Questions to answer",
+              "Example marker"
+            ],
+            "rows": [
+              [
+                "Target industry",
+                "Which sectors gain the fastest measurable return?",
+                "Private healthcare, multi site schools, courier networks."
+              ],
+              [
+                "Company size",
+                "How many staff, branches, or monthly orders signal fit?",
+                "15 to 250 employees or 2 to 12 operating locations."
+              ],
+              [
+                "Business maturity",
+                "How stable and established are their operations?",
+                "Operating 3+ years with active digital marketing spend."
+              ],
+              [
+                "Geography",
+                "Where can you sell, onboard, and support reliably?",
+                "Major metro hubs served by local onboarding specialists."
+              ],
+              [
+                "Pain indicators",
+                "Which public clues suggest active operational strain?",
+                "Hiring reception staff, running ads to personal mobile chat."
+              ],
+              [
+                "Buying readiness",
+                "Can they realistically fund, adopt, and sustain the solution?",
+                "Active leadership team, standard software budget, clear owner."
+              ],
+              [
+                "Exclusion rules",
+                "Which traits mean immediate polite disqualification?",
+                "Solo hobby shops, mandatory global tender rules, zero inbox pain."
+              ]
+            ],
+            "caption": "Structured targeting template combining commercial suitability and operational fit."
+          },
+          "leadsTo": "Knowing who fits is half the battle. Next, verify why customising your message to buyer seniority dramatically lifts meeting acceptance."
+        },
+        {
+          "partLabel": "Part 2 of 4 · New section · Relevance data",
+          "h2": "Why tailored content and ROI cases unlock senior meetings",
+          "shortLabel": "Why tailoring wins meetings",
+          "whyItMatters": "The higher up the organisation you target, the less patience buyers have for generic templates. Relevance directly drives calendar replies.",
+          "paragraphs": [
+            "Research from RAIN Group Center for Sales Research (Top Performance in Sales Prospecting, cited inside both 9 Principles and The C Suite Playbook) shows exactly what persuades busy buyers to accept a meeting. Every seniority level values personalisation and financial clarity, yet the demand rises sharply inside executive offices.",
+            "Among C level and VP buyers, 75 percent strongly agree that 100 percent customised content influences them to take a meeting, and 75 percent strongly agree ROI cases do the same. Compare that with directors and managers in the chart below. Precise targeting makes true customisation possible because you spend time writing sharp messages for fewer, better accounts."
+          ],
+          "visual": {
+            "type": "groupedBarChart",
+            "title": "Fig. 2. Content that influences buyers to accept a meeting",
+            "subtitle": "Share strongly agreeing each factor convinces them to meet or connect.",
+            "ariaLabel": "Grouped horizontal bar chart: C level and VP 75 percent customised and 75 percent ROI cases, Directors 71 percent customised and 64 percent ROI cases, Managers 63 percent customised and 59 percent ROI cases",
+            "seriesLabels": [
+              "100% customised content",
+              "ROI cases"
+            ],
+            "maxValue": 100,
+            "unit": "%",
+            "groups": [
+              {
+                "label": "C level and VP buyers",
+                "a": 75,
+                "b": 75
+              },
+              {
+                "label": "Directors",
+                "a": 71,
+                "b": 64
+              },
+              {
+                "label": "Managers",
+                "a": 63,
+                "b": 59
+              }
+            ],
+            "caption": "Source: RAIN Group Center for Sales Research, Top Performance in Sales Prospecting (C Suite Playbook, pp. 16 and 21)."
+          },
+          "leadsTo": "Because custom research takes real effort, protecting your energy requires strong exclusion rules that filter out poor fits early."
+        },
+        {
+          "partLabel": "Part 3 of 4 · Exclusion discipline",
+          "h2": "Four clean filters for disqualifying poor fit prospects early",
+          "shortLabel": "Disqualifying poor fits",
+          "whyItMatters": "Saying no quickly to a poor fit prospect is not failure; it is professional discipline that frees time for winnable deals.",
+          "paragraphs": [
+            "Every week beginners keep weak opportunities on their sheet hoping they magically turn into revenue. Strong sales professionals define disqualification rules in advance so decisions stay objective and calm."
+          ],
+          "visual": {
+            "type": "shieldLayers",
+            "title": "Fig. 3. Four exclusion filters protecting your pipeline quality",
+            "subtitle": "If an account clearly fails these checks, park it politely and move forward.",
+            "layers": [
+              {
+                "label": "Filter 1",
+                "title": "Capability mismatch",
+                "detail": "They demand features, licences, or round the clock onsite support you do not offer."
+              },
+              {
+                "label": "Filter 2",
+                "title": "Economics mismatch",
+                "detail": "Their expected return is too small to justify setup cost, fees, or onboarding effort."
+              },
+              {
+                "label": "Filter 3",
+                "title": "Zero urgency",
+                "detail": "Leadership sees no active problem and only wants free educational quotes."
+              },
+              {
+                "label": "Filter 4",
+                "title": "Values or risk clash",
+                "detail": "Unethical practices, chronic non payment history, or hostile treatment of staff."
+              }
+            ],
+            "caption": "Objective qualification guardrails preventing wasted sales cycles."
+          },
+          "leadsTo": "Even when an account fits technically, senior leaders apply one more filter you must spot early: their personal hurdle rate."
+        },
+        {
+          "partLabel": "Part 4 of 4 · New section · Executive threshold",
+          "h2": "Passing the senior executive hurdle rate with clear impact",
+          "shortLabel": "The executive hurdle rate",
+          "whyItMatters": "A deal that looks exciting to a salesperson can still look too small to a chief executive balancing huge quarterly priorities.",
+          "paragraphs": [
+            "In The C Suite Playbook (page 10), RAIN Group defines the hurdle rate as the minimum return on investment or business impact required for an executive to prioritise time and budget on an initiative. A seller once pitched a two million dollar investment projected to deliver twenty million dollars in six months — a ten times return — yet the executive still declined. Why? In her words: she was busy solving fifty million dollar problems.",
+            "Similarly, the Buyer Change Blueprint example (page 24) shows how strong commercial cases connect operational shifts directly to measurable executive outcomes across win rate, order value, quota achievement, pipeline, and account growth."
+          ],
+          "visual": {
+            "type": "impactBoard",
+            "title": "Fig. 4. Hurdle rate reality and Buyer Change Blueprint metrics",
+            "subtitle": "Examples from The C Suite Playbook showing how executives weigh scale and measurable outcomes.",
+            "columns": [
+              {
+                "title": "Hurdle rate example (p. 10)",
+                "items": [
+                  {
+                    "label": "Proposed investment",
+                    "value": "$2M"
+                  },
+                  {
+                    "label": "Projected 6 month return",
+                    "value": "$20M (10x)"
+                  },
+                  {
+                    "label": "Executive's real focus",
+                    "value": "$50M goals"
+                  },
+                  {
+                    "label": "Decision",
+                    "value": "Declined"
+                  }
+                ]
+              },
+              {
+                "title": "Change intensity drivers (p. 25)",
+                "highlight": true,
+                "items": [
+                  {
+                    "label": "Factor 1",
+                    "value": "Desire"
+                  },
+                  {
+                    "label": "Factor 2",
+                    "value": "Difficulty"
+                  },
+                  {
+                    "label": "Factor 3",
+                    "value": "Perceived risk"
+                  },
+                  {
+                    "label": "Seller goal",
+                    "value": "Make it safe"
+                  }
+                ]
+              },
+              {
+                "title": "Blueprint example (p. 24)",
+                "items": [
+                  {
+                    "label": "Win rate / AOV",
+                    "value": "+11% / +6%"
+                  },
+                  {
+                    "label": "Quota achievement",
+                    "value": "+15%"
+                  },
+                  {
+                    "label": "Pipeline / growth",
+                    "value": "2x / +30%"
+                  },
+                  {
+                    "label": "Illustrative margin goal",
+                    "value": "$100M"
+                  }
+                ]
+              }
+            ],
+            "caption": "Source: RAIN Group, The C Suite Playbook, pages 10, 24, and 25."
+          },
+          "leadsTo": "See how clean targeting plays out inside a school comparison, an ANASORT clinic qualification case, your ICP card exercise, and five quiz questions."
+        }
+      ],
+      "sampleScenario": {
+        "title": "Scoring two inbound school enquiries side by side",
+        "context": "Two inbound school enquiries arrive in the same week. An experienced rep walks a colleague through qualifying both against the Ideal Customer Profile.",
+        "dialogue": [
+          {
+            "speaker": "Junior Rep",
+            "side": "buyer",
+            "line": "Both enquiries asked for pricing today. Should I book full product demos for the weekend tutoring club and the three campus school?"
+          },
+          {
+            "speaker": "Senior Rep",
+            "side": "rep",
+            "line": "Compare both against our ICP first. The tutoring club is one founder handling eight messages a day on a single phone. They do not yet have team handover pain or budget capacity."
+          },
+          {
+            "speaker": "Junior Rep",
+            "side": "buyer",
+            "line": "Whereas the three campus school runs paid social ads and has four receptionists juggling phone, email, and WhatsApp separately."
+          },
+          {
+            "speaker": "Senior Rep",
+            "side": "rep",
+            "line": "Exactly. Prioritise discovery with the three campus school where measurable admissions loss justifies our platform, and send the tutoring founder a polite honest note suggesting a simpler low cost option until enrolment grows."
+          }
+        ],
+        "takeaway": "Strict ICP scoring protects your calendar for strong fit accounts while earning goodwill from smaller enquiries you decline honestly."
+      },
+      "caseStudy": {
+        "context": "Light ANASORT application",
+        "title": "Refining ANASORT clinic targeting after thirty early calls",
+        "paragraphs": [
+          "During an early outreach sprint, ANASORT representatives noticed that tiny single room clinics appreciated the idea of a shared inbox and automated call backup yet rarely moved past curiosity because one receptionist could easily watch the desk phone alone. By contrast, growing multi branch clinics spending monthly on local ads immediately recognised the cost of unanswered evening chats and missed phone calls.",
+          "Adding one clear ICP marker — two or more active locations or paid social advertising — doubled the rate of meaningful discovery calls without adding a single extra hour to the workweek."
+        ]
+      },
+      "practicalExercise": {
+        "title": "Draft a one page Ideal Customer Profile card",
+        "prompt": "Build an actionable ICP card for a real B2B product or service (such as ANASORT Unified Inbox, business solar power, or staff payroll software).",
+        "steps": [
+          "Fill out target industry, company size, maturity, and geographic region with specific observable ranges.",
+          "List three public clues that suggest a prospect is actively experiencing operational pain right now.",
+          "Write three firm exclusion rules describing companies you will politely skip or disqualify.",
+          "Draft one short question you could send before a meeting to uncover the leader's hurdle rate."
+        ],
+        "deliverable": "A plain one page ICP card ready for peer feedback."
+      },
+      "knowledgeCheck": [
+        {
+          "question": "In the Top Performance in Sales Prospecting research, what percentage of C level and VP buyers strongly agree 100 percent customised content influences them to take a meeting?",
+          "options": [
+            "75%",
+            "71%",
+            "59%",
+            "43%"
+          ],
+          "correctIndex": 0,
+          "explanation": "Seventy five percent of C level and VP buyers strongly agree both 100 percent customised content and ROI cases influence them to accept a meeting, compared with 71% and 64% for directors and 63% and 59% for managers."
+        },
+        {
+          "question": "In The C Suite Playbook hurdle rate example, why did the senior executive decline a 10x ROI proposal ($2M yielding $20M)?",
+          "options": [
+            "She only approved proposals submitted by long standing personal friends.",
+            "She prioritised $50M problems, so $20M fell below her hurdle rate.",
+            "She distrusted every vendor spreadsheet regardless of supporting proof.",
+            "The projected payback timeline stretched well beyond ten full years."
+          ],
+          "correctIndex": 1,
+          "explanation": "Even an attractive return can fail an executive's strategic filter if it does not move the needle on their biggest priorities."
+        },
+        {
+          "question": "Which statement best describes exclusion criteria inside an Ideal Customer Profile?",
+          "options": [
+            "Clear rules disqualifying poor fits early to protect selling hours.",
+            "An internal roster of rival suppliers your leadership prefers to avoid.",
+            "Confidential Friday pricing concessions reserved for urgent signatures.",
+            "A standard telephone script for pressuring undecided executive buyers."
+          ],
+          "correctIndex": 0,
+          "explanation": "Exclusion criteria protect your calendar and win rate by making disqualification calm, objective, and consistent."
+        },
+        {
+          "question": "According to page 25 of The C Suite Playbook, which three factors govern how intensely a buyer pursues change?",
+          "options": [
+            "Competitor age, flagship office size, and regional travel distance.",
+            "Lowest quoted price, catchy tagline, and visual strength of your logo.",
+            "Daily cold call volume, short email length, and total slide count.",
+            "Desire for change, difficulty of getting there, and perceived risk."
+          ],
+          "correctIndex": 3,
+          "explanation": "Change intensity rises when desire is strong, the path feels simple and achievable, and perceived risk of failure is low."
+        },
+        {
+          "question": "Which clue is a strong operational pain indicator for a multi branch service clinic?",
+          "options": [
+            "Operating for ten years locally with minimal digital ad activity.",
+            "Repainting the exterior clinic building and updating street signage.",
+            "Publishing a founder weekend hobby profile inside a local magazine.",
+            "Running paid chat ads while hiring extra reception staff to cope."
+          ],
+          "correctIndex": 3,
+          "explanation": "Paid ads combined with hiring front desk staff strongly indicate rising message volume and potential handover strain."
+        }
+      ],
+      "summary": "Targeting well beats working harder. Document observable ICP traits, enforce honest exclusion rules, understand why customised ROI proof rises in importance with seniority, and check every big opportunity against the buyer's hurdle rate."
+    },
+    {
+      "lessonNumber": 3,
+      "title": "Business Research & Intelligence Gathering",
+      "estimatedReadMinutes": 17,
+      "learningObjective": "Investigate a specific company thoroughly before outreach using the six call planning questions, interpret executive priorities and meeting context, build the five cases for change, and verify source credibility.",
+      "expectedOutcomes": [
+        "Complete a crisp six question pre call plan before contacting any high value account.",
+        "Connect company news, websites, and growth signals to the six areas senior leaders care about.",
+        "Prepare differently for a seller driven meeting versus a buyer driven meeting.",
+        "Draft the four value offer questions and five persuasive cases grounded in verified facts."
+      ],
+      "lessonRoadmap": [
+        {
+          "step": "Start",
+          "title": "Twenty minutes that beat a script",
+          "summary": "Watch how reading one hiring post reshaped an entire call.",
+          "targetId": "sec-story"
+        },
+        {
+          "step": "Part 1",
+          "title": "Six planning questions",
+          "summary": "Walk through the complete pre call research checklist.",
+          "targetId": "sec-0"
+        },
+        {
+          "step": "Part 2",
+          "title": "Six executive priorities",
+          "summary": "Map what to look for inside websites, news, and reports.",
+          "targetId": "sec-1"
+        },
+        {
+          "step": "Part 3",
+          "title": "Who called the meeting?",
+          "summary": "Tailor preparation for seller driven versus buyer driven talks.",
+          "targetId": "sec-2"
+        },
+        {
+          "step": "Part 4",
+          "title": "Four offers & five cases",
+          "summary": "Build credible cases for Priorities, Approaches, ROI, Now, and You.",
+          "targetId": "sec-3"
+        },
+        {
+          "step": "Part 5",
+          "title": "Disarming mistrust",
+          "summary": "Use verified sources to remove the three forms of doubt.",
+          "targetId": "sec-4"
+        },
+        {
+          "step": "Apply",
+          "title": "Scenario & case study",
+          "summary": "Prepare for a logistics director and a school campus launch.",
+          "targetId": "sec-scenario"
+        },
+        {
+          "step": "Practice",
+          "title": "Exercise & 5 question quiz",
+          "summary": "Complete a live company dossier and check your recall.",
+          "targetId": "sec-exercise"
+        }
+      ],
+      "openingStory": {
+        "title": "The job advert that opened the director’s calendar",
+        "setup": [
+          "Before writing to the managing director of a regional pharmacy chain, Ada spent twelve minutes scanning the website and live job adverts. Compare sending a generic cold pitch versus opening with verified public research clues."
+        ],
+        "sceneLabel": "Case conversation · Generic cold pitch · Regional pharmacy chain",
+        "dialogue": [
+          {
+            "speaker": "Generic Rep",
+            "role": "Outbound Caller",
+            "side": "other",
+            "text": "Good morning, Mrs. Okafor! Our innovative cloud platform helps leading retail companies unlock synergy, boost productivity, and transform customer experiences with award winning analytics. Can we book thirty minutes this week to show you our full feature deck?"
+          },
+          {
+            "speaker": "Mrs. Okafor",
+            "role": "Managing Director",
+            "side": "buyer",
+            "text": "No thank you, we are not reviewing any software at the moment. Please take me off your list."
+          },
+          {
+            "type": "divider",
+            "label": "Contrast · Same director · Ada references real public clues from job adverts"
+          },
+          {
+            "speaker": "Ada",
+            "role": "Sales Representative",
+            "side": "rep",
+            "text": "Good morning, Mrs. Okafor. Congratulations on opening your fourth branch, and I noticed on LinkedIn you are also hiring both an Evening Customer Care Representative and a Branch Inventory Coordinator. When teams expand past three sites, enquiry handovers across phone and WhatsApp sometimes get tricky — is that on your radar right now, or does the new hire cover everything?"
+          },
+          {
+            "speaker": "Mrs. Okafor",
+            "role": "Managing Director",
+            "side": "buyer",
+            "text": "Thank you for actually checking our expansion before writing, Ada. We are fairly stretched preparing for the new opening, so I cannot promise any software change this month, though evening handovers are on our minds."
+          },
+          {
+            "speaker": "Ada",
+            "role": "Sales Representative",
+            "side": "rep",
+            "text": "Completely understand — opening a fourth site keeps everyone flat out, and there is zero pressure to change anything right now. If it helps during your hiring plan, I could share a short fifteen minute comparison of how other growing pharmacy groups structured evening rotas across four branches before adding extra shifts. Would Wednesday at ten suit, or prefer a one page checklist by email?"
+          },
+          {
+            "speaker": "Mrs. Okafor",
+            "role": "Managing Director",
+            "side": "buyer",
+            "text": "Fifteen minutes on Wednesday at ten actually works nicely. Send a short invite and keep it strictly focused on how four branch handovers work."
+          }
+        ],
+        "conclusionTitle": "What just happened, and why this lesson starts here",
+        "conclusion": [
+          "Generic flattery triggers instant delete reflex. Mrs. Okafor did not magically promise a purchase; she rewarded twelve minutes of honest homework with a genuine executive meeting because Ada tied her note to visible expansion clues.",
+          "In this lesson, you learn exactly which public business signals — hiring adverts, new branches, funding, leadership shifts — reveal timely reasons to start a respectful conversation."
+        ]
+      },
+      "sections": [
+        {
+          "partLabel": "Part 1 of 5 · Pre call planning",
+          "h2": "Six research questions to answer before every high value call",
+          "shortLabel": "Six planning questions",
+          "whyItMatters": "Walking into a business call guessing wastes both your credibility and the buyer's scarce calendar slot. A five minute checklist prevents awkward surprises.",
+          "paragraphs": [
+            "The RAIN Group Sales Call Planning Checklist keeps preparation refreshingly simple. Regardless of whether you are booking a first discovery chat or defending a final proposal, running through these six questions exposes blind spots while you still have time to fix them.",
+            "Pay close attention to questions four and five. Knowing your relative vulnerabilities — such as being newer to a sector, facing a five year incumbent, or quoting 10 to 15 percent higher fees — stops you from getting blindsided mid call."
+          ],
+          "visual": {
+            "type": "flow",
+            "title": "Fig. 1. The six step sales call planning workflow",
+            "subtitle": "Summarised from the Sales Call Planning Checklist stored in Course 02 resources.",
+            "steps": [
+              {
+                "label": "Step 1",
+                "title": "Current situation",
+                "detail": "Company shifts, mergers, industry changes, rivals, reports, and buyer profile."
+              },
+              {
+                "label": "Step 2",
+                "title": "Buyer goals",
+                "detail": "Decide if this is discovery, renewal, expansion, or displacing a rival."
+              },
+              {
+                "label": "Step 3",
+                "title": "Desired outcome",
+                "detail": "Define one clear next step such as an intro, clarity, or proposal review."
+              },
+              {
+                "label": "Step 4",
+                "title": "Relative strengths",
+                "detail": "Board links, proximity, rival frustration, past training, or shared alumni."
+              },
+              {
+                "label": "Step 5",
+                "title": "Vulnerabilities",
+                "detail": "Less tenure, 10% to 15% higher fees, 5 year incumbent, or thin proof."
+              },
+              {
+                "label": "Step 6",
+                "title": "Next actions",
+                "detail": "Turn insights 1 to 5 into concrete prep questions and follow up tasks."
+              }
+            ],
+            "caption": "Source: RAIN Group, Sales Call Planning Checklist (PDF stored in Course 02 resources)."
+          },
+          "leadsTo": "Question 1 asks about the buyer's situation. Next let us look at the six exact areas senior leaders pay attention to when reading their own company."
+        },
+        {
+          "partLabel": "Part 2 of 5 · New section · What to look for",
+          "h2": "Researching the six areas senior executives genuinely care about",
+          "shortLabel": "Six executive priorities",
+          "whyItMatters": "Reading a website randomly fills your notes with trivia. Looking through these six lenses finds signals that matter directly inside boardroom discussions.",
+          "paragraphs": [
+            "Public information gives you far more insight than beginners realise: company websites, annual reports, earnings notes, hiring boards, customer reviews, press releases, and executive social updates. Organise what you find around the six executive concern areas outlined in The C Suite Playbook (pages 8 and 9)."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "Fig. 2. Six research lenses aligned with executive priorities",
+            "subtitle": "Where to search and what to connect back to your commercial value.",
+            "headers": [
+              "Executive concern",
+              "Where to gather intelligence",
+              "How to connect your outreach"
+            ],
+            "rows": [
+              [
+                "1. External factors",
+                "Industry news, policy changes, FX shifts, competitor moves.",
+                "Reference a live trend pressing the sector right now."
+              ],
+              [
+                "2. Strategic priorities",
+                "Annual reports, founder interviews, expansion announcements.",
+                "Position your idea as supporting a stated goal."
+              ],
+              [
+                "3. Transformation",
+                "Digital rollout news, hiring tech leads, new branch openings.",
+                "Show how you reduce change friction and delay."
+              ],
+              [
+                "4. Results and metrics",
+                "Published KPIs, wait times, reviews, revenue targets.",
+                "Tie impact directly to measurable business indicators."
+              ],
+              [
+                "5. Their people",
+                "Careers pages, glassdoor sentiment, staff training updates.",
+                "Highlight saved hours, calmer shifts, and retention."
+              ],
+              [
+                "6. Themselves",
+                "Career trajectory, talks, articles, leadership background.",
+                "Respect their vision and help their initiative succeed visibly."
+              ]
+            ],
+            "caption": "Source: RAIN Group, The C Suite Playbook, pages 8 and 9."
+          },
+          "leadsTo": "How you use that research during the first five minutes changes completely depending on who requested the conversation."
+        },
+        {
+          "partLabel": "Part 3 of 5 · Meeting context",
+          "h2": "Preparing differently when you requested the meeting versus when they did",
+          "shortLabel": "Who called the meeting?",
+          "whyItMatters": "Asking an executive twenty basic questions in a meeting you requested feels selfish and unprepared. Matching the context builds instant respect.",
+          "paragraphs": [
+            "The C Suite Playbook (page 26) distinguishes sharply between seller driven demand meetings and buyer driven demand meetings. Always double check how the meeting landed on the calendar before writing your opening lines."
+          ],
+          "visual": {
+            "type": "balance",
+            "title": "Fig. 3. Seller driven versus buyer driven demand meetings",
+            "subtitle": "Adjust your agenda, research depth, and opening move to match who initiated contact.",
+            "pivotLabel": "versus",
+            "left": {
+              "title": "Seller driven (you asked to meet)",
+              "items": [
+                "Burden is on you to prove the meeting is worth their time.",
+                "Lead with a sharp idea, trigger observation, and impact.",
+                "Avoid opening with a stiff interview style checklist.",
+                "Ask targeted questions once relevance earns permission."
+              ]
+            },
+            "right": {
+              "title": "Buyer driven (they asked to meet)",
+              "items": [
+                "Buyer already sees an active need and is weighing options.",
+                "Explore what prompted outreach before pitching features.",
+                "Expand their thinking with fresh ideas and blind spots.",
+                "Clarify why you fit best and differentiate against rivals."
+              ]
+            },
+            "caption": "Source: RAIN Group, The C Suite Playbook, page 26."
+          },
+          "leadsTo": "Once research informs your agenda, turn those findings into a crisp value offer and the five cases that move leaders to act."
+        },
+        {
+          "partLabel": "Part 4 of 5 · New section · Building the case",
+          "h2": "Turning raw company facts into a value offer and five persuasive cases",
+          "shortLabel": "Four offers & five cases",
+          "whyItMatters": "Raw facts alone do not win meetings. Executives respond when research translates cleanly into Why Act, Why Now, Why Us, and Why Trust.",
+          "paragraphs": [
+            "Before outreach or presentations, test your notes against the four value offer questions in The C Suite Playbook (page 17): Why Act? Why Now? Why Us? Why Trust? Then ensure your story supports the five core cases that inspire buyers out of doing nothing (page 23)."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "Fig. 4. The five cases every seller must build from research",
+            "subtitle": "From The C Suite Playbook, page 23 — complete each phrase using verified company facts.",
+            "headers": [
+              "Case to make",
+              "Core phrase",
+              "What your research must prove"
+            ],
+            "rows": [
+              [
+                "1. Priorities",
+                "\"Do this, not that.\"",
+                "Why this issue belongs ahead of competing projects right now."
+              ],
+              [
+                "2. Approaches",
+                "\"...this way, not that.\"",
+                "Why your approach avoids mistakes common in older methods."
+              ],
+              [
+                "3. ROI",
+                "\"...because.\"",
+                "Defensible financial, speed, or risk return tied to their scale."
+              ],
+              [
+                "4. Decisions",
+                "\"Act now, not later.\"",
+                "Clear cost of delay or trigger window making waiting expensive."
+              ],
+              [
+                "5. Partners",
+                "\"...with us, not them.\"",
+                "Specific proof, fit, security, or track record beating alternatives."
+              ]
+            ],
+            "caption": "Source: RAIN Group, The C Suite Playbook, page 23."
+          },
+          "leadsTo": "Finally, remember that sloppy or outdated facts destroy credibility instantly. Verify sources to overcome the three forms of executive doubt."
+        },
+        {
+          "partLabel": "Part 5 of 5 · Credibility and verification",
+          "h2": "Checking source accuracy to disarm three forms of executive mistrust",
+          "shortLabel": "Disarming mistrust",
+          "whyItMatters": "Quoting a five year old blog post or misstating a company's product line triggers immediate scepticism you rarely get a second chance to repair.",
+          "paragraphs": [
+            "Always cross check facts across at least two reliable sources: the company's own website or recent release first, supported by current regulatory filings, press notices, or verified executive profiles. Label unconfirmed estimates plainly as questions rather than claims. Doing so directly removes the three types of initial executive mistrust identified in The C Suite Playbook (page 7)."
+          ],
+          "visual": {
+            "type": "triad",
+            "title": "Fig. 5. Three types of mistrust research helps remove",
+            "subtitle": "Adapted from The C Suite Playbook, page 7.",
+            "cards": [
+              {
+                "title": "Capability mistrust",
+                "description": "Verify real facts, know their sector inside out, admit gaps plainly, and back claims with evidence or phased pilots.",
+                "missingResult": "If ignored: leader sees you as unprepared"
+              },
+              {
+                "title": "Dependability mistrust",
+                "description": "Keep small pre call promises, send clean agendas on time, confirm logistics, and fix mistakes before being asked.",
+                "missingResult": "If ignored: leader doubts your delivery"
+              },
+              {
+                "title": "Motives mistrust",
+                "description": "Lead with useful ideas before asking for a favour, stay honest about limits, and protect confidentiality even unseen.",
+                "missingResult": "If ignored: leader suspects a quick pitch"
+              }
+            ],
+            "caption": "Source: RAIN Group, The C Suite Playbook, page 7."
+          },
+          "leadsTo": "Test your research instincts next on a logistics dossier, an ANASORT school launch case, a live company brief exercise, and five quiz questions."
+        }
+      ],
+      "sampleScenario": {
+        "title": "Preparing for a hesitant logistics operations director",
+        "context": "Before dialling a regional courier operations director, the seller runs a five minute check using the Sales Call Planning Checklist.",
+        "dialogue": [
+          {
+            "speaker": "Operations Director",
+            "side": "buyer",
+            "line": "Before we go further, I should be candid. Your monthly fee sits roughly twelve percent higher than the budget tool our depot used for five years."
+          },
+          {
+            "speaker": "ANASORT Rep",
+            "side": "rep",
+            "line": "I noticed that gap during preparation and expected you to ask about it. I also saw recent customer reviews mentioning unanswered tracking messages during Friday dispatch peaks."
+          },
+          {
+            "speaker": "Operations Director",
+            "side": "buyer",
+            "line": "Friday evenings have definitely cost us a few repeat merchant accounts this quarter."
+          },
+          {
+            "speaker": "ANASORT Rep",
+            "side": "rep",
+            "line": "A nearby courier client saw missed pickup queries drop sharply after centralising dispatch chats, which covered that twelve percent gap inside their first two months. Shall we measure what one lost merchant costs your depot each quarter?"
+          },
+          {
+            "speaker": "Operations Director",
+            "side": "buyer",
+            "line": "Fair point. Walk me through those numbers for five minutes."
+          }
+        ],
+        "takeaway": "Spotting your likely vulnerability before the call keeps you calm when price arises and bridges straight to measurable buyer value."
+      },
+      "caseStudy": {
+        "context": "Light ANASORT application",
+        "title": "Reading expansion clues ahead of a private school intake",
+        "paragraphs": [
+          "Before approaching a private academy group, an ANASORT researcher reviewed three public sources: the school website, public Facebook reviews, and campus news posts. She discovered a new nursery annex opening in September, active sponsored ads inviting parents to call or message WhatsApp, and two reviews mentioning slow replies and unanswered phone lines regarding school fees.",
+          "Rather than guessing or reading a generic pitch, she prepared a respectful seller driven opener tying the new annex launch to protecting parent enquiry speed across both campuses. Accurate, respectful homework earned a prompt executive meeting."
+        ]
+      },
+      "practicalExercise": {
+        "title": "Build a one page company intelligence brief",
+        "prompt": "Pick one real medium sized organisation you might approach as a B2B seller and research it for twenty minutes using only public, lawful sources.",
+        "steps": [
+          "Record what the company sells, who its customers are, and two verified recent developments with the source link and date.",
+          "Complete all six questions from the Sales Call Planning Checklist, naming at least one strength and one vulnerability.",
+          "Map one finding to any of the six executive concern areas and write one calm question to verify it.",
+          "Check every number or claim against a second reliable source so zero outdated guesses slip into your notes."
+        ],
+        "deliverable": "A verified one page company intelligence dossier."
+      },
+      "knowledgeCheck": [
+        {
+          "question": "In the Sales Call Planning Checklist, what should you identify alongside your relative strengths before an important call?",
+          "options": [
+            "Unrelated personal hobbies shared by teammates attending the call.",
+            "Only your monthly personal commission target and bonus accelerators.",
+            "Vulnerabilities such as higher fees, less history, or an incumbent.",
+            "Unverified rumours circulating online about rival employee turnover."
+          ],
+          "correctIndex": 2,
+          "explanation": "Spotting vulnerabilities such as a five year incumbent or 10 to 15 percent higher fees early lets you prepare calm, honest responses ahead of time."
+        },
+        {
+          "question": "In a seller driven demand meeting with a senior executive, what is the biggest mistake to avoid right at the start?",
+          "options": [
+            "Confirming the shared meeting agenda and time boundary politely up front.",
+            "Launching straight into an interview barrage of basic discovery questions.",
+            "Opening with a relevant market observation linked to executive priorities.",
+            "Testing screen sharing permissions and audio clarity before joining live."
+          ],
+          "correctIndex": 1,
+          "explanation": "When you requested the meeting, the burden is on you to bring insight and value first rather than making the executive educate you on public facts."
+        },
+        {
+          "question": "Which prompt matches the Priorities case among the Five Cases in The C Suite Playbook?",
+          "options": [
+            "\"Do this, not that.\"",
+            "\"...because.\"",
+            "\"Act now, not later.\"",
+            "\"...with us, not them.\""
+          ],
+          "correctIndex": 0,
+          "explanation": "The Five Cases pair Priorities with 'Do this, not that', Approaches with 'this way, not that', ROI with 'because', Decisions with 'Act now, not later', and Partners with 'with us, not them'."
+        },
+        {
+          "question": "Which of the following is NOT one of the three forms of initial executive mistrust listed in The C Suite Playbook?",
+          "options": [
+            "Mistrust of professionalism and dependability",
+            "Mistrust of capability",
+            "Mistrust of office location",
+            "Mistrust of seller motives"
+          ],
+          "correctIndex": 2,
+          "explanation": "Executives initially scrutinise capability, dependability/professionalism, and seller motives."
+        },
+        {
+          "question": "You read a press release stating a clinic opened a third branch last month, yet a third party directory lists only one branch. What is the professional habit?",
+          "options": [
+            "Cross check the clinic website and frame it cautiously if uncertain.",
+            "Skip research entirely and read a generic industry introduction script.",
+            "Trust the older directory strictly because third party sites verify data.",
+            "Mention five branches casually on the call to appear deeply informed."
+          ],
+          "correctIndex": 0,
+          "explanation": "Evaluating source credibility protects trust; official recent sources override stale directories, and uncertain facts should be confirmed as polite questions."
+        }
+      ],
+      "summary": "Thorough business research separates professionals from script readers. Use the six call planning questions, scan the six executive priorities, adjust for who called the meeting, turn facts into the five cases, and verify every source carefully."
+    },
+    {
+      "lessonNumber": 4,
+      "title": "Organisational Structures & Decision Maker Identification",
+      "estimatedReadMinutes": 18,
+      "learningObjective": "Map corporate departments and reporting lines, distinguish economic buyers, operational buyers, and executive sponsors (the Domino), apply the nine STRATEGIC principles to senior buyers, and plan respectful executive outreach.",
+      "expectedOutcomes": [
+        "Distinguish economic buyers, operational buyers, procurement gatekeepers, and the executive Domino.",
+        "Apply all nine principles of the STRATEGIC framework when preparing for senior decision makers.",
+        "Compare how senior executives think differently from lower level buyers across nine dimensions.",
+        "Select the right executive outreach approach among New Idea, Straight Results, and First Step."
+      ],
+      "lessonRoadmap": [
+        {
+          "step": "Start",
+          "title": "The Domino behind the desk",
+          "summary": "Watch how finding the right senior sponsor unlocked a stalled deal.",
+          "targetId": "sec-story"
+        },
+        {
+          "step": "Part 1",
+          "title": "Mapping authority roles",
+          "summary": "Separate economic, operational, procurement, and Domino voices.",
+          "targetId": "sec-0"
+        },
+        {
+          "step": "Part 2",
+          "title": "Top performer edge",
+          "summary": "See the five executive skill gaps separating winners.",
+          "targetId": "sec-1"
+        },
+        {
+          "step": "Part 3",
+          "title": "The STRATEGIC arch",
+          "summary": "Master the nine principles of executive engagement.",
+          "targetId": "sec-2"
+        },
+        {
+          "step": "Part 4",
+          "title": "Exec vs lower level buyers",
+          "summary": "Compare nine buying differences side by side.",
+          "targetId": "sec-3"
+        },
+        {
+          "step": "Part 5",
+          "title": "Three outreach routes",
+          "summary": "Approach senior leaders with New Idea, Results, or First Step.",
+          "targetId": "sec-4"
+        },
+        {
+          "step": "Apply",
+          "title": "Scenario & case study",
+          "summary": "Navigate a multi department rollout and ANASORT director call.",
+          "targetId": "sec-scenario"
+        },
+        {
+          "step": "Practice",
+          "title": "Exercise & 5 question quiz",
+          "summary": "Build a stakeholder power map and complete five checks.",
+          "targetId": "sec-exercise"
+        }
+      ],
+      "openingStory": {
+        "title": "When three polite meetings waited on one unspoken voice",
+        "setup": [
+          "Over six weeks, Samuel held three friendly meetings with an operations supervisor at a growing logistics group. Everything sounded positive, yet nothing moved. On his fourth check in, Samuel finally learned why."
+        ],
+        "sceneLabel": "Case conversation · Fourth check in · Logistics group",
+        "dialogue": [
+          {
+            "speaker": "Samuel",
+            "role": "Sales representative",
+            "side": "other",
+            "text": "Hi Chika, just following up gently on last month's review. Did the proposal make it onto the agenda?"
+          },
+          {
+            "speaker": "Chika",
+            "role": "Operations Supervisor",
+            "side": "buyer",
+            "text": "I mentioned it briefly, Samuel, to be honest. My regional head wanted clearer numbers first, and the COO approves anything affecting all five depots, so it did not go further."
+          },
+          {
+            "type": "divider",
+            "label": "One week later · After sharing a half page brief through Chika"
+          },
+          {
+            "speaker": "COO",
+            "role": "Chief Operating Officer",
+            "side": "buyer",
+            "text": "Thanks for keeping that summary short. Before I decide whether a pilot is worth exploring, what assumptions did you use for the depot service figures?"
+          },
+          {
+            "speaker": "Samuel",
+            "role": "Sales representative",
+            "side": "rep",
+            "text": "I used rough industry ranges only, since we have not reviewed your actual depot logs yet. If you have fifteen minutes on Monday with Chika and your regional head, we can test whether the numbers even stack up for you."
+          },
+          {
+            "speaker": "COO",
+            "role": "Chief Operating Officer",
+            "side": "buyer",
+            "text": "Fair enough. Put Monday at eleven on the calendar and let us inspect the numbers."
+          }
+        ],
+        "conclusionTitle": "What just happened, and why this matters",
+        "conclusion": [
+          "The COO did not say yes on the spot; she challenged the assumptions right away, which is exactly how senior executives think. What moved the conversation forward was Samuel stepping back to include the real decision maker, staying honest about what he knew and did not know, and respecting his initial contact.",
+          "In this lesson, you will learn how to map reporting lines, recognise the key executive voice, and engage senior buyers with brevity and honesty."
+        ]
+      },
+      "sections": [
+        {
+          "partLabel": "Part 1 of 5 · Organisational charts",
+          "h2": "Mapping departments, authority, and the buying Domino",
+          "shortLabel": "Mapping authority roles",
+          "whyItMatters": "Job titles vary wildly across companies. Understanding who owns the budget, who owns daily pain, and who signs last prevents dead end conversations.",
+          "paragraphs": [
+            "Most B2B companies group work into clear departments: executive leadership, finance and procurement, operations or delivery, sales and marketing, human resources, and information technology. A single purchase often crosses two or three of these departments, so mapping reporting lines before outreach saves weeks.",
+            "Pay special attention to the executive buyer RAIN Group calls the Domino (9 Principles, page 6): the senior leader who, once convinced to say 'Let us do this,' brings everyone else into alignment quickly. Remember that 2.2 times more organisations now see a C level executive join a sales call (Chorus.ai, cited in 45 Tips)."
+          ],
+          "visual": {
+            "type": "stakeholderMap",
+            "title": "Fig. 1. Four decision making roles inside B2B organisations",
+            "subtitle": "Map real named people inside each bucket before sending proposals.",
+            "roles": [
+              {
+                "role": "The Domino (Executive Sponsor)",
+                "focus": "Strategic priorities, transformation, competitive edge, and overall return.",
+                "worry": "Low impact distractions or risking major company targets."
+              },
+              {
+                "role": "Economic Buyer (Budget Owner)",
+                "focus": "Creates or allocates funds, protects margin, reviews payback math.",
+                "worry": "Unproven ROI, hidden costs, or weak contract protection."
+              },
+              {
+                "role": "Operational Buyer (Department Lead)",
+                "focus": "Solves daily workflow friction, response delays, and team errors.",
+                "worry": "Disruption during peak periods or difficult staff adoption."
+              },
+              {
+                "role": "Procurement & Technical Reviewers",
+                "focus": "Data security, terms, vendor compliance, and fair market pricing.",
+                "worry": "Compliance exposure, integration failure, or sloppy terms."
+              }
+            ],
+            "caption": "Stakeholder authority map integrating the Domino concept from 9 Principles of Selling to Senior Executives (page 6)."
+          },
+          "leadsTo": "Reaching those senior voices feels intimidating at first — yet data shows it creates one of the widest gaps in sales performance."
+        },
+        {
+          "partLabel": "Part 2 of 5 · Research evidence",
+          "h2": "Why winning executive trust separates top performers from everyone else",
+          "shortLabel": "Top performer edge",
+          "whyItMatters": "Only 20 percent of executive buyers say salespeople meet with them successfully (Forrester, cited in 45 Tips). That low bar creates huge opportunity for prepared sellers.",
+          "paragraphs": [
+            "Across RAIN Group benchmark research (9 Principles, page 5 and page 20), top performers pull dramatically ahead on every executive engagement measure. They are nearly twice as likely to build enterprise relationships and far more likely to lead effective executive meetings."
+          ],
+          "visual": {
+            "type": "barChart",
+            "title": "Fig. 2. How much more likely Top Performers are to excel with executives",
+            "subtitle": "Percentage more likely than The Rest across five senior buyer capabilities.",
+            "ariaLabel": "Horizontal bar chart of top performer likelihood advantages: Develop enterprise level relationships 91 percent, Inspire buyers to reach out for advice 88 percent, Lead effective executive meetings 62 percent, Gain access to enterprise decision makers 49 percent, Inspire confidence with executives 40 percent",
+            "maxValue": 100,
+            "unit": "%",
+            "items": [
+              {
+                "label": "Enterprise relationships",
+                "value": 91,
+                "display": "+91%"
+              },
+              {
+                "label": "Buyers reach out for advice",
+                "value": 88,
+                "display": "+88%"
+              },
+              {
+                "label": "Effective senior meetings",
+                "value": 62,
+                "display": "+62%"
+              },
+              {
+                "label": "Executive decision access",
+                "value": 49,
+                "display": "+49%"
+              },
+              {
+                "label": "Inspire exec confidence",
+                "value": 40,
+                "display": "+40% (1.4x)",
+                "tone": "forest"
+              }
+            ],
+            "caption": "Source: RAIN Group, 9 Principles of Selling to Senior Executives (pages 5 and 20) and 45 Tips Infographic."
+          },
+          "leadsTo": "How do top performers actually earn that seat at the table? They follow the nine interconnected STRATEGIC principles."
+        },
+        {
+          "partLabel": "Part 3 of 5 · New section · STRATEGIC framework",
+          "h2": "The nine STRATEGIC principles of engaging senior executives",
+          "shortLabel": "The STRATEGIC arch",
+          "whyItMatters": "Senior leaders evaluate your polish, substance, and brevity from the very first sentence. STRATEGIC acts as a simple checklist before any executive interaction.",
+          "paragraphs": [
+            "Core consultative habits remain necessary at every level, yet senior executives demand a sharper level of preparation. Master all nine principles in the arch below — from handling intense Scrutiny and guarding scarce Time, through building Results, tailoring your Approach to meetings, supporting Transformation, Elevating your language, projecting Gravitas, bringing Insight, and staying Concise."
+          ],
+          "visual": {
+            "type": "archModel",
+            "title": "Fig. 3. The STRATEGIC framework for senior executive engagement",
+            "subtitle": "Nine interconnected principles summarised from 9 Principles of Selling to Senior Executives and The C Suite Playbook.",
+            "ariaLabel": "Semi circular arch showing the nine STRATEGIC principles: Scrutiny, Time, Results, Approach to Meetings, Transformation, Elevate, Gravitas, Insight, and Concise",
+            "centreLine1": "Principles of",
+            "centreLine2": "Selling to",
+            "centreLine3": "Senior Executives",
+            "items": [
+              {
+                "code": "S",
+                "label": "Scrutiny"
+              },
+              {
+                "code": "T",
+                "label": "Time"
+              },
+              {
+                "code": "R",
+                "label": "Results"
+              },
+              {
+                "code": "A",
+                "label": "Approach"
+              },
+              {
+                "code": "T",
+                "label": "Transform"
+              },
+              {
+                "code": "E",
+                "label": "Elevate"
+              },
+              {
+                "code": "G",
+                "label": "Gravitas"
+              },
+              {
+                "code": "I",
+                "label": "Insight"
+              },
+              {
+                "code": "C",
+                "label": "Concise"
+              }
+            ],
+            "caption": "Source: RAIN Group, 9 Principles of Selling to Senior Executives (pp. 7 to 12) and The C Suite Playbook (p. 4)."
+          },
+          "leadsTo": "To see exactly why senior leaders require those nine habits, compare executive buyers side by side with lower level buyers next."
+        },
+        {
+          "partLabel": "Part 4 of 5 · Buyer contrast",
+          "h2": "How senior executives differ from lower level buyers",
+          "shortLabel": "Exec vs lower level buyers",
+          "whyItMatters": "Speaking about minor technical menus in a chief executive meeting signals immediately that you are pitching at the wrong altitude.",
+          "paragraphs": [
+            "Use the nine row comparison below (adapted verbatim from 9 Principles, page 15 and The C Suite Playbook, page 27) whenever you shift from speaking with a daily manager up to a director, vice president, or founder."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "Fig. 4. Senior executives versus lower level buyers across nine dimensions",
+            "subtitle": "Keep these shifts in mind when planning agendas, emails, and proposals.",
+            "headers": [
+              "Dimension",
+              "Senior executives",
+              "Lower level buyers"
+            ],
+            "rows": [
+              [
+                "Scope and stakes",
+                "Enterprise wide initiatives; larger, higher priority purchases.",
+                "Smaller projects focused on one team or department."
+              ],
+              [
+                "Budget",
+                "Control large budgets; can create funds proactively.",
+                "Work inside fixed budgets; limited power to create funds."
+              ],
+              [
+                "Strategic alignment",
+                "Align solutions with overall business strategy.",
+                "Focused on immediate tasks or assigned priorities."
+              ],
+              [
+                "Change mandate",
+                "Lead organisational transformation; seek fresh ideas.",
+                "Support transformation; rarely design or initiate it."
+              ],
+              [
+                "Decision authority",
+                "Hold final authority to greenlight major deals.",
+                "Usually need approval from higher management."
+              ],
+              [
+                "Communication needs",
+                "Expect concise, strategic, clutter free messaging.",
+                "Review finer operational details for senior approval."
+              ],
+              [
+                "Impact focus",
+                "Demanding on overall financial impact and risk.",
+                "Notice benefits, though business ROI is less central."
+              ],
+              [
+                "Impact extent",
+                "Higher hurdle rates required to win attention.",
+                "Lower minimum bar to explore an improvement."
+              ],
+              [
+                "Relationships",
+                "Expect peers who speak their commercial language.",
+                "Value helpful specialists close to daily work."
+              ]
+            ],
+            "caption": "Source: RAIN Group, 9 Principles of Selling to Senior Executives (page 15) and The C Suite Playbook (page 27)."
+          },
+          "leadsTo": "Now turn that clarity into action with the three proven approaches for opening the door to senior decision makers."
+        },
+        {
+          "partLabel": "Part 5 of 5 · New section · Executive outreach",
+          "h2": "Three respectful outreach approaches that earn executive attention",
+          "shortLabel": "Three outreach routes",
+          "whyItMatters": "Before an executive accepts your call, gatekeepers and assistants filter weak emails mercilessly. Short, specific value gets through.",
+          "paragraphs": [
+            "Overcome personal hesitation first: act like a peer, avoid excessive apologising for taking their time, and skip irrelevant fluff. The C Suite Playbook (pages 20 to 22) highlights three proven outreach paths depending on the evidence you hold."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "Fig. 5. Three proven outreach paths to reach senior executives",
+            "subtitle": "Keep every note brief, customised, and anchored to a real business trigger.",
+            "headers": [
+              "Approach",
+              "Lead with",
+              "Illustrative proof from Playbook"
+            ],
+            "rows": [
+              [
+                "1. New Idea",
+                "A trigger event plus an unconventional insight peers already use.",
+                "Example email cited +19% YoY sales and +27% customer satisfaction."
+              ],
+              [
+                "2. Straight Results",
+                "Direct measurable impact achieved for comparable leaders.",
+                "Example cited nearly 2x placement speed and 94% 18 month retention."
+              ],
+              [
+                "3. First Step",
+                "A low friction peer offer such as an executive briefing via referral.",
+                "Warm colleague referral to a focused 8 leader dinner discussion."
+              ]
+            ],
+            "caption": "Source: RAIN Group, The C Suite Playbook, pages 20 to 22."
+          },
+          "leadsTo": "See executive mapping in action next with a two seller comparison, an ANASORT clinic director note, a stakeholder map exercise, and five quiz questions."
+        }
+      ],
+      "sampleScenario": {
+        "title": "Two sellers facing the same sceptical vice president",
+        "context": "An executive buyer explains to a sales colleague why she kept only one of two vendor meetings past the twenty minute mark.",
+        "dialogue": [
+          {
+            "speaker": "Vice President",
+            "side": "buyer",
+            "line": "The first seller opened a generic company deck, talked nonstop for twelve minutes, and promised to email answers to every sharp question later. I ended the call politely."
+          },
+          {
+            "speaker": "ANASORT Rep",
+            "side": "rep",
+            "line": "That is why we sent concise pre call questions to your team yesterday. Before I share a single recommendation, is protecting margin during Q3 expansion still your primary goal today?"
+          },
+          {
+            "speaker": "Vice President",
+            "side": "buyer",
+            "line": "Yes, specifically keeping support headcount flat while shipment volume rises."
+          },
+          {
+            "speaker": "ANASORT Rep",
+            "side": "rep",
+            "line": "Great. I have kept slides tucked away. Here are the two ROI assumptions we modelled from your team's input, plus the main rollout risk we want to flag openly before talking next steps."
+          },
+          {
+            "speaker": "Vice President",
+            "side": "buyer",
+            "line": "Now this feels like a peer commercial conversation. Keep going."
+          }
+        ],
+        "takeaway": "Executive gravitas comes from concise pre work, confirming the exact meeting goal upfront, and naming risks openly."
+      },
+      "caseStudy": {
+        "context": "Light ANASORT application",
+        "title": "Reaching the clinic managing director without bypassing reception",
+        "paragraphs": [
+          "When researching a four branch dental group, an ANASORT seller identified three distinct voices: the front desk lead (operational user juggling phones and WhatsApp), the branch manager (worried about daily shift handovers and follow up discipline), and the managing director (the Domino focused on patient growth, missed call losses, and ad spend return).",
+          "Rather than going behind the branch manager's back, the seller asked politely what numbers mattered most to the managing director before proposing a joint fifteen minute review. Respecting internal relationships turned the operational contact into an enthusiastic internal champion."
+        ]
+      },
+      "practicalExercise": {
+        "title": "Build a stakeholder power map and executive note",
+        "prompt": "Using the company you researched in Lesson 3, map its buying group and draft one concise executive outreach message.",
+        "steps": [
+          "List four roles inside the company chart: Domino, Economic Buyer, Operational Buyer, and Technical or Procurement Reviewer.",
+          "Match each role to one public job title found legitimately on the company site or LinkedIn.",
+          "Pick one outreach approach (New Idea, Straight Results, or First Step) and write a five sentence email tailored to the senior leader.",
+          "Check your draft against Concise, Insight, and Time: cut every filler word that adds zero commercial value."
+        ],
+        "deliverable": "A four role stakeholder map plus one polished executive email."
+      },
+      "knowledgeCheck": [
+        {
+          "question": "In 9 Principles of Selling to Senior Executives, who is described as 'the Domino'?",
+          "options": [
+            "An automated mailbox rule filtering unsolicited prospecting messages.",
+            "An aggressive competing vendor discounting heavily to block renewals.",
+            "The senior leader whose endorsement aligns everyone behind action.",
+            "The newest receptionist responsible for screening incoming sales calls."
+          ],
+          "correctIndex": 2,
+          "explanation": "The Domino is the influential executive sponsor who can align the wider buying group quickly once they believe in the initiative."
+        },
+        {
+          "question": "According to Forrester research cited in the 45 Tips infographic, what share of executive buyers say salespeople meet with them successfully and create value?",
+          "options": [
+            "Around 43%",
+            "Around 85%",
+            "Around 62%",
+            "Around 20%"
+          ],
+          "correctIndex": 3,
+          "explanation": "Only 20 percent of executive buyers say sellers lead successful, value creating meetings — giving disciplined, prepared sellers a dramatic advantage."
+        },
+        {
+          "question": "What do the nine letters of the STRATEGIC framework stand for?",
+          "options": [
+            "Speed, Tactics, Revenue, Ads, Teams, Events, Growth, Impact, Cost inside annual marketing plans.",
+            "Scrutiny, Time, Results, Approach to Meetings, Transformation, Elevate, Gravitas, Insight, Concise.",
+            "Sales, Talk, Reach, Ask, Target, Email, Goal, Idea, Close across daily prospecting cadences.",
+            "Strategy, Trust, Renewal, Action, Timing, Ethics, Guidance, Inquiry, Clarity for support desks."
+          ],
+          "correctIndex": 1,
+          "explanation": "STRATEGIC stands for Scrutiny, Time, Results, Approach to Meetings, Transformation, Elevate, Gravitas, Insight, and Concise."
+        },
+        {
+          "question": "How much more likely are top performing sellers to excel at developing enterprise level relationships compared with the rest?",
+          "options": [
+            "+20%",
+            "+40%",
+            "+62%",
+            "+91%"
+          ],
+          "correctIndex": 3,
+          "explanation": "Top performers are 91% more likely to develop enterprise level relationships, 88% more likely to inspire buyers to seek advice, 62% more likely to lead effective executive meetings, 49% more likely to gain executive access, and 40% (1.4x) more likely to inspire confidence."
+        },
+        {
+          "question": "Which outreach approach offers a low friction invitation such as a peer dinner or executive briefing via a warm referral?",
+          "options": [
+            "First Step",
+            "Cold scripting",
+            "Batch blasting",
+            "Price discounting"
+          ],
+          "correctIndex": 0,
+          "explanation": "The First Step approach earns initial trust through an easy, valuable offer (often backed by a warm referral) before proposing a formal sales meeting."
+        }
+      ],
+      "summary": "Winning complex B2B deals requires knowing the whole buying map — especially the Domino who unlocks momentum. Prepare with the nine STRATEGIC principles, match your message altitude to executive priorities, and open doors respectfully with concise value."
+    },
+    {
+      "lessonNumber": 5,
+      "title": "Prospect Data Collection & Verification",
+      "estimatedReadMinutes": 17,
+      "learningObjective": "Collect accurate public business contact details legally, verify and clean CRM records to remove duplicates and stale data, and design sharp prospecting questions from the 50 Powerful Sales Questions guide.",
+      "expectedOutcomes": [
+        "Gather public business emails, office phone numbers, and LinkedIn profiles cleanly and lawfully.",
+        "Verify records to eliminate bounced emails, duplicate accounts, and outdated job titles.",
+        "Structure a clean, reusable prospect database ready for CRM import and team handover.",
+        "Select incisive questions across all eight categories of 50 Powerful Sales Questions while balancing inquiry with advocacy."
+      ],
+      "lessonRoadmap": [
+        {
+          "step": "Start",
+          "title": "The spreadsheet full of ghosts",
+          "summary": "See how stale contact lists quietly sabotage good outreach.",
+          "targetId": "sec-story"
+        },
+        {
+          "step": "Part 1",
+          "title": "Collecting clean contacts",
+          "summary": "Walk through the five step lawful data collection workflow.",
+          "targetId": "sec-0"
+        },
+        {
+          "step": "Part 2",
+          "title": "Building a sharp database",
+          "summary": "See every field a professional prospect sheet must hold.",
+          "targetId": "sec-1"
+        },
+        {
+          "step": "Part 3",
+          "title": "Four data hygiene rules",
+          "summary": "Protect accuracy, consent, and team trust permanently.",
+          "targetId": "sec-2"
+        },
+        {
+          "step": "Part 4",
+          "title": "Fifty sales questions map",
+          "summary": "Organise all eight questioning categories for live research.",
+          "targetId": "sec-3"
+        },
+        {
+          "step": "Part 5",
+          "title": "Inquiry meets advocacy",
+          "summary": "Avoid interrogations by balancing questions and ideas.",
+          "targetId": "sec-4"
+        },
+        {
+          "step": "Apply",
+          "title": "Scenario & case study",
+          "summary": "Clean a messy list and run follow up boosters cleanly.",
+          "targetId": "sec-scenario"
+        },
+        {
+          "step": "Practice",
+          "title": "Exercise & 5 question quiz",
+          "summary": "Build ten verified records and finish Course 02.",
+          "targetId": "sec-exercise"
+        }
+      ],
+      "openingStory": {
+        "title": "One hundred names, thirty two bounces, zero replies",
+        "setup": [
+          "Trying to make a strong impression in his first week, Chinedu downloaded a free spreadsheet promising two hundred logistics contacts. Compare blindly blasting stale contacts with building twenty verified, accurate records."
+        ],
+        "sceneLabel": "Case conversation · Stale bulk spreadsheet · Friday midday review",
+        "dialogue": [
+          {
+            "speaker": "Chinedu",
+            "role": "Junior Sales Rep",
+            "side": "other",
+            "text": "That did not go well at all. Out of one hundred emails I sent Tuesday morning, thirty two bounced straight back, eleven people no longer work at those companies, and two directors replied angrily asking where I scraped their private addresses."
+          },
+          {
+            "speaker": "Team Lead",
+            "role": "Sales Manager",
+            "side": "buyer",
+            "text": "That is a rough Friday, especially in week one. Be honest with me — where did you pull that spreadsheet from?"
+          },
+          {
+            "speaker": "Chinedu",
+            "role": "Junior Sales Rep",
+            "side": "other",
+            "text": "A free download link I spotted online promising logistics leads in ten seconds. I thought starting with a bigger list would give me better odds of landing a meeting."
+          },
+          {
+            "speaker": "Team Lead",
+            "role": "Sales Manager",
+            "side": "buyer",
+            "text": "Almost everyone tries that shortcut once. The hidden cost is huge: high bounce rates quietly damage our sending domain so even good emails start landing in junk folders."
+          },
+          {
+            "type": "divider",
+            "label": "Next Friday · Same rep · Twenty verified records built from clean public sources"
+          },
+          {
+            "speaker": "Chinedu",
+            "role": "Junior Sales Rep",
+            "side": "rep",
+            "text": "What a difference this week made. I threw away bulk lists completely and built twenty verified logistics accounts from official websites, public directories, and active LinkedIn profiles. I double checked every person’s current title, verified domain formatting, and logged the exact date and source inside our tracker."
+          },
+          {
+            "speaker": "Team Lead",
+            "role": "Sales Manager",
+            "side": "buyer",
+            "text": "How did those twenty clean emails perform compared to last week’s hundred?"
+          },
+          {
+            "speaker": "Chinedu",
+            "role": "Junior Sales Rep",
+            "side": "rep",
+            "text": "Zero bounces, zero angry complaints, and three genuine replies by Wednesday afternoon — including one operations manager who booked a twenty minute discovery call next Monday."
+          }
+        ],
+        "conclusionTitle": "What just happened, and why this lesson starts here",
+        "conclusion": [
+          "Big stale lists look productive on screen while actively destroying sender reputation and morale. Twenty clean, verified contacts consistently outperform a hundred unverified guesses.",
+          "In this closing lesson of Course 02, you will follow a simple five step verification routine, keep source notes clean, and step straight into prospecting ready for real human replies."
+        ]
+      },
+      "sections": [
+        {
+          "partLabel": "Part 1 of 5 · Finding and verifying data",
+          "h2": "A clean five step workflow for collecting business contact details",
+          "shortLabel": "Collecting clean contacts",
+          "whyItMatters": "Outdated titles embarrass you in sentence one, and bounced emails quietly damage your company's email delivery reputation.",
+          "paragraphs": [
+            "Stick strictly to lawful, publicly shared business information: official company contact pages, leadership bios, verified public directories, industry associations, press releases, and professional LinkedIn profiles. Never scrape private personal phone numbers or reuse borrowed lists from past employers."
+          ],
+          "visual": {
+            "type": "flow",
+            "title": "Fig. 1. Five step B2B prospect data verification workflow",
+            "subtitle": "Complete all five checks before a single record enters active outreach.",
+            "steps": [
+              {
+                "label": "Step 1",
+                "title": "Find the role",
+                "detail": "Locate the right contact title via company site, press news, or LinkedIn."
+              },
+              {
+                "label": "Step 2",
+                "title": "Verify tenure",
+                "detail": "Confirm they still work there today and note recent promotions."
+              },
+              {
+                "label": "Step 3",
+                "title": "Collect channels",
+                "detail": "Record public work email, main office line, and professional profile URL."
+              },
+              {
+                "label": "Step 4",
+                "title": "Check duplicates",
+                "detail": "Search company domain and phone first so two reps never double call."
+              },
+              {
+                "label": "Step 5",
+                "title": "Log source & date",
+                "detail": "Tag where each detail came from, verification date, and consent status."
+              }
+            ],
+            "caption": "Repeatable verification process protecting email deliverability and brand reputation."
+          },
+          "leadsTo": "Verified details only stay useful if everyone records them inside the same clean table structure."
+        },
+        {
+          "partLabel": "Part 2 of 5 · Database structure",
+          "h2": "Exact fields every structured prospect database should include",
+          "shortLabel": "Building a sharp database",
+          "whyItMatters": "Messy notes like 'Call John later' break team handovers. Consistent fields let any colleague read the account history in ten seconds.",
+          "paragraphs": [
+            "Whether you begin inside a simple spreadsheet or a full CRM system (covered in depth in Course 07), separating company facts from contact facts and verification notes prevents chaos as your pipeline grows."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "Fig. 2. Standard columns for a clean B2B prospect database",
+            "subtitle": "Every field earns its place by informing outreach, reporting, or compliance.",
+            "headers": [
+              "Field group",
+              "Recommended columns",
+              "Why it matters"
+            ],
+            "rows": [
+              [
+                "Company profile",
+                "Company name, website domain, sector, size, city or branch count.",
+                "Confirms ICP fit and spots duplicate subsidiaries."
+              ],
+              [
+                "Contact identity",
+                "Full name, exact job title, buying role (Domino, economic, operational).",
+                "Keeps message altitude sharp and respectful."
+              ],
+              [
+                "Contact channels",
+                "Work email, business phone, LinkedIn profile URL, preferred channel.",
+                "Supports multichannel outreach without guessing."
+              ],
+              [
+                "Research hook",
+                "One verified company trigger, pain clue, or executive priority.",
+                "Fuels fast, 100% customised first messages."
+              ],
+              [
+                "Data quality",
+                "Email check status, public source, date verified, opt out flag.",
+                "Prevents bounces, double calling, and privacy errors."
+              ]
+            ],
+            "caption": "CRM ready schema ensuring accurate records across sales and business development teams."
+          },
+          "leadsTo": "Building the list once is easy; keeping it clean month after month takes four simple hygiene habits."
+        },
+        {
+          "partLabel": "Part 3 of 5 · Data hygiene",
+          "h2": "Four rules that keep prospect records accurate and trustworthy",
+          "shortLabel": "Four data hygiene rules",
+          "whyItMatters": "B2B contact records decay naturally as people change jobs, companies rename, and phone lines rotate. Light weekly care stops rot before it spreads.",
+          "paragraphs": [
+            "Treat your prospect database like a clean kitchen rather than a storage cupboard. Five minutes of tidy logging right after each call saves hours of untangling bad records later."
+          ],
+          "visual": {
+            "type": "shieldLayers",
+            "title": "Fig. 3. Four hygiene rules for lasting database quality",
+            "subtitle": "Protect accuracy, team coordination, and lawful communication standards.",
+            "layers": [
+              {
+                "label": "Rule 1",
+                "title": "Standardise names",
+                "detail": "Consistent domain format, country codes (+234), and sector labels enable clean filtering."
+              },
+              {
+                "label": "Rule 2",
+                "title": "Merge duplicates",
+                "detail": "Match by website domain before adding new rows so prospects never receive clash calls."
+              },
+              {
+                "label": "Rule 3",
+                "title": "Refresh quarterly",
+                "detail": "Flag bounced emails and role changes immediately; recheck key accounts every 90 days."
+              },
+              {
+                "label": "Rule 4",
+                "title": "Honour opt outs",
+                "detail": "Mark Do Not Contact visibly inside the master sheet so nobody contacts them again."
+              }
+            ],
+            "caption": "Operational hygiene rules preparing learners for Course 03 outreach and Course 07 CRM systems."
+          },
+          "leadsTo": "Now that your verified contacts are ready, the final piece of preparation is knowing which questions uncover real needs once the conversation starts."
+        },
+        {
+          "partLabel": "Part 4 of 5 · New section · Preparing questions",
+          "h2": "Using the fifty powerful sales questions map to prepare discovery",
+          "shortLabel": "Fifty sales questions map",
+          "whyItMatters": "Great research identifies what you do not yet know. Turning those gaps into thoughtful questions helps buyers reveal their true priorities naturally.",
+          "paragraphs": [
+            "In 50 Powerful Sales Questions, RAIN Group organises fifty field tested questions into eight practical categories aligned with its conversation framework: Rapport, Aspirations and Afflictions, Impact, New Reality, Insight generation, Closed ended diagnostic checks, Follow up boosters, and Process/Page/Perception checks. Keep the summary table below beside your prospect list whenever preparing a first call."
+          ],
+          "visual": {
+            "type": "table",
+            "title": "Fig. 4. Complete structure of 50 Powerful Sales Questions",
+            "subtitle": "Eight categories linking pre call research directly to live business conversations.",
+            "headers": [
+              "Category",
+              "Range",
+              "Count",
+              "Sample question & purpose"
+            ],
+            "rows": [
+              [
+                "1. Develop Rapport",
+                "Q1 to Q7",
+                "7",
+                "What is going on in your business these days? Builds genuine comfort."
+              ],
+              [
+                "2. Aspirations & Afflictions",
+                "Q8 to Q17",
+                "10",
+                "What is holding you back from your goals? Uncovers pain and upside."
+              ],
+              [
+                "3. Demonstrate Impact",
+                "Q18 to Q23",
+                "6",
+                "What will happen financially if solved? Quantifies ROI and inaction cost."
+              ],
+              [
+                "4. Define New Reality",
+                "Q24 to Q31",
+                "8",
+                "What does success look like for this project? Aligns before and after vision."
+              ],
+              [
+                "5. Generate Insights",
+                "Q32 to Q39",
+                "8",
+                "How do you know that? Respectfully challenges assumptions."
+              ],
+              [
+                "6. Closed Ended Checks",
+                "Q40 to Q43",
+                "4",
+                "Is your team using existing tools fully? Diagnoses gaps fast."
+              ],
+              [
+                "7. Follow Up Boosters",
+                "Q44 to Q46",
+                "3",
+                "How so? Tell me more? Why? Unlocks deeper root causes."
+              ],
+              [
+                "8. Process, Page & Perception",
+                "Q47 to Q50",
+                "4",
+                "Who else needs to be involved? Maps buyers and surfaces silent pauses."
+              ]
+            ],
+            "numericColumns": [
+              2
+            ],
+            "caption": "Source: RAIN Group, 50 Powerful Sales Questions (all 19 pages stored in Course 02 resources)."
+          },
+          "leadsTo": "Questions alone can still feel like a courtroom interrogation unless you pair them smoothly with insight and perspective."
+        },
+        {
+          "partLabel": "Part 5 of 5 · Conversation balance",
+          "h2": "Balancing sharp inquiry with helpful advocacy on live calls",
+          "shortLabel": "Inquiry meets advocacy",
+          "whyItMatters": "As 50 Powerful Sales Questions (page 17) warns, you never want buyers to feel stuck on a witness stand. Great conversations trade value back and forth.",
+          "paragraphs": [
+            "Remember the Course 01 benchmark: 62 percent of top performers balance asking thoughtful questions with sharing clear recommendations. Pair every closed ended diagnostic check (for example 'Do you think evening message delays hurt bookings?') with a short follow up booster ('How so?') and one useful peer observation when the moment fits."
+          ],
+          "visual": {
+            "type": "balance",
+            "title": "Fig. 5. Balancing inquiry and advocacy during sales conversations",
+            "subtitle": "Adapted from 50 Powerful Sales Questions, page 17.",
+            "pivotLabel": "balanced with",
+            "left": {
+              "title": "Inquiry (asking questions)",
+              "items": [
+                "Uncovers goals, friction, and missing stakeholders.",
+                "Lets buyers calculate impact in their own words.",
+                "Uses How so? and Why? to reach root causes.",
+                "Risk alone: feels like a stiff police interview."
+              ]
+            },
+            "right": {
+              "title": "Advocacy (sharing ideas)",
+              "items": [
+                "Offers fresh benchmarks, patterns, and warnings.",
+                "Explains what worked at comparable organisations.",
+                "Challenges old habits respectfully with evidence.",
+                "Risk alone: sounds like a pushy monologue."
+              ]
+            },
+            "caption": "Source: RAIN Group, 50 Powerful Sales Questions, page 17."
+          },
+          "leadsTo": "Wrap up Course 02 with a database cleanup scenario, an ANASORT clinic sheet example, a ten record build exercise, and the final five questions."
+        }
+      ],
+      "sampleScenario": {
+        "title": "Rescuing a messy inherited prospecting spreadsheet",
+        "context": "A junior rep inherits a three hundred row spreadsheet compiled two years earlier and checks in with her manager before dialling.",
+        "dialogue": [
+          {
+            "speaker": "Junior Rep",
+            "side": "buyer",
+            "line": "I was about to start calling down this list, though company names appear spelled three different ways and thirty rows have no verification date."
+          },
+          {
+            "speaker": "Sales Manager",
+            "side": "rep",
+            "line": "Pause right there. Calling unverified contacts burns energy, risks contacting opted out buyers, and skews your activity metrics."
+          },
+          {
+            "speaker": "Junior Rep",
+            "side": "buyer",
+            "line": "I will spend thirty minutes cleaning it first: standardising website domains, merging the twelve duplicates, verifying twenty priority contacts are still active on LinkedIn, and marking those three Do Not Contact rows in red."
+          },
+          {
+            "speaker": "Sales Manager",
+            "side": "rep",
+            "line": "Perfect. Starting with a smaller clean list will raise connection rates immediately and protect our compliance standards from call one."
+          }
+        ],
+        "takeaway": "Clean, verified data turns outreach into real conversations instead of bounced emails, dead numbers, and compliance mistakes."
+      },
+      "caseStudy": {
+        "context": "Light ANASORT application",
+        "title": "Preparing ten verified clinic records with ready discovery questions",
+        "paragraphs": [
+          "Before launching outbound outreach across Abuja clinics, an ANASORT trainee compiles ten complete clinic rows: verified website, branch count, public front desk number with country code, local calling time zone, consent note, operations lead found on LinkedIn, one observed trigger (such as active social ads pointing to WhatsApp or busy phone lines), and source verification date.",
+          "Beside each row she writes two tailored questions borrowed from 50 Powerful Sales Questions: one Process question ('Who else would review a shared inbox and automated call handling pilot?') and one Affliction question ('What happens to evening messages and unanswered phone calls when staff change shifts?'). Her clean list is ready for both human follow up and compliant scheduled outreach."
+        ]
+      },
+      "practicalExercise": {
+        "title": "Build ten verified B2B prospect records",
+        "prompt": "Create a clean mini prospect database ready to feed directly into Course 03 outreach.",
+        "steps": [
+          "Pick one tight ICP segment and collect ten real companies using only official websites and public directories.",
+          "Verify one relevant decision maker role per company, recording exact job title, public work channel, and source date.",
+          "Check for duplicates using website domains and add a Do Not Contact status column set to Active.",
+          "Attach one tailored Rapport or Aspirations/Afflictions question beside each row based on a real public clue you found."
+        ],
+        "deliverable": "A clean ten row verified prospect spreadsheet with tailored opening questions."
+      },
+      "knowledgeCheck": [
+        {
+          "question": "Which three short questions serve as the Follow Up Boosters in 50 Powerful Sales Questions (Q44 to Q46)?",
+          "options": [
+            "Who pays? How much? When do we sign?",
+            "Did you read my email? Can we meet? Is Friday fine?",
+            "How so? Can you tell me a little more about that? Why?",
+            "What is your budget? Are you ready? Who is your rival?"
+          ],
+          "correctIndex": 2,
+          "explanation": "Asking 'How so?', 'Can you tell me a little more about that?', and 'Why?' unlocks deeper root causes right after surface answers or closed ended checks."
+        },
+        {
+          "question": "Which question type in 50 Powerful Sales Questions uncovers other stakeholders who need to join the decision (Q47)?",
+          "options": [
+            "Process question",
+            "Perception question",
+            "Rapport question",
+            "Closed ended question"
+          ],
+          "correctIndex": 0,
+          "explanation": "Q47 is a Process question: 'If we got to a point where we move forward together, who on your side would need to be involved?'"
+        },
+        {
+          "question": "What is the most reliable unique field for spotting duplicate company entries inside a prospect spreadsheet?",
+          "options": [
+            "The contact's first name alone.",
+            "The company website domain.",
+            "The day of the week the row was added.",
+            "The salesperson's mood that morning."
+          ],
+          "correctIndex": 1,
+          "explanation": "Company names are often typed differently across lists, whereas matching website domains catches duplicates reliably before double outreach occurs."
+        },
+        {
+          "question": "According to page 17 of 50 Powerful Sales Questions, what happens when a seller asks endless questions without sharing any ideas or advocacy?",
+          "options": [
+            "Executives stop questioning fee levels during commercial review.",
+            "Procurement skips legal security checks because rapport feels high.",
+            "The buyer feels grilled on a witness stand and grows guarded.",
+            "The opportunity advances straight into contract signature faster."
+          ],
+          "correctIndex": 2,
+          "explanation": "The best sales conversations balance inquiry (asking thoughtful questions) with advocacy (educating, advising, and sharing useful perspective)."
+        },
+        {
+          "question": "How many questions are included in the Discover Aspirations & Afflictions category of 50 Powerful Sales Questions?",
+          "options": [
+            "3 questions",
+            "8 questions",
+            "6 questions",
+            "10 questions"
+          ],
+          "correctIndex": 3,
+          "explanation": "Aspirations and Afflictions holds 10 questions (Q8 to Q17), the largest single category in the 50 question guide."
+        }
+      ],
+      "summary": "Course 02 closes the loop between research and real conversations. Gather only lawful public details, verify and deduplicate every record consistently, honour opt outs cleanly, and walk into every call armed with balanced questions across all eight categories."
+    }
+  ],
+  "resources": {
+    "localPdfs": [
+      {
+        "title": "Course 02 Key Metrics and Frameworks (PDF)",
+        "category": "LEER Companion Sheet",
+        "pagesOrSize": "3 pages · Generated PDF",
+        "description": "Printable reference gathering every verified Course 02 metric, the nine STRATEGIC principles, six executive concern areas, five cases, eight question categories, and six call planning questions.",
+        "path": "./resources/course-02/leer-course-02-key-metrics.pdf"
+      },
+      {
+        "title": "The C Suite Playbook: Selling to Senior Executives",
+        "category": "Uploaded RAIN Ebook",
+        "pagesOrSize": "34 pages · 2.1 MB",
+        "description": "Complete playbook covering executive presence, three types of mistrust, PESTEL, hurdle rates, four value offer questions, three outreach approaches, five cases, Buyer Change Blueprint, and meeting preparation.",
+        "path": "./resources/course-02/the-c-suite-playbook.pdf"
+      },
+      {
+        "title": "9 Principles of Selling to Senior Executives",
+        "category": "Uploaded RAIN White Paper",
+        "pagesOrSize": "21 pages · 1.9 MB",
+        "description": "In depth guide to the Domino buyer, buying committee growth metrics, the nine STRATEGIC principles, and nine key differences between senior executives and lower level buyers.",
+        "path": "./resources/course-02/9-principles-of-selling-to-senior-executives.pdf"
+      },
+      {
+        "title": "50 Powerful Sales Questions",
+        "category": "Uploaded RAIN Guide",
+        "pagesOrSize": "19 pages · 843 KB",
+        "description": "Field tested bank of fifty questions across eight categories plus guidance on balancing inquiry and advocacy.",
+        "path": "./resources/course-02/50-powerful-sales-questions.pdf"
+      },
+      {
+        "title": "45 Tips to Master the Executive Sale",
+        "category": "Downloaded RAIN PDF",
+        "pagesOrSize": "Infographic PDF · 163 KB",
+        "description": "Visual summary pairing five actionable habits with each of the nine STRATEGIC principles plus Forrester and Chorus.ai executive benchmarks.",
+        "path": "./resources/course-02/45-tips-to-master-the-executive-sale.pdf"
+      },
+      {
+        "title": "Sales Call Planning Checklist",
+        "category": "Downloaded RAIN PDF",
+        "pagesOrSize": "Checklist PDF · 115 KB",
+        "description": "One page six question pre call planning tool covering buyer situation, goals, desired outcome, relative strengths, relative vulnerabilities, and next actions.",
+        "path": "./resources/course-02/sales-call-planning-checklist.pdf"
+      }
+    ],
+    "keyMetrics": [
+      {
+        "topic": "Market complexity",
+        "metric": "Longer sales cycles",
+        "value": "43%",
+        "comparison": "Sales leaders reporting longer B2B cycles",
+        "source": "9 Principles PDF (p.3)"
+      },
+      {
+        "topic": "Market complexity",
+        "metric": "More decision makers",
+        "value": "85%",
+        "comparison": "Sales leaders facing larger buying groups",
+        "source": "9 Principles / 45 Tips"
+      },
+      {
+        "topic": "Buying teams",
+        "metric": "Software team purchases",
+        "value": "83%",
+        "comparison": "Software buyers deciding as a team",
+        "source": "Gartner 2023 (9 Principles p.4)"
+      },
+      {
+        "topic": "Buying teams",
+        "metric": "C level participation",
+        "value": "36%",
+        "comparison": "Buying teams including C level executives",
+        "source": "Gartner 2023 (9 Principles p.4)"
+      },
+      {
+        "topic": "Buying teams",
+        "metric": "President or CEO participation",
+        "value": "30%",
+        "comparison": "Buying teams including president or CEO",
+        "source": "Gartner 2023 (9 Principles p.4)"
+      },
+      {
+        "topic": "Buying teams",
+        "metric": "C level joining calls",
+        "value": "2.2x",
+        "comparison": "More likely for a C level executive to join a call",
+        "source": "Chorus.ai (45 Tips PDF)"
+      },
+      {
+        "topic": "Executive gap",
+        "metric": "Effective executive meetings",
+        "value": "Only 20%",
+        "comparison": "Executives saying sellers meet expectations",
+        "source": "Forrester (45 Tips PDF)"
+      },
+      {
+        "topic": "Consultative gap",
+        "metric": "Core consultative skill doubt",
+        "value": "54%",
+        "comparison": "Companies doubting sellers hold core skills",
+        "source": "50 Powerful Sales Questions (p.18)"
+      },
+      {
+        "topic": "Buyer influence",
+        "metric": "Educate with new ideas",
+        "value": "64%",
+        "comparison": "Buyers highly influenced by seller insights",
+        "source": "C Suite Playbook (p.20)"
+      },
+      {
+        "topic": "Client outcome",
+        "metric": "Maetrics active client lift",
+        "value": "~1/3",
+        "comparison": "Active client increase in 10 months",
+        "source": "50 Powerful Sales Questions (p.18)"
+      },
+      {
+        "topic": "Top Performers",
+        "metric": "Enterprise relationships",
+        "value": "+91%",
+        "comparison": "More likely than The Rest",
+        "source": "9 Principles PDF (p.5/20)"
+      },
+      {
+        "topic": "Top Performers",
+        "metric": "Inspire buyers for advice",
+        "value": "+88%",
+        "comparison": "More likely than The Rest",
+        "source": "9 Principles PDF (p.5)"
+      },
+      {
+        "topic": "Top Performers",
+        "metric": "Effective senior meetings",
+        "value": "+62%",
+        "comparison": "More likely than The Rest",
+        "source": "9 Principles PDF (p.5)"
+      },
+      {
+        "topic": "Top Performers",
+        "metric": "Enterprise executive access",
+        "value": "+49%",
+        "comparison": "More likely than The Rest",
+        "source": "9 Principles PDF (p.5)"
+      },
+      {
+        "topic": "Top Performers",
+        "metric": "Inspire exec confidence",
+        "value": "+40% (1.4x)",
+        "comparison": "More likely than The Rest",
+        "source": "9 Principles PDF (p.5/20)"
+      },
+      {
+        "topic": "Meeting content",
+        "metric": "100% customised: C level / VP",
+        "value": "75%",
+        "comparison": "Strongly agree it influences taking a meeting",
+        "source": "C Suite Playbook (p.16)"
+      },
+      {
+        "topic": "Meeting content",
+        "metric": "100% customised: Directors",
+        "value": "71%",
+        "comparison": "Strongly agree it influences taking a meeting",
+        "source": "C Suite Playbook (p.16)"
+      },
+      {
+        "topic": "Meeting content",
+        "metric": "100% customised: Managers",
+        "value": "63%",
+        "comparison": "Strongly agree it influences taking a meeting",
+        "source": "C Suite Playbook (p.16)"
+      },
+      {
+        "topic": "Meeting content",
+        "metric": "ROI cases: C level / VP",
+        "value": "75%",
+        "comparison": "Strongly agree it influences taking a meeting",
+        "source": "C Suite Playbook (p.21)"
+      },
+      {
+        "topic": "Meeting content",
+        "metric": "ROI cases: Directors",
+        "value": "64%",
+        "comparison": "Strongly agree it influences taking a meeting",
+        "source": "C Suite Playbook (p.21)"
+      },
+      {
+        "topic": "Meeting content",
+        "metric": "ROI cases: Managers",
+        "value": "59%",
+        "comparison": "Strongly agree it influences taking a meeting",
+        "source": "C Suite Playbook (p.21)"
+      },
+      {
+        "topic": "Hurdle rate",
+        "metric": "10x ROI declined example",
+        "value": "$2M -> $20M",
+        "comparison": "Leader prioritised $50M problems instead",
+        "source": "C Suite Playbook (p.10)"
+      },
+      {
+        "topic": "Change Blueprint",
+        "metric": "Illustrative Win Rate lift",
+        "value": "+11%",
+        "comparison": "RAIN Group Buyer Change Blueprint example",
+        "source": "C Suite Playbook (p.24)"
+      },
+      {
+        "topic": "Change Blueprint",
+        "metric": "Illustrative AOV / Quota",
+        "value": "+6% / +15%",
+        "comparison": "Paired with 2x pipeline & +30% account growth",
+        "source": "C Suite Playbook (p.24)"
+      },
+      {
+        "topic": "Change Blueprint",
+        "metric": "Illustrative margin goal",
+        "value": "$100M",
+        "comparison": "Accretive margin example mission line",
+        "source": "C Suite Playbook (p.24)"
+      },
+      {
+        "topic": "Outreach example",
+        "metric": "New Idea outreach proof",
+        "value": "+19% / +27%",
+        "comparison": "YoY Q3 sales lift and CSAT gain cited",
+        "source": "C Suite Playbook (p.20)"
+      },
+      {
+        "topic": "Outreach example",
+        "metric": "Straight Results proof",
+        "value": "94% / ~2x",
+        "comparison": "18 month retention & nearly double speed",
+        "source": "C Suite Playbook (p.21)"
+      },
+      {
+        "topic": "Call planning",
+        "metric": "Example fee vulnerability",
+        "value": "10% to 15%",
+        "comparison": "Higher fees than rivals noted in checklist",
+        "source": "Sales Call Planning Checklist"
+      },
+      {
+        "topic": "Call planning",
+        "metric": "Example incumbent tenure",
+        "value": "5 years",
+        "comparison": "Long standing rival relationship barrier",
+        "source": "Sales Call Planning Checklist"
+      },
+      {
+        "topic": "Questions bank",
+        "metric": "Develop Rapport",
+        "value": "7 questions",
+        "comparison": "Q1 to Q7 building genuine comfort",
+        "source": "50 Powerful Sales Questions"
+      },
+      {
+        "topic": "Questions bank",
+        "metric": "Aspirations & Afflictions",
+        "value": "10 questions",
+        "comparison": "Q8 to Q17 goals and pain discovery",
+        "source": "50 Powerful Sales Questions"
+      },
+      {
+        "topic": "Questions bank",
+        "metric": "Demonstrate Impact",
+        "value": "6 questions",
+        "comparison": "Q18 to Q23 financial and inaction cost",
+        "source": "50 Powerful Sales Questions"
+      },
+      {
+        "topic": "Questions bank",
+        "metric": "Define New Reality",
+        "value": "8 questions",
+        "comparison": "Q24 to Q31 success vision",
+        "source": "50 Powerful Sales Questions"
+      },
+      {
+        "topic": "Questions bank",
+        "metric": "Generate Insights",
+        "value": "8 questions",
+        "comparison": "Q32 to Q39 challenging assumptions",
+        "source": "50 Powerful Sales Questions"
+      },
+      {
+        "topic": "Questions bank",
+        "metric": "Closed, Follow Up, Process",
+        "value": "11 questions",
+        "comparison": "4 closed + 3 boosters + 4 process/page/perception",
+        "source": "50 Powerful Sales Questions"
+      }
+    ],
+    "externalReferences": [
+      {
+        "title": "The C Suite Playbook: Essential Strategies for Selling to Senior Executives",
+        "source": "RAIN Group White Paper",
+        "mappedLessons": "Lessons 1, 2, 3, 4",
+        "url": "https://www.rainsalestraining.com/resources/sales-white-papers/c-suite-playbook",
+        "applicationNote": "Uploaded PDF supporting PESTEL analysis, hurdle rates, mistrust types, five cases, and outreach approaches."
+      },
+      {
+        "title": "9 Principles of Selling to Senior Executives",
+        "source": "RAIN Group White Paper",
+        "mappedLessons": "Lessons 1, 4",
+        "url": "https://www.rainsalestraining.com/resources/sales-white-papers/9-principles-of-selling-to-senior-executives",
+        "applicationNote": "Uploaded PDF detailing the Domino role, STRATEGIC framework, and senior vs lower level buyer table."
+      },
+      {
+        "title": "50 Powerful Sales Questions",
+        "source": "RAIN Group Guide",
+        "mappedLessons": "Lesson 5",
+        "url": "https://www.rainsalestraining.com/resources/sales-white-papers/50-powerful-sales-questions",
+        "applicationNote": "Uploaded PDF providing all eight questioning categories plus inquiry vs advocacy guidance."
+      },
+      {
+        "title": "45 Tips to Master the Executive Sale",
+        "source": "RAIN Group Infographic",
+        "mappedLessons": "Lesson 4",
+        "url": "https://www.rainsalestraining.com/blog/free-sales-tools",
+        "applicationNote": "Downloaded infographic summarising five practical tips per STRATEGIC letter and Forrester/Chorus.ai stats."
+      },
+      {
+        "title": "Sales Call Planning Checklist",
+        "source": "RAIN Group Tool",
+        "mappedLessons": "Lesson 3",
+        "url": "https://www.rainsalestraining.com/blog/free-sales-tools",
+        "applicationNote": "Downloaded checklist covering the six core pre call planning questions."
+      }
+    ]
+  }
+}

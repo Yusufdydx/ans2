@@ -1,0 +1,1956 @@
+I need you to generate the course contents for the following courses I'm going to be giving you. You can change the lesson titles to something that is relevant to the content we are going to be supplying. But don't reduce it just because if there is no content for it, we can just leave the lesson, just keep the lesson. You understand? Now, these lessons are not something that usually mentions something like 11 tips or 13 ways or, you know, all these key metrics. We don't want it to be like that. We are just going to be supplying the key metrics as a resource. Then the main content should be written like normal text, H2, H3, you know, then ways, splitting, sample scenario, beginning with a story, case study, you understand? Then we are ensuring that we don't use hyphen inside the word and to ensure that we are using natural word and not complex words. You are going to be giving me an HTML that is going to be in the form of, we are going to store all these things, all the lessons content in a JSON. Now we are going to be building a HTML template that would actually render the JSON. So we will be having the JSON file that has content for each course. We might be having like nine JSON files, so that each course will have its own JSON, single JSON file in HTML. Or, no, don't use TSX. Don't use Node. Just use normal HTML. You understand? Something simple. So you needed to download the PDF guides as well. So make sure that the PDF you downloaded are also stored in the DIR of this workspace you are working. If there's any question, let me know.
+
+# LEER SALES ACADEMY
+ 
+## Complete Professional Sales & Business Development Programme
+ 
+**Programme Objective**
+ 
+To develop competent, employable sales and business development professionals capable of independently executing professional B2B sales activities, from understanding a business and identifying potential customers to prospecting, qualifying, presenting solutions, negotiating, closing deals and managing customer relationships.
+  
+# COURSE 01: SALES FOUNDATIONS & PROFESSIONAL EXCELLENCE
+ 
+**Objective:** Establish a strong understanding of professional selling, business operations, commercial environments, buyer behaviour and workplace expectations.
+ 
+### Lesson 1: Understanding Professional Sales
+ 
+ 
+- Definition and purpose of professional selling.
+ 
+- The role of sales in business growth.
+ 
+- Differences between sales, marketing and business development.
+ 
+- B2B versus B2C sales.
+ 
+- Inbound versus outbound sales.
+ 
+- Transactional versus consultative selling.
+ 
+- Different sales environments and business models.
+ 
+- Responsibilities of a professional salesperson.
+ 
+
+ 
+### Lesson 2: Understanding Businesses, Products & Services
+ 
+ 
+- How businesses operate and generate revenue.
+ 
+- Understanding products, services and solutions.
+ 
+- Business models and value creation.
+ 
+- Understanding product features and capabilities.
+ 
+- Introduction to product knowledge.
+ 
+- Understanding customer problems and business solutions.
+ 
+- Competitor awareness and product differentiation.
+ 
+- Understanding the organisation's value proposition.
+ 
+
+ 
+### Lesson 3: Buyer Behaviour & Business Decision-Making
+ 
+ 
+- Understanding why customers buy.
+ 
+- Business buying behaviour.
+ 
+- Rational and emotional purchasing factors.
+ 
+- Customer motivations and purchasing barriers.
+ 
+- Different buyer personalities.
+ 
+- Organisational buying processes.
+ 
+- Individual versus collective purchasing decisions.
+ 
+- Understanding the customer buying journey.
+ 
+
+ 
+### Lesson 4: Professional Conduct, Ethics & Compliance
+ 
+ 
+- Professionalism and workplace conduct.
+ 
+- Business etiquette and professional boundaries.
+ 
+- Honesty and transparency in selling.
+ 
+- Confidentiality and responsible information handling.
+ 
+- Customer privacy and data protection principles.
+ 
+- Ethical prospecting and communication practices.
+ 
+- Responsible use of customer information.
+ 
+- Professional accountability.
+ 
+
+ 
+### Lesson 5: Sales Careers & Workplace Readiness
+ 
+ 
+- Sales career paths and specialisations.
+ 
+- SDR, BDR, Account Executive and Account Manager roles.
+ 
+- Sales targets and performance expectations.
+ 
+- Commission structures and performance-based compensation.
+ 
+- Understanding job descriptions and sales responsibilities.
+ 
+- Workplace discipline and professional accountability.
+ 
+- Working with managers and commercial teams.
+ 
+- Continuous professional development.
+ 
+
+  
+# COURSE 02: B2B MARKET RESEARCH & PROSPECT IDENTIFICATION
+ 
+**Objective:** Equip students to research markets, identify suitable businesses, understand organisational structures and find relevant decision-makers.
+ 
+### Lesson 1: Market Research & Industry Intelligence
+ 
+ 
+- Understanding market research in sales.
+ 
+- Identifying industries and business sectors.
+ 
+- Market segmentation and customer categories.
+ 
+- Understanding industry trends and market conditions.
+ 
+- Identifying commercial opportunities.
+ 
+- Competitor and market intelligence.
+ 
+- Understanding business environments.
+ 
+- Evaluating market attractiveness.
+ 
+
+ 
+### Lesson 2: Ideal Customer Profiles & Targeting
+ 
+ 
+- Understanding Ideal Customer Profiles (ICP).
+ 
+- Defining target industries.
+ 
+- Company size and business maturity.
+ 
+- Geographic and operational considerations.
+ 
+- Identifying business needs and pain indicators.
+ 
+- Customer suitability and buying potential.
+ 
+- Developing ICP criteria.
+ 
+- Exclusion criteria and prospect disqualification.
+ 
+
+ 
+### Lesson 3: Business Research & Intelligence Gathering
+ 
+ 
+- Researching companies before outreach.
+ 
+- Understanding company operations and offerings.
+ 
+- Researching company websites and public information.
+ 
+- Identifying business developments and growth indicators.
+ 
+- Understanding organisational priorities.
+ 
+- Researching competitors and market positioning.
+ 
+- Using business intelligence and research platforms.
+ 
+- Evaluating source credibility and information accuracy.
+ 
+
+ 
+### Lesson 4: Organisational Structures & Decision-Maker Identification
+ 
+ 
+- Understanding corporate organisational structures.
+ 
+- Departments and their responsibilities.
+ 
+- Identifying decision-makers and stakeholders.
+ 
+- Economic buyers versus operational buyers.
+ 
+- Understanding job titles and seniority.
+ 
+- Identifying procurement and purchasing departments.
+ 
+- Mapping organisational decision-making authority.
+ 
+- Building stakeholder maps.
+ 
+
+ 
+### Lesson 5: Prospect Data Collection & Verification
+ 
+ 
+- Finding business contact information.
+ 
+- Identifying professional email addresses.
+ 
+- Finding publicly available business telephone numbers.
+ 
+- Researching professional profiles.
+ 
+- Using LinkedIn and business directories.
+ 
+- Contact data verification.
+ 
+- Identifying duplicate and outdated records.
+ 
+- Building structured prospect databases.
+ 
+- Maintaining accurate research records.
+ 
+
+  
+# COURSE 03: PROSPECTING & MULTICHANNEL OUTREACH
+ 
+**Objective:** Develop students' ability to initiate professional conversations with potential customers and generate sales opportunities through different communication channels.
+ 
+### Lesson 1: Prospecting Strategy & Preparation
+ 
+ 
+- Understanding the prospecting process.
+ 
+- Developing prospecting strategies.
+ 
+- Establishing prospecting objectives.
+ 
+- Prioritising prospects and target accounts.
+ 
+- Preparing before contacting prospects.
+ 
+- Understanding prospect context.
+ 
+- Developing daily prospecting routines.
+ 
+- Prospecting activity targets and productivity.
+ 
+
+ 
+### Lesson 2: Cold Calling & Telephone Prospecting
+ 
+ 
+- Understanding outbound telephone prospecting.
+ 
+- Preparing for business calls.
+ 
+- Structuring professional cold calls.
+ 
+- Introducing yourself and your organisation.
+ 
+- Developing effective opening statements.
+ 
+- Communicating the reason for calling.
+ 
+- Maintaining conversational confidence.
+ 
+- Requesting permission to continue.
+ 
+- Securing appointments and next conversations.
+ 
+- Telephone etiquette and call discipline.
+ 
+
+ 
+### Lesson 3: Professional Email Prospecting
+ 
+ 
+- Understanding B2B cold email.
+ 
+- Writing effective email subject lines.
+ 
+- Structuring professional outreach emails.
+ 
+- Personalisation and relevance.
+ 
+- Communicating business value concisely.
+ 
+- Writing effective calls to action.
+ 
+- Email sequencing and follow-up scheduling.
+ 
+- Email deliverability fundamentals.
+ 
+- Responsible email prospecting.
+ 
+
+ 
+### Lesson 4: LinkedIn & Social Prospecting
+ 
+ 
+- Understanding social selling.
+ 
+- Building a professional LinkedIn presence.
+ 
+- Finding businesses and decision-makers.
+ 
+- Researching professional profiles.
+ 
+- Sending relevant connection requests.
+ 
+- Writing professional introduction messages.
+ 
+- Initiating business conversations.
+ 
+- Building professional networks.
+ 
+- Maintaining appropriate social engagement.
+ 
+
+ 
+### Lesson 5: WhatsApp & Multichannel Communication
+ 
+ 
+- Professional WhatsApp communication.
+ 
+- Business messaging etiquette.
+ 
+- Initiating conversations through messaging platforms.
+ 
+- Writing concise business messages.
+ 
+- Appropriate use of voice notes.
+ 
+- Selecting the right communication channel.
+ 
+- Coordinating communication across multiple channels.
+ 
+- Managing contact preferences and communication consent.
+ 
+- Maintaining consistent messaging across channels.
+ 
+
+  
+# COURSE 04: SALES CONVERSATIONS, DISCOVERY & QUALIFICATION
+ 
+**Objective:** Teach students how to conduct structured business conversations, uncover customer requirements, understand purchasing processes and qualify sales opportunities.
+ 
+### Lesson 1: Structuring Professional Sales Conversations
+ 
+ 
+- Understanding the structure of a sales conversation.
+ 
+- Preparing conversation objectives.
+ 
+- Establishing professional rapport.
+ 
+- Setting meeting expectations.
+ 
+- Managing conversation flow.
+ 
+- Asking effective business questions.
+ 
+- Active listening.
+ 
+- Maintaining conversational control.
+ 
+- Communicating with different stakeholders.
+ 
+
+ 
+### Lesson 2: Discovery & Needs Identification
+ 
+ 
+- Understanding customer discovery.
+ 
+- Identifying business challenges.
+ 
+- Uncovering operational problems.
+ 
+- Understanding existing solutions.
+ 
+- Identifying customer expectations.
+ 
+- Discovering desired business outcomes.
+ 
+- Open-ended and probing questions.
+ 
+- Applying SPIN questioning techniques.
+ 
+- Distinguishing symptoms from underlying problems.
+ 
+
+ 
+### Lesson 3: Understanding Buying Requirements & Procurement
+ 
+ 
+- Understanding organisational purchasing processes.
+ 
+- Identifying purchasing motivations.
+ 
+- Understanding decision-making structures.
+ 
+- Identifying budget considerations.
+ 
+- Understanding purchasing timelines.
+ 
+- Identifying decision criteria.
+ 
+- Understanding procurement departments.
+ 
+- Vendor evaluation and selection.
+ 
+- Introduction to RFPs, RFQs and tender processes.
+ 
+- Understanding purchase approvals and purchase orders.
+ 
+
+ 
+### Lesson 4: Sales Qualification Frameworks
+ 
+ 
+- Understanding lead and opportunity qualification.
+ 
+- BANT: Budget, Authority, Need and Timeline.
+ 
+- MEDDIC fundamentals.
+ 
+- Identifying buying authority.
+ 
+- Evaluating purchasing readiness.
+ 
+- Assessing opportunity suitability.
+ 
+- Identifying qualified and unqualified prospects.
+ 
+- Recognising disqualification indicators.
+ 
+- Selecting appropriate qualification approaches.
+ 
+
+ 
+### Lesson 5: Discovery Documentation & Opportunity Assessment
+ 
+ 
+- Recording customer requirements.
+ 
+- Documenting discovery conversations.
+ 
+- Summarising customer problems.
+ 
+- Recording stakeholders and decision-makers.
+ 
+- Documenting budget and purchasing requirements.
+ 
+- Recording qualification findings.
+ 
+- Identifying unresolved requirements.
+ 
+- Determining appropriate next steps.
+ 
+- Preparing discovery summaries for internal teams.
+ 
+
+  
+# COURSE 05: OBJECTION HANDLING & SALES ENGAGEMENT
+ 
+**Objective:** Develop students' ability to address customer resistance, manage follow-up communication, maintain prospect engagement and progress opportunities towards purchasing decisions.
+ 
+### Lesson 1: Understanding Sales Objections
+ 
+ 
+- Definition and nature of sales objections.
+ 
+- Why prospects raise objections.
+ 
+- Genuine objections versus avoidance.
+ 
+- Common B2B sales objections.
+ 
+- Price and budget resistance.
+ 
+- Timing and priority concerns.
+ 
+- Trust and credibility concerns.
+ 
+- Existing supplier objections.
+ 
+- Identifying underlying customer concerns.
+ 
+
+ 
+### Lesson 2: Objection Handling & Reframing
+ 
+ 
+- Listening before responding.
+ 
+- Acknowledging customer concerns.
+ 
+- Asking clarification questions.
+ 
+- Understanding the real objection.
+ 
+- Reframing customer concerns.
+ 
+- Demonstrating relevant business value.
+ 
+- Responding without becoming defensive.
+ 
+- Confirming whether concerns have been resolved.
+ 
+- Knowing when to disengage.
+ 
+
+ 
+### Lesson 3: Professional Follow-up & Re-engagement
+ 
+ 
+- Understanding the importance of follow-up.
+ 
+- Following up after initial outreach.
+ 
+- Following up after unanswered calls.
+ 
+- Following up after business meetings.
+ 
+- Following up on outstanding proposals.
+ 
+- Writing effective follow-up messages.
+ 
+- Re-engaging inactive prospects.
+ 
+- Managing communication intervals.
+ 
+- Maintaining relationships without excessive pressure.
+ 
+
+ 
+### Lesson 4: Maintaining Prospect Interest & Commitment
+ 
+ 
+- Understanding prospect engagement.
+ 
+- Identifying buying signals.
+ 
+- Maintaining interest throughout the sales process.
+ 
+- Communicating relevant updates.
+ 
+- Providing additional information when requested.
+ 
+- Managing prospect expectations.
+ 
+- Securing mutually agreed next steps.
+ 
+- Handling delayed decisions.
+ 
+- Recognising opportunities that require nurturing.
+ 
+
+ 
+### Lesson 5: Stalled Opportunities & Sales Recovery
+ 
+ 
+- Identifying stalled opportunities.
+ 
+- Understanding reasons for sales inactivity.
+ 
+- Reassessing prospect requirements.
+ 
+- Reopening dormant conversations.
+ 
+- Re-establishing business relevance.
+ 
+- Developing re-engagement strategies.
+ 
+- Identifying opportunities that should be closed as lost.
+ 
+- Recording engagement outcomes.
+ 
+- Learning from unsuccessful sales interactions.
+ 
+
+  
+# COURSE 06: SALES PRESENTATIONS, NEGOTIATION & CLOSING
+ 
+**Objective:** Equip students to present solutions, communicate commercial value, prepare business proposals, negotiate agreements and successfully close sales.
+ 
+### Lesson 1: Value Propositions & Solution Positioning
+ 
+ 
+- Understanding value propositions.
+ 
+- Connecting products and services to customer needs.
+ 
+- Features versus benefits.
+ 
+- Translating features into business value.
+ 
+- Communicating competitive advantages.
+ 
+- Differentiating solutions from alternatives.
+ 
+- Positioning products and services.
+ 
+- Matching solutions to discovery findings.
+ 
+- Demonstrating return on investment fundamentals.
+ 
+
+ 
+### Lesson 2: Sales Presentations & Demonstrations
+ 
+ 
+- Preparing for professional sales presentations.
+ 
+- Understanding presentation objectives.
+ 
+- Structuring business presentations.
+ 
+- Presenting solutions based on customer requirements.
+ 
+- Demonstrating product functionality.
+ 
+- Communicating business benefits.
+ 
+- Using presentation tools effectively.
+ 
+- Managing questions and interruptions.
+ 
+- Presenting to multiple stakeholders.
+ 
+- Delivering virtual and physical presentations.
+ 
+
+ 
+### Lesson 3: Proposals, Quotations & Commercial Documentation
+ 
+ 
+- Understanding business proposals.
+ 
+- Types of sales proposals.
+ 
+- Structuring professional proposals.
+ 
+- Preparing quotations and estimates.
+ 
+- Defining scope and deliverables.
+ 
+- Presenting pricing and payment terms.
+ 
+- Communicating commercial conditions.
+ 
+- Preparing proposals for different stakeholders.
+ 
+- Understanding basic contractual documentation.
+ 
+- Preparing proposals for customer approval.
+ 
+
+ 
+### Lesson 4: Negotiation & Commercial Agreements
+ 
+ 
+- Principles of professional negotiation.
+ 
+- Preparing negotiation objectives.
+ 
+- Understanding bargaining positions.
+ 
+- Negotiating pricing and scope.
+ 
+- Managing discount requests.
+ 
+- Concessions and commercial trade-offs.
+ 
+- Understanding negotiation boundaries.
+ 
+- Handling procurement negotiations.
+ 
+- Reaching mutually beneficial agreements.
+ 
+- Confirming commercial terms.
+ 
+
+ 
+### Lesson 5: Closing Sales & Securing Commitments
+ 
+ 
+- Understanding customer buying signals.
+ 
+- Recognising purchase readiness.
+ 
+- Different sales closing approaches.
+ 
+- Asking for the business.
+ 
+- Handling final purchase concerns.
+ 
+- Overcoming last-minute hesitation.
+ 
+- Securing customer commitments.
+ 
+- Confirming agreements and payment processes.
+ 
+- Understanding purchase orders and contract approval.
+ 
+- Completing the commercial handover.
+ 
+
+  
+# COURSE 07: CRM, SALES OPERATIONS & ACCOUNT MANAGEMENT
+ 
+**Objective:** Develop students' ability to operate within professional sales environments, use business productivity tools, maintain CRM records, manage pipelines, analyse performance and maintain customer relationships.
+ 
+### Lesson 1: CRM Systems & Customer Data Management
+ 
+ 
+- Understanding Customer Relationship Management.
+ 
+- The purpose of CRM systems.
+ 
+- Contacts, companies and opportunities.
+ 
+- Managing customer records.
+ 
+- Recording calls, emails and meetings.
+ 
+- Updating prospect information.
+ 
+- CRM data quality and discipline.
+ 
+- Managing customer communication history.
+ 
+- Understanding access permissions and data confidentiality.
+ 
+
+ 
+### Lesson 2: Sales Pipeline, Operations & Workflow Management
+ 
+ 
+- Understanding sales pipelines.
+ 
+- Defining sales stages.
+ 
+- Moving opportunities between stages.
+ 
+- Managing active opportunities.
+ 
+- Identifying pipeline bottlenecks.
+ 
+- Managing expected closing dates.
+ 
+- Understanding sales processes and SOPs.
+ 
+- Managing assigned territories and responsibilities.
+ 
+- Sales activity documentation.
+ 
+- Internal reporting structures.
+ 
+- Sales handover and collaboration with other departments.
+ 
+
+ 
+### Lesson 3: Sales Mathematics, KPIs & Forecasting
+ 
+ 
+- Understanding sales targets and quotas.
+ 
+- Revenue and sales calculations.
+ 
+- Gross profit and profit margins.
+ 
+- Discounts and pricing calculations.
+ 
+- Commission calculations.
+ 
+- Sales conversion rates.
+ 
+- Lead-to-meeting and meeting-to-opportunity ratios.
+ 
+- Customer acquisition cost fundamentals.
+ 
+- Sales productivity metrics.
+ 
+- Basic forecasting.
+ 
+- Pipeline value and weighted forecasting.
+ 
+- Preparing sales performance reports.
+ 
+
+ 
+### Lesson 4: Sales Technology & Digital Productivity
+ 
+ 
+- Using professional email systems.
+ 
+- Google Workspace fundamentals.
+ 
+- Microsoft Office fundamentals.
+ 
+- Spreadsheet management for sales activities.
+ 
+- Calendar and appointment management.
+ 
+- Video conferencing tools.
+ 
+- CRM and sales engagement platforms.
+ 
+- Sales intelligence and prospect research tools.
+ 
+- AI-assisted research and productivity.
+ 
+- Professional digital file management.
+ 
+- Managing business communications securely.
+ 
+
+ 
+### Lesson 5: Customer Onboarding, Retention & Account Management
+ 
+ 
+- Understanding post-sale responsibilities.
+ 
+- Customer handover procedures.
+ 
+- Customer onboarding processes.
+ 
+- Setting customer expectations.
+ 
+- Coordinating with delivery and service teams.
+ 
+- Managing customer communication.
+ 
+- Customer satisfaction and feedback.
+ 
+- Handling customer complaints and escalations.
+ 
+- Identifying dissatisfaction and churn risks.
+ 
+- Managing renewals.
+ 
+- Customer retention strategies.
+ 
+- Maintaining long-term customer relationships.
+ 
+
+  
+# COURSE 08: BUSINESS DEVELOPMENT & STRATEGIC GROWTH
+ 
+**Objective:** Develop students' ability to identify new commercial opportunities, build strategic relationships, expand business accounts and contribute to sustainable organisational growth.
+ 
+### Lesson 1: Business Development Fundamentals
+ 
+ 
+- Understanding business development.
+ 
+- Sales versus business development.
+ 
+- Commercial opportunity identification.
+ 
+- Revenue growth strategies.
+ 
+- Understanding business expansion.
+ 
+- Evaluating commercial opportunities.
+ 
+- Developing business development objectives.
+ 
+- Understanding business growth indicators.
+ 
+- Developing commercial awareness.
+ 
+
+ 
+### Lesson 2: Strategic Partnerships & Corporate Relationships
+ 
+ 
+- Understanding strategic partnerships.
+ 
+- Identifying potential business partners.
+ 
+- Developing partnership value propositions.
+ 
+- Corporate and institutional partnerships.
+ 
+- Channel and referral partnerships.
+ 
+- Identifying mutually beneficial relationships.
+ 
+- Initiating partnership discussions.
+ 
+- Developing partnership proposals.
+ 
+- Managing partner relationships.
+ 
+- Monitoring partnership outcomes.
+ 
+
+ 
+### Lesson 3: Strategic Account Development & Revenue Expansion
+ 
+ 
+- Understanding account-based growth.
+ 
+- Identifying strategic customer accounts.
+ 
+- Account mapping and stakeholder relationships.
+ 
+- Developing account plans.
+ 
+- Identifying additional customer requirements.
+ 
+- Understanding upselling and cross-selling strategies.
+ 
+- Identifying expansion opportunities.
+ 
+- Managing key business relationships.
+ 
+- Customer lifetime value.
+ 
+- Developing long-term account growth strategies.
+ 
+
+ 
+### Lesson 4: Territory Management & Market Expansion
+ 
+ 
+- Understanding sales territories.
+ 
+- Territory planning and prioritisation.
+ 
+- Identifying underserved markets.
+ 
+- Evaluating new geographical markets.
+ 
+- Identifying new customer segments.
+ 
+- Competitor positioning in new markets.
+ 
+- Developing market entry approaches.
+ 
+- Resource allocation and territory coverage.
+ 
+- Prioritising expansion opportunities.
+ 
+- Monitoring market development.
+ 
+
+ 
+### Lesson 5: Business Development Planning & Performance
+ 
+ 
+- Developing business development plans.
+ 
+- Setting commercial growth objectives.
+ 
+- Identifying target organisations.
+ 
+- Building strategic opportunity pipelines.
+ 
+- Establishing partnership targets.
+ 
+- Developing revenue growth plans.
+ 
+- Measuring business development performance.
+ 
+- Reporting commercial progress.
+ 
+- Evaluating growth opportunities.
+ 
+- Developing sustainable business relationships.
+ 
+
+  
+# COURSE 09: PROFESSIONAL SALES CERTIFICATION & CAPSTONE
+ 
+**Objective:** Assess students' ability to independently execute the complete sales process through practical assignments, professional simulations and competency-based evaluation.
+ 
+This course is assessment-driven. Students must demonstrate their ability to apply the knowledge acquired throughout the programme.
+ 
+### Lesson 1: Market Research & Prospecting Assessment
+ 
+Practical assessment:
+ 
+ 
+- Select an assigned B2B industry.
+ 
+- Develop an ideal customer profile.
+ 
+- Identify suitable target organisations.
+ 
+- Research selected businesses.
+ 
+- Identify relevant decision-makers.
+ 
+- Find and verify business contact information.
+ 
+- Prepare a structured prospect database.
+ 
+- Explain prospect selection criteria.
+ 
+
+ 
+Deliverable: A researched and qualified prospect database.
+ 
+### Lesson 2: Outreach & Sales Conversation Assessment
+ 
+Practical assessment:
+ 
+ 
+- Develop a prospecting strategy.
+ 
+- Prepare a cold calling script.
+ 
+- Write a professional cold email.
+ 
+- Prepare a LinkedIn outreach message.
+ 
+- Demonstrate a simulated cold call.
+ 
+- Conduct a simulated discovery conversation.
+ 
+- Apply SPIN questioning.
+ 
+- Demonstrate BANT qualification.
+ 
+- Document discovery findings.
+ 
+
+ 
+Deliverable: A complete prospecting and qualification assignment.
+ 
+### Lesson 3: Objection Handling & Commercial Assessment
+ 
+Practical assessment:
+ 
+ 
+- Respond to simulated customer objections.
+ 
+- Demonstrate objection reframing.
+ 
+- Prepare a customer-specific value proposition.
+ 
+- Deliver a professional sales presentation.
+ 
+- Prepare a business proposal.
+ 
+- Prepare a commercial quotation.
+ 
+- Demonstrate negotiation skills.
+ 
+- Perform a simulated sales closing.
+ 
+
+ 
+Deliverable: A complete simulated commercial sales engagement.
+ 
+### Lesson 4: CRM, Reporting & Account Management Assessment
+ 
+Practical assessment:
+ 
+ 
+- Create and organise prospect records.
+ 
+- Record sales activities.
+ 
+- Update opportunity stages.
+ 
+- Maintain a simulated sales pipeline.
+ 
+- Calculate conversion rates.
+ 
+- Prepare a sales performance report.
+ 
+- Produce a basic sales forecast.
+ 
+- Prepare a customer handover document.
+ 
+- Develop a customer retention plan.
+ 
+
+ 
+Deliverable: A complete CRM and sales operations portfolio.
+ 
+### Lesson 5: Final Professional Sales Simulation
+ 
+Students receive a simulated business assignment and must independently:
+ 
+ 
+- Understand the assigned business and its offering.
+ 
+- Identify the target market.
+ 
+- Develop an ideal customer profile.
+ 
+- Research and identify potential customers.
+ 
+- Prepare and execute a prospecting strategy.
+ 
+- Conduct a simulated sales conversation.
+ 
+- Discover customer requirements.
+ 
+- Qualify the opportunity.
+ 
+- Handle objections.
+ 
+- Present an appropriate solution.
+ 
+- Prepare a commercial proposal.
+ 
+- Negotiate and attempt to close the deal.
+ 
+- Update the CRM.
+ 
+- Prepare a final sales performance report.
+ 
+- Present their approach and outcomes to an evaluator.
+ 
+
+ 
+Deliverable: A complete professional sales project evaluated against a competency assessment framework.
+  
+# PROGRAMME COMPLETION & CERTIFICATION
+ 
+Students must satisfy the following requirements:
+ 
+ 
+1. Complete all nine compulsory courses.
+ 
+2. Pass the required knowledge assessments.
+ 
+3. Complete practical assignments.
+ 
+4. Demonstrate professional written and verbal communication.
+ 
+5. Pass prospect research and prospecting assessments.
+ 
+6. Demonstrate cold calling and sales conversation competence.
+ 
+7. Demonstrate discovery and qualification competence.
+ 
+8. Pass objection handling and negotiation simulations.
+ 
+9. Prepare and present a professional sales proposal.
+ 
+10. Demonstrate CRM and pipeline management competence.
+ 
+11. Submit a complete sales operations portfolio.
+ 
+12. Pass the final professional sales simulation.
+ 
+
+ 
+Certificates should be awarded based on demonstrated competence, not lesson completion alone.
+  
+# OPTIONAL PROFESSIONAL SPECIALISATIONS
+ 
+After completing the compulsory programme, students may pursue additional career-specific training.
+ 
+ 
+1. Sales Development Representative (SDR).
+ 
+2. Business Development Representative (BDR).
+ 
+3. Account Executive (AE).
+ 
+4. Account Manager.
+ 
+5. Strategic Partnerships Specialist.
+ 
+6. Enterprise Sales Professional.
+ 
+7. Sales Operations Specialist.
+ 
+8. Sales Team Leader.
+ 
+
+ 
+These are advanced pathways and should not be compulsory for general sales certification.
+  
+# EXPECTED GRADUATE COMPETENCIES
+ 
+A LEER-certified graduate should be able to:
+ 
+ 
+1. Understand how businesses operate and generate revenue.
+ 
+2. Understand products, services and commercial value.
+ 
+3. Research industries and identify business opportunities.
+ 
+4. Develop ideal customer profiles.
+ 
+5. Identify target organisations and decision-makers.
+ 
+6. Build and verify prospect databases.
+ 
+7. Conduct professional telephone prospecting.
+ 
+8. Execute email, LinkedIn and WhatsApp outreach.
+ 
+9. Initiate and manage business conversations.
+ 
+10. Discover customer needs and requirements.
+ 
+11. Qualify prospects and sales opportunities.
+ 
+12. Understand organisational procurement processes.
+ 
+13. Handle customer objections.
+ 
+14. Maintain prospect engagement.
+ 
+15. Present products, services and solutions.
+ 
+16. Prepare proposals and quotations.
+ 
+17. Negotiate commercial terms.
+ 
+18. Close sales and secure customer commitments.
+ 
+19. Operate CRM and sales engagement systems.
+ 
+20. Manage sales pipelines and activities.
+ 
+21. Calculate sales performance metrics.
+ 
+22. Prepare sales reports and forecasts.
+ 
+23. Manage customer onboarding and retention.
+ 
+24. Develop strategic partnerships.
+ 
+25. Identify account expansion opportunities.
+ 
+26. Develop business development plans.
+ 
+27. Work professionally within a commercial organisation.
+ 
+28. Operate independently with minimal supervision.
+ 
+
+ 
+**FINAL PROGRAMME STANDARD**
+ 
+LEER should produce commercially competent professionals who can enter a real business environment and contribute meaningfully to revenue generation, customer acquisition, business development and customer relationship management.
+ 
+The programme should be practical, measurable, competency-based and aligned with actual workplace responsibilities.
+
+
+
+
+
+
+
+
+PROJECT: ANASORT LEER
+RESOURCE ENRICHMENT: RAIN GROUP SALES TRAINING MATERIALS
+
+PURPOSE
+
+This document maps ANASORT LEER's existing nine-course professional sales and business development curriculum to relevant educational resources published by RAIN Group.
+
+The objective is to strengthen the existing curriculum using established sales methodologies, research, practical frameworks, checklists, templates, exercises and instructional materials.
+
+RAIN Group is an established sales training and consulting organisation. Its resources cover professional selling, B2B prospecting, consultative selling, sales conversations, negotiation, executive engagement and account management.
+
+PRIMARY RESOURCE LIBRARY:
+https://www.rainsalestraining.com/blog/free-sales-tools
+
+ADDITIONAL RESOURCE LIBRARY:
+https://www.rainsalestraining.com/resources/sales-white-papers
+
+IMPORTANT CURRICULUM INSTRUCTIONS:
+
+1. LEER already has nine established courses.
+2. Each course already has five planned lessons.
+3. Do not rename, replace, restructure or create new courses.
+4. Retrieve the existing lesson titles from the deployed LEER course and lesson JSON.
+5. Preserve every existing lesson title exactly as originally approved.
+6. Map the external RAIN Group resources to the appropriate existing lessons.
+7. Use the external materials to improve the depth, accuracy and practical relevance of our original instructional content.
+8. Develop original explanations, examples, scenarios, demonstrations and assessments around the knowledge obtained.
+9. Avoid introducing unnecessary software-specific training.
+10. Prioritise transferable professional skills that learners can apply in real B2B business development situations.
+
+==================================================
+COURSE 01
+SALES FOUNDATIONS & PROFESSIONAL EXCELLENCE
+==================================================
+
+COURSE DESCRIPTION:
+
+This course introduces learners to professional selling as a structured business discipline.
+
+Learners should understand the responsibilities of a professional salesperson, the principles of successful selling, buyer expectations, professional conduct, communication, productivity and the competencies required to perform effectively in a commercial environment.
+
+The course should establish the foundation for all subsequent LEER sales and business development training.
+
+EXISTING LESSONS:
+
+Retrieve the five original lesson titles from the existing LEER Course 01 lesson JSON.
+
+Preserve the exact titles and existing lesson sequence.
+
+RAIN GROUP RESOURCE SECTION:
+
+RESOURCE 1:
+10 Essential Selling Skills
+
+Link:
+https://www.rainsalestraining.com/blog/essential-selling-skills
+
+Application:
+Use this resource to understand the competencies and behaviours associated with effective professional selling.
+
+RESOURCE 2:
+11 Sales Skills to Help You Cross the Finish Line
+
+Link:
+https://www.rainsalestraining.com/blog/11-sales-skills-to-help-you-cross-the-finish-line
+
+Application:
+Use the material to explore the differences between ordinary sales performance and high-performing sales behaviour.
+
+RESOURCE 3:
+Getting Started with Sales Skills Assessments
+
+Link:
+https://www.rainsalestraining.com/resources/sales-white-papers/sales-skills-assessments-ebook
+
+Application:
+Use this ebook to understand sales competency assessment, skill identification, performance measurement and professional development.
+
+RESOURCE 4:
+Unlocking the Productivity Code
+
+Link:
+https://www.rainsalestraining.com/resources/sales-white-papers
+
+Application:
+Locate this resource in the RAIN Group resource library. Use it to support professional productivity, time management and work discipline.
+
+==================================================
+COURSE 02
+B2B MARKET RESEARCH & PROSPECT IDENTIFICATION
+==================================================
+
+COURSE DESCRIPTION:
+
+This course teaches learners how to understand business markets, research organisations, identify potential customers and determine which businesses are appropriate prospects.
+
+Learners should understand how companies operate, how to identify relevant industries, how to research organisations, how to identify decision-makers and how to recognise potential commercial opportunities.
+
+The course should develop the ability to investigate a business before approaching it.
+
+Particular attention should be given to B2B research, ideal customer profiles, business characteristics, organisational structures, decision-maker identification and opportunity identification.
+
+EXISTING LESSONS:
+
+Retrieve the five original lesson titles from the existing LEER Course 02 lesson JSON.
+
+Preserve the exact titles and existing lesson sequence.
+
+RAIN GROUP RESOURCE SECTION:
+
+RESOURCE 1:
+The C-Suite Playbook
+
+Link:
+https://www.rainsalestraining.com/resources/sales-white-papers/c-suite-playbook
+
+Application:
+Use this resource to understand executive-level buyers, their priorities, how to approach senior decision-makers and how to prepare for executive conversations.
+
+RESOURCE 2:
+9 Principles of Selling to Senior Executives
+
+Link:
+https://www.rainsalestraining.com/resources/sales-white-papers
+
+Application:
+Locate this resource in the RAIN Group library. Use it to understand executive priorities and the considerations involved in approaching senior organisational decision-makers.
+
+RESOURCE 3:
+50 Powerful Sales Questions
+
+Link:
+https://www.rainsalestraining.com/resources/sales-white-papers
+
+Application:
+Use this material to understand how to formulate questions that uncover business needs, priorities and potential opportunities.
+
+RESOURCE 4:
+The Essential Guide to Sales Territory Planning
+
+Link:
+https://www.rainsalestraining.com/resources/sales-white-papers
+
+Application:
+Locate this resource in the RAIN Group library. Use it to support market segmentation, territory planning and prioritisation of potential business accounts.
+
+ADDITIONAL KNOWLEDGE REQUIRED:
+
+RAIN Group resources should be supplemented with original instruction covering:
+
+- Business intelligence.
+- Industry research.
+- Company research.
+- Ideal Customer Profile development.
+- Market segmentation.
+- Identifying business decision-makers.
+- Understanding business models.
+- Identifying potential customer organisations.
+
+==================================================
+COURSE 03
+PROSPECTING & MULTICHANNEL OUTREACH
+==================================================
+
+COURSE DESCRIPTION:
+
+This course develops the practical ability to identify, research and approach potential business customers through professional communication channels.
+
+Learners should understand prospecting strategies, lead generation, prospect preparation, cold calling, cold emailing, LinkedIn outreach, telephone communication, follow-up strategies and multichannel engagement.
+
+The objective is to prepare learners to initiate relevant conversations with potential B2B customers.
+
+Learners must understand that effective prospecting begins with relevance and preparation rather than indiscriminate messaging.
+
+EXISTING LESSONS:
+
+Retrieve the five original lesson titles from the existing LEER Course 03 lesson JSON.
+
+Preserve the exact titles and existing lesson sequence.
+
+RAIN GROUP RESOURCE SECTION:
+
+RESOURCE 1:
+Sales Prospecting Made Simple Toolkit
+
+Link:
+https://www.rainsalestraining.com/resources/sales-white-papers/prospecting-toolkit
+
+Application:
+This is a primary reference for this course.
+
+The toolkit includes:
+
+- Four Steps to Build a Pipeline That Converts.
+- LinkedIn for Sales Guide.
+- 13 Golden Rules of Email Prospecting.
+- Pipeline Metrics Video.
+- Sales Prospecting Meeting Calculator.
+- Attraction Campaign Template.
+
+Use these resources to develop lessons around prospecting strategy, campaign development, outreach execution and prospecting performance.
+
+RESOURCE 2:
+LinkedIn for Sales Guide
+
+Link:
+https://www.rainsalestraining.com/resources/sales-white-papers/linkedin-for-sales-guide
+
+Application:
+Use this guide to develop professional LinkedIn prospecting, profile positioning, connection strategies and business networking skills.
+
+RESOURCE 3:
+4 Steps to Fill Your Pipeline with Quality Opportunities
+
+Link:
+https://www.rainsalestraining.com/resources/sales-white-papers/prospecting-toolkit
+
+Application:
+Use the attraction campaign framework to teach learners how to create structured prospecting campaigns.
+
+RESOURCE 4:
+5 Sales Prospecting Myths Debunked
+
+Link:
+https://www.rainsalestraining.com/resources/sales-white-papers
+
+Application:
+Locate this resource in the RAIN Group library. Use it to challenge ineffective prospecting assumptions and develop a more informed understanding of buyer behaviour.
+
+==================================================
+COURSE 04
+SALES CONVERSATIONS, DISCOVERY & QUALIFICATION
+==================================================
+
+COURSE DESCRIPTION:
+
+This course develops the ability to conduct professional business conversations, understand customer needs, investigate operational challenges and qualify commercial opportunities.
+
+Learners should understand how to prepare for meetings, establish rapport, ask meaningful questions, listen actively, uncover underlying problems, identify business priorities and determine whether a potential solution is relevant.
+
+This course is particularly important to ANASORT's business development operation.
+
+Learners must be able to investigate how a business currently operates before recommending a solution.
+
+For example, a learner approaching a dental clinic should understand how the clinic receives enquiries, manages customer communication, assigns enquiries to employees, handles follow-ups and monitors outstanding conversations.
+
+The learner should discover whether any operational problem exists before considering ANASORT Unified Inbox as a possible solution.
+
+EXISTING LESSONS:
+
+Retrieve the five original lesson titles from the existing LEER Course 04 lesson JSON.
+
+Preserve the exact titles and existing lesson sequence.
+
+RAIN GROUP RESOURCE SECTION:
+
+RESOURCE 1:
+Sales Discovery Call Toolkit
+
+Link:
+https://www.rainsalestraining.com/resources/sales-white-papers/sales-discovery-call-toolkit
+
+Application:
+This is one of the most important resources for this course.
+
+The toolkit contains:
+
+- How to Run a Successful Sales Discovery Call.
+- 11 Steps for Leading a Thorough Discovery Call.
+- 10 Powerful Questions for Sales Meetings.
+- The Key to Leading a Thorough Needs Discovery Meeting.
+- Powerful Questions for Sales Meetings and Needs Discovery.
+
+Use it to develop instruction on discovery preparation, questioning, active listening, uncovering hidden needs and understanding customer priorities.
+
+RESOURCE 2:
+How to Change the Buyer Conversation with Insight
+
+Link:
+https://www.rainsalestraining.com/resources/sales-white-papers/insight-selling-toolkit
+
+Application:
+Use this resource to teach learners how to introduce useful insights, challenge assumptions respectfully, ask intelligent questions and help buyers consider better approaches.
+
+RESOURCE 3:
+RAIN Selling: Keys to Leading Masterful Sales Conversations
+
+Link:
+https://www.rainsalestraining.com/resources/sales-white-papers/rain-selling-keys-to-leading-masterful-sales-conversations
+
+Application:
+Use this resource to understand how professional sales conversations progress from initial engagement through discovery and eventual commitment.
+
+RESOURCE 4:
+50 Powerful Sales Questions
+
+Link:
+https://www.rainsalestraining.com/resources/sales-white-papers
+
+Application:
+Locate this resource in the RAIN Group library. Use it to develop practical questioning frameworks for discovering customer needs and understanding business priorities.
+
+==================================================
+COURSE 05
+OBJECTION HANDLING & SALES ENGAGEMENT
+==================================================
+
+COURSE DESCRIPTION:
+
+This course prepares learners to manage difficult sales conversations, respond professionally to buyer resistance, understand objections and maintain productive engagement with potential customers.
+
+Learners should understand the different types of objections, how to investigate the reasons behind them, how to respond without becoming defensive and how to communicate value appropriately.
+
+The course should also address follow-up communication, stalled conversations, buyer hesitation and maintaining professional relationships.
+
+EXISTING LESSONS:
+
+Retrieve the five original lesson titles from the existing LEER Course 05 lesson JSON.
+
+Preserve the exact titles and existing lesson sequence.
+
+RAIN GROUP RESOURCE SECTION:
+
+RESOURCE 1:
+How to Handle Sales Objections: Turn Your Buyer's No into Yes
+
+Link:
+https://www.rainsalestraining.com/resources/sales-white-papers/how-to-handle-sales-objections
+
+Application:
+This is the primary resource for this course.
+
+It addresses:
+
+- Understanding buyer objections.
+- Discovering hidden objections.
+- Understanding the underlying issue.
+- Responding to common objections.
+- Building buyer trust.
+- Communicating the value of a solution.
+
+RESOURCE 2:
+The 5 Most Effective Negotiation Tactics Buyers Use on Sellers
+
+Link:
+https://www.rainsalestraining.com/resources/sales-white-papers
+
+Application:
+Locate this resource in the RAIN Group library. Use it to understand buyer negotiation behaviour and how sellers can respond appropriately.
+
+RESOURCE 3:
+Toolkit: Mastering Sales Negotiations
+
+Link:
+https://www.rainsalestraining.com/resources/sales-white-papers/sales-negotiation-toolkit
+
+Application:
+Use the material to develop learners' ability to manage buyer resistance, maintain value and negotiate professionally.
+
+==================================================
+COURSE 06
+SALES PRESENTATIONS, NEGOTIATION & CLOSING
+==================================================
+
+COURSE DESCRIPTION:
+
+This course teaches learners how to communicate business solutions, present recommendations, demonstrate value, develop persuasive proposals and secure appropriate commercial commitments.
+
+Learners should understand how to organise a presentation, communicate the relevance of a proposed solution, explain its potential business impact, address concerns and guide buyers towards informed decisions.
+
+The course should emphasise solution-based presentations rather than generic product promotion.
+
+EXISTING LESSONS:
+
+Retrieve the five original lesson titles from the existing LEER Course 06 lesson JSON.
+
+Preserve the exact titles and existing lesson sequence.
+
+RAIN GROUP RESOURCE SECTION:
+
+RESOURCE 1:
+How to Make the Most Persuasive Sales Presentations
+
+Link:
+https://www.rainsalestraining.com/resources/sales-white-papers/how-to-make-persuasive-sales-presentations
+
+Application:
+This is a primary reference.
+
+The toolkit includes:
+
+- Five-step Convincing Story framework.
+- Presentation preparation checklist.
+- Learn, Feel and Do framework.
+- Techniques for turning presentations into collaborative discussions.
+
+RESOURCE 2:
+Toolkit: Mastering Sales Negotiations
+
+Link:
+https://www.rainsalestraining.com/resources/sales-white-papers/sales-negotiation-toolkit
+
+Application:
+Use this resource to develop commercial negotiation, value communication and agreement-building skills.
+
+RESOURCE 3:
+How to Change the Buyer Conversation with Insight
+
+Link:
+https://www.rainsalestraining.com/resources/sales-white-papers/insight-selling-toolkit
+
+Application:
+Use this material to help learners communicate new ideas, present alternative approaches and explain why a proposed solution could create value.
+
+RESOURCE 4:
+The C-Suite Playbook
+
+Link:
+https://www.rainsalestraining.com/resources/sales-white-papers/c-suite-playbook
+
+Application:
+Use it to develop executive-level presentations, business impact cases and professional engagement with senior decision-makers.
+
+==================================================
+COURSE 07
+CRM, SALES OPERATIONS & ACCOUNT MANAGEMENT
+==================================================
+
+COURSE DESCRIPTION:
+
+This course develops learners' understanding of the systems, processes and professional practices required to manage business relationships and sales activities.
+
+Learners should understand customer records, prospect tracking, contact management, sales pipelines, opportunity management, follow-up activities, reporting, account management and sales performance measurement.
+
+The course should explain how sales teams maintain accurate information, monitor commercial activities and ensure that potential opportunities are not lost through poor administration.
+
+EXISTING LESSONS:
+
+Retrieve the five original lesson titles from the existing LEER Course 07 lesson JSON.
+
+Preserve the exact titles and existing lesson sequence.
+
+RAIN GROUP RESOURCE SECTION:
+
+RESOURCE 1:
+The Strategic Account Management Toolkit
+
+Link:
+https://www.rainsalestraining.com/resources/sales-white-papers/strategic-account-management-toolkit
+
+Application:
+This toolkit contains:
+
+- Strategic Account Management Tips and Best Practices.
+- Competencies of Strategic Account Managers.
+- 57 Questions for Building an Account Growth Plan.
+- Roles of Strategic Account Managers Video.
+- Six Roles of Strategic Account Managers Infographic.
+
+Use it to develop account management and customer relationship management knowledge.
+
+RESOURCE 2:
+Optimizing Sales Opportunity Management
+
+Link:
+https://www.rainsalestraining.com/resources/sales-white-papers/optimizing-sales-opportunity-management-12-critical-questions-sales-leaders-must-ask
+
+Application:
+Use this resource to understand opportunity qualification, pipeline prioritisation, buyer decision roles and opportunity management.
+
+RESOURCE 3:
+The Sales Forecasting Toolkit
+
+Link:
+https://www.rainsalestraining.com/resources/sales-white-papers
+
+Application:
+Locate this resource in the RAIN Group library. Use it to support sales forecasting, pipeline reporting and commercial performance measurement.
+
+RESOURCE 4:
+Essential Sales Metrics
+
+Link:
+https://www.rainsalestraining.com/blog
+
+Application:
+Research RAIN Group's sales metrics articles to support instruction on sales KPIs, conversion rates, pipeline performance and sales productivity.
+
+==================================================
+COURSE 08
+BUSINESS DEVELOPMENT & STRATEGIC GROWTH
+==================================================
+
+COURSE DESCRIPTION:
+
+This course develops learners' ability to identify commercial opportunities, establish professional business relationships, develop accounts, recognise partnership opportunities and contribute to organisational growth.
+
+Learners should understand business development beyond conventional selling.
+
+The course should cover strategic relationships, account expansion, partnership development, commercial opportunity identification, executive engagement, customer retention and value creation.
+
+Learners should understand how to develop relationships that can generate long-term business value.
+
+EXISTING LESSONS:
+
+Retrieve the five original lesson titles from the existing LEER Course 08 lesson JSON.
+
+Preserve the exact titles and existing lesson sequence.
+
+RAIN GROUP RESOURCE SECTION:
+
+RESOURCE 1:
+The Strategic Account Management Toolkit
+
+Link:
+https://www.rainsalestraining.com/resources/sales-white-papers/strategic-account-management-toolkit
+
+Application:
+Use this toolkit to understand how businesses develop existing customer relationships, identify expansion opportunities and create long-term account value.
+
+RESOURCE 2:
+The C-Suite Playbook
+
+Link:
+https://www.rainsalestraining.com/resources/sales-white-papers/c-suite-playbook
+
+Application:
+Use this material to understand executive engagement, corporate relationships and how to communicate business value to senior decision-makers.
+
+RESOURCE 3:
+How to Change the Buyer Conversation with Insight
+
+Link:
+https://www.rainsalestraining.com/resources/sales-white-papers/insight-selling-toolkit
+
+Application:
+Use this material to develop the ability to introduce new ideas, identify improvement opportunities and influence business decisions through useful insights.
+
+RESOURCE 4:
+Grow Your Accounts with Value Labs
+
+Link:
+https://www.rainsalestraining.com/resources/sales-white-papers
+
+Application:
+Locate this resource in the RAIN Group library. Use it to understand structured customer sessions for identifying new opportunities and expanding existing business relationships.
+
+==================================================
+COURSE 09
+PROFESSIONAL SALES CERTIFICATION & CAPSTONE
+==================================================
+
+COURSE DESCRIPTION:
+
+This course integrates the knowledge and practical competencies developed throughout the LEER programme.
+
+Learners must demonstrate their ability to research businesses, identify prospects, prepare outreach, conduct professional conversations, discover business problems, qualify opportunities, handle objections, communicate solutions and manage commercial relationships.
+
+The course should emphasise practical application rather than introducing another collection of theoretical sales concepts.
+
+The capstone should include realistic business development assignments based on actual B2B situations.
+
+ANASORT APPLICATION:
+
+Learners should complete a practical commercial assignment involving an appropriate business prospect.
+
+They should demonstrate their ability to:
+
+1. Research and understand the business.
+2. Identify an appropriate decision-maker.
+3. Understand the organisation's operations.
+4. Identify potential customer communication challenges.
+5. Prepare relevant outreach.
+6. Conduct a professional discovery conversation.
+7. Identify and qualify a genuine business problem.
+8. Determine whether ANASORT can provide an appropriate solution.
+9. Present a relevant recommendation.
+10. Record the outcome and prepare appropriate follow-up actions.
+
+EXISTING LESSONS:
+
+Retrieve the five original lesson titles from the existing LEER Course 09 lesson JSON.
+
+Preserve the exact titles and existing lesson sequence.
+
+RAIN GROUP RESOURCE SECTION:
+
+RESOURCE 1:
+Your Guide to Creating a Sales Playbook
+
+Link:
+https://www.rainsalestraining.com/resources/sales-white-papers/your-guide-to-creating-a-sales-playbook
+
+Application:
+Use this guide to understand how professional sales procedures, playbooks, processes and performance standards are documented.
+
+RESOURCE 2:
+Getting Started with Sales Skills Assessments
+
+Link:
+https://www.rainsalestraining.com/resources/sales-white-papers/sales-skills-assessments-ebook
+
+Application:
+Use this resource to support competency assessment and evaluation of practical sales abilities.
+
+RESOURCE 3:
+Practice Makes Revenue: The AI Sales Coaching Revolution
+
+Link:
+https://www.rainsalestraining.com/resources/sales-white-papers
+
+Application:
+Locate this resource in the RAIN Group library. Use its training and practice concepts to develop realistic sales simulations and structured coaching exercises.
+
+RESOURCE 4:
+The Sales Opportunity Management Toolkit
+
+Link:
+https://www.rainsalestraining.com/resources/sales-white-papers/opportunity-management-toolkit
+
+Application:
+Use this toolkit to develop practical opportunity qualification, opportunity prioritisation and sales strategy assessment activities.
+
+==================================================
+LEER CERTIFICATION STRUCTURE
+==================================================
+
+The four existing stackable certifications must remain unchanged.
+
+CERTIFICATION 1:
+LEER CERTIFIED SALES FOUNDATIONS PROFESSIONAL
+
+Required course:
+Course 01.
+
+CERTIFICATION 2:
+LEER CERTIFIED SALES DEVELOPMENT PROFESSIONAL
+
+Required courses:
+Courses 01–03.
+
+CERTIFICATION 3:
+LEER CERTIFIED PROFESSIONAL SALES EXECUTIVE
+
+Required courses:
+Courses 01–06.
+
+CERTIFICATION 4:
+LEER CERTIFIED SALES & BUSINESS DEVELOPMENT PROFESSIONAL
+
+Required courses:
+Courses 01–09.
+
+==================================================
+FINAL INSTRUCTIONS FOR CURRICULUM DEVELOPMENT
+==================================================
+
+Use the RAIN Group materials as external knowledge references for strengthening the existing LEER curriculum.
+
+Do not treat every resource as a separate lesson.
+
+Do not create unnecessary duplicate lessons.
+
+Do not force resources into lessons where they do not genuinely fit.
+
+For every existing lesson:
+
+1. Identify its original learning objective.
+2. Identify relevant RAIN Group resources.
+3. Extract the applicable concepts and frameworks.
+4. Identify knowledge gaps.
+5. Develop original instructional explanations.
+6. Introduce practical examples and business scenarios.
+7. Create appropriate learner exercises.
+8. Develop assessments that test understanding and application.
+
+The final LEER programme must produce professionals capable of performing real B2B sales development and business development activities.
+
+ANASORT'S COMMERCIAL APPLICATION:
+
+A major practical application is identifying organisations that may benefit from ANASORT's business management and Unified Inbox solutions.
+
+Learners must understand business operations before suggesting solutions.
+
+They should be able to investigate how an organisation handles incoming enquiries, customer conversations, communication channels, staff responsibilities, follow-ups and customer relationship processes.
+
+They must learn to identify genuine operational challenges, ask appropriate questions and recommend solutions only when relevant.
+
+The ultimate objective is to develop commercially competent professionals who can independently research, approach, understand and develop relationships with business customers.
+
+END OF DOCUMENT.
