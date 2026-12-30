@@ -159,9 +159,9 @@
           "shortLabel": "About ANASORT & LEER",
           "whyItMatters": "Before studying sales technique, you should know exactly what company you represent, what problems our software solves, and why this academy exists.",
           "paragraphs": [
-            "LEER stands for Learn, Equip, Employ, Reward. It is ANASORT's structured pathway for developing confident commercial professionals rather than passive readers. You learn core B2B selling craft from proven research, get equipped with practical workflows and product fluency, put those skills to work winning real paying customers for ANASORT, and earn rewards, income, and career progression as your results grow.",
-            "ANASORT is a SaaS platform built for growing businesses that lose customers and bookings through scattered messages and unanswered calls. It brings two connected capabilities into one workspace. First, our unified team inbox gathers WhatsApp Business, Facebook Messenger, Instagram messages, SMS, and email into shared queues with clear ownership, private internal notes, canned replies, contact records, mobile app access, 24 hour WhatsApp window tracking with approved templates, and AI chat agents trained on company documents that hand complex threads cleanly to human staff.",
-            "Second, our automated AI voice calling tools help businesses accept incoming calls and run scheduled outbound calling campaigns across time zones. Teams can upload contact lists, manage concurrent queues and automatic retry rules, tailor natural voice behaviour, capture live call transcripts, qualify leads automatically, and pass outcomes straight into customer records. This course still teaches universal selling foundations first, because you win SaaS subscriptions by diagnosing business problems calmly, never by reciting software menus."
+            "LEER stands for Learn, Equip, Employ, Reward. It is ANASORT's step by step pathway for turning beginners into confident sales professionals rather than people who merely read theory. First, you learn practical selling habits backed by real buyer research. Next, you get equipped with daily workflows and product knowledge. Then you put those skills to work winning real paying customers for ANASORT, earning higher rewards and career growth as your results climb.",
+            "ANASORT is a software platform built for growing businesses that lose bookings and customers because messages are scattered and phone calls go unanswered. It brings two main tools into one shared workspace. First, our shared team inbox gathers WhatsApp Business, Facebook Messenger, Instagram messages, SMS texts, and email into one place. Teams can assign every chat to a named owner, add private staff notes, use quick saved replies, track the 24 hour WhatsApp reply window, and run chat helpers trained on company documents that hand tricky questions smoothly over to staff.",
+            "Second, our voice calling tools help businesses answer incoming calls and run scheduled outgoing call campaigns across different time zones. Teams can upload contact lists, manage busy queues and automatic callbacks, adjust how the voice sounds, save full call transcripts, check lead fit automatically, and send results straight into customer records. Even so, this course teaches core selling skills first. You win long term software customers by understanding their daily problems calmly, never by reading out a list of features."
           ],
           "visual": {
             "type": "flow",
@@ -199,9 +199,7 @@
           "shortLabel": "What selling really is",
           "whyItMatters": "Until you drop the stereotype of pushy pitching, every call feels awkward. Buyers notice immediately whether you are trying to close them or trying to understand them.",
           "paragraphs": [
-            "Many people picture selling as persuading someone to buy something they did not want. In real business life, professional selling is the exact opposite. It is the disciplined craft of discovering whether a real problem exists, helping a buyer understand what that problem costs them, and guiding them toward a fair decision that improves their business.",
-            "Sales is the commercial engine that turns useful products and services into sustainable revenue. Without steady sales, even the strongest product fails to pay salaries, fund research, or reach the customers who need it. Good selling serves the buyer and the company at the same time.",
-            "Research on business buyers published by RAIN Group confirms that professionalism alone is only the starting line. Buyers expect sellers to be professional, credible, good listeners, knowledgeable about the industry, and trustworthy before they even consider working with them. Those traits earn you a seat at the table, while deeper habits decide who wins the deal."
+            "Many people imagine selling means pushing someone into buying something they do not really need. In real business life, good selling is the exact opposite. It is the careful work of finding out whether a real problem exists, helping the buyer see what that problem is costing them, and guiding them toward a fair decision that genuinely helps their company."
           ],
           "visual": {
             "type": "barChart",
@@ -366,8 +364,8 @@
           "shortLabel": "Why winners pull ahead",
           "whyItMatters": "In commercial work there is rarely a silver medal. Understanding where runners up stumble lets you avoid the exact mistakes that quietly lose deals.",
           "paragraphs": [
-            "Coming close in sales earns nothing. Research comparing sales winners with runners up highlights sharp behavioural gaps. Winners educate buyers with useful ideas and fresh perspectives 2.9 times more often than second place finishers. They practise two forms of insight: sharing a helpful opportunity idea the buyer may not have noticed, and creating new understanding together during the conversation itself.",
-            "Collaboration and listening widen the gap even further. Top performers are far more likely to run structured collaborative processes with customers, while buyers report that 40.3 percent of second place finishers simply failed to listen to them. In core consultative selling, sales winners are 2.5 times more likely to understand buyer needs accurately."
+            "Finishing second in a sales deal earns nothing. Research comparing sales winners with runners up reveals clear, practical differences in how they talk with buyers. Winners teach buyers something new and share useful ideas nearly three times more often than second place reps. They do this in two ways: bringing a fresh opportunity the buyer had not spotted yet, and thinking through solutions together right on the call.",
+            "Listening and teamwork widen that gap even further. Top performers work closely alongside buyers through clear, shared steps, while buyers report that over four in ten runners up simply failed to listen to them. In fact, sales winners are more than twice as likely to understand what the buyer truly needs before pitching anything."
           ],
           "visual": {
             "type": "groupedBarChart",
@@ -496,59 +494,59 @@
       },
       "knowledgeCheck": [
         {
-          "question": "According to RAIN Group research, which percentage of second place finishers did buyers feel failed to listen to them?",
+          "question": "According to buyer research, why do many second place sellers lose out to winners?",
           "options": [
-            "14.0%",
-            "40.3%",
-            "24.5%",
-            "66.7%"
+            "They send too many short emails",
+            "They ask for meetings too early",
+            "They refuse to offer quick discounts",
+            "They fail to listen closely to the buyer"
           ],
-          "correctIndex": 1,
-          "explanation": "Buyers reported that 40.3 percent of second place finishers did not listen to them, making attentive listening one of the clearest separators in sales."
+          "correctIndex": 3,
+          "explanation": "Buyers said over 40 percent of second place sellers simply failed to listen, while winners were over twice as likely to understand real needs accurately."
         },
         {
           "question": "How is business development different from everyday sales?",
           "options": [
-            "It focuses on partnerships, new markets, and broader long term growth pathways.",
-            "It focuses solely on responding to inbound enquiries from existing website forms.",
-            "It serves individual retail consumers rather than commercial business accounts.",
-            "It replaces the need for written proposals, delivery teams, and account service."
-          ],
-          "correctIndex": 0,
-          "explanation": "While sales converts individual opportunities into customers, business development opens strategic growth paths such as partnerships, new territories, and expansion opportunities."
-        },
-        {
-          "question": "How much more often do sales winners educate buyers with new ideas and perspectives compared with second place finishers?",
-          "options": [
-            "5.3 times more often",
-            "2.0 times more often",
-            "2.9 times more often",
-            "1.2 times more often"
-          ],
-          "correctIndex": 2,
-          "explanation": "Sales winners educate buyers with fresh ideas and perspectives 2.9 times more often than runners up, turning the seller into a source of value."
-        },
-        {
-          "question": "Which baseline trait topped the RAIN Group list of expectations buyers require before choosing a seller?",
-          "options": [
-            "Trustworthy (73.3%)",
-            "Lowest quoted price (82.0%)",
-            "Experienced in industry (73.9%)",
-            "Professional (79.2%)"
-          ],
-          "correctIndex": 3,
-          "explanation": "Professionalism led the five baseline buyer requirements at 79.2 percent, ahead of credible (76.4%), listeners (75.4%), experienced in industry (73.9%), and trustworthy (73.3%)."
-        },
-        {
-          "question": "What does ANASORT's LEER programme stand for, and what commercial goal does it prepare learners to deliver?",
-          "options": [
-            "Listen, Engage, Evaluate, Report to replace frontline managers with dashboards.",
-            "Learn, Equip, Employ, Reward so learners build skill and win real ANASORT revenue.",
-            "Lead, Email, Escalate, Renew built specifically for software engineering teams.",
-            "List, Export, Execute, Repeat designed around rigid scripted cold call sheets."
+            "It replaces proposals and after sales care",
+            "It builds partnerships and opens new markets",
+            "It only answers incoming website contact forms",
+            "It focuses strictly on retail shop customers"
           ],
           "correctIndex": 1,
-          "explanation": "LEER stands for Learn, Equip, Employ, Reward. Learners build real selling skills, gain fluency across ANASORT's inbox and automated calling tools, apply them to win business, and earn rewards for results."
+          "explanation": "Everyday sales focuses on closing current opportunities, while business development builds partnerships, new market channels, and longer term company growth."
+        },
+        {
+          "question": "What separates sales winners from runners up when sharing ideas with buyers?",
+          "options": [
+            "They talk faster during software product demos",
+            "They share longer slide decks about awards",
+            "They educate buyers with helpful fresh ideas",
+            "They copy competitor brochures word for word"
+          ],
+          "correctIndex": 2,
+          "explanation": "Winners educate buyers with fresh perspectives and useful business ideas nearly three times more often than second place finishers."
+        },
+        {
+          "question": "What is the top expectation buyers say any seller must meet before earning their business?",
+          "options": [
+            "Professional behaviour and respect for time",
+            "Agreeing to every buyer demand quickly",
+            "Sending daily check in messages",
+            "Offering the cheapest quote in town"
+          ],
+          "correctIndex": 0,
+          "explanation": "Before comparing prices or features, almost four in five buyers expect basic professionalism, followed closely by credibility and honesty."
+        },
+        {
+          "question": "What does ANASORT's LEER programme stand for, and what is its main aim?",
+          "options": [
+            "List, Export, Execute, Repeat for cold call scripts",
+            "Listen, Engage, Evaluate, Report to replace managers",
+            "Lead, Email, Escalate, Renew for support desks",
+            "Learn, Equip, Employ, Reward to win real revenue"
+          ],
+          "correctIndex": 3,
+          "explanation": "LEER stands for Learn, Equip, Employ, Reward—guiding you from learning practical skills to winning real paying customers and earning rewards."
         }
       ],
       "summary": "ANASORT's LEER programme (Learn, Equip, Employ, Reward) equips you to build real commercial revenue around our unified omnichannel inbox and automated AI voice calling tools. Meeting baseline traits such as professionalism, credibility, listening, industry knowledge, and trust gets you considered, while educating buyers, collaborating openly, and understanding needs deeply win the work."
@@ -756,7 +754,7 @@
           "whyItMatters": "Dropping price looks like an easy shortcut to winning a deal, yet it destroys profit and signals that your solution offers nothing unique.",
           "paragraphs": [
             "Deep product knowledge gives you calm confidence. You learn what your offering does well, where its boundaries sit, how long setup takes, and which types of customers benefit most. Being honest about what a product cannot do builds more trust than claiming it fixes everything.",
-            "Competitor awareness helps you differentiate on value rather than dropping price. Competing purely on the lowest price shrinks margins and attracts buyers who switch again for a small discount. Yet only 39 percent of sellers in RAIN Group research strongly agree they truly understand how their solution meets the business needs and financial return of buyers. That gap creates a huge advantage for professionals who do the work properly."
+            "Knowing what rivals offer helps you stand out on real value instead of slashing prices. Trying to win purely by being the cheapest destroys profit margins and brings in customers who leave as soon as someone offers a small discount. Yet fewer than four in ten sellers say they strongly understand how their product creates financial value for a buyer. Doing the homework properly gives you a clear edge over competitors."
           ],
           "visual": {
             "type": "balance",
@@ -874,8 +872,8 @@
           "shortLabel": "Growing existing accounts",
           "whyItMatters": "Keeping and expanding happy clients costs far less than replacing lost ones, and creates steady referrals.",
           "paragraphs": [
-            "Value creation does not stop after the first sale. In RAIN Group research covering 472 sales executives and sellers, over four in ten respondents believed they should generate 50 percent or more of revenue from strategic existing accounts, and over seven in ten expected at least 25 percent from them.",
-            "Similarly, 65 percent of top performers say their teams have strong account growth skills compared with 43 percent of the rest, while 37 percent of top performers excel at cross selling and up selling compared with 22 percent of others (65 percent more likely)."
+            "Creating value does not end once a customer signs their first contract. In research with nearly five hundred sales leaders and reps, over four in ten said at least half of company revenue should come from growing existing key accounts, and over seven in ten expected at least a quarter from them.",
+            "Top performing teams back this up with action: roughly two thirds say they have strong account growth habits compared with just over four in ten of average teams, and top performers are far more confident offering useful extra services once a customer is happy."
           ],
           "leadsTo": "Test these concepts right away with a brochure rewrite, an ANASORT clinic example, your value bridge exercise, and five quiz questions."
         }
@@ -933,59 +931,59 @@
       },
       "knowledgeCheck": [
         {
-          "question": "In the RAIN Group sales skills research, what share of sellers strongly agree they understand how their solution meets buyer business needs and return on investment?",
+          "question": "Where do most sellers fall short when explaining their product to a business buyer?",
           "options": [
-            "65%",
-            "39%",
-            "79.2%",
-            "22%"
+            "Sending brochures after the first phone call",
+            "Connecting features to clear financial return",
+            "Memorising every menu button in the software",
+            "Speaking politely during the opening greeting"
           ],
           "correctIndex": 1,
-          "explanation": "Only 39 percent of sellers strongly agree they understand how their solution connects to buyer business needs and return on investment, leaving huge room for stronger preparation."
+          "explanation": "Only 39 percent of sellers strongly agree they connect what they sell to the buyer's real business needs and money return—making this a huge opportunity to stand out."
         },
         {
-          "question": "In the illustrative financial impact scenario for 450 sellers, what was the 3 year revenue impact per dollar invested in training and coaching?",
+          "question": "In the training impact example, what drives huge 3 year revenue growth without needing extra leads?",
           "options": [
-            "16x",
-            "110x",
-            "381x",
-            "50x"
+            "Small gains across several core sales skills",
+            "Doubling prices for every new clinic buyer",
+            "Cutting follow up calls in half each month",
+            "Sending bulk automated emails every morning"
+          ],
+          "correctIndex": 0,
+          "explanation": "Improving just three selling skills slightly—even without changing call volume, deal size, or prices—compounds into major three year revenue growth."
+        },
+        {
+          "question": "Why should a seller avoid trying to win deals solely on the lowest price?",
+          "options": [
+            "Steep discounts always guarantee loyal renewals",
+            "All competing software offers identical support",
+            "Buyers rarely check budgets before buying software",
+            "Low prices shrink profit and weaken real value"
+          ],
+          "correctIndex": 3,
+          "explanation": "Competing only on cheap pricing cuts profit margins and attracts buyers who will leave for the next tiny discount."
+        },
+        {
+          "question": "Right after explaining what a product feature does, what should you link it to?",
+          "options": [
+            "A list of awards your company won last year",
+            "The biggest year end discount you can offer",
+            "The daily business problem it fixes for them",
+            "An unsigned contract draft ready to sign"
           ],
           "correctIndex": 2,
-          "explanation": "With a 525,000 dollar investment producing 202,500,000 dollars in added revenue over three years, the scenario calculates a 381x revenue impact per dollar invested."
+          "explanation": "Features only matter when the buyer hears which everyday headache they remove and what time or money that saves."
         },
         {
-          "question": "Why should a professional seller avoid competing solely on price?",
+          "question": "Why should sales teams care about growing existing customer accounts?",
           "options": [
-            "Low price alone ignores value, shrinks margins, and weakens differentiation.",
-            "Steep initial discounts always secure higher renewal rates in year two.",
-            "Buyers rarely examine commercial budgets when comparing competing suppliers.",
-            "Competing products never differ in implementation quality or buyer support."
+            "Existing buyers never ask questions about pricing",
+            "New customer outreach stops working after year one",
+            "Support teams handle all future upgrades alone",
+            "Happy customers drive major repeat and add on revenue"
           ],
-          "correctIndex": 0,
-          "explanation": "Competing only on price reduces profit and teaches buyers to judge purely by cost rather than fit, reliability, risk reduction, and business return."
-        },
-        {
-          "question": "In the value translation flow, which step immediately follows explaining a feature capability?",
-          "options": [
-            "Naming the daily problem solved for the team.",
-            "Quoting the maximum available annual discount.",
-            "Sending an unsigned commercial contract draft.",
-            "Listing company awards won during prior years."
-          ],
-          "correctIndex": 0,
-          "explanation": "Moving from Feature to Capability to Problem solved and finally Business outcome keeps the conversation grounded in what the buyer actually cares about."
-        },
-        {
-          "question": "In the 5 Sales Skills study of 472 sales executives and sellers, how many respondents expected at least 50 percent of revenue from strategic existing accounts?",
-          "options": [
-            "Fewer than 1 in 10",
-            "Over 4 in 10",
-            "About 2 in 10",
-            "9 in 10"
-          ],
-          "correctIndex": 1,
-          "explanation": "Over four in ten respondents targeted 50 percent or more of revenue from strategic existing accounts, and over seven in ten targeted at least 25 percent."
+          "correctIndex": 3,
+          "explanation": "Over four in ten sales leaders expect half or more of total revenue to come from keeping and thoughtfully growing key existing accounts."
         }
       ],
       "summary": "Businesses invest when an offering solves an expensive problem, creates measurable value, or lowers risk. Translate every feature into outcomes, understand the revenue math behind small commercial improvements, differentiate on insight and fit, and protect existing account value."
@@ -1125,7 +1123,7 @@
           "whyItMatters": "Most lost B2B deals do not lose to a rival vendor; they lose to hesitation, confusion, and internal fear of making the wrong call.",
           "paragraphs": [
             "Business buyers rarely wake up eager to speak with sellers. They buy to close a gap between where their organisation stands today and where it needs to be tomorrow. That gap might involve missed revenue, rising workload, customer complaints, compliance exposure, or an ambitious growth target.",
-            "Equally powerful are the barriers that keep buyers from acting. Uncertainty about switching, fear of looking foolish in front of colleagues, lack of internal consensus, tight budgets, and competing priorities often stall good decisions. In fact, RAIN Group reports that buyers view 75 percent of purchases as strategic opportunities rather than mandatory replacements, yet only 14 percent say they discovered those opportunities from sellers instead of personal research or peers."
+            "Just as powerful are the worries that hold buyers back from saying yes. Fear of picking the wrong supplier, worry about looking foolish in front of bosses, disagreement among managers, tight cash, and busy schedules stall good deals every week. Most buyers treat major purchases as chances to improve their business rather than forced replacements, yet very few say a salesperson helped them spot those opportunities early."
           ],
           "leadsTo": "Because humans make these choices under uncertainty, next we look at how logic and emotion pull together inside every purchase."
         },
@@ -1208,7 +1206,7 @@
           "shortLabel": "Executive access gaps",
           "whyItMatters": "If you avoid senior decision makers or skip personal rapport, competitors who build those bridges will win deals even with similar products.",
           "paragraphs": [
-            "Across three RAIN Group studies, executive access and human connection consistently separate winners from everyone else. Notice the steady double digit lead on all four measures below, alongside 62 percent of top performers balancing thoughtful questions and clear advocacy inside conversations (62 percent more likely than the rest)."
+            "Across three major studies, two habits separate winning sellers from average ones: reaching the real decision makers and building genuine human trust. As the chart below shows, top performers stay clearly ahead on all four measures—including balancing good questions with clear, helpful advice rather than sitting silently or lecturing."
           ],
           "visual": {
             "type": "groupedBarChart",
@@ -1344,59 +1342,59 @@
       },
       "knowledgeCheck": [
         {
-          "question": "What percentage of business purchases do buyers view as strategic opportunities rather than forced replacements?",
+          "question": "How do most business buyers view new purchases when the case for change is clear?",
           "options": [
-            "62%",
-            "14%",
-            "35%",
-            "75%"
-          ],
-          "correctIndex": 3,
-          "explanation": "RAIN Group found buyers view 75 percent of purchases as strategic opportunities, yet only 14 percent discover those opportunities from sellers."
-        },
-        {
-          "question": "How do sales winners compare with second place finishers on connecting personally with buyers?",
-          "options": [
-            "79% vs 60%",
-            "50% vs 50%",
-            "37% vs 22%",
-            "62% vs 45%"
-          ],
-          "correctIndex": 3,
-          "explanation": "Sixty two percent of sales winners connect personally with buyers compared with 45 percent of second place finishers."
-        },
-        {
-          "question": "Why is accurately depicting the purchasing process valuable?",
-          "options": [
-            "It eliminates the need to ask discovery questions on future calls.",
-            "It speeds up discounts by removing finance reviewers from approval.",
-            "It delays sharing contract terms until after verbal approval occurs.",
-            "It sets clear expectations, lowers buyer uncertainty, and builds trust."
-          ],
-          "correctIndex": 3,
-          "explanation": "Setting clear expectations helps buyers avoid surprises and builds credibility; 66.7 percent of sales winners depict the purchasing process accurately."
-        },
-        {
-          "question": "Which top performer advantage measures direct access to senior decision makers?",
-          "options": [
-            "57% vs 35%",
-            "62% vs 45%",
-            "73% vs 49%",
-            "76% vs 51%"
-          ],
-          "correctIndex": 3,
-          "explanation": "Top performers hold a 76 percent versus 51 percent advantage on access to senior decision makers, and 73 percent versus 49 percent on executive relationships."
-        },
-        {
-          "question": "An operations lead loves your proposal, yet the finance director pauses it because nobody shared payback numbers. Which mistake occurred?",
-          "options": [
-            "Offering a bounded pilot scope to reduce adoption risk.",
-            "Listening too attentively during early discovery meetings.",
-            "Skipping stakeholder mapping across the buying committee.",
-            "Sharing transparent fee ranges before drafting proposals."
+            "As annoying chores to finish as cheaply as possible",
+            "As identical boxes where only price matters",
+            "As strategic chances to improve the business",
+            "As sudden emergencies forced by broken tools"
           ],
           "correctIndex": 2,
-          "explanation": "Business purchases usually involve multiple roles. Ignoring finance left rational payback questions unanswered and stalled the approval."
+          "explanation": "Roughly three quarters of business purchases are viewed as ways to improve performance—yet only 14 percent of buyers discover those ideas from sellers."
+        },
+        {
+          "question": "Why do top performers build a warm personal connection with buyers instead of staying purely robotic?",
+          "options": [
+            "Finance directors skip contract checks when rapport is high",
+            "Buyers trust and choose people they feel comfortable with",
+            "Personal stories replace discovery about real problems",
+            "Friendly small talk removes the need for pricing proof"
+          ],
+          "correctIndex": 1,
+          "explanation": "Sales winners connect personally far more often than runners up, helping buyers speak honestly about what is really holding up a deal."
+        },
+        {
+          "question": "Why is it worth mapping out the buyer's approval steps early in a deal?",
+          "options": [
+            "Clear steps reduce buyer worry and prevent surprises",
+            "It hides contract terms until the very last day",
+            "It stops the finance team from asking about costs",
+            "It removes the need to ask discovery questions later"
+          ],
+          "correctIndex": 0,
+          "explanation": "Walking through approval steps clearly sets fair expectations, lowers uncertainty, and stops late surprises from stalling signature."
+        },
+        {
+          "question": "Besides building rapport, what gives top performers a major edge with senior buyers?",
+          "options": [
+            "Sending longer feature spreadsheets every week",
+            "Quoting lower setup fees than every competitor",
+            "Following rigid scripts with zero adjustments",
+            "Gaining direct access to real decision makers"
+          ],
+          "correctIndex": 3,
+          "explanation": "Top performers are much more likely to earn direct access to senior decision makers rather than getting stuck with staff who cannot approve budget."
+        },
+        {
+          "question": "An operations manager loves your tool, yet the finance director blocks it because nobody showed the payback. What went wrong?",
+          "options": [
+            "Listening carefully during the first call",
+            "Sharing realistic pricing too early in the chat",
+            "Missing other decision makers in the buying group",
+            "Offering a small pilot before a full rollout"
+          ],
+          "correctIndex": 2,
+          "explanation": "Even if one manager loves your product, deals stall when finance, technical, or leadership decision makers are left out until the end."
         }
       ],
       "summary": "Business purchases mix rational proof with human emotion and usually involve several roles. Earn access to decision makers, tailor your message to each perspective, map the buying journey honestly, and balance curiosity with calm guidance."
@@ -1529,8 +1527,8 @@
           "shortLabel": "Four ethical safeguards",
           "whyItMatters": "In B2B selling, reputations travel quickly. One sloppy promise or careless leak undoes months of respectful work.",
           "paragraphs": [
-            "Buyers remember whether you kept appointments, arrived prepared, spoke plainly about limitations, and respected their time. In the buyer expectations study reviewed in Lesson 1, 79.2 percent of buyers required professionalism, 76.4 percent required credibility, and 73.3 percent required trustworthiness as baseline conditions for doing business.",
-            "Professional conduct covers everyday habits that signal respect: clear written grammar, punctuality, calm tone under pressure, dressing appropriately for client meetings, honouring boundaries around working hours, and owning mistakes quickly instead of blaming teammates."
+            "Buyers remember whether you showed up on time, came prepared, spoke honestly about limits, and respected their calendar. As seen in Lesson 1, most buyers treat basic professionalism, credibility, and trustworthiness as must haves before they even consider working with you.",
+            "Good professional habits are simple everyday actions: clear, polite writing, arriving on time, staying calm when pressed, dressing appropriately for meetings, calling within working hours, and owning mistakes straight away instead of blaming teammates."
           ],
           "visual": {
             "type": "shieldLayers",
@@ -1603,9 +1601,9 @@
           "shortLabel": "Privacy & clean prospecting",
           "whyItMatters": "Customer lists, chat transcripts, and quotes are borrowed property. Treating them carelessly breaks trust and privacy obligations.",
           "paragraphs": [
-            "Sales professionals handle sensitive details every day: pricing proposals, customer complaints, private telephone numbers, financial figures, and internal notes. Collect only the business information you genuinely need, store records strictly inside approved company systems rather than personal phones or public notebooks, lock your screen when stepping away, avoid sharing prospect details across unrelated clients, and remove contacts promptly whenever someone asks not to be contacted again.",
-            "Good prospecting respects the human being on the other end of the line. Constant unsolicited blasting harms brand trust and violates communication rules in many markets. Confirm relevance before reaching out, state clearly who you are and why you are contacting the business, honour opt out requests immediately, and keep messages concise and respectful.",
-            "The same respect applies whenever teams automate communication. Whether sending approved WhatsApp templates or running scheduled AI voice calling campaigns across time zones, always honour calling window limits, state business identity transparently, process opt outs right away, and keep call transcripts and chat logs protected inside approved company workspaces."
+            "Sales reps handle private details every single day: price quotes, customer complaints, direct phone numbers, bank figures, and internal notes. Collect only the business information you genuinely need, and save it only inside approved company tools—never on personal phones or loose notebooks. Always lock your screen when walking away, never share one customer's details with another clinic, and remove contacts straight away if someone asks not to be contacted again.",
+            "Respectful outreach also protects brand trust. Sending endless unwanted messages annoys busy people and breaks communication rules in many countries. Before calling or messaging, make sure there is a clear reason, introduce yourself honestly, respect opt out requests on the spot, and keep notes short and polite.",
+            "The same rules apply when teams use automated tools. Whether sending WhatsApp templates or running scheduled voice calls across time zones, always stay within local daytime hours, state clearly which company is calling, stop messages immediately when asked, and keep transcripts locked inside approved work systems."
           ],
           "leadsTo": "Integrity does not apply only outside the office. It also determines whether internal skills assessments give truthful, useful feedback."
         },
@@ -1615,7 +1613,7 @@
           "shortLabel": "Honesty in assessments",
           "whyItMatters": "When learners fear embarrassment or punishment, they answer to look good instead of answering truthfully. That ruins the chance to grow.",
           "paragraphs": [
-            "In Getting Started with Sales Skills Assessments, RAIN Group explains why choosing the right assessment format and communicating confidentiality clearly determines whether people share honest answers. Anonymous or confidential feedback reduces exaggeration, embarrassment, social desirability bias, and posturing, giving managers and learners truthful insight they can actually use to improve."
+            "In Getting Started with Sales Skills Assessments, RAIN Group explains why choosing the right review format and keeping results private helps teams tell the truth. When assessments stay confidential, people are far less likely to guess flattering answers or hide real struggles, giving both managers and learners honest insight they can actually use to grow."
           ],
           "visual": {
             "type": "table",
@@ -1665,10 +1663,10 @@
       ],
       "sampleScenario": {
         "title": "When a prospect shares a rival's confidential quote",
-        "context": "Midway through a commercial review, a procurement assistant accidentally attaches a competitor confidential pricing sheet to an email thread with ANASORT.",
+        "context": "Midway through a commercial review, a purchasing team assistant accidentally attaches a competitor confidential pricing sheet to an email thread with ANASORT.",
         "dialogue": [
           {
-            "speaker": "Procurement Assistant",
+            "speaker": "purchasing team Assistant",
             "side": "buyer",
             "line": "Please find the updated vendor scope attached ahead of Friday afternoon."
           },
@@ -1678,7 +1676,7 @@
             "line": "Thank you for sending that over. I am letting you know immediately that the attachment appears to be a competitor's confidential quotation sent in error. I stopped reading as soon as I noticed and have flagged it for deletion."
           },
           {
-            "speaker": "Procurement Assistant",
+            "speaker": "purchasing team Assistant",
             "side": "buyer",
             "line": "Oh goodness, thank you for flagging that so quickly. I meant to attach our blank checklist. I appreciate your honesty."
           },
@@ -1711,59 +1709,59 @@
       },
       "knowledgeCheck": [
         {
-          "question": "Why does confidentiality matter when running team sales skills assessments?",
+          "question": "Why should team skills assessments keep individual answers confidential?",
           "options": [
-            "It ensures assessments take significantly longer for leaders to score.",
-            "It reduces posturing so feedback stays truthful and genuinely useful.",
-            "It prevents frontline managers from coaching sellers on weak habits.",
-            "It replaces structured training workshops with informal peer chats."
+            "It stops coaches from seeing which skills need work",
+            "It replaces live roleplay practice with short forms",
+            "It makes grading much slower for regional managers",
+            "People give honest answers instead of guessing to look good"
+          ],
+          "correctIndex": 3,
+          "explanation": "Clear confidentiality stops people from exaggerating to please bosses, giving honest, useful feedback for coaching."
+        },
+        {
+          "question": "A prospect accidentally emails you a rival supplier's private price quote. What should you do?",
+          "options": [
+            "Send it to the competitor and ask for a finders fee",
+            "Forward it to your team quickly to beat their price",
+            "Stop reading, tell the sender politely, and do not use it",
+            "Save the numbers quietly for future calls with them"
+          ],
+          "correctIndex": 2,
+          "explanation": "Professional integrity means refusing to misuse confidential files sent by mistake—tell the sender politely and avoid reading or storing the numbers."
+        },
+        {
+          "question": "What is the right response when a prospect tells you to stop contacting them?",
+          "options": [
+            "Send one last brochure before deleting their email",
+            "Thank them politely, stop outreach, and update their record",
+            "Try calling next week from a different phone number",
+            "Keep automated emails running quietly until next quarter"
           ],
           "correctIndex": 1,
-          "explanation": "RAIN Group notes that confidential or anonymous handling encourages honest responses and minimises bias and posturing, making improvement plans accurate."
+          "explanation": "Honour opt out requests politely and immediately, and mark their contact record clearly so nobody else rings them by accident."
         },
         {
-          "question": "A prospect sends you a rival vendor's private quotation by mistake. What is the right action?",
+          "question": "Which skills review gathers feedback from managers and peers alongside top performer benchmarks?",
           "options": [
-            "Stop reading, inform the sender politely, and avoid misusing the file.",
-            "Forward the quote directly to the rival and request a referral fee.",
-            "Save the pricing figures privately in your notes for future leverage.",
-            "Share it with your team quickly so you can undercut the rival quote."
+            "A 360 degree review compared with top performers",
+            "A general personality quiz with no sales tasks",
+            "A quick self rating filled out in two minutes",
+            "A simple product memory quiz taken alone"
           ],
           "correctIndex": 0,
-          "explanation": "Respecting confidential material sent in error protects professional trust, prevents legal exposure, and demonstrates genuine integrity."
+          "explanation": "Combining views from managers and colleagues alongside benchmark data gives a much fairer picture than grading yourself alone."
         },
         {
-          "question": "What should you do when a prospect asks you to stop contacting them?",
+          "question": "During a live product demo for a new clinic, which screen should you show?",
           "options": [
-            "Thank them briefly, honour the request, and log the preference cleanly.",
-            "Send one final promotional brochure before removing their contact record.",
-            "Call them back from an unlisted telephone line the following Tuesday.",
-            "Leave the sequence running silently until the next commercial quarter."
-          ],
-          "correctIndex": 0,
-          "explanation": "Ethical prospecting honours contact preferences and opt out requests promptly while keeping records accurate."
-        },
-        {
-          "question": "Which assessment format combines manager, peer, and wider feedback benchmarked against top performers?",
-          "options": [
-            "360 degree assessment with benchmarking",
-            "Written product knowledge memory test",
-            "General behavioural personality profile",
-            "Individual self assessment reflection"
-          ],
-          "correctIndex": 0,
-          "explanation": "A 360 degree assessment with benchmarking reduces response manipulation by gathering multiple viewpoints and comparing results against top performer data."
-        },
-        {
-          "question": "During a product demo for a new clinic, which screen should you show?",
-          "options": [
-            "Live WhatsApp messages from a neighbouring clinic so they see real speed.",
-            "A clean demonstration workspace populated with fictional sample messages.",
-            "Screenshots downloaded to your personal phone gallery.",
-            "Another customer's pricing proposal with only the logo removed."
+            "Another client's proposal with only their logo removed",
+            "A clean demo account filled with sample data",
+            "Live WhatsApp chats from a real paying clinic",
+            "Screenshots saved inside your personal phone gallery"
           ],
           "correctIndex": 1,
-          "explanation": "Showing real customer data violates confidentiality immediately. A realistic fictional demo account proves capability while protecting privacy."
+          "explanation": "Never show real customer conversations or private quotes on a demo—use a realistic demo workspace with fictional sample messages."
         }
       ],
       "summary": "Lasting commercial careers rest on honesty, clean conduct, respect for privacy, and fair treatment of buyer attention. Saying what is true, protecting sensitive records, and approaching assessments honestly build a reputation buyers trust."
@@ -2139,8 +2137,8 @@
           "shortLabel": "TIME & distraction control",
           "whyItMatters": "Every unguarded notification costs more than a glance. Average professionals lose nearly half a workday to low value activity and switching penalties.",
           "paragraphs": [
-            "Productivity improves fastest when you sort every activity into four simple buckets: Treasured time you hold dear, Investment time that yields outsized future return, Mandatory time you feel required to spend, and Empty time that brings little gain. The rule is straightforward: take Treasured time, increase Investment time, minimise Mandatory time, and eliminate unnecessary Empty time.",
-            "Average workers lose 4.3 hours every workday to Mandatory and Empty tasks, roughly half the day. The Extremely Productive devote 46 percent more Investment time daily, are twice as likely to enjoy enough Treasured time, and are 5.5 times more likely to keep an active To Do Not list so low value requests stay parked. Happiest respondents spend a median of 3 hours on Mandatory and Empty work compared with 4 hours for everyone else, a 25 percent reduction."
+            "Work becomes much easier when you sort your tasks into four simple time buckets. First is Treasured time you deeply value outside or inside work. Second is Investment time spent on high value activities that pay off later, like planning, learning, or speaking with key buyers. Third is Mandatory time spent on routine duties you still have to do, and fourth is Empty time wasted on distractions that bring no real benefit. The rule is simple: protect Treasured time, grow Investment time, trim Mandatory chores, and cut Empty time.",
+            "Most average workers lose more than four hours every single workday to routine admin and empty distractions—nearly half the day gone. By contrast, top performers spend almost half as much again on Investment time each day, keep firm To Do Not lists so low value tasks stay off their plate, and protect focused hours on their calendar."
           ],
           "visual": {
             "type": "groupedBarChart",
@@ -2184,7 +2182,7 @@
             {
               "h3": "The true price of modern alerts",
               "paragraphs": [
-                "Deloitte (2017) found people check phones 47 times daily (ages 18 to 24 check 86 times). Research cited in the guide notes people face distractions every 11 minutes, lose sharpness by 20 percent under interruptions, double error rates after even three second breaks, and take an average of 23 minutes and 15 seconds to return to deep focus. Apple servers alone push 7.4 trillion notifications each year. No wonder the Extremely Productive are nearly 4 times more likely to refuse interruptions and almost 1 in 3 regularly signal do not disturb compared with fewer than 1 in 10 of the rest."
+                "Everyday phone and chat alerts carry a much bigger cost than most people realise. Research shows workers face interruptions roughly every eleven minutes, lose sharpness when switching tasks, make twice as many errors after even a brief glance away, and often take over twenty minutes to get fully back into deep focus. That is why the most productive people silence notifications, mark Do Not Disturb on purpose, and protect quiet blocks for important work."
               ]
             }
           ],
@@ -2369,59 +2367,59 @@
       },
       "knowledgeCheck": [
         {
-          "question": "In the Dominican University goal study cited in Unlocking the Productivity Code, what percentage of participants achieved their objectives when writing them down and tracking progress weekly with a colleague?",
+          "question": "What makes people much more likely to hit their written work goals?",
           "options": [
-            "64%",
-            "43%",
-            "76%",
-            "34%"
-          ],
-          "correctIndex": 2,
-          "explanation": "Writing objectives and reviewing progress weekly with a colleague raised achievement to 76 percent compared with 43 percent for those who did not track weekly."
-        },
-        {
-          "question": "How long does the research report it takes on average to return fully to a task after an interruption?",
-          "options": [
-            "23 minutes 15 seconds",
-            "11 minutes 45 seconds",
-            "3 minutes 30 seconds",
-            "45 minutes 00 seconds"
+            "Writing goals down and checking progress weekly with a peer",
+            "Writing long wish lists without setting review dates",
+            "Keeping goals privately in your head to avoid pressure",
+            "Waiting until quarter end before checking your numbers"
           ],
           "correctIndex": 0,
-          "explanation": "Cited research shows interruptions cost an average of 23 minutes and 15 seconds to regain focus, and distractions occur roughly every 11 minutes."
+          "explanation": "Writing down goals and reviewing progress each week with a colleague raised goal completion to 76 percent versus 43 percent for people going alone."
         },
         {
-          "question": "Which combination makes up the Productive Stamina Energy Triad?",
+          "question": "Why do frequent phone and chat pings damage daily sales work so badly?",
           "options": [
-            "Speed, software, and scripts",
-            "Email, calendar, and phone",
-            "Mind, body, and spirit",
-            "Quota, bonus, and territory"
-          ],
-          "correctIndex": 2,
-          "explanation": "Mind, body, and spirit together create productive stamina. Neglecting mind leaves you aimless, neglecting body leaves you fatigued, and neglecting spirit leaves you empty."
-        },
-        {
-          "question": "Which element does the Productivity Code add between Trigger and Response inside the habit loop?",
-          "options": [
-            "Deadline",
-            "Luck",
-            "Penalty",
-            "Thought"
+            "Notifications automatically delete open browser tabs",
+            "Buyers dislike sellers who answer emails quickly",
+            "Silence alerts double the length of every team meeting",
+            "Even short breaks break focus and slow recovery down"
           ],
           "correctIndex": 3,
-          "explanation": "Inserting conscious Thought between Trigger and Response gives you a choice point so you can practise When I, Then I rules instead of reacting blindly."
+          "explanation": "Switching attention to brief pings increases mistakes and can cost over twenty minutes before your brain settles back into deep work."
         },
         {
-          "question": "According to the 11 Sales Skills global study, which percentage of buyers say sellers lack presentation skills?",
+          "question": "Which three areas form the Energy Triad needed for lasting stamina?",
           "options": [
-            "40%",
-            "24%",
-            "80%",
-            "62%"
+            "Email, calendar, and phone",
+            "Targets, bonuses, and territories",
+            "Mind, body, and spirit",
+            "Speed, software, and scripts"
           ],
           "correctIndex": 2,
-          "explanation": "Eighty percent of buyers report that sellers lack presentation skills, making clear structured presenting one of the largest opportunities to stand out."
+          "explanation": "Lasting energy needs all three: a clear mind, a rested body, and real motivation in your spirit."
+        },
+        {
+          "question": "When a distraction triggers a bad habit, what extra step lets you change your response?",
+          "options": [
+            "Waiting until Friday to tidy up missed tasks",
+            "Pausing for one deliberate thought before reacting",
+            "Checking your phone faster so it is out of the way",
+            "Setting louder alarm bells on your desk clock"
+          ],
+          "correctIndex": 1,
+          "explanation": "Adding a brief conscious thought between the trigger and your reaction lets you use a simple If-Then rule instead of acting on autopilot."
+        },
+        {
+          "question": "According to global buyer research, which everyday selling skill do most reps still lack?",
+          "options": [
+            "Delivering clear, persuasive presentations",
+            "Finding company phone numbers on websites",
+            "Remembering how to send calendar invites",
+            "Greeting receptionists warmly by name"
+          ],
+          "correctIndex": 0,
+          "explanation": "Eighty percent of buyers say salespeople lack strong presentation skills—so learning to present clearly gives you an instant advantage."
         }
       ],
       "summary": "Success in a B2B sales career depends on clear role mastery, honest measurement of lead and lag indicators, structured skill building, and disciplined daily habits. Protect your morning investment time, block distractions fiercely, fuel your energy, and recover fast whenever you drift off course."

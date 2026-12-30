@@ -194,8 +194,8 @@
           "shortLabel": "The four step WAVE model",
           "whyItMatters": "Random outreach burns out your prospect list. A simple repeatable framework ensures every campaign earns quality meetings that advance.",
           "paragraphs": [
-            "In 4 Steps to Build a Sales Pipeline That Converts, RAIN Group notes that 47.2 percent of surveyed firms grew qualified pipeline while 48.4 percent saw sales cycles lengthen. Bigger lists alone did not lift closed revenue because activity without relevance stalls in no decision.",
-            "The WAVE model fixes that disconnect by joining four habits in order: adopt a Winner's Mindset, run an organised Attraction Campaign, centre every touch on buyer Value, and protect daily Execution. Treat each step as a checkpoint before scaling volume."
+            "Many sales teams found their pipelines grew in size while deals actually took longer to close. Simply contacting bigger lists does not create more sales if the messages feel generic and get ignored.",
+            "The WAVE model fixes this by linking four clear habits in order: build a confident Winner's Mindset, run a thoughtful Attraction Campaign, focus every message on real Value for the buyer, and protect steady daily Execution. Use those four steps as a check before sending more volume."
           ],
           "visual": {
             "type": "flow",
@@ -233,8 +233,8 @@
           "shortLabel": "What separates top performers",
           "whyItMatters": "Understanding the benchmark gap shows where small improvements in relevance and follow through compound into dramatically higher wins.",
           "paragraphs": [
-            "Across RAIN Group's prospecting benchmark study, Top Performers do not just book more meetings; they book better ones. They generate 2.7 times more conversions than peers, reach 100 percent high quality outcomes versus 55 percent, and achieve a 48 percent win rate compared with 37 percent among everyone else.",
-            "Two habits drive that gap. First, they stay persistent: Top Performers average five touches to spark a conversion versus eight for everyone else, and 53 percent of Top Performers still need five or more touches for new accounts. Second, they bring strategic ideas early. While 75 percent of purchases are strategic, ordinary sellers propose strategic ideas only 14 percent of the time, leaving an enormous opening for prepared reps."
+            "Top performers do not merely book more meetings—they book far better ones. Across RAIN Group's research, they convert prospects nearly three times more often, land stronger next steps, and win almost half of their qualified deals compared with roughly a third for everyone else.",
+            "Two practical habits drive that difference. First, they keep going politely: top performers average five thoughtful touches to win a conversation while peers often stop early or push aimlessly. Second, they bring fresh business ideas from the start rather than sending generic intros."
           ],
           "visual": {
             "type": "groupedBarChart",
@@ -288,7 +288,7 @@
           "whyItMatters": "Most cold messages only answer Why Us, listing company awards nobody asked about. Buyers act when you address urgency and proof first.",
           "paragraphs": [
             "Whenever a busy owner or operations head opens an unexpected note, they silently test four questions. Does this issue deserve action? Is waiting risky? Do you understand my world? Can I trust your claim? Before writing an email or placing a call, test your idea against the table below.",
-            "You can also use approved artificial intelligence assistants carefully as a preparation partner to separate verified facts from assumptions and pressure test which of your Four Whys is weakest. Never paste confidential customer data into unapproved tools, and always verify every trigger event yourself before pressing send."
+            "You can also use approved AI writing helpers safely to test your thinking and check which of your Four Whys is weakest. Never paste private customer names or details into unapproved tools, and always check every company fact yourself before pressing send."
           ],
           "visual": {
             "type": "table",
@@ -415,40 +415,40 @@
       },
       "knowledgeCheck": [
         {
-          "question": "According to RAIN Group research with 488 B2B buyers, what percentage say they accept meetings with sellers who reach out?",
+          "question": "What does research with nearly 500 business buyers prove about sellers reaching out proactively?",
           "options": [
-            "30%",
-            "54%",
-            "62%",
-            "82%"
+            "Nearly all buyers block every cold call and email",
+            "Most buyers still accept meetings with relevant sellers",
+            "Buyers only respond to thirty page brochures",
+            "Senior leaders never meet new providers anymore"
+          ],
+          "correctIndex": 1,
+          "explanation": "Over four in five buyers (82 percent) say they accept meetings with sellers who reach out with something useful and relevant."
+        },
+        {
+          "question": "What are the four connected habits inside the WAVE prospecting approach?",
+          "options": [
+            "Weekly Audits, Volume, Escalation, and Closing",
+            "Warmth, Authority, Speed, and Discounting",
+            "Websites, Adverts, Voicemails, and Daily Emails",
+            "Winner's Mindset, Attraction Campaign, Value, Execution"
           ],
           "correctIndex": 3,
-          "explanation": "Eighty two percent of surveyed buyers accept meetings with sellers who reach out, and 71 percent want early conversations when looking for new ideas."
+          "explanation": "WAVE combines a Winner's Mindset, an Attraction Campaign, buyer Value, and consistent daily Execution."
         },
         {
-          "question": "What do the four letters of the WAVE prospecting model stand for?",
+          "question": "How do top performers beat average reps when following up with busy prospects?",
           "options": [
-            "Websites, Calls, Video, Email inside outreach sequences",
-            "Weekly Actions, Value, Escalation, Closing checkpoints",
-            "Winner's Mindset, Attraction Campaign, Value, Execution",
-            "Warmth, Authority, Volume, Energy across outbound teams"
+            "They connect faster with relevant multi touch follow ups",
+            "They wait six months between every phone call",
+            "They quit after one polite email gets no reply",
+            "They send the exact same check in line ten times"
           ],
-          "correctIndex": 2,
-          "explanation": "WAVE connects Winner's Mindset, Attraction Campaign, Value, and Execution into one repeatable pipeline system."
+          "correctIndex": 0,
+          "explanation": "Top performers convert in fewer touches (around five versus eight) because every message brings a fresh, tailored reason to talk."
         },
         {
-          "question": "How many touches do Top Performers average to generate a conversion compared with everyone else?",
-          "options": [
-            "2 versus 4",
-            "1 versus 5",
-            "5 versus 8",
-            "10 versus 14"
-          ],
-          "correctIndex": 2,
-          "explanation": "Top Performers average five touches while The Rest average eight, and 53 percent of Top Performers still need five or more touches for new accounts."
-        },
-        {
-          "question": "Which of the Four Whys explains the credible cost or risk of delaying action?",
+          "question": "Among the Four Whys, which one explains the cost or risk of waiting instead of acting today?",
           "options": [
             "Why Us?",
             "Why Act?",
@@ -456,18 +456,18 @@
             "Why Trust?"
           ],
           "correctIndex": 2,
-          "explanation": "Why Now addresses timing and helps the buyer see the real consequence of postponing an important decision."
+          "explanation": "'Why Now?' helps the buyer see what delaying costs them this month rather than leaving the problem until next year."
         },
         {
-          "question": "In prospecting reluctance research, what percentage of respondents say their team does not dedicate enough time or energy to prospecting?",
+          "question": "Why do more than half of sales reps avoid steady prospecting every week?",
           "options": [
-            "66%",
-            "25%",
-            "41%",
-            "92%"
+            "Most companies already have more leads than staff",
+            "They find it unpleasant and let admin push it aside",
+            "Email software blocks outbound messages on Mondays",
+            "Their managers forbid calling new target accounts"
           ],
-          "correctIndex": 0,
-          "explanation": "Sixty six percent agree teams fail to dedicate enough time and energy, which is why scheduling protected Investment Time sprints is essential."
+          "correctIndex": 1,
+          "explanation": "Two thirds of surveyed teams say prospecting gets too little energy because discomfort and procrastination push it off the calendar."
         }
       ],
       "summary": "Great prospecting starts long before you dial or hit send. Buyers are far more open early than myths suggest, provided you bring prepared value. Anchor every week around WAVE, test your message against the Four Whys, and defend quiet daily focus blocks."
@@ -676,8 +676,8 @@
           "shortLabel": "Who welcomes phone calls",
           "whyItMatters": "Avoiding calls to directors and executives hands your fastest access directly to braver competitors.",
           "paragraphs": [
-            "Contrary to popular belief, senior executives prefer phone outreach more often than junior colleagues: 57 percent of C level and VP buyers favour phone calls, compared with 51 percent of directors and 47 percent of managers. By sector, technology buyers welcome calls most (54 percent), ahead of professional services (50 percent) and financial services (40 percent).",
-            "Over the prior twelve months, 69 percent of buyers accepted phone calls from new providers. Calling existing customers remains the number one most effective prospecting tactic overall, even though only 27 percent of sellers rate cold calls to brand new contacts as very effective. Once connected, you typically have five to ten minutes to prove your call deserves continuation."
+            "Contrary to popular myths, senior leaders actually welcome phone calls more often than junior staff: over half of chief executives and vice presidents prefer phone outreach when it is relevant, ahead of directors and frontline managers.",
+            "Most buyers accepted phone calls from new suppliers over the past year, and ringing existing happy clients remains the single best way to open new conversations. Even on a brand new cold call, once the buyer picks up, you normally have a short five to ten minute window to show why talking further is worth their time."
           ],
           "visual": {
             "type": "barChart",
@@ -740,8 +740,8 @@
           "shortLabel": "Five part call structure",
           "whyItMatters": "A clear outline prevents rambling and keeps your voice relaxed even when a busy buyer sounds abrupt.",
           "paragraphs": [
-            "Great cold calls sound natural, never robotic. Keep a single one page call card beside your keyboard with your prospect's name, verified trigger, one concise value sentence, two diagnostic questions, and your proposed next step. Stand or sit upright, smile lightly to warm your vocal tone, and slow your speaking pace by ten percent.",
-            "Your goal on an initial call is rarely closing a contract; it is earning permission for a focused twenty minute discovery conversation or agreement on a helpful first step."
+            "Good cold calls sound calm and human, never scripted like a robot. Keep a clean one page call card beside your keyboard with the buyer's name, one real company trigger, one short value sentence, two simple questions, and your suggested next step. Sit tall, speak warmly, and slow down slightly so you do not rush.",
+            "Your goal on a cold call is never selling a contract on the spot; it is earning a relaxed fifteen to twenty minute call later or agreement on one helpful next step."
           ],
           "visual": {
             "type": "flow",
@@ -920,59 +920,59 @@
       },
       "knowledgeCheck": [
         {
-          "question": "According to the 488 buyer study, what percentage of C level and VP buyers prefer phone calls as a contact method?",
+          "question": "How do senior executives generally feel about receiving relevant phone calls from sellers?",
           "options": [
-            "57%",
-            "47%",
-            "38%",
-            "21%"
-          ],
-          "correctIndex": 0,
-          "explanation": "Fifty seven percent of C level and VP buyers prefer phone calls, higher than directors (51 percent) and managers (47 percent)."
-        },
-        {
-          "question": "Over the prior twelve months, what share of buyers accepted phone calls from new providers?",
-          "options": [
-            "27%",
-            "40%",
-            "69%",
-            "92%"
+            "Junior staff welcome cold calls far more than VPs",
+            "Senior leaders block every unknown business number",
+            "More than half prefer phone calls over many channels",
+            "Chief executives never answer desk or mobile phones"
           ],
           "correctIndex": 2,
-          "explanation": "Sixty nine percent of buyers accepted phone calls from new providers in the last twelve months, proving the phone remains very alive."
+          "explanation": "In RAIN Group's study, 57 percent of C level and VP executives preferred phone outreach—higher than directors (51%) or managers (47%)."
         },
         {
-          "question": "Which telephone prospecting tactic ranks number one overall for effectiveness?",
+          "question": "Why should you treat a receptionist or executive assistant with genuine respect on every call?",
           "options": [
-            "Reading feature lists quickly",
-            "Calling existing customers",
-            "Calling random directory listings",
-            "Leaving five minute voicemails"
+            "Senior leaders watch how politely you treat their team",
+            "Assistants love listening to five minute sales pitches",
+            "Receptionists approve enterprise software budgets alone",
+            "It lets you hide the real reason you are calling"
+          ],
+          "correctIndex": 0,
+          "explanation": "Treat receptionists and assistants as respected colleagues—tricking or rushing them burns trust before you ever reach the decision maker."
+        },
+        {
+          "question": "Which phone outreach call ranks number one overall for getting results?",
+          "options": [
+            "Reading long feature lists to total strangers",
+            "Dialling random numbers from old directories",
+            "Leaving three minute scripted voicemails",
+            "Calling existing satisfied customers"
+          ],
+          "correctIndex": 3,
+          "explanation": "Calling existing customers to check results or share relevant improvements sits at the very top for connection rate and trust."
+        },
+        {
+          "question": "How long should a clear, respectful sales voicemail last?",
+          "options": [
+            "Over three minutes explaining company awards",
+            "Fifteen to thirty seconds with one clear hook",
+            "Forty five seconds listing full pricing tiers",
+            "Two full minutes covering every product feature"
           ],
           "correctIndex": 1,
-          "explanation": "Making phone calls to existing customers ranks as the number one most effective prospecting tactic in RAIN Group research."
+          "explanation": "Keep voicemails crisp at 15 to 30 seconds, mention one relevant detail, and point neatly to the short email you sent."
         },
         {
-          "question": "What is the recommended length for a professional prospecting voicemail according to the Attraction Campaign Brief template?",
+          "question": "Once a prospect answers a cold call, what is your realistic time window to prove the call matters?",
           "options": [
-            "45 to 60 seconds",
-            "Over three minutes",
-            "15 to 30 seconds",
-            "Two full minutes"
+            "One complete hour",
+            "About thirty uninterrupted minutes",
+            "Roughly five to ten minutes",
+            "Under ten seconds total"
           ],
           "correctIndex": 2,
-          "explanation": "Keeping voicemails between fifteen and thirty seconds respects executive time and encourages callbacks when paired with a brief email."
-        },
-        {
-          "question": "Once connected on a cold call, roughly how many minutes do you typically have to prove value before losing attention?",
-          "options": [
-            "Five to ten minutes",
-            "About thirty minutes",
-            "Thirty seconds max",
-            "One complete hour"
-          ],
-          "correctIndex": 0,
-          "explanation": "The 30 Must Know Sales Prospecting Stats research highlights a five to ten minute window to prove your call deserves continuation."
+          "explanation": "Once you earn an opening, you typically have five to ten minutes to share useful insight, ask two good questions, and suggest a proper meeting."
         }
       ],
       "summary": "Cold calling works best when stripped of shouting and scripts. Senior leaders still answer thoughtful calls, existing clients welcome proactive check ins, and calm permission checks turn hurried pick ups into scheduled discovery conversations. Keep voicemails tight and let your research earn the next minute."
@@ -1093,8 +1093,8 @@
           "shortLabel": "One to one vs bulk blasts",
           "whyItMatters": "Sending thousands of copied templates looks efficient on paper while destroying reply rates and domain trust.",
           "paragraphs": [
-            "Email remains the clear favourite channel of B2B decision makers: 80 percent prefer to be contacted by email, and 77 percent responded favourably to an email from a new provider during the prior twelve months. The catch sits in quality. While 31 percent of sellers rate manual, researched one to one emails as very or extremely effective, only 5 percent say bulk blasted emails work.",
-            "True customisation goes far beyond dropping a first name into a fixed template. Research shows 100 percent customised content strongly influences 83 percent of frequent meeting accepters, 61 percent of occasional accepters, and 40 percent of those who rarely accept meetings."
+            "Email is still the clear favourite channel for business decision makers: four out of five buyers prefer email outreach, and most replied positively to at least one email from a new supplier over the past year. The catch is quality. While almost a third of sellers find tailored one to one emails effective, almost nobody gets good results from mass bulk blasts.",
+            "Real customisation means much more than swapping in someone's first name at the top of a template. Tailored emails tied directly to what is happening in the buyer's business get far better replies from busy leaders."
           ],
           "visual": {
             "type": "barChart",
@@ -1186,8 +1186,8 @@
           "shortLabel": "Content that earns replies",
           "whyItMatters": "Offering empty 'quick catch ups' gives busy buyers nothing to gain. Real research, tailored ideas, and clear ROI earn calendar slots.",
           "paragraphs": [
-            "Another persistent myth suggests buyers never want to hear about your capabilities. Survey data shows buyers actually welcome both insight and clear capability proof: primary research relevant to their business leads at 69 percent, followed closely by clear capability descriptions (67 percent) and content 100 percent customised to their exact situation (67 percent).",
-            "For senior executives, tailor even tighter: C level and VP buyers are strongly moved by ROI cases (75 percent versus 64 percent of directors and 59 percent of managers) and 100 percent customised briefs (75 percent versus 71 percent and 63 percent)."
+            "Another common myth says buyers never want to hear what your company actually does. In reality, buyers welcome both useful insights and clear explanations of how you help—especially relevant research data, clear descriptions of what you deliver, and examples matched directly to their situation.",
+            "When emailing senior executives, be even sharper: back up your note with clear financial results and tailor the message specifically to their priorities."
           ],
           "visual": {
             "type": "barChart",
@@ -1265,7 +1265,7 @@
           "shortLabel": "Six outreach angles",
           "whyItMatters": "Sending a hard product demo pitch to someone who barely recognises the problem pushes them away immediately.",
           "paragraphs": [
-            "Every sequence works better when you choose one primary angle based on buyer awareness. If a leader has not yet spotted the gap, lead with a fresh idea. If they already feel pain and love numbers, lead straight with substantiated results. If they are hesitant to book a call, offer an easy low friction first step such as a checklist or short diagnostic."
+            "Every outreach email works better when you pick one clear angle matched to where the buyer is right now. If they have not noticed a gap yet, share one fresh idea. If they already feel the pressure and care about numbers, share concrete proven results. If they hesitate to book a full meeting, offer a small, easy first step such as a short checklist."
           ],
           "visual": {
             "type": "table",
@@ -1405,59 +1405,59 @@
       },
       "knowledgeCheck": [
         {
-          "question": "What share of surveyed sellers rate bulk email blasts as effective compared with researched manual one to one emails?",
+          "question": "Why do tailored one to one emails easily beat mass email blasts?",
           "options": [
-            "77% versus 80%",
-            "25% versus 45%",
-            "5% versus 31%",
-            "50% versus 52%"
-          ],
-          "correctIndex": 2,
-          "explanation": "Only 5 percent rate bulk emails effective, whereas 31 percent say manual researched one to one emails are very or extremely effective."
-        },
-        {
-          "question": "What email subject line and body length targets appear in the Attraction Campaign Brief template?",
-          "options": [
-            "12 word subject and 350 to 400 words",
-            "10 word subject and 220 to 260 words",
-            "3 to 4 word subject and 50 to 125 words",
-            "1 word subject and under 20 words"
-          ],
-          "correctIndex": 2,
-          "explanation": "Short three to four word subjects earn opens on mobile screens, and 50 to 125 word bodies respect busy decision makers."
-        },
-        {
-          "question": "Which content type ranks highest (69%) for influencing B2B buyers to accept a meeting?",
-          "options": [
-            "Detailed company history brochures and press clips",
-            "Primary research data relevant to their business",
-            "Generic trade show booth invitations sent quarterly",
-            "Standard corporate award badges and news mentions"
-          ],
-          "correctIndex": 1,
-          "explanation": "Primary research relevant to the buyer's business leads at 69 percent, ahead of clear capability descriptions and 100 percent customised content (67 percent each)."
-        },
-        {
-          "question": "Which of these is one of the Thirteen Golden Rules of Email Prospecting?",
-          "options": [
-            "Hide your call to action in a footnote",
-            "Use the rule of three and crisp numerals",
-            "Write five long paragraphs with zero bullets",
-            "Use fake Re: subject lines to force opens"
-          ],
-          "correctIndex": 1,
-          "explanation": "The Thirteen Golden Rules encourage clean bullets, the rule of three, numerals, simple wording, buyer focus, and one clear call to action."
-        },
-        {
-          "question": "If a prospect is not ready for a meeting yet, which outreach angle fits best?",
-          "options": [
-            "Urgency ultimatum",
-            "Hard closing pitch",
-            "Capabilities dump",
-            "First Step"
+            "Decision makers never open emails before noon",
+            "Bulk email software strips out all subject lines",
+            "Individual emails automatically skip spam filters",
+            "Buyers spot real effort tied to their actual business"
           ],
           "correctIndex": 3,
-          "explanation": "The First Step approach offers a useful low commitment asset like a checklist or benchmark brief to build trust before asking for calendar time."
+          "explanation": "Mass blasts feel generic and get deleted (only 5 percent rate them effective), whereas researched one to one emails speak directly to the buyer's world."
+        },
+        {
+          "question": "What email subject line and word count work best for busy prospects?",
+          "options": [
+            "Twelve word subject and 400 word detailed essay",
+            "Three to four word subject and 50 to 125 words",
+            "Ten word subject and 250 word product history",
+            "One word subject with zero questions inside"
+          ],
+          "correctIndex": 1,
+          "explanation": "A short 3 to 4 word subject and a clean 50 to 125 word body respect the reader's time and stay readable on mobile screens."
+        },
+        {
+          "question": "Which type of proof most strongly convinces B2B buyers to say yes to a meeting?",
+          "options": [
+            "Generic invitations to quarterly trade booths",
+            "Corporate trophy photos and old news mentions",
+            "Research data directly relevant to their business",
+            "Long stories about your own company history"
+          ],
+          "correctIndex": 2,
+          "explanation": "Primary research tied to the buyer's industry ranks top (69 percent) for persuading B2B buyers to accept a conversation."
+        },
+        {
+          "question": "Which habit belongs in the Thirteen Golden Rules of Email Prospecting?",
+          "options": [
+            "Keep points in threes and use clear numbers",
+            "Use fake Re: subject lines to trick people into opening",
+            "Hide your call to action inside a footnote",
+            "Write five dense paragraphs with no line breaks"
+          ],
+          "correctIndex": 0,
+          "explanation": "Clean structure—using clear numbers, simple reading level, and grouping points in threes—makes prospecting emails quick to scan."
+        },
+        {
+          "question": "If a buyer seems hesitant to commit to a full sales meeting yet, which approach fits best?",
+          "options": [
+            "Send a strict Friday deadline ultimatum",
+            "Push harder for a thirty minute contract call",
+            "Attach a full technical manual to force a reply",
+            "Offer an easy low pressure First Step"
+          ],
+          "correctIndex": 3,
+          "explanation": "Offering an easy First Step—like a one page benchmark note or brief checklist—keeps goodwill alive without pushing too hard."
         }
       ],
       "summary": "Great prospecting emails look effortlessly simple because you did the research beforehand. Write human to human inside fifty to one hundred twenty five words, anchor every line in one real trigger, honour the Thirteen Golden Rules, and protect sender reputation like an asset."
@@ -1590,8 +1590,8 @@
           "shortLabel": "Why buyers vet profiles",
           "whyItMatters": "Your LinkedIn page acts as your digital handshake across every channel, even when outreach starts by email or phone.",
           "paragraphs": [
-            "RAIN Group's LinkedIn for Sales Guide reveals that 82 percent of B2B buyers look up a seller on LinkedIn before replying to outreach. Across the broader research, 92 percent of B2B buyers begin by searching the web, 84 percent of C level and VP executives use social media to inform buying decisions, and 50 percent avoid sellers with incomplete LinkedIn profiles.",
-            "Warm network paths amplify credibility further: 88 percent of B2B buyers accept connections introduced through someone inside their existing network, and 61 percent of frequent meeting accepters research providers on LinkedIn before purchasing."
+            "RAIN Group's LinkedIn guide shows that over four in five B2B buyers check a seller's LinkedIn profile before replying to outreach. Across wider buying research, almost all buyers search online before engaging, most senior executives use social platforms to weigh up decisions, and half of buyers avoid reps whose profiles look empty or unfinished.",
+            "Shared connections build trust even faster: nearly nine out of ten buyers accept introductions coming through someone inside their own network, and frequent meeting accepters routinely inspect profiles before talking business."
           ],
           "visual": {
             "type": "barChart",
@@ -1645,8 +1645,7 @@
           "shortLabel": "Who accepts connections",
           "whyItMatters": "Understanding acceptance triggers lets you write personal connection notes that earn genuine senior access.",
           "paragraphs": [
-            "In RAIN Group's study of close to 500 buyers, C level and VP executives were actually more likely than directors, managers, and individual contributors to connect with sellers they had never met, especially when the seller's profile or website showed clear relevance. Fifty eight percent of senior executives connect when a website clearly explains how the seller helps, and 50 percent accept when a clear reason to connect is communicated.",
-            "Mention shared connections, an article they published, an industry shift, or past employers. Keep the note under one hundred words and unmistakably human so LinkedIn never flags robotic spam."
+            "In RAIN Group's study of nearly five hundred buyers, senior executives and vice presidents were actually more willing than junior managers to accept connections from unknown sellers—provided the seller's profile or website made clear how they could help. More than half of senior leaders connect when your profile explains real value clearly rather than looking like a generic CV."
           ],
           "visual": {
             "type": "groupedBarChart",
@@ -1881,59 +1880,59 @@
       },
       "knowledgeCheck": [
         {
-          "question": "According to RAIN Group research, what percentage of buyers look up a seller on LinkedIn before replying to prospecting outreach?",
+          "question": "What do most B2B buyers do right after receiving an outreach note from a new seller?",
           "options": [
-            "32%",
-            "50%",
-            "64%",
-            "82%"
+            "Sign an agreement immediately without checking names",
+            "Look up the seller's LinkedIn profile before replying",
+            "Forward every cold message straight to finance",
+            "Delete LinkedIn profiles while reviewing budgets"
+          ],
+          "correctIndex": 1,
+          "explanation": "More than four in five B2B buyers check a seller on LinkedIn before deciding whether to reply—and half skip sellers with incomplete profiles."
+        },
+        {
+          "question": "Why does adding a clear, friendly profile photo make a huge difference on LinkedIn?",
+          "options": [
+            "Buyers trust real faces and message profiles far more",
+            "Profiles without photos cannot send connection notes",
+            "Photos automatically shorten outreach messages",
+            "LinkedIn hides headlines whenever a photo is uploaded"
+          ],
+          "correctIndex": 0,
+          "explanation": "Profiles with a clear, approachable photo receive up to 36 times more messages than empty profiles because buyers feel they know who is writing."
+        },
+        {
+          "question": "Which group is surprisingly open to accepting LinkedIn connections from unfamiliar sellers when relevance is clear?",
+          "options": [
+            "Warehouse shift supervisors alone",
+            "Junior entry level staff alone",
+            "Only retired former directors",
+            "Senior executives and vice presidents"
           ],
           "correctIndex": 3,
-          "explanation": "Eighty two percent of B2B buyers check a seller on LinkedIn before replying, making your profile part of every outreach channel."
+          "explanation": "Senior executives connect readily when your profile and short note show genuine business relevance rather than a generic sales pitch."
         },
         {
-          "question": "How much more likely are profiles with a professional photo to receive messages compared with profiles without one?",
-          "options": [
-            "Up to 21x",
-            "Up to 36x",
-            "Up to 5x",
-            "Up to 9x"
-          ],
-          "correctIndex": 1,
-          "explanation": "LinkedIn research cited in the guide reports up to 9x more connection requests, 21x more views, and 36x more messages with a clear photo."
-        },
-        {
-          "question": "Which seniority group is most likely to accept a LinkedIn connection from an unknown seller when value or relevance is clear?",
-          "options": [
-            "C level and VP executives",
-            "Junior individual staff",
-            "Departmental directors",
-            "Frontline team managers"
-          ],
-          "correctIndex": 0,
-          "explanation": "C level and VP buyers show the highest acceptance rates across all five scenarios, ranging from 50 percent to 58 percent."
-        },
-        {
-          "question": "What is the recommended maximum length for a prospecting message on LinkedIn according to the Attraction Campaign Brief template?",
+          "question": "How long should a polite outreach note on LinkedIn ideally be?",
           "options": [
             "Around 250 words",
+            "Roughly 400 words",
             "Under 100 words",
-            "Around 400 words",
-            "One printed page"
+            "One full printed page"
           ],
-          "correctIndex": 1,
-          "explanation": "Keeping LinkedIn messages crisp and under 100 words makes them easy to scan on mobile without looking robotic."
+          "correctIndex": 2,
+          "explanation": "Keeping LinkedIn messages crisp and under 100 words makes them easy to read quickly on mobile phones."
         },
         {
-          "question": "What headline approach outperforms simply listing your job title?",
+          "question": "What LinkedIn headline works much better than writing only your internal job title?",
           "options": [
-            "A clear buyer value formula under 120 characters",
-            "Writing Open to opportunities in bold capitals",
-            "Leaving the headline blank to spark curiosity",
-            "Listing internal acronyms familiar only to peers"
+            "Leaving the headline blank to create mystery",
+            "Listing internal company codes nobody else knows",
+            "Writing Open to opportunities in bold capital letters",
+            "A short clear line stating who you help and how"
           ],
-          "correctIndex": 0,
-          "explanation": "Stating who you help and the outcome you enable inside 120 characters turns your headline into a mini value pitch across LinkedIn."
+          "correctIndex": 3,
+          "explanation": "Stating clearly who you help and what problem you fix (under 120 characters) helps busy buyers see your value at a glance."
         }
       ],
       "summary": "Eight out of ten buyers inspect your LinkedIn profile before answering. Turn it into a warm, buyer focused storefront with a strong photo and value headline, run fifteen deliberate daily minutes across the four core activities, keep invitations human and brief, and move warm dialogue smoothly offline."
@@ -2197,7 +2196,7 @@
           "shortLabel": "What drives meeting yeses",
           "whyItMatters": "You cannot invent a past purchase or instant budget, yet you completely control your value offer, credibility, tone, and shared contacts.",
           "paragraphs": [
-            "In RAIN Group's 488 buyer study, fifteen distinct factors influence whether a buyer agrees to connect. Need (75 percent) and current budget (64 percent) sit high, while factors you directly control—offering something of value (63 percent), maintaining a credible profile (57 percent), posting useful content (55 percent), engaging peer to peer (54 percent), and not making buyers feel sold to (51 percent)—drive tremendous lift across every campaign."
+            "In RAIN Group's buyer study, fifteen factors affect whether someone agrees to take a meeting. Having an urgent need and current budget matter most, yet five factors you control yourself—offering something genuinely useful, keeping a credible profile, sharing helpful content, talking like a peer, and never making buyers feel pushed into a hard sell—make a huge difference on every campaign."
           ],
           "visual": {
             "type": "barChart",
@@ -2294,8 +2293,8 @@
           "shortLabel": "Consistent voice & inspection",
           "whyItMatters": "Sounding formal on email, pushy on phone, and sloppy on WhatsApp confuses buyers and makes outreach feel careless.",
           "paragraphs": [
-            "Think of your buyer hearing one single story told in slightly different rhythms across every channel. Your tone stays respectful, your value hypothesis stays grounded in the same verified business issue, and your timing honours the buyer's stated preference. After any meeting is booked, measure quality—not merely touches completed. Confirm the buyer named a real business issue, identified who else must join, acknowledged consequence or urgency, and committed to a concrete next step.",
-            "When reviewing campaign results with approved analytics or AI tools, strip out sensitive personal records first and treat patterns as hypotheses to inspect rather than blind rules."
+            "Picture the buyer hearing one clear, steady story from you across email, phone, LinkedIn, and WhatsApp. Your tone stays respectful, your opening reason stays tied to the same real business problem, and you always respect their preferred channel. Once a meeting is booked, check quality—not just how many messages you sent. Confirm the buyer named a real issue, mentioned who else is involved, agreed why acting matters, and committed to a dated next step.",
+            "When reviewing outreach results with analytics or approved AI tools, remove private personal details first and treat any patterns as ideas to test carefully rather than automatic rules."
           ],
           "visual": {
             "type": "vennDiagram",
@@ -2375,59 +2374,59 @@
       },
       "knowledgeCheck": [
         {
-          "question": "When is the most appropriate time to use WhatsApp in B2B prospecting?",
+          "question": "When is it appropriate to use WhatsApp in business prospecting?",
           "options": [
-            "Blasting cold scripts late at night to unverified mobile numbers",
-            "Replacing scheduled telephone discovery and executive reviews",
-            "Sending long formal commercial agreements with no email record",
-            "Warm, consented, or brief operational updates in business hours"
+            "Replacing scheduled discovery phone calls",
+            "Sending formal contracts with no email record",
+            "Warm, agreed, or brief daytime updates",
+            "Blasting cold sales scripts late at night"
           ],
-          "correctIndex": 3,
-          "explanation": "WhatsApp feels personal and intrusive when abused; save it for warm or opted in business exchanges inside normal working hours."
+          "correctIndex": 2,
+          "explanation": "WhatsApp works best for warm contacts, agreed follow ups, and quick daytime check ins—keep formal proposals on email."
         },
         {
-          "question": "What is the best practice for WhatsApp voice notes in a professional conversation?",
+          "question": "What is the right etiquette if you send a WhatsApp voice note in business?",
           "options": [
-            "Sending four minute unedited updates while commuting to work",
+            "Cold voice notes sent to strangers on their first touch",
             "Warm contacts only, under 45 seconds, with a short text summary",
-            "Posting long audio memos with zero written context underneath",
-            "Using voice notes as your very first cold touch to strangers"
+            "Four minute unedited memos sent while driving",
+            "Long audio notes with zero written summary below"
           ],
           "correctIndex": 1,
-          "explanation": "Short, quiet voice notes accompanied by a quick summary line let busy buyers absorb your message even when they cannot play audio."
+          "explanation": "Only use voice notes once you already have rapport, keep them brief under 45 seconds in a quiet spot, and add one written summary line."
         },
         {
-          "question": "In the sample eight touch Attraction Campaign sequence, what should happen once a full meeting is secured?",
+          "question": "In an eight touch outreach sequence, what should you do as soon as a meeting is booked?",
           "options": [
-            "Stop the prospecting sequence immediately and shift to call prep.",
-            "Copy every executive across the firm on the final sequence note.",
-            "Switch the newly booked prospect onto cold WhatsApp broadcasts.",
-            "Keep sending the remaining automated nudges to preserve cadence."
+            "Stop the automated sequence and prepare for the call",
+            "Copy every company director on the next automated email",
+            "Move the new buyer onto cold WhatsApp broadcasts",
+            "Let the remaining reminder emails keep firing anyway"
           ],
           "correctIndex": 0,
-          "explanation": "The Attraction Campaign exists to earn a quality meeting; once booked, pause the sequence and prepare thoroughly for the conversation."
+          "explanation": "Once a prospect agrees to meet, stop outreach nudges straight away and focus on preparing tailored questions for their call."
         },
         {
-          "question": "Among factors you control directly in the 488 buyer study, which ranks highest for influencing a buyer to connect?",
+          "question": "Among the things a seller can directly control, what most persuades a buyer to agree to connect?",
           "options": [
-            "Highlighting company size alone",
-            "Being dissatisfied with a provider (45%)",
-            "Sending frequent reminders every morning",
-            "Offering something of value (63%)"
+            "Sending identical reminders every single morning",
+            "Asking for thirty minutes without giving any context",
+            "Bragging about how big your own company is",
+            "Offering something genuinely helpful and valuable"
           ],
           "correctIndex": 3,
-          "explanation": "Offering something of value ranks at 63 percent, ahead of credible online profile (57 percent), useful content online (55 percent), and peer engagement (54 percent)."
+          "explanation": "Offering something valuable—such as relevant research, a sharp idea, or a practical benchmark—is the strongest lever you control directly."
         },
         {
-          "question": "Why should teams inspect meeting quality rather than raw message count alone?",
+          "question": "Why should teams check meeting quality instead of counting total calls or emails sent alone?",
           "options": [
-            "Counting outbound touches requires excessive spreadsheet admin time.",
-            "High outbound touch volume rarely produces replies on any channel.",
-            "Senior executive buyers dislike providers tracking activity metrics.",
-            "Busy calendars can mask weak pipeline lacking need or next steps."
+            "High outreach volume never earns replies on email",
+            "Counting sent messages takes too much spreadsheet work",
+            "Busy calendars can hide weak deals with no real need",
+            "Senior executives hate seeing neat activity tracking"
           ],
-          "correctIndex": 3,
-          "explanation": "The Pipeline Quality Checklist distinguishes busy activity from real commercial progress confirmed by buyer need, stakeholders, and committed next steps."
+          "correctIndex": 2,
+          "explanation": "Booking lots of chats with unqualified contacts wastes everyone's time—real quality means confirmed pain, clear approvers, and a dated next step."
         }
       ],
       "summary": "Multichannel outreach succeeds through restraint and coordination, never noise. Pair email for clear proof, phone and LinkedIn for human trust, and WhatsApp for quick consented coordination. Keep tone, value, and timing aligned across all eight touches—and judge success by genuine qualified conversations."

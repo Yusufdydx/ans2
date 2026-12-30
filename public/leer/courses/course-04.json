@@ -4,7 +4,7 @@
   "title": "Sales Conversations, Discovery & Qualification",
   "certificationTier": "Certification 3 · LEER Certified Professional Sales Executive",
   "version": "1.0",
-  "objective": "Develop practical skill in leading structured business conversations, uncovering operational needs before pitching products, navigating procurement and formal buying requirements, applying BANT and MEDDIC qualification frameworks, and producing clear discovery records that support honest opportunity assessments.",
+  "objective": "Develop practical skill in leading structured business conversations, uncovering operational needs before pitching products, working smoothly with purchasing teams and formal buying requirements, applying BANT and MEDDIC qualification frameworks, and producing clear discovery records that support honest opportunity assessments.",
   "lessons": [
     {
       "lessonNumber": 1,
@@ -142,7 +142,7 @@
           "whyItMatters": "Before rehearsing better questions, you need evidence of how heavily live conversation discipline drives win rates and buyer confidence.",
           "paragraphs": [
             "Every sales opportunity is shaped by the quality of dialogue between buyer and seller. Research published by the RAIN Group Center for Sales Research in Keys to Leading Masterful Sales Conversations shows that Top Performing Sellers win 72% of their proposed opportunities compared with just 47% for other sellers.",
-            "That twenty five percentage point gap does not come from talking faster or memorising clever closing lines. Top Performing Sellers are 62% more likely to lead sales conversations effectively, 63% more likely to build strong long term relationships, and 88% more likely to inspire buyers to reach out proactively for advice and ideas.",
+            "That twenty five percentage point gap does not come from talking faster or memorising clever closing lines. Top Performing Sellers are 62% more likely to lead sales conversations effectively, 63% more likely to build strong long term relationships, and 88% more likely to inspire buyers to reach out ahead of time for advice and ideas.",
             "Even stronger gaps appear once conversations reach evaluation and proposals. Top sellers are 58% more likely to excel at thorough needs discovery, 63% more likely to build strong return on investment cases, and 65% more likely to lead effective finalist presentations. Meanwhile, 54% of companies report in 50 Powerful Sales Questions that their sellers lack core consultative selling skills."
           ],
           "visual": {
@@ -219,7 +219,7 @@
           "whyItMatters": "Without a clear conversational map, meetings drift into small talk, feature lists, or premature price haggling.",
           "paragraphs": [
             "A dependable structure gives you freedom to stay present and listen instead of worrying about what to say next. The RAIN Selling Conversation Framework organises productive sales meetings around four connected elements: Rapport, Aspirations and Afflictions, Impact, and New Reality.",
-            "Two letters also carry a vital second meaning. A and I remind you to balance Advocacy and Inquiry throughout the meeting. I and N remind you to exercise ethical Influence and bring valuable Insight. Together, these stages move the buyer from an Initial Value Gap to the True Value Gap before asking for commitment.",
+            "Two letters also carry a vital second meaning. A and I remind you to balance sharing helpful ideas (Advocacy) and asking thoughtful questions (Inquiry) throughout the meeting. I and N remind you to exercise ethical Influence and bring valuable Insight. Together, these stages move the buyer from an Initial Value Gap to the True Value Gap before asking for commitment.",
             "Notice the order: jumping directly to New Reality by pitching ANASORT Unified Inbox before exploring what a clinic hopes to achieve (Aspirations) and what currently breaks down (Afflictions) leaves the buyer unconvinced. Each stage earns permission for the next."
           ],
           "visual": {
@@ -293,7 +293,7 @@
           "partLabel": "Part 4 of 5",
           "h2": "Building Real Rapport and Communicating Tangible Impact",
           "shortLabel": "Rapport and impact",
-          "whyItMatters": "Facts alone rarely move busy executives; genuine human warmth opens the door and quantified impact moves the project up their priority list.",
+          "whyItMatters": "Facts alone rarely move busy executives; genuine human warmth opens the door and clear numbers on the impact moves the project up their priority list.",
           "paragraphs": [
             "Genuine rapport is never fake flattery or reciting facts from someone's profile like a script. It means being yourself, showing honest curiosity about the person and their business, allowing a comfortable moment for natural small talk before diving in, balancing questions with sharing, and truly listening.",
             "Once aspirations and afflictions are on the table, every buyer silently asks one question: so what? Unless you clarify impact, even real frustrations slide to the bottom of a busy manager's priority list. Combining financial figures with emotional stakes, alternatives, and proof from comparable businesses turns curiosity into action.",
@@ -430,59 +430,59 @@
       },
       "knowledgeCheck": [
         {
-          "question": "According to Keys to Leading Masterful Sales Conversations, what win rate do Top Performing Sellers achieve on proposed opportunities compared with other sellers?",
+          "question": "How much better do top performing sellers win proposed deals compared with average sellers?",
           "options": [
-            "72% versus 47%",
-            "63% versus 41%",
-            "81% versus 61%",
-            "54% versus 38%"
-          ],
-          "correctIndex": 0,
-          "explanation": "Top Performing Sellers win 72% of proposed opportunities compared with 47% for The Rest, driven in large part by leading conversations effectively."
-        },
-        {
-          "question": "In the RAIN Selling Conversation Framework, what dual reminder do the letters A and I carry beyond Aspirations, Afflictions, and Impact?",
-          "options": [
-            "Agenda and Implementation",
-            "Advocacy and Inquiry",
-            "Authority and Interest",
-            "Analysis and Investment"
+            "They win only when offering the lowest fee",
+            "They win nearly three out of four proposed deals",
+            "They win solely by calling smaller clinics",
+            "They win almost identical shares to average reps"
           ],
           "correctIndex": 1,
-          "explanation": "A and I also remind sellers to balance Advocacy (sharing insight and advice) with Inquiry (asking thoughtful questions)."
+          "explanation": "Top performing sellers win around 72 percent of proposed opportunities versus 47 percent for others because they structure conversations well."
         },
         {
-          "question": "What percentage of buyers believe sellers are competent listeners?",
+          "question": "In the RAIN conversation model, what two everyday habits must balance each other on every call?",
           "options": [
-            "47%",
-            "58%",
-            "71%",
-            "26%"
+            "Asking good questions and sharing helpful advice",
+            "Taking notes silently without offering any ideas",
+            "Talking nonstop and skipping buyer interruptions",
+            "Sending brochures and avoiding price discussions"
+          ],
+          "correctIndex": 0,
+          "explanation": "Balancing Inquiry (asking thoughtful questions) with Advocacy (offering useful advice and ideas) stops calls from feeling like interviews or lectures."
+        },
+        {
+          "question": "How do most business buyers rate sellers' ability to listen carefully on calls?",
+          "options": [
+            "Almost all say sellers listen carefully",
+            "Over half say sellers ask too few questions",
+            "Buyers rarely notice whether sellers listen",
+            "Barely one in four say sellers listen well"
           ],
           "correctIndex": 3,
-          "explanation": "Only 26% of buyers view sellers as competent listeners, meaning 74% of sellers fall short on this essential skill."
+          "explanation": "Only 26 percent of buyers believe sellers are strong listeners—leaving huge room to stand out simply by listening well and recapping clearly."
         },
         {
-          "question": "Why does exploring only afflictions (current problems) limit a discovery conversation?",
+          "question": "Why is asking only about current problems not enough during a discovery call?",
           "options": [
-            "It removes any need to quantify financial impact before quoting.",
-            "It forces procurement teams to shorten standard evaluation cycles.",
-            "It misses future goals and positive upside that can widen scope.",
-            "Buyers generally refuse to discuss current problems on calls."
+            "Purchasing teams block calls about future plans",
+            "Talking about goals removes the need for pricing",
+            "You miss future goals that make change worth it",
+            "Buyers never admit having daily work issues"
           ],
           "correctIndex": 2,
-          "explanation": "Pain points tell only half the story. Future seeking aspiration questions uncover major strategic goals buyers want to achieve."
+          "explanation": "Exploring future goals alongside current pain helps the buyer picture what life looks like once fixed—expanding why acting now matters."
         },
         {
-          "question": "How should Step 5 (It Will Work) of a Convincing Story conclude?",
+          "question": "How should the end of a persuasive story invite the buyer forward?",
           "options": [
-            "Press aggressively for a signed annual contract immediately",
-            "Send a twenty page brochure with no scheduled follow up",
-            "Discount the implementation fee by twenty per cent",
-            "Invite collaboration on a low risk stepping stone next step"
+            "Offer twenty percent off before hearing feedback",
+            "Push hard for an immediate annual contract",
+            "Email a long brochure with no follow up date",
+            "Suggest an easy, low risk next step together"
           ],
           "correctIndex": 3,
-          "explanation": "Asking for a collaborative stepping stone lowers perceived risk, builds ownership, and keeps momentum moving naturally."
+          "explanation": "Good calls finish with a clear, low risk next step built together rather than aggressive pressure or vague promises."
         }
       ],
       "summary": "Structured sales conversations turn awkward pitches into trusted business dialogue. Using RAIN Selling, balancing inquiry with advocacy, expressing genuine rapport and clear impact, and closing with a collaborative Convincing Story lifts win rates while keeping every interaction respectful."
@@ -762,7 +762,7 @@
           "paragraphs": [
             "How to Change the Buyer Conversation with Insight defines two forms of insight selling. Opportunity insight introduces a fresh idea or strategy a buyer did not know existed. Interaction insight creates insight live through collaborative back and forth dialogue that sparks new thinking.",
             "Both rely on cognitive reframing: helping buyers view familiar habits, assumptions, and constraints from a sharper angle. Inside the comfort zone there is no fear and no urge to change. Inside the learning zone, gentle tension opens curiosity. Push past that boundary too aggressively and buyers enter the paralysis zone, where debilitating fear makes them shut down completely.",
-            "Your aim is calibrated momentum: disrupt current thinking politely with a question, reframe the issue with clear logic or proof, and direct attention toward a stronger option."
+            "Your aim is calibrated momentum: disrupt current thinking politely with a question, shift how they see the issue with clear logic or proof, and direct attention toward a stronger option."
           ],
           "visual": {
             "type": "zoneRings",
@@ -895,77 +895,77 @@
           "Spot at least one surface symptom and probe gently three layers deeper using How so or Why.",
           "Close by reading back a concise summary and asking: Did I capture this accurately or am I missing anything?"
         ],
-        "deliverable": "One page audit summary separating confirmed workflow facts, root causes, and quantified business impact."
+        "deliverable": "One page audit summary separating confirmed workflow facts, root causes, and measured business impact."
       },
       "knowledgeCheck": [
         {
-          "question": "What is the gap between discovery's influence on a buyer's purchase decision and seller effectiveness at leading it?",
+          "question": "Why does learning good discovery give sellers such a massive advantage?",
           "options": [
-            "60% influence versus 45% seller effectiveness",
-            "81% influence versus 61% seller effectiveness",
-            "71% influence versus 26% seller effectiveness",
-            "54% influence versus 26% seller effectiveness"
+            "Good discovery removes the need for demos later",
+            "Discovery lets you skip sharing prices completely",
+            "Buyers value discovery highly, yet few reps do it well",
+            "Most buyers prefer picking software off websites alone"
           ],
           "correctIndex": 2,
-          "explanation": "Discovery accounts for 71% of influence on purchase decisions, while sellers are rated effective just 26% of the time."
+          "explanation": "Discovery strongly shapes 71 percent of buying decisions, yet buyers say sellers only handle it effectively 26 percent of the time."
         },
         {
-          "question": "Which SPIN question type invites the buyer to state in their own words what fixing the problem would achieve?",
+          "question": "Which type of question gets the buyer to describe in their own words why solving the problem helps them?",
           "options": [
-            "Implication",
-            "Need payoff",
-            "Problem",
-            "Situation"
+            "Background questions about staff numbers",
+            "Need payoff questions about future benefits",
+            "Pricing questions about yearly contract terms",
+            "Closing questions asking when they can sign"
           ],
           "correctIndex": 1,
-          "explanation": "Need payoff questions turn the buyer into an advocate for the solution by helping them describe the upside aloud."
+          "explanation": "Need payoff questions invite the buyer to voice the value of fixing the problem—making the case far stronger than when you say it."
         },
         {
-          "question": "Why should sellers guide buyers into the learning zone rather than pushing them into the paralysis zone?",
+          "question": "Why should sellers guide buyers into open curiosity (Learning Zone) rather than scaring them too hard?",
           "options": [
-            "Learning opens minds to insight; paralysis triggers fear and shutdown.",
-            "Senior executives only accept fee discounts inside the learning zone.",
-            "Paralysis lets buyers skip formal legal and procurement approvals.",
-            "The comfort zone consistently delivers the fastest purchasing action."
+            "Curiosity invites action; extreme fear shuts buyers down",
+            "Scared buyers always accept higher setup fees fast",
+            "Purchasing teams ban calls showing real risk",
+            "Buyers only sign contracts when completely relaxed"
           ],
           "correctIndex": 0,
-          "explanation": "Change does not occur in comfort, yet too much pressure triggers paralysis. The learning zone balances healthy tension with openness."
+          "explanation": "Gentle challenge sparks curiosity inside the Learning Zone; too much pressure pushes buyers into the Paralysis Zone where they freeze and do nothing."
         },
         {
-          "question": "What is the difference between opportunity insight and interaction insight?",
+          "question": "What is the difference between bringing an insight upfront versus building an insight live together?",
           "options": [
-            "Opportunity insight replaces any need to ask probing discovery questions.",
-            "Opportunity covers fee pricing while interaction covers contract terms.",
-            "Opportunity shares a new idea; interaction builds insight live together.",
-            "Interaction insight applies strictly inside formal written RFP tenders."
-          ],
-          "correctIndex": 2,
-          "explanation": "Opportunity insight brings proactive strategies or ideas; interaction insight shapes beliefs collaboratively during back and forth conversation."
-        },
-        {
-          "question": "When a clinic manager says We just need one more phone at reception, what is the best next move?",
-          "options": [
-            "Challenge the manager bluntly and insist their idea will fail fast.",
-            "Email a standard quotation for additional telephone handsets promptly.",
-            "Accept the stated request silently and skip further discovery questions.",
-            "Ask calmly if the real bottleneck is ownership rather than handsets."
+            "One skips questions while the other skips demos",
+            "One covers pricing while the other covers contract dates",
+            "One is only for email; the other is only for formal RFPs",
+            "One shares a new idea; the other sparks one on the call"
           ],
           "correctIndex": 3,
-          "explanation": "Treating the first request as a symptom and probing calmly uncovers root causes like unowned chats and missed shift handovers."
+          "explanation": "Opportunity insight shares a fresh trend or idea; interaction insight happens live as your questions help the buyer see their problem in a new way."
+        },
+        {
+          "question": "A clinic manager says, 'We just need one more phone at reception.' What is the smartest reply?",
+          "options": [
+            "Quote prices for three extra handsets straight away",
+            "Tell them bluntly their idea will completely fail",
+            "Ask gently if the real issue is missed follow ups",
+            "Write down their request silently and end the call"
+          ],
+          "correctIndex": 2,
+          "explanation": "Check politely what sits beneath a quick fix—often the real bottleneck is scattered messages or unclear ownership rather than extra phones."
         }
       ],
-      "summary": "Thorough discovery listens past first complaints to map how work truly happens, quantify stakes, and reframe limiting assumptions. Combining SPIN questioning, root cause probing, the learning zone, and nine disruption questions turns ordinary calls into trusted advisory conversations."
+      "summary": "Thorough discovery listens past first complaints to map how work truly happens, put real numbers on stakes, and shift how they see limiting assumptions. Combining SPIN questioning, root cause probing, the learning zone, and nine disruption questions turns ordinary calls into trusted advisory conversations."
     },
     {
       "lessonNumber": 3,
-      "title": "Understanding Buying Requirements & Procurement",
+      "title": "Understanding Buying Requirements & purchasing team",
       "estimatedReadMinutes": 16,
-      "learningObjective": "Align sales activity with how organisations actually evaluate, specify, approve, and purchase solutions across stakeholders, procurement teams, formal tenders, and purchase order workflows.",
+      "learningObjective": "Align sales activity with how organisations actually evaluate, specify, approve, and purchase solutions across decision makers, purchasing teams, formal tenders, and purchase order workflows.",
       "expectedOutcomes": [
         "Map the seven buyer journey stages directly against the seven corresponding selling stages.",
-        "Recognise the distinct priorities of business sponsors, operational users, procurement leads, and finance approvers.",
+        "Recognise the distinct priorities of business sponsors, operational users, purchasing leads, and finance approvers.",
         "Distinguish RFPs, RFQs, formal tenders, and informal evaluations and handle each professionally.",
-        "Reframe rigid or price heavy specifications by presenting adoption support and total risk clearly.",
+        "shift how they see rigid or price heavy specifications by presenting adoption support and total risk clearly.",
         "Confirm evaluation criteria, approval sequences, and purchase order mechanics early to avoid late surprises."
       ],
       "lessonRoadmap": [
@@ -1020,7 +1020,7 @@
         "sceneLabel": "Case conversation · Surprise procurement wall · Monday morning email call",
         "dialogue": [
           {
-            "speaker": "Procurement",
+            "speaker": "purchasing team",
             "role": "Regional Purchasing Desk",
             "side": "buyer",
             "text": "Good morning, David. Before we can issue any purchase order or schedule onboarding, please complete our twelve page vendor registration pack, insurance certificate, and data protection review. Our legal committee only reviews new recurring suppliers on the first Thursday of each month."
@@ -1035,7 +1035,7 @@
             "speaker": "Operations Director",
             "role": "Client Sponsor",
             "side": "buyer",
-            "text": "Sorry, David, I should have warned you. Anything recurring above our branch limit automatically triggers formal procurement and data protection sign off. I assumed your team knew how mid size groups buy."
+            "text": "Sorry, David, I should have warned you. Anything recurring above our branch limit automatically triggers formal purchasing team and data protection sign off. I assumed your team knew how mid size groups buy."
           },
           {
             "type": "divider",
@@ -1051,19 +1051,19 @@
             "speaker": "Operations Director",
             "role": "Client Sponsor",
             "side": "buyer",
-            "text": "Good question. First I approve the business case, then our IT lead checks data handling, and finally procurement sends a vendor pack to our monthly legal committee."
+            "text": "Good question. First I approve the business case, then our IT lead checks data handling, and finally purchasing team sends a vendor pack to our monthly legal committee."
           },
           {
             "speaker": "David",
             "role": "Sales Representative",
             "side": "rep",
-            "text": "Asking that now just saved us six weeks! Since the legal committee meets on the first Thursday of next month, would it make sense for me to send our standard data security summary and insurance pack to your procurement desk this week while your team reviews the pricing case?"
+            "text": "Asking that now just saved us six weeks! Since the legal committee meets on the first Thursday of next month, would it make sense for me to send our standard data security summary and insurance pack to your purchasing team desk this week while your team reviews the pricing case?"
           },
           {
             "speaker": "Operations Director",
             "role": "Client Sponsor",
             "side": "buyer",
-            "text": "Yes, running those two tracks side by side means we do not miss Thursday’s window. I will introduce you directly to our procurement lead today so nothing sits in a queue."
+            "text": "Yes, running those two tracks side by side means we do not miss Thursday’s window. I will introduce you directly to our purchasing team lead today so nothing sits in a queue."
           }
         ],
         "conclusionTitle": "What just happened, and why this lesson starts here",
@@ -1116,16 +1116,16 @@
             ],
             "caption": "Inbound buyers may enter directly at Analysis; outbound prospecting starts earlier to create Dissatisfaction."
           },
-          "leadsTo": "Next, you will meet the four stakeholder perspectives that review every meaningful purchase."
+          "leadsTo": "Next, you will meet the four decision maker perspectives that review every meaningful purchase."
         },
         {
           "partLabel": "Part 2 of 5",
-          "h2": "Working Smoothly with Procurement and Buying Committees",
+          "h2": "Working Smoothly with purchasing team and Buying Committees",
           "shortLabel": "Procurement roles",
-          "whyItMatters": "Treating procurement as an obstacle creates friction, whereas understanding their mandate helps them speed up your approval.",
+          "whyItMatters": "Treating purchasing as an obstacle creates friction, whereas understanding their mandate helps them speed up your approval.",
           "paragraphs": [
-            "Procurement exists to protect the organisation from hidden risk, inconsistent terms, unbudgeted spending, and poorly vetted vendors. When sellers view purchasing officers as enemies or bypass them carelessly, deals slow down or die silently during vendor compliance review.",
-            "Every commercial evaluation balances four distinct perspectives: the business sponsor focused on strategic outcomes, operational users focused on daily usability, procurement focused on fair comparison and risk control, and finance or legal focused on budget compliance, cash terms, and contract wording.",
+            "purchasing exists to protect the organisation from hidden risk, inconsistent terms, unbudgeted spending, and poorly vetted vendors. When sellers view purchasing officers as enemies or bypass them carelessly, deals slow down or die silently during vendor compliance review.",
+            "Every commercial evaluation balances four distinct perspectives: the business sponsor focused on strategic outcomes, operational users focused on daily usability, purchasing focused on fair comparison and risk control, and finance or legal focused on budget compliance, cash terms, and contract wording.",
             "As early as discovery, ask Process Question 47 from 50 Powerful Sales Questions (p. 16): If we reached the point of moving forward together, who on your side would need to be involved to get this project underway? That one sentence exposes the full buying map without sounding pushy."
           ],
           "visual": {
@@ -1209,7 +1209,7 @@
           "shortLabel": "Scope beyond price",
           "whyItMatters": "Cheap incomplete purchases frequently become expensive failures; ethical sellers show buyers the numbers plainly before they sign.",
           "paragraphs": [
-            "Procurement requests often strip away onboarding, training, or change management to lower the headline quote. In How to Change the Buyer Conversation with Insight (p. 16), a vivid numerical example demonstrates why questioning that narrow view helps both buyer and seller.",
+            "purchasing requests often strip away onboarding, training, or change management to lower the headline quote. In How to Change the Buyer Conversation with Insight (p. 16), a vivid numerical example demonstrates why questioning that narrow view helps both buyer and seller.",
             "Imagine a company spending $2 million on a core initiative where failure over six months risks $20 million in lost revenue, creating $22 million in total six month exposure. Adding $200k of implementation support represents less than one per cent of total risk, yet lifts the probability of success from 40% to 90%.",
             "You do not need million dollar contracts to apply the same logic. For a dental clinic choosing ANASORT Unified Inbox, stripping out reception training might save a small setup fee while leaving half the staff replying on personal phones, putting every booked enquiry right back at risk."
           ],
@@ -1296,11 +1296,11 @@
             ],
             "caption": "Work backwards from launch day so every paperwork milestone is scheduled weeks in advance."
           },
-          "leadsTo": "Review the procurement scenario, case study, and exercise below to practise these checks naturally."
+          "leadsTo": "Review the purchasing scenario, case study, and exercise below to practise these checks naturally."
         }
       ],
       "sampleScenario": {
-        "title": "Clarifying Procurement Steps Before Sending a Proposal",
+        "title": "Clarifying purchasing team Steps Before Sending a Proposal",
         "context": "End of a second discovery call with an operations director overseeing four dental clinics.",
         "dialogue": [
           {
@@ -1313,7 +1313,7 @@
           },
           {
             "speaker": "Seller",
-            "line": "That is really helpful to know now. Should we include a concise one page security summary for IT and schedule a ten minute check with procurement so nothing holds up your October launch?"
+            "line": "That is really helpful to know now. Should we include a concise one page security summary for IT and schedule a ten minute check with purchasing team so nothing holds up your October launch?"
           },
           {
             "speaker": "Buyer",
@@ -1328,7 +1328,7 @@
         "paragraphs": [
           "A multi site service organisation issued a formal RFP requesting only a software licence with zero onboarding or staff coaching. Three competing suppliers followed the checklist blindly and raced downward on licence price.",
           "The fourth supplier noticed a critical gap: past rollouts across similar branches failed whenever staff lacked structured adoption coaching. Despite tight language discouraging changes, the seller called the business sponsor politely to ask about the impact of uneven branch uptake.",
-          "The buyer confirmed the risk and authorised adding an optional adoption tier inside the response. While procurement still compared base licences fairly, the fourth supplier won the finalist stage by proving how it would safeguard actual results."
+          "The buyer confirmed the risk and authorised adding an optional adoption tier inside the response. While purchasing still compared base licences fairly, the fourth supplier won the finalist stage by proving how it would safeguard actual results."
         ]
       },
       "practicalExercise": {
@@ -1336,7 +1336,7 @@
         "prompt": "Take one prospective account you are currently pursuing (or a fictional four branch dental group) and map its realistic path to purchase.",
         "steps": [
           "Identify which of the seven buying stages the account currently sits inside and list two signals proving it.",
-          "Name the four stakeholder perspectives involved and write one priority and one worry for each.",
+          "Name the four decision maker perspectives involved and write one priority and one worry for each.",
           "List the likely evaluation format (direct, RFQ, RFP, or tender) and one requirement worth clarifying early.",
           "Work backwards from the buyer's target launch date across vendor setup, legal review, and purchase order approval."
         ],
@@ -1344,62 +1344,62 @@
       },
       "knowledgeCheck": [
         {
-          "question": "In Insight Across the Buying and Selling Process, which three overarching phases group the seven buyer stages?",
+          "question": "What are the three broad stages most B2B buyers move through when buying a solution?",
           "options": [
-            "Define Vision, Execute Purchase, and Drive Results",
-            "Research, Qualify, and Invoice inside CRM stages",
-            "Prospect, Pitch, and Close across early outreach",
-            "Plan, Bid, and Negotiate formal tender proposals"
-          ],
-          "correctIndex": 0,
-          "explanation": "The seven buying stages group into Define Vision (Buying Mode, Dissatisfaction, Analysis), Execute Purchase (Intervention, Selection, Commitment), and Drive Results (Implementation)."
-        },
-        {
-          "question": "What is the main difference between an RFQ and an RFP?",
-          "options": [
-            "RFPs forbid written clarification exchanges before final submission.",
-            "RFPs are informal verbal chats; RFQs are binding legal agreements.",
-            "RFQs may be issued strictly by public ministries and hospitals.",
-            "RFQs compare price for fixed specs; RFPs assess approach and value."
+            "Search online, get three quotes, pick cheapest",
+            "Prospect, run demo, send invoice",
+            "Write specification, score tenders, pay deposit",
+            "Define vision, make the purchase, drive results"
           ],
           "correctIndex": 3,
-          "explanation": "An RFQ focuses primarily on price and delivery for a known specification, whereas an RFP evaluates how well a solution and team solve a business need."
+          "explanation": "Buyers move from defining what needs fixing, through choosing and buying a supplier, into rolling it out and achieving results."
         },
         {
-          "question": "In the illustrative adoption support example from How to Change the Buyer Conversation with Insight, how did adding $200k of implementation support affect success odds?",
+          "question": "What is the practical difference between a Request for Quote (RFQ) and a Request for Proposal (RFP)?",
           "options": [
-            "Lifted success from 40% to 90%",
-            "Lifted success from 20% to 50%",
-            "Reduced total risk from $22M to $2M",
-            "Lifted success from 61% to 81%"
-          ],
-          "correctIndex": 0,
-          "explanation": "Against a $22M six month exposure ($2M cost plus $20M failure loss), $200k of support lifted project success from 40% to 90%."
-        },
-        {
-          "question": "How should a consultative seller treat a formal RFP specification?",
-          "options": [
-            "Paste generic product brochure text quickly to save proposal hours.",
-            "Treat every line as unchangeable and skip clarification questions.",
-            "Review it closely and ask where missing steps threaten outcomes.",
-            "Decline bidding immediately unless procurement withdraws the tender."
+            "Only public hospitals are allowed to issue quotes",
+            "Buyers forbid follow up questions during proposals",
+            "Quotes compare prices; proposals compare approach and value",
+            "Proposals are casual chats; quotes are legal contracts"
           ],
           "correctIndex": 2,
-          "explanation": "Top performers collaborate and avoid assuming RFPs are written in stone; clarifying real operational gaps helps buyers achieve stronger outcomes."
+          "explanation": "RFQs compare prices on fixed items; RFPs let suppliers explain how they solve the problem and deliver better outcomes."
         },
         {
-          "question": "Which question cleanly surfaces the full internal buying path during discovery?",
+          "question": "Why does adding structured training and rollout support matter so much when pitching bigger tools?",
           "options": [
-            "Will your finance director approve whichever scope we propose later?",
-            "Could your team bypass standard procurement checks for this pilot?",
-            "Do you personally hold budget authority to sign this contract today?",
-            "If we moved forward, who else would be involved to get this underway?"
+            "Support fees help sellers hide weak product gaps",
+            "Strong adoption support multiplies chances of real success",
+            "Buyers enjoy paying extra for unused classroom slides",
+            "Software never works unless staff take month long exams"
           ],
-          "correctIndex": 3,
-          "explanation": "Process Question 47 invites the buyer to map all stakeholders, approvers, and steps collaboratively without creating pressure."
+          "correctIndex": 1,
+          "explanation": "Even a great system fails if staff never adopt it—pairing rollout support with software lifts real project success dramatically."
+        },
+        {
+          "question": "When a buyer sends a formal written tender or checklist, how should a helpful seller respond?",
+          "options": [
+            "Spot missing steps and ask gentle clarifying questions",
+            "Paste generic brochure lines without asking anything",
+            "Follow every line blindly even if it misses a big risk",
+            "Refuse to reply unless they cancel the tender"
+          ],
+          "correctIndex": 0,
+          "explanation": "Buyers respect suppliers who read closely, spot missing rollout steps, and ask helpful questions before quoting."
+        },
+        {
+          "question": "Which polite question reveals who else inside the company must approve a decision?",
+          "options": [
+            "Can we skip your finance and purchasing checks?",
+            "If we moved forward, who else would be involved?",
+            "Will your director approve whatever fee we suggest?",
+            "Can you sign this contract yourself on this call?"
+          ],
+          "correctIndex": 1,
+          "explanation": "Asking 'who else would be involved to get this underway?' surfaces legal, IT, and finance approvers naturally without sounding pushy."
         }
       ],
-      "summary": "Winning complex B2B sales requires understanding how organisations buy, not only how you prefer to sell. Aligning with the seven buying stages, serving procurement fairly, framing adoption risk beyond bare price, and mapping approval and PO paths early eliminates late stage surprises."
+      "summary": "Winning complex B2B sales requires understanding how organisations buy, not only how you prefer to sell. Aligning with the seven buying stages, serving purchasing fairly, framing adoption risk beyond bare price, and mapping approval and PO paths early eliminates late stage surprises."
     },
     {
       "lessonNumber": 4,
@@ -1409,7 +1409,7 @@
       "expectedOutcomes": [
         "Explain why disciplined qualification lifts win rates, protects margins, and frees selling capacity.",
         "Use BANT cleanly for straightforward SMB opportunities without turning discovery into a checklist.",
-        "Apply MEDDIC across multi stakeholder opportunities to test metrics, access, criteria, process, pain, and champion.",
+        "Apply MEDDIC across multi decision maker opportunities to test metrics, access, criteria, process, pain, and champion.",
         "Strengthen deal quality using the Connect, Convince, and Collaborate approach.",
         "Recognise four early disqualification signals and step back politely when fit is genuinely missing."
       ],
@@ -1638,7 +1638,7 @@
             ],
             "caption": "Always record whether each element is Confirmed, Assumed, or Unknown inside your notes."
           },
-          "leadsTo": "Next, you will step up to MEDDIC when deals involve multiple branches, IT reviews, or formal procurement."
+          "leadsTo": "Next, you will step up to MEDDIC when deals involve multiple branches, IT reviews, or formal purchasing."
         },
         {
           "partLabel": "Part 3 of 5",
@@ -1646,7 +1646,7 @@
           "shortLabel": "MEDDIC framework",
           "whyItMatters": "Multi branch deals rarely collapse over missing features; they collapse because a hidden criterion, buyer, or approval rule went unchecked.",
           "paragraphs": [
-            "MEDDIC adds precision to larger opportunities across six verified facts: Metrics (the measurable outcome defining success), Economic Buyer (the executive holding final budget authority), Decision Criteria (the exact scorecard), Decision Process (every technical, legal, and procurement gate), Identify Pain (the costly problem driving urgency), and Champion (an internal advocate with power, access, and personal stake).",
+            "MEDDIC adds precision to larger opportunities across six verified facts: Metrics (the measurable outcome defining success), Economic Buyer (the executive holding final budget authority), Decision Criteria (the exact scorecard), Decision Process (every technical, legal, and purchasing gate), Identify Pain (the costly problem driving urgency), and Champion (an internal advocate with power, access, and personal stake).",
             "A common trap is confusing a friendly contact with a real Champion. Someone who enjoys chatting with you but cannot introduce you to the Economic Buyer or explain the Decision Process is merely a Coach or friendly contact. Test champions gently by asking them to help co arrange executive review.",
             "Even partial gaps highlight exact next actions: if Decision Criteria are fuzzy, focus your next meeting on co defining them before proposing pricing."
           ],
@@ -1798,7 +1798,7 @@
         "context": "Sales Cycle Benchmark · Adapted from How to Sell Across the Sales Cycle & Keys to Conversations",
         "title": "The Difference Between Chasing Volume and Qualifying Value",
         "paragraphs": [
-          "Two account executives carried identical quarterly revenue targets selling business communication services. The first accepted every inbound chat as an active opportunity, sending thirty five proposals a quarter and winning roughly a third after steep price concessions.",
+          "Two account executives carried identical quarterly revenue targets selling business communication services. The first accepted every inbound chat as an active opportunity, sending thirty five proposals a quarter and winning roughly a third after steep price price cuts or givebacks.",
           "The second applied BANT on single site enquiries and MEDDIC on multi site groups, politely parking weak fit accounts while investing deep discovery into just fifteen strong prospects. With genuine champions, confirmed metrics, and mapped approval chains, eleven of those fifteen closed at standard pricing.",
           "The outcome mirrors broader research: disciplined qualification keeps margins intact, avoids exhausting delivery teams with bad fit clients, and raises proposed opportunity win rates toward top performer benchmarks."
         ]
@@ -1807,7 +1807,7 @@
         "title": "Score Three Opportunities Using BANT and MEDDIC",
         "prompt": "Select three active or realistic sample opportunities and audit each one honestly without optimism bias.",
         "steps": [
-          "Classify each deal as straightforward (BANT) or multi stakeholder (MEDDIC).",
+          "Classify each deal as straightforward (BANT) or multi decision maker (MEDDIC).",
           "Score each framework element strictly as Confirmed, Assumed, or Missing.",
           "Flag any deal displaying two or more disqualification signals and draft a respectful pause note.",
           "For your strongest opportunity, list one specific Connect, Convince, or Collaborate step for next week."
@@ -1816,59 +1816,59 @@
       },
       "knowledgeCheck": [
         {
-          "question": "According to How to Sell Across the Sales Cycle, how much more likely are Top Performing Sellers to know when to walk away from a poor fit deal?",
+          "question": "How do top performing sellers handle deals that clearly do not fit their product or lack urgency?",
           "options": [
-            "58% more likely",
-            "105% more likely",
-            "39% more likely",
-            "81% more likely"
-          ],
-          "correctIndex": 1,
-          "explanation": "Top Performing Sellers are 105% more likely to know when to walk away and 105% more likely to manage emotions during tough conversations."
-        },
-        {
-          "question": "What distinguishes a true MEDDIC Champion from a merely friendly contact?",
-          "options": [
-            "A Champion signs every commercial purchase order independently.",
-            "A Champion pushes hardest for the steepest discount before demos.",
-            "A Champion sits directly inside central purchasing or procurement.",
-            "A Champion holds influence, cares about outcomes, and opens access."
-          ],
-          "correctIndex": 3,
-          "explanation": "Friendly contacts enjoy chatting with you, whereas true Champions sell internally and help connect you with the Economic Buyer."
-        },
-        {
-          "question": "What does the E inside MEDDIC stand for?",
-          "options": [
-            "Economic Buyer",
-            "Evaluation Timeline",
-            "External Vendor",
-            "Executive Summary"
+            "They spot bad fits early and walk away politely",
+            "They slash prices fifty percent to win anyway",
+            "They keep weak deals listed in next week's forecast",
+            "They chase every warm contact for twelve months"
           ],
           "correctIndex": 0,
-          "explanation": "The Economic Buyer is the executive with final authority over budget funds and approval to proceed."
+          "explanation": "Top sellers are over twice as likely to know when to step back—freeing hours for customers who genuinely benefit."
         },
         {
-          "question": "In The Road to Becoming an Insight Seller, high performers are how much more effective at educating and collaborating with buyers?",
+          "question": "What makes a true Champion inside a buyer's company different from someone who is merely friendly?",
           "options": [
-            "2.2x more effective",
-            "1.5x more effective",
-            "2.7x more effective",
-            "3.5x more effective"
-          ],
-          "correctIndex": 2,
-          "explanation": "High performers are 2.7x more effective at educating and collaborating with buyers, and winners are 2.2x more effective at crafting compelling solutions."
-        },
-        {
-          "question": "When an opportunity shows no measurable pain, blocked buyer access, and an indefinite timeline, what is the strongest professional response?",
-          "options": [
-            "Cut the quoted price sharply to manufacture artificial closing urgency.",
-            "Keep the deal weighted inside next month's committed forecast tab.",
-            "Automate weekly generic reminder messages for the next twelve months.",
-            "Pause or disqualify politely with value and permission to revisit."
+            "They sit inside purchasing and sign forms alone",
+            "They agree politely with everything on every call",
+            "They push hardest for steep discounts before demos",
+            "They hold influence, care deeply, and open doors"
           ],
           "correctIndex": 3,
-          "explanation": "Graceful disqualification preserves trust, keeps forecasts honest, and focuses your energy on genuine opportunities."
+          "explanation": "A friendly chat is not a Champion; a real Champion wants the change to succeed and actively introduces you to decision makers."
+        },
+        {
+          "question": "Why is reaching the Economic Buyer (budget owner) essential before counting a deal as likely to close?",
+          "options": [
+            "They test every software setting personally each day",
+            "They always write the technical onboarding guide",
+            "They control funds and can say yes or block the deal",
+            "They ask fewer questions than daily team users"
+          ],
+          "correctIndex": 2,
+          "explanation": "Even if operations staff love your tool, the Economic Buyer controls budget priority and final sign off."
+        },
+        {
+          "question": "What helps great sellers stay more effective than peers during buyer evaluations?",
+          "options": [
+            "Sending daily generic email reminders",
+            "Sharing useful ideas and working closely with buyers",
+            "Focusing only on low price instead of fit",
+            "Memorising long scripts and speaking faster"
+          ],
+          "correctIndex": 1,
+          "explanation": "Top performers stand out by educating buyers clearly and partnering smoothly—almost three times more effectively than average sellers."
+        },
+        {
+          "question": "A prospect shows no clear pain, blocks access to decision makers, and has no timeline. What should you do?",
+          "options": [
+            "Pause politely, leave helpful notes, and ask to check later",
+            "Send weekly generic chase emails for a full year",
+            "Cut your price in half to force quick action",
+            "Keep the deal marked certain to close this month"
+          ],
+          "correctIndex": 0,
+          "explanation": "Honest disqualification keeps your pipeline clean and leaves the door open cleanly if things change later."
         }
       ],
       "summary": "Qualification separates hopeful pipeline chatter from real commercial business. Applying BANT or MEDDIC conversationally, reinforcing deals with Connect, Convince, and Collaborate, and walking away politely from weak fits raises win rates while defending both time and pricing margins."
@@ -2044,7 +2044,7 @@
           "whyItMatters": "Research details fade within hours; recording structured notes immediately keeps every exact buyer phrase intact.",
           "paragraphs": [
             "Keys to Leading Masterful Sales Conversations stresses step three of balancing advocacy and inquiry: document visibly during the meeting, then organise notes cleanly right after. Write in the buyer's own words rather than vague summaries so future proposals echo what genuinely matters to them.",
-            "A complete record always covers six blocks: current operational facts, stated aspirations and quantified impact, stakeholder names and roles, buying requirements and budget status, unresolved questions or risks, and one concrete dated next step with named owners on both sides.",
+            "A complete record always covers six blocks: current operational facts, stated aspirations and quantified impact, decision maker names and roles, buying requirements and budget status, unresolved questions or risks, and one concrete dated next step with named owners on both sides.",
             "Tag every single claim as Confirmed or Assumed. Separating what the buyer explicitly verified from what you inferred protects everyone down the line during pricing, contracting, and onboarding."
           ],
           "visual": {
@@ -2098,7 +2098,7 @@
           "shortLabel": "Opportunity assessment",
           "whyItMatters": "Wishful forecasting destroys manager trust and hides slipping quarters until it is far too late to fix them.",
           "paragraphs": [
-            "An honest opportunity assessment tests three interlocking pillars: Verified Need (confirmed pain or aspiration with quantified impact), Decision Access (active path to the Economic Buyer, Champion, and buying process), and Commercial Viability (realistic budget, clear timeline, and fit with your capabilities).",
+            "An honest review of any deal checks three simple pillars: Verified Need (a real problem or goal with clear business impact), Decision Access (direct contact with the budget owner, internal supporter, and approval steps), and Commercial Fit (realistic budget, clear dates, and a solution you can deliver well).",
             "High forecast confidence lives only inside the centre overlap where all three pillars rest on confirmed buyer evidence. If an opportunity has strong Verified Need and good Commercial Viability yet zero Decision Access, label it Developing rather than Commit and make gaining executive access your top next move.",
             "Review every opportunity against Perception Questions 49 and 50 from 50 Powerful Sales Questions (p. 16): ask regularly how the buyer feels progress is going, and whether anything is not sitting well with your process or offering. Early discomfort is far easier to solve than silent ghosting."
           ],
@@ -2254,7 +2254,7 @@
         "context": "Commercial Team Review · Operational Handover Standard",
         "title": "Cutting Proposal Revisions in Half Through One Standard Record",
         "paragraphs": [
-          "A growing B2B sales team noticed that nearly every tailored proposal came back requiring two or three revisions because delivery leads misunderstood client constraints, timelines, or stakeholder worries. Sales blamed delivery; delivery blamed rushed verbal briefings.",
+          "A growing B2B sales team noticed that nearly every tailored proposal came back requiring two or three revisions because delivery leads misunderstood client constraints, timelines, or decision maker worries. Sales blamed delivery; delivery blamed rushed verbal briefings.",
           "Introducing the six block discovery record plus a mandatory four hour buyer recap changed behaviour inside a single month. Buyers routinely replied confirming exact goals or clarifying overlooked security checks before pricing ever left the office.",
           "Proposal turnaround sped up, internal friction dropped sharply, and manager pipeline reviews shifted from chasing guesses to coaching concrete next steps.",
           "Where businesses combine a unified messaging workspace with automated voice calling, keeping chat history, live call transcripts, and AI to human handoff summaries inside the same record prevents buyers from repeating themselves when moving from an initial assistant or rep to a specialist."
@@ -2273,59 +2273,59 @@
       },
       "knowledgeCheck": [
         {
-          "question": "According to How to Sell Across the Sales Cycle, what performance impact is seen when an effective manager, regular coaching, and effective training work together?",
+          "question": "What gives sales teams the biggest boost in performance according to RAIN Group?",
           "options": [
-            "5%",
-            "39%",
-            "24%",
-            "22%"
-          ],
-          "correctIndex": 1,
-          "explanation": "Teams with an effective manager, regular coaching, and strong training show a 39% performance impact versus 24% overall and just 5% when all three are ineffective."
-        },
-        {
-          "question": "Why should discovery records explicitly label details as Confirmed versus Assumed?",
-          "options": [
-            "To separate verified facts from guesses for accurate quoting.",
-            "To make weekly call summaries look longer inside manager reviews.",
-            "Because purchasing teams automatically reject unlabelled notes.",
-            "To eliminate any requirement to send follow up emails afterwards."
+            "Good managers, regular coaching, and strong training",
+            "Replacing live coaching with automatic daily emails",
+            "Buying bigger contact spreadsheets every Monday",
+            "Running solo without sharing call notes with peers"
           ],
           "correctIndex": 0,
-          "explanation": "Distinguishing facts from assumptions exposes exactly what still needs confirming before quoting or committing delivery resources."
+          "explanation": "Combining a supportive manager, steady coaching, and effective training delivers a 39 percent performance lift versus 5 percent when all three are missing."
         },
         {
-          "question": "Which three overlapping pillars determine honest opportunity assessment confidence?",
+          "question": "Why should your call notes clearly separate Confirmed facts from Assumed guesses?",
           "options": [
-            "Product Features, Deck Slides, Legal Clauses",
-            "Verified Need, Decision Access, Commercial Viability",
-            "Fast Speed, Low Price, Flexible Discounting Terms",
-            "Email Volume, Phone Dials, LinkedIn Connections"
-          ],
-          "correctIndex": 1,
-          "explanation": "High forecast confidence exists only where Verified Need, Decision Access, and Commercial Viability all rest on confirmed evidence."
-        },
-        {
-          "question": "What is the main value of sending a brief written recap within hours of discovery?",
-          "options": [
-            "It guarantees buyers sign the commercial proposal immediately.",
-            "It proves listening, catches errors early, and locks next steps.",
-            "It removes the need to engage procurement during evaluation.",
-            "It replaces any requirement for an internal handover document."
-          ],
-          "correctIndex": 1,
-          "explanation": "Fast written confirmation signals dependability, lets buyers correct assumptions before proposals are drafted, and reinforces mutual next steps."
-        },
-        {
-          "question": "Which single influence principle acts as the core multiplier strengthening all ten other principles in Keys to Leading Masterful Sales Conversations?",
-          "options": [
-            "Urgency",
-            "Perception of Scarcity",
-            "Trust",
-            "Indifference"
+            "So weekly notes look longer in manager reviews",
+            "Because buyers reject short written summaries",
+            "So proposals rely on real facts instead of guesses",
+            "So you never need to send follow up emails later"
           ],
           "correctIndex": 2,
-          "explanation": "Trust multiplies every other principle of influence; without trust, urgency, distinctions, and justification carry far less weight."
+          "explanation": "Marking what the buyer actually confirmed versus what you only guessed stops pricing and rollout mistakes later."
+        },
+        {
+          "question": "Which three checks show whether a sales opportunity is genuinely healthy?",
+          "options": [
+            "High email volume, cold calls, and social likes",
+            "Verified need, access to buyers, and realistic budget",
+            "Long feature lists and legal contract clauses",
+            "Pretty slides, fast talk, and steep early discounts"
+          ],
+          "correctIndex": 1,
+          "explanation": "Real confidence lives only where confirmed need, access to decision makers, and fair commercial fit overlap."
+        },
+        {
+          "question": "Why send a short written recap email within hours after a discovery call?",
+          "options": [
+            "It replaces internal team handover summaries",
+            "It forces buyers to sign contracts the same day",
+            "It removes any need for purchasing checks later",
+            "It shows you listened, fixes errors, and locks next steps"
+          ],
+          "correctIndex": 3,
+          "explanation": "A crisp recap proves you listened, catches misunderstandings early, and confirms who does what next."
+        },
+        {
+          "question": "Which single habit strengthens every other ethical persuasion skill in sales?",
+          "options": [
+            "Building genuine trust",
+            "Creating fake urgency",
+            "Acting completely indifferent",
+            "Using clever scarcity tricks"
+          ],
+          "correctIndex": 0,
+          "explanation": "Trust acts as the multiplier behind every ethical sales conversation—without trust, even strong payback numbers feel doubtful."
         }
       ],
       "summary": "Clear discovery documentation preserves every insight earned during live conversations. Combining the six block record, honest three pillar assessment, prompt buyer recaps, clean internal handovers, and regular relationship audits protects trust from first call through long term account growth."

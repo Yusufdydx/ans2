@@ -173,7 +173,7 @@
         {
           "partLabel": "Part 2 of 4",
           "h2": "Commercial opportunity identification and growth indicators",
-          "whyItMatters": "Genuine growth opportunities rarely announce themselves as open tenders; they appear early as business shifts, bottlenecks, and rising customer expectations.",
+          "whyItMatters": "Genuine growth opportunities rarely announce themselves as open tenders. They appear early as business shifts, bottlenecks, and rising customer expectations.",
           "paragraphs": [
             "Strong business developers train themselves to read the commercial environment constantly. Watch both macro signals and company specific triggers: a rival leaving a city, a clinic chain acquiring three smaller practices, regulatory changes requiring tighter audit trails, sudden hiring spikes in customer support, or an existing customer expanding into a second division.",
             "Commercial awareness means connecting those operational signals straight to profit and loss impact. Ask three simple questions whenever you notice news about an organisation: How does this change help them earn more revenue? Where could it expose new operational cost or risk? Who inside their leadership team now owns that target personally?"
@@ -245,10 +245,10 @@
         {
           "partLabel": "Part 3 of 4",
           "h2": "Leading with insight when approaching senior decision makers",
-          "whyItMatters": "Senior executives rarely meet vendors to hear product catalogues; they invest time in peers who sharpen their thinking about revenue, margin, and risk.",
+          "whyItMatters": "Senior executives rarely meet vendors to hear product catalogues. They invest time in peers who sharpen their thinking about revenue, margin, and risk.",
           "paragraphs": [
             "Drawing on RAIN Group's C Suite Playbook and Insight Selling research, senior buyers reward professionals who educate them with fresh ideas, collaborate rather than lecture, and build credible cases for action. Instead of opening with what your software does, open with a grounded observation about what is shifting in their market, test whether it applies to them, and invite open dialogue.",
-            "Remember the three tests of every compelling business case from RAIN Group: it must resonate with an outcome executives care about personally, differentiate clearly from doing nothing or hiring a rival, and substantiate claims with honest numbers, realistic assumptions, and relevant client outcomes."
+            "Remember the three tests of every compelling business case from RAIN Group: it must resonate with an outcome executives care about personally, differentiate clearly from doing nothing or hiring a rival, and back up with proof claims with honest numbers, realistic assumptions, and relevant client outcomes."
           ],
           "comparison": {
             "left": {
@@ -270,7 +270,7 @@
               ]
             }
           },
-          "leadsTo": "Not every exciting idea deserves six months of effort; you need a calm filter to pick winners."
+          "leadsTo": "Not every exciting idea deserves six months of effort. You need a calm filter to pick winners."
         },
         {
           "partLabel": "Part 4 of 4",
@@ -359,59 +359,59 @@
       },
       "knowledgeCheck": [
         {
-          "question": "How does business development differ most clearly from conventional transactional selling?",
+          "question": "How does business development differ most clearly from everyday deal closing?",
           "options": [
-            "It hands customer retention and renewals solely to marketing.",
-            "It separates frontline sellers from senior executive meetings.",
-            "It builds long term routes like partnerships and new segments.",
-            "It focuses strictly on high volume cold telephone prospecting."
+            "It builds new growth routes like partners and new markets",
+            "It focuses solely on high volume cold calling alone",
+            "It hands customer retention and renewals to marketing",
+            "It blocks frontline sales reps from executive meetings"
+          ],
+          "correctIndex": 0,
+          "explanation": "Everyday sales converts active leads today, while business development opens new markets, strategic partners, and long term expansion paths."
+        },
+        {
+          "question": "What three tests must every persuasive business case pass before pitching a new growth idea?",
+          "options": [
+            "Script tightly, bump frequently, and nurture slowly",
+            "Move fast, slash prices, and automate emails",
+            "Resonate with priorities, stand apart, and show proof",
+            "Keep slides cheap, short, and completely unedited"
           ],
           "correctIndex": 2,
-          "explanation": "Sales focuses primarily on converting active pipeline into near term revenue, while business development creates new strategic growth engines across markets, partners, and key accounts."
+          "explanation": "A strong case must resonate with what buyers care about, stand out from alternatives, and back claims up with solid proof."
         },
         {
-          "question": "Which trio describes RAIN Group's three tests of a compelling business case?",
+          "question": "Why run a small live test in a new customer segment before moving the whole sales team there?",
           "options": [
-            "Script tightly, bump, and nurture",
-            "Pitch quickly, discount, and close",
-            "Cheap, rapid, and heavily automated",
-            "Resonate, differentiate, substantiate"
-          ],
-          "correctIndex": 3,
-          "explanation": "Every strong value case must resonate with buyer priorities, differentiate from alternatives including status quo, and substantiate results with credible proof."
-        },
-        {
-          "question": "Why should a business developer run a small buyer test before shifting the entire team into a new sector?",
-          "options": [
-            "Assume fresh target sectors carry fewer established competitors.",
-            "Validate pain, payback, and authority before committing big spend.",
-            "Eliminate any requirement to track early leads inside the CRM.",
-            "Avoid speaking directly with regional operations managers first."
+            "Skip tracking early leads inside the CRM system",
+            "Check real pain, payback, and buyer access before spending big",
+            "Avoid speaking directly with operations managers first",
+            "Assume fresh segments have zero established rivals"
           ],
           "correctIndex": 1,
-          "explanation": "Testing assumptions directly with a handful of real buyers separates genuine commercial opportunity from wishful thinking."
+          "explanation": "A small pilot confirms whether real buyers care and pay enough before committing heavy budget and headcount."
         },
         {
-          "question": "Which behaviour makes a senior executive most likely to grant a follow up meeting?",
+          "question": "What makes a senior executive most likely to agree to a follow up business development meeting?",
           "options": [
-            "Offering fifteen per cent off before uncovering any priority.",
-            "Requesting sixty full minutes right away for a product demo.",
-            "Emailing a twenty five page brochure covering every feature.",
-            "A grounded market insight tied to revenue plus a brief check."
+            "Emailing a twenty five page brochure listing all features",
+            "Offering fifteen percent off before learning priorities",
+            "Asking for sixty uninterrupted minutes for a full demo",
+            "A relevant market insight tied to revenue plus a short ask"
           ],
           "correctIndex": 3,
-          "explanation": "Executives reward commercial peers who bring relevant insight and collaborative thinking rather than premature pitches or discounts."
+          "explanation": "Pairing a grounded business insight tied to revenue with a respectful short ask wins senior attention quickly."
         },
         {
-          "question": "What makes a business development objective genuinely measurable?",
+          "question": "Which example is a truly measurable business development target?",
           "options": [
-            "Hoping to secure several flagship enterprise logos eventually.",
-            "Three vetted partners generating twelve qualified chats by Q4.",
-            "Committing to spend extra consistent hours posting on LinkedIn.",
-            "Achieving notably stronger regional brand awareness this year."
+            "Three vetted partners referring twelve qualified calls by Q4",
+            "Hoping to win a few impressive brand logos eventually",
+            "Spending more consistent hours posting on LinkedIn",
+            "Building stronger general brand awareness this year"
           ],
-          "correctIndex": 1,
-          "explanation": "Clear targets specify the count, quality standard, activity output, and exact timeframe so progress can be tracked honestly."
+          "correctIndex": 0,
+          "explanation": "Clear numbers and dates (how many partners, qualified intros, and by when) let teams track real progress instead of vague wishes."
         }
       ],
       "summary": "Business development looks past immediate quarterly transactions to create repeatable new engines of revenue across existing accounts, adjacent segments, and strategic partnerships. By reading market triggers, bringing insight led executive perspective, and scoring opportunities honestly before spending months, you contribute directly to sustainable organisational growth."
@@ -583,10 +583,10 @@
         {
           "partLabel": "Part 2 of 4",
           "h2": "Identifying and vetting the right partners",
-          "whyItMatters": "Ten mismatched partners produce zero deals and drain weeks of meetings; three tightly aligned partners can fund an entire quarter.",
+          "whyItMatters": "Ten mismatched partners produce zero deals and drain weeks of meetings. Three tightly aligned partners can fund an entire quarter.",
           "paragraphs": [
             "Look upstream and sideways around your Ideal Customer Profile. Who already earns executive trust with those exact buyers right before they notice the problem you solve? For multi branch clinics, that includes specialist accountants, dental equipment suppliers, clinic fit out architects, and practice compliance consultants. For logistics firms, that includes fleet insurers, freight software consultants, and customs brokers.",
-            "Vet every partner honestly against five criteria: identical ideal customer profile, non competing offering, strong reputation for service quality, active executive sponsor willing to invest time, and realistic reciprocal value you can contribute back. Remember RAIN Group's finding from strategic account research: trust inside existing networks requires both strong internal collaboration and clear accountability."
+            "Vet every partner honestly against five criteria: identical ideal customer profile, non competing offering, strong reputation for service quality, active executive sponsor willing to invest time, and realistic two way value you can contribute back. Remember RAIN Group's finding from strategic account research: trust inside existing networks requires both strong internal collaboration and clear accountability."
           ],
           "visual": {
             "type": "triad",
@@ -654,14 +654,14 @@
             ],
             "caption": "Treat the very first partner referred client like a flagship showcase so trust compounds immediately."
           },
-          "leadsTo": "Signing the pilot is just day one; active governance separates living partnerships from forgotten logos."
+          "leadsTo": "Signing the pilot is just day one. Active governance separates living partnerships from forgotten logos."
         },
         {
           "partLabel": "Part 4 of 4",
           "h2": "Managing partnerships and monitoring outcomes",
           "whyItMatters": "Countless press releases launch partnerships that quietly die because nobody owns monthly follow through.",
           "paragraphs": [
-            "Assign one named relationship owner inside your organisation and request one named counterpart inside the partner's business. Keep a short monthly or quarterly partner scorecard tracking real commercial movement: warm introductions exchanged, discovery meetings completed, qualified pipeline value created, closed wins, customer satisfaction scores on referred accounts, and reciprocal value delivered back to the partner.",
+            "Assign one named relationship owner inside your organisation and request one named counterpart inside the partner's business. Keep a short monthly or quarterly partner scorecard tracking real commercial movement: warm introductions exchanged, discovery meetings completed, qualified pipeline value created, closed wins, customer satisfaction scores on referred accounts, and two way value delivered back to the partner.",
             "Protect the partner's trust relentlessly. Update them briefly whenever you speak to one of their clients — even when the answer is not now — and close the loop fast if a referred customer flags any onboarding snag. Reliability beats commission percentages every time in corporate relationship building."
           ],
           "comparison": {
@@ -731,72 +731,72 @@
       },
       "knowledgeCheck": [
         {
-          "question": "Why do most casual referral partnerships produce zero introductions after signing?",
+          "question": "Why do many casual referral partnerships bring zero introductions after signing?",
           "options": [
-            "Executives generally distrust advisers they already know well.",
-            "Referral commission structures are illegal in B2B agreements.",
-            "Partners see reputation risk, unclear client value, and no updates.",
-            "Cold email marketing outperforms trusted warm introductions."
+            "Senior leaders never trust advisors they already know",
+            "Partners worry about reputation risk and lack clear updates",
+            "Referral agreements are illegal in business services",
+            "Cold emails always outperform warm trusted intros"
+          ],
+          "correctIndex": 1,
+          "explanation": "Partners rarely introduce clients unless they see zero risk to their reputation, clear benefit to the client, and tidy feedback loops."
+        },
+        {
+          "question": "Why are warm partner referral deals often far more valuable than cold outbound leads?",
+          "options": [
+            "Referral leads always accept higher setup fees silently",
+            "Partners complete all technical onboarding themselves",
+            "Referrals require double the cold follow up calls",
+            "They often close larger, faster, and with higher trust"
+          ],
+          "correctIndex": 3,
+          "explanation": "Trusted referrals bring instant credibility—often producing bigger average deal sizes and stronger win rates than cold outreach."
+        },
+        {
+          "question": "What is the safest way to launch a brand new corporate partnership?",
+          "options": [
+            "Run a focused 60 day pilot on three to five shared accounts",
+            "Demand three year nationwide exclusivity on day one",
+            "Mail five hundred joint brochures with no follow up plan",
+            "Skip overlap rules so discussions feel more informal"
+          ],
+          "correctIndex": 0,
+          "explanation": "Starting small with a clear 60 day test on a few named accounts builds joint momentum and proves real results before scaling."
+        },
+        {
+          "question": "What protects trust fastest when an inbound enquiry overlaps with a partner's existing client?",
+          "options": [
+            "Blame the marketing team during executive calls",
+            "Close the deal quietly before telling your partner",
+            "Flag it openly right away and agree joint handling",
+            "Wait until after signing before replying to the partner"
           ],
           "correctIndex": 2,
-          "explanation": "Trusted advisers guard client relationships fiercely; unless you protect their reputation, add real client value, and give prompt updates, referrals stall quietly."
+          "explanation": "Immediate transparency when leads overlap proves integrity and turns potential friction into stronger teamwork."
         },
         {
-          "question": "In RAIN Group's James Decker worked territory plan example, how did referral deals compare with outbound deals?",
+          "question": "Which sign genuinely shows a corporate partnership is healthy and working?",
           "options": [
-            "Referrals needed double the initial cold leads.",
-            "Referral wins closed smaller than outbound deals.",
-            "Referrals generated zero revenue inside the plan.",
-            "Referral wins averaged $55,000 vs $38,750 outbound."
+            "Boxes of printed joint flyers shipped to offices",
+            "Qualified deals, win rates, client happiness, and joint value",
+            "Signed agreements archived neatly inside shared folders",
+            "Total coffee meetings logged across the quarter"
           ],
-          "correctIndex": 3,
-          "explanation": "In the worked example, eight referral wins averaged $55,000 ($440,000 total) versus eight outbound wins averaging $38,750 ($310,000 total)."
-        },
-        {
-          "question": "What is the safest way to launch a brand new strategic partnership?",
-          "options": [
-            "Mailing five hundred joint brochures with no named follow up.",
-            "Skipping written overlap rules so talks feel more informal.",
-            "Demanding three year nationwide exclusivity starting on day one.",
-            "A bounded 60 day pilot on three to five named mutual accounts."
-          ],
-          "correctIndex": 3,
-          "explanation": "Small pilots prove real execution, build confidence safely, and surface operational snags before committing major legal or sales resources."
-        },
-        {
-          "question": "What protects partner trust fastest when an inbound enquiry overlaps with a partner's existing client?",
-          "options": [
-            "Flag it transparently at once and coordinate joint ownership.",
-            "Blame the marketing team publicly during the executive review.",
-            "Close the deal quietly before informing the partner contact.",
-            "Hold off answering partner emails until after contract signing."
-          ],
-          "correctIndex": 0,
-          "explanation": "Long term partner revenue far outweighs sneaking past a partner on one overlapping account."
-        },
-        {
-          "question": "Which metric genuinely proves a corporate partnership is healthy?",
-          "options": [
-            "Qualified pipeline, win rate, satisfaction, and mutual value.",
-            "Total coffee catch ups logged across the commercial quarter.",
-            "Printed co branded brochures shipped out to partner offices.",
-            "Signed memorandum documents archived inside shared folders."
-          ],
-          "correctIndex": 0,
-          "explanation": "Activity and signed paper mean little without measurable pipeline, satisfied clients, and balanced mutual return."
+          "correctIndex": 1,
+          "explanation": "Measure real shared revenue, win rate, and client satisfaction—not signed paperwork or coffee catch ups."
         }
       ],
-      "summary": "Strategic partnerships multiply market reach without multiplying headcount — when built around mutual gain rather than one sided favours. By vetting shared ideal customers, creating non pushy value for the partner's clients, piloting small with transparent rules, and tracking real outcomes honestly, you turn corporate alliances into durable growth channels."
+      "summary": "Strategic partnerships multiply market reach without multiplying headcount. By then, built around mutual gain rather than one sided favours. By vetting shared ideal customers, creating non pushy value for the partner's clients, piloting small with transparent rules, and tracking real outcomes honestly, you turn corporate alliances into durable growth channels."
     },
     {
       "lessonNumber": 3,
       "title": "Strategic Account Development & Revenue Expansion",
       "estimatedReadMinutes": 21,
-      "learningObjective": "Execute systematic account based growth, map enterprise stakeholders and decision roles, facilitate internal and external Value Labs using the 4 Stages of Structured Problem Solving, identify ethical upsell and cross sell opportunities, and grow customer lifetime value.",
+      "learningObjective": "Execute systematic account based growth, map enterprise decision makers and decision roles, facilitate internal and external Value Labs using the 4 Stages of Structured Problem Solving, identify ethical upsell and cross sell opportunities, and grow customer lifetime value.",
       "expectedOutcomes": [
         "Apply RAIN Group's research backed account growth discipline across strategic customer accounts.",
         "Facilitate an internal 60 minute Value Lab and an external collaborative client Value Lab using the 4 Stages framework.",
-        "Create psychological ownership with client stakeholders while avoiding premature pitching traps.",
+        "Create psychological ownership with client decision makers while avoiding premature pitching traps.",
         "Calculate customer lifetime value simply and turn Value Lab takeaways into actionable account expansion plans."
       ],
       "lessonRoadmap": [
@@ -910,7 +910,7 @@
           "whyItMatters": "Expanding trusted existing accounts consistently delivers faster growth, stronger margins, and higher loyalty than chasing strangers alone.",
           "paragraphs": [
             "In RAIN Group's global benchmark study of 472 sales leaders and 397 organisations with formal strategic account management programmes, 76% of organisations agreed they should grow strategic accounts by at least 25%, and 47% aimed for 50% or more. Yet product offering strength ranked 72nd out of 72 factors separating Top Performers (the top 13%) from everyone else — showing zero statistical difference.",
-            "What truly drove Top Performers to achieve 3.4 times more profit growth (20%+), 3.1 times more revenue growth (20%+), and 4.5 times higher year over year satisfaction lift? Disciplined processes for driving value proactively. Remember: 75% of client purchases are strategic opportunities, yet sellers proactively bring new ideas only 14% of the time."
+            "What truly drove Top Performers to achieve 3.4 times more profit growth (20%+), 3.1 times more revenue growth (20%+), and 4.5 times higher year over year satisfaction lift? Disciplined processes for driving value early on. Remember: 75% of client purchases are strategic opportunities, yet sellers early on bring new ideas only 14% of the time."
           ],
           "visual": {
             "type": "groupedBarChart",
@@ -971,7 +971,7 @@
           "h2": "Value Labs and the 4 Stages of Structured Problem Solving",
           "whyItMatters": "Without structured facilitation, brainstorming sessions wander into unstructured chatter or premature sales pitches.",
           "paragraphs": [
-            "A Value Lab is a focused, facilitated working session — held either internally with your own team or externally with client stakeholders — that moves an account systematically from Assumptions to Shared Insight to Prioritised Initiatives to Committed Action. Use an Internal Value Lab first to align your team, examine white space across divisions, and shape strong hypotheses before involving the client.",
+            "A Value Lab is a focused, facilitated working session — held either internally with your own team or externally with client decision makers — that moves an account systematically from Assumptions to Shared Insight to Prioritised Initiatives to Committed Action. Use an Internal Value Lab first to align your team, examine white space across divisions, and shape strong early guesses before involving the client.",
             "Every Value Lab follows RAIN Group's 4 Stages of Structured Problem Solving, moving strictly one stage at a time while balancing advocacy with inquiry. Notice how the worksheet starts with a specific, measurable How do we question — such as How do we cut average order fulfilment time by 15% for ShipCo's warehouse team? — rather than vague slogans like How do we get more revenue from this account?"
           ],
           "visual": {
@@ -1006,19 +1006,19 @@
             {
               "h3": "Prework and facilitation safeguards that protect results",
               "paragraphs": [
-                "Complete five quick prework steps before booking: define your target business outcome (and choose internal vs external format), pull spend/stakeholder/risk context, test your How do we question for specificity, assemble five to seven diverse voices covering Results Driver, Relationship Lead, Innovator, and Project Manager perspectives, and set measurable success metrics.",
+                "Complete five quick prework steps before booking: define your target business outcome (and choose internal vs external format), pull spend/decision maker/risk context, test your How do we question for specificity, assemble five to seven diverse voices covering Results Driver, Relationship Lead, Innovator, and Project Manager perspectives, and set measurable success metrics.",
                 "Watch out for four classic facilitation traps: jumping straight to solutions in Stage 1 (fix: park ideas politely for Stage 3), dominant voices crowding quieter specialists (fix: use round robins or silent writing), ending without clear ownership (fix: assign names and dates inside Stage 4), and letting momentum die afterward (fix: schedule check ins inside two weeks)."
               ]
             }
           ],
-          "leadsTo": "Once your internal team feels aligned, an External Value Lab brings client stakeholders directly into co creation."
+          "leadsTo": "Once your internal team feels aligned, an External Value Lab brings client decision makers directly into co creation."
         },
         {
           "partLabel": "Part 3 of 4",
           "h2": "Leading External Value Labs to earn psychological ownership",
           "whyItMatters": "When clients co author a growth plan, they fight for its budget, defend it to sceptics, and drive rollout themselves.",
           "paragraphs": [
-            "Only launch an External Value Lab when five conditions hold: a trusted relationship beyond pure vendor status, a genuine business challenge worth collaborating on, an executive sponsor who can act on outcomes, complete internal alignment beforehand, and a collaborative mindset on the client side. Match duration to scope: 60 minutes for a focused topic with two to three stakeholders, two to three hours for strategic planning with four to seven participants (ideal for most accounts), or half a day for multi department transformation.",
+            "Only launch an External Value Lab when five conditions hold: a trusted relationship beyond pure vendor status, a genuine business challenge worth collaborating on, an executive sponsor who can act on outcomes, complete internal alignment beforehand, and a collaborative mindset on the client side. Match duration to scope: 60 minutes for a focused topic with two to three decision makers, two to three hours for strategic planning with four to seven participants (ideal for most accounts), or half a day for multi department transformation.",
             "Build psychological ownership deliberately through three behaviours: give clients control over agenda sequencing, build their visible expertise by weaving in their operational history, and invite their fingerprints onto the final plan. Document insights visibly on a whiteboard or shared screen, follow up within 24 hours with decisions and owners, and on virtual calls add ten minute breaks each hour plus name driven prompts and polls."
           ],
           "visual": {
@@ -1064,10 +1064,10 @@
         {
           "partLabel": "Part 4 of 4",
           "h2": "Upselling, cross selling, and customer lifetime value",
-          "whyItMatters": "Expanding accounts blindly annoys buyers; expanding around proven ROI turns customers into multi year advocates.",
+          "whyItMatters": "Expanding accounts blindly annoys buyers. Expanding around proven ROI turns customers into multi year advocates.",
           "paragraphs": [
             "Upselling adds deeper capacity, extra branches, higher service tiers, or broader licences to an existing successful workflow. Cross selling introduces an adjacent capability that solves a separate connected pain — such as adding missed call voice automation after shared WhatsApp messaging proves reliable. Always earn the right to expand by verifying first that current usage delivers measurable results.",
-            "Use Customer Lifetime Value (CLV) to judge account investment wisely. A simple starter calculation multiplies average annual gross profit per account by average retention years (for example: £10,000 annual gross profit across four retained years equals £40,000 lifetime gross profit before expansion). That clarity proves immediately why investing half a day preparing an exceptional Value Lab pays back enormously compared with scrambling for one off discounts."
+            "Use Customer Lifetime Value to decide how much time an account deserves. A simple check multiplies yearly gross profit per customer by how many years they stay—for instance, £10,000 yearly profit over four years equals £40,000 before any upgrades. Seeing that number explains why investing half a day in a great Value Lab pays back far better than scrambling for one off discounts."
           ],
           "visual": {
             "type": "stakeholderMap",
@@ -1139,7 +1139,7 @@
         "prompt": "Pick one existing customer (real or simulated multi site clinic/auto group) and fill out all four stages of RAIN Group's Structured Problem Solving framework.",
         "steps": [
           "Stage 1 (Download): Write one sharp, measurable How do we question plus three verified account assumptions.",
-          "Stage 2 (Exploration): List two What else questions, one debatable assumption, and one hidden stakeholder gap.",
+          "Stage 2 (Exploration): List two What else questions, one debatable assumption, and one hidden decision maker gap.",
           "Stage 3 (Ideation): Generate five unjudged ideas (including cross sell, upsell, and joint workshop options).",
           "Stage 4 (Action): Select the top two ideas, test them against Will it solve it, and assign owners, dates, and expected revenue potential.",
           "Draft a five line External Value Lab invitation email avoiding standard pitch wording."
@@ -1148,62 +1148,62 @@
       },
       "knowledgeCheck": [
         {
-          "question": "According to RAIN Group's study of 472 sales leaders, where did product offering growth potential rank among 72 factors separating Top Performers from The Rest?",
+          "question": "In RAIN Group's study of strategic accounts, did having better products separate top teams from average ones?",
           "options": [
-            "5th out of 72 (very high)",
-            "1st out of 72 (top rank)",
-            "24th out of 72 (mid tier)",
-            "72nd out of 72 (zero gap)"
-          ],
-          "correctIndex": 3,
-          "explanation": "Disciplined account growth processes, proactive value creation, and team execution — not merely superior products — separated the top 13%."
-        },
-        {
-          "question": "What is the exact sequence of RAIN Group's 4 Stages of Structured Problem Solving used inside Value Labs?",
-          "options": [
-            "Prospect, Demo, Quote, Follow Up Note",
-            "Research, Email, Call, Sign Agreement",
-            "Download, Exploration, Ideation, Action",
-            "Pitch, Discount, Close, Renew Account"
+            "Only product discounts changed account growth results",
+            "Product modules mattered more than client relationships",
+            "No—planning and joint problem solving drove the gap",
+            "Yes—superior product features were the number one factor"
           ],
           "correctIndex": 2,
-          "explanation": "Moving strictly one stage at a time — Download, Exploration, Ideation, Action — keeps teams from jumping prematurely into weak solutions."
+          "explanation": "Across 72 tested factors, offering differences ranked dead last (72nd)—process, written account plans, and value creation separated winners."
         },
         {
-          "question": "How should you respond when a client asks you to just send me the deck instead of holding an External Value Lab?",
+          "question": "What are the four clear steps used inside RAIN Group's Value Lab problem solving sessions?",
           "options": [
-            "Email thirty slides promptly and wait quietly for their reply.",
-            "Offer twenty per cent off immediately if they review the deck.",
-            "Decline future collaboration unless they book a full day offsite.",
-            "Explain that joint input builds better answers than static slides."
+            "Download, Exploration, Ideation, Action",
+            "Pitch, Discount, Close, Renew",
+            "Prospect, Demo, Quote, Follow Up",
+            "Research, Email, Call, Sign Contract"
+          ],
+          "correctIndex": 0,
+          "explanation": "Value Labs start by downloading current facts, exploring deeper root issues, generating bold ideas together, and locking clear next actions."
+        },
+        {
+          "question": "How should you respond when a client says 'Just send me the slide deck' instead of holding a joint Value Lab?",
+          "options": [
+            "Email thirty slides silently and wait for their note",
+            "Offer twenty percent off right away if they open the file",
+            "Cancel the account review unless they book a full day",
+            "Explain warmly that working together builds stronger answers"
           ],
           "correctIndex": 3,
-          "explanation": "Co creation beats static slides because working together surfaces real constraints and builds genuine psychological ownership."
+          "explanation": "Clients back plans they help shape—gently show why a short collaborative working session beats reading static slides."
         },
         {
-          "question": "Which example represents a strong Stage 1 Download problem framing question?",
+          "question": "Which example is a sharp problem framing question to launch a Value Lab?",
           "options": [
-            "How do we extract higher revenue quickly from this client?",
-            "How do we cut order fulfilment time 15% inside two quarters?",
-            "Which product module should we pitch on our next account call?",
-            "Do stakeholders prefer our refreshed corporate brand palette?"
+            "Which software module should we pitch on our next call?",
+            "How do we cut order turnaround 15% in two quarters?",
+            "Do managers prefer our new company slide colours?",
+            "How can we squeeze extra fees quickly from this client?"
           ],
           "correctIndex": 1,
-          "explanation": "Strong framing questions are specific, measurable, actionable, and centred on concrete business outcomes."
+          "explanation": "Specific, measurable client goals focus everyone in the room on solving a real operational problem together."
         },
         {
-          "question": "What must be in place before inviting a client into an External Value Lab?",
+          "question": "What should be ready before inviting a customer into a joint Value Lab session?",
           "options": [
-            "A signed discount contract placed prominently on slide two.",
-            "One junior coordinator attending with zero decision authority.",
-            "Internal lab first, trust, clear issue, sponsor, and openness.",
-            "Minimal prep beforehand so discussions feel purely improvised."
+            "Minimal preparation so conversation feels unplanned",
+            "A pre signed discount agreement placed on slide two",
+            "Internal prep, solid trust, clear issue, and an open sponsor",
+            "One junior staff member joining without authority"
           ],
           "correctIndex": 2,
-          "explanation": "Running an Internal Value Lab first ensures your team arrives aligned, insightful, and ready to facilitate rather than pitch."
+          "explanation": "Always run your own internal prep lab first and ensure a willing sponsor and shared trust exist before bringing client leaders together."
         }
       ],
-      "summary": "Strategic account development multiplies profit and retention when teams stop waiting passively for orders and begin co creating value proactively. With RAIN Group's 4 Stages of Structured Problem Solving, disciplined Internal and External Value Labs, multi role stakeholder mapping, and clear lifetime value economics, existing accounts become your most resilient growth engine."
+      "summary": "Strategic account development multiplies profit and retention when teams stop waiting passively for orders and begin co creating value early on. With RAIN Group's 4 Stages of Structured Problem Solving, disciplined Internal and External Value Labs, multi role decision maker mapping, and clear lifetime value economics, existing accounts become your most resilient growth engine."
     },
     {
       "lessonNumber": 4,
@@ -1327,7 +1327,7 @@
           "whyItMatters": "Confusing territory with physical map borders limits growth and leaves massive revenue potential unallocated.",
           "paragraphs": [
             "A territory can certainly be geographic, yet modern commercial teams also define territories by named account lists, account types (new versus existing, company size, growth headroom), audience segments (specific industries, buyer titles, or offering lines), or a deliberate blend. What matters is assigning clear ownership with zero accidental overlap across colleagues.",
-            "According to the RAIN Group Center for Sales Research, Top Performing Sales Managers are 52% more likely to excel at planning and analysing how sellers manage their territories. Strong territory plans deliver six direct payoffs: defining specifics, inspiring daily clarity of action, building genuine belief (countering the 39% who doubt achievability), aligning sellers to high fit buyers, enabling mid year adjustment, and keeping individual action aligned with company strategy."
+            "Top sales managers are far better at guiding how reps plan and manage territories. Good territory planning pays off in six clear ways: setting concrete targets, giving clear daily direction, building real belief that targets are doable, pointing reps at the right buyers, adjusting smoothly mid year, and tying daily work to company strategy."
           ],
           "comparison": {
             "left": {
@@ -1410,8 +1410,8 @@
           "h2": "Seven rules and scrutiny checks for realistic territory plans",
           "whyItMatters": "Over optimistic spreadsheets feel reassuring in January and fail painfully by August.",
           "paragraphs": [
-            "RAIN Group's seven territory planning tips protect you from wishful thinking: first, complete the planner methodically without skipping hard boxes; second, build a defensible case to beat your quota by 20% so slight setbacks still clear target; third, ask for maths help early if pipeline arithmetic feels unfamiliar; fourth, keep assumptions grounded in reality — never assume a 65% win rate if top performers average 55%, and watch how two versus three weekly meetings compounds across fifty weeks.",
-            "Fifth, account for sales cycle lag — remember the checklist warns large sales can take four times longer than small ones, meaning late year activity often yields next year's revenue; sixth, invite a colleague or manager to scrutinise every assumption intensely in a one hour review; seventh, sign a written commitment contract once you genuinely answer yes to two tests: I believe I can execute this plan, and If I execute it, I am confident I will reach my goal."
+            "RAIN Group's seven territory planning tips keep plans realistic. First, finish every box carefully without skipping hard numbers. Second, plan enough deals to beat quota by 20% so normal slippage does not sink your year. Third, ask for help with pipeline maths early if formulas feel tricky. Fourth, base assumptions on real win rates—never plug in 65% if top performers win 55%, and notice how adding even one extra meeting a week multiplies across fifty weeks.",
+            "Fifth, remember larger deals can take up to four times longer to close, so late year outreach often lands next year's revenue. Sixth, ask a trusted teammate or manager to check your numbers closely in a one hour review. Seventh, sign your plan once you honestly believe you can execute it and hit the goal."
           ],
           "visual": {
             "type": "shieldLayers",
@@ -1532,68 +1532,68 @@
           "Divide expected revenue across four sources: existing accounts, inbound, outbound, and referrals.",
           "Assign separate realistic win rates, average deal sizes, and lead counts to inbound versus outbound (never blend them blindly).",
           "Calculate required weekly initial meetings and divide your target cleanly across Q1 to Q4 accounting for sales cycle lag.",
-          "Write three top priorities, two skill areas to improve, and three specific derailers with mitigation steps."
+          "Write three top priorities, two skill areas to improve, and three specific derailers with safety steps."
         ],
         "deliverable": "A signed one page defensible territory plan audited against RAIN Group's checklist."
       },
       "knowledgeCheck": [
         {
-          "question": "How does RAIN Group define a sales territory plan?",
+          "question": "How does RAIN Group define a strong sales territory plan?",
           "options": [
-            "A specific, defensible plan to hit a sales target",
-            "A printed list of past clients from prior years",
-            "A commission payout chart published by finance",
-            "A fixed post code map dividing geographic regions"
+            "A fixed post code map dividing local streets",
+            "A printed list of old clients from previous years",
+            "A commission payout sheet published by finance",
+            "A clear, realistic plan to hit your sales target"
           ],
-          "correctIndex": 0,
-          "explanation": "Geography is optional; a territory can centre on accounts, segments, industries, or titles, so long as it forms a defensible blueprint to achieve target."
+          "correctIndex": 3,
+          "explanation": "A territory plan is a concrete, realistic roadmap showing exactly where your deals will come from and what weekly actions deliver your target."
         },
         {
-          "question": "According to RAIN Group research, what share of sellers do not believe their targets are achievable?",
+          "question": "Why do many reps struggle to hit annual territory numbers without a proper written plan?",
           "options": [
-            "81%",
-            "39%",
-            "9%",
-            "18%"
+            "Sales managers ban reps from checking targets",
+            "Many doubt their goal and lack clear weekly maths",
+            "Territory plans only apply to huge international firms",
+            "Warm inbound leads close automatically without prep"
           ],
           "correctIndex": 1,
-          "explanation": "39% doubt achievability — which can become a self fulfilling drop in effort unless a written, defensible plan proves how the target is reached."
+          "explanation": "Nearly four in ten sellers doubt their targets are achievable—mapping specific sources and weekly actions builds real belief."
         },
         {
-          "question": "Why does RAIN Group recommend building a plan that beats base quota by at least 20%?",
+          "question": "Why build a territory plan aiming at least 20% above your base quota?",
           "options": [
-            "It deliberately inflates board forecasts above realistic odds.",
-            "It removes the requirement to track monthly pipeline progress.",
-            "A 20% buffer protects quota when deals slip or accounts churn.",
-            "Managers expect sellers to reach 200% of assigned annual quota."
+            "It removes any need to update monthly pipeline checks",
+            "Managers demand every rep double their assigned quota",
+            "A buffer protects you when deals slip or clients leave",
+            "It fools board reports into raising next year's quota"
           ],
           "correctIndex": 2,
-          "explanation": "Planning for 120% provides healthy wiggle room when inevitable market surprises slow parts of the funnel."
+          "explanation": "Deals naturally slip or drop out—planning a 20% cushion keeps you solidly on track to hit target even when bumps hit."
         },
         {
-          "question": "Which mistake commonly hides inside weak annual territory spreadsheets?",
+          "question": "Which common mistake silently breaks annual territory spreadsheets?",
           "options": [
-            "Applying short inbound cycles and win rates to outbound enterprise.",
-            "Reviewing lead and lag metrics during monthly territory check ins.",
-            "Separating existing account revenue cleanly from new outbound leads.",
-            "Signing the finalised annual commitment page alongside your manager."
+            "Using quick inbound timelines for slow enterprise deals",
+            "Signing your finished territory plan with your manager",
+            "Reviewing early weekly activity during monthly check ins",
+            "Separating existing customer growth from cold outreach"
           ],
           "correctIndex": 0,
-          "explanation": "Large deals can take four times longer than small deals, and inbound wins convert differently from outbound prospecting."
+          "explanation": "Cold enterprise deals take much longer and close at different sizes than warm inbound leads—each source needs its own realistic maths."
         },
         {
-          "question": "When checking James Decker's worked territory plan example, why does intense line by line scrutiny matter so much?",
+          "question": "Why ask a colleague or manager to challenge your finished territory numbers closely?",
           "options": [
-            "It catches rounding gaps and inflated assumptions early on.",
-            "It guarantees every targeted prospect signs inside quarter one.",
-            "It slows annual sales planning down unnecessarily for teams.",
-            "It replaces every requirement to keep CRM records updated."
+            "It guarantees every buyer signs inside quarter one",
+            "It slows down annual planning on purpose",
+            "It replaces keeping CRM opportunity records current",
+            "Fresh eyes catch optimistic guesses and maths gaps early"
           ],
-          "correctIndex": 0,
-          "explanation": "Even published sample plans can contain subtle $100k quarterly sum mismatches — scrutinising every total keeps forecasts rock solid."
+          "correctIndex": 3,
+          "explanation": "Honest review catches overly rosy win rates or missing lead counts before you invest months chasing weak assumptions."
         }
       ],
-      "summary": "Strong territory management replaces hope and frantic late year scrambling with a specific, defensible blueprint. By defining territories beyond geography, separating four distinct revenue funnels, grounding assumptions in real win rates and cycle lag, and running honest scrutiny checks, you turn annual quotas into calm, achievable weekly execution."
+      "summary": "Strong territory management replaces hope and frantic late year scrambling with a specific, defensible blueprint. By defining territories beyond geography, separating four distinct revenue funnels, grounding assumptions in real win rates and cycle lag, and running honest close review checks, you turn annual quotas into calm, achievable weekly execution."
     },
     {
       "lessonNumber": 5,
@@ -1759,8 +1759,8 @@
           "h2": "Balancing leading and lagging BD performance metrics",
           "whyItMatters": "Managing strictly by signed contracts leaves you reacting months after pipeline health already broke.",
           "paragraphs": [
-            "Echoing James Decker's metrics page in RAIN Group's Sales Territory Planning Tool, pair Leading Indicators (early controllable behaviours predicting tomorrow's pipeline) with Lagging Indicators (final outcomes proving whether strategy converted into real value). Review leading metrics weekly or bi weekly so you fix gaps fast; review lagging results monthly and quarterly.",
-            "Keep your dashboard lean — six to eight meaningful metrics beat forty vanity graphs. Track quality alongside volume: not merely emails sent, but researched executive meetings booked; not merely Value Labs scheduled, but committed Stage 4 initiatives with assigned client owners; not merely partner agreements signed, but referred qualified pipeline created and client satisfaction maintained."
+            "Echoing James Decker's metrics page in RAIN Group's Sales Territory Planning Tool, pair Leading Indicators (early controllable behaviours predicting tomorrow's pipeline) with Lagging Indicators (final outcomes proving whether strategy converted into real value). Review leading metrics weekly or bi weekly so you fix gaps fast. Review lagging results monthly and quarterly.",
+            "Keep your dashboard lean — six to eight meaningful metrics beat forty vanity graphs. Track quality alongside volume: not merely emails sent, but researched executive meetings booked. Not merely Value Labs scheduled, but committed Stage 4 initiatives with assigned client owners. Not merely partner agreements signed, but referred qualified pipeline created and client satisfaction maintained."
           ],
           "visual": {
             "type": "table",
@@ -1808,7 +1808,7 @@
           "whyItMatters": "Leadership trusts commercial leaders who surface bad news early paired with a clear fix.",
           "paragraphs": [
             "Structure every monthly or quarterly business development report cleanly in five compact blocks: headline score against target (revenue, weighted pipeline, key growth bets), what worked and why (replicable wins), honest misses and root causes (never vague excuses about the economy), exact course corrections for the next thirty to ninety days, and one or two specific executive decisions or introductions requested.",
-            "Borrow RAIN Group's Plan Confidence checklist quarterly: list your top three reasons the plan remains achievable, top three priorities right now, top skill areas needing coaching (like executive ROI conversations or running External Value Labs), and top three potential derailers with written mitigation moves."
+            "Borrow RAIN Group's Plan Confidence checklist quarterly: list your top three reasons the plan remains achievable, top three priorities right now, top skill areas needing coaching (like executive ROI conversations or running External Value Labs), and top three potential derailers with written safety moves."
           ],
           "visual": {
             "type": "impactBoard",
@@ -1877,7 +1877,7 @@
         {
           "partLabel": "Part 4 of 4",
           "h2": "Building sustainable commercial relationships over years",
-          "whyItMatters": "Short term extraction wins one invoice; trusted strategic stewardship wins decades of referrals and expansion.",
+          "whyItMatters": "Short term extraction wins one invoice. Trusted strategic stewardship wins decades of referrals and expansion.",
           "paragraphs": [
             "Sustainable business development rests on long memory and consistent integrity. Keep promises made during discovery straight through onboarding and renewal. Say no politely to poor fit accounts rather than selling problems to delivery. Celebrate client wins publicly when permitted, share relevant benchmarks even when nothing is for sale, and stay curious as buyer leadership changes.",
             "Remember the full arc you have built across Courses 01 to 08: from foundations and market research, through disciplined outreach, discovery, objection handling, negotiation, CRM hygiene, and sales maths, straight into Value Labs, partnerships, territory plans, and strategic growth. Next awaits Course 09 — where you demonstrate mastery across an end to end capstone simulation."
@@ -1921,7 +1921,7 @@
             "line": "Not on hope alone. Let us reallocate that £3,000 straight into co hosting two focused Value Lab breakfasts with our accounting partner — doubling down strictly where buyers actually engage."
           }
         ],
-        "takeaway": "Honest quarterly calibration reallocates budget and hours from prestige vanity toward verified commercial return."
+        "takeaway": "Honest quarterly checking in and adjusting reallocates budget and hours from prestige vanity toward verified commercial return."
       },
       "caseStudy": {
         "title": "Compounding growth across three consecutive quarters without hiring extra reps",
@@ -1945,62 +1945,62 @@
       },
       "knowledgeCheck": [
         {
-          "question": "Why should a business development plan explicitly state what you will STOP pursuing?",
+          "question": "Why should a good business development plan list what you will STOP chasing?",
           "options": [
-            "Removing marginal leads hides historical losses inside the CRM.",
-            "Declining low yield distractions protects hours for top growth bets.",
-            "Withholding low priority work lowers scrutiny from senior leaders.",
-            "Sales teams should avoid entering any unfamiliar market segments."
+            "Hiding dead leads makes CRM graphs look tidier",
+            "Saying no to weak distractions protects high value hours",
+            "Doing less work reduces questions from leadership",
+            "Sales teams should avoid entering any new markets"
           ],
           "correctIndex": 1,
-          "explanation": "Without clear trade offs, sellers keep carrying dead bets that quietly starve genuinely promising growth engines."
+          "explanation": "Every hour spent on low odds chasing steals time from Value Labs, warm partner work, and high fit accounts."
         },
         {
-          "question": "Which pairing correctly separates a leading BD indicator from a lagging BD indicator?",
+          "question": "Which pair separates an early Leading action from a final Lagging result?",
           "options": [
-            "Both measure historical profit at financial year end",
-            "Gross profit margin vs inbound email reply volume",
-            "Qualified meetings booked vs signed expansion revenue %",
-            "Signed expansion revenue vs qualified meetings booked"
-          ],
-          "correctIndex": 2,
-          "explanation": "Leading indicators measure controllable early progress you can adjust weekly; lagging indicators confirm final commercial results."
-        },
-        {
-          "question": "What wins executive trust fastest when presenting a quarterly shortfall?",
-          "options": [
-            "Fill ten slides with outbound email counts and event photos.",
-            "Attribute the entire revenue gap strictly to market slowdowns.",
-            "Wait quietly until next quarter hoping momentum recovers alone.",
-            "Own the miss, cite root cause, share plan, make one clear ask."
-          ],
-          "correctIndex": 3,
-          "explanation": "Executives respect clear accountability, root cause diagnosis, and decisive mid course adjustments."
-        },
-        {
-          "question": "How often should leading prospecting and Value Lab activity indicators typically be reviewed?",
-          "options": [
-            "Never, reviewing only signed annual customer invoices.",
-            "Weekly or monthly to catch gaps before revenue drops.",
-            "Strictly after cancellation notices arrive via email.",
-            "Once every three years during strategic board offsites."
-          ],
-          "correctIndex": 1,
-          "explanation": "Regular short cycle checks let teams steer smoothly while there is still time to influence the quarter."
-        },
-        {
-          "question": "What connects sustainable business development across multi year relationships?",
-          "options": [
-            "Fit, post sale value, Value Labs, and earned trust.",
-            "Quarter end rebates paired with heavy closing pressure.",
-            "Concealing onboarding issues from partner advisers.",
-            "Replacing existing accounts yearly with cold outreach."
+            "Qualified meetings booked vs signed expansion revenue",
+            "Gross profit margin vs inbound email opens",
+            "Signed expansion revenue vs qualified meetings booked",
+            "Both track final profit at financial year end"
           ],
           "correctIndex": 0,
-          "explanation": "Long term growth compounds when every client, partner, and executive gains measurable, honest value year after year."
+          "explanation": "Leading actions (qualified meetings, Value Labs held) drive future numbers; lagging results (signed revenue) confirm outcomes later."
+        },
+        {
+          "question": "What earns executive trust fastest when presenting a quarterly shortfall?",
+          "options": [
+            "Wait quietly hoping next quarter fixes itself",
+            "Fill ten slides with outbound email counts and photos",
+            "Blame the whole miss strictly on market slowdowns",
+            "Own the miss, name the root cause, and share your fix"
+          ],
+          "correctIndex": 3,
+          "explanation": "Senior leaders respect candour, clear diagnosis, concrete fixes for the next 30 to 90 days, and one focused ask for help."
+        },
+        {
+          "question": "How often should teams review early activity indicators like Value Labs and prospecting calls?",
+          "options": [
+            "Never—look only at signed annual invoices",
+            "Strictly after cancellation emails arrive",
+            "Weekly or every two weeks to catch dips early",
+            "Once every three years during board retreats"
+          ],
+          "correctIndex": 2,
+          "explanation": "Checking leading indicators weekly or bi weekly lets you adjust course months before revenue drops."
+        },
+        {
+          "question": "What sustains steady business development growth across multi year relationships?",
+          "options": [
+            "Hiding onboarding snags from partner advisors",
+            "Replacing existing clients yearly with cold calls",
+            "Quarter end rebates paired with heavy closing pressure",
+            "Good fit, real results after sale, Value Labs, and trust"
+          ],
+          "correctIndex": 3,
+          "explanation": "Sustainable growth compounds when you sell to the right fit, deliver measurable post sale results, and stay curious."
         }
       ],
-      "summary": "Business development planning turns ambition into steady, compounding execution. By uniting strategic accounts, Value Labs, vetted partnerships, and defensible territory arithmetic onto one lean blueprint — steered by balanced leading and lagging KPIs and crisp executive reporting — you graduate Course 08 ready to prove complete commercial mastery in Course 09."
+      "summary": "Business development planning turns ambition into steady, compounding execution. By uniting strategic accounts, Value Labs, vetted partnerships, and defensible territory arithmetic onto one lean blueprint — steered by balanced leading and lagging KPIs and crisp executive reporting. You graduate Course 08 ready to prove complete commercial mastery in Course 09."
     }
   ],
   "resources": {

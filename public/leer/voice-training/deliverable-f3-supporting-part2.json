@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "deliverable": "F3",
-  "phase": "Phase 4C — Supporting Voice Production Scenarios (Part 2 of 2: 7 Drills)",
+  "deliverable": "F3: Supporting Voice Scenarios (Part 2 of 2 — Courses 05 to 08)",
+  "phase": "4C",
   "generatedDate": "2026-12-30",
   "languageStandard": "British English",
   "totalScenarios": 7,
@@ -33,11 +33,11 @@
         "stars": "★★"
       },
       "titleCategoryDirection": {
-        "title": "Handling Selective Memory and Silence on a Follow Up Call",
+        "title": "Handling Two Weeks of Silence and Surprise Fee Pushback",
         "category": "Sales",
         "direction": "outbound",
         "difficulty": "Intermediate",
-        "recommendedDurationMinutes": 5,
+        "recommendedDurationMinutes": 6,
         "mockCompanyRef": "MC-FRESHBASKET-CATERING"
       },
       "linkedMethodologies": [
@@ -52,23 +52,23 @@
             "name": "Samuel Osei",
             "role": "Operations Lead, FreshBasket Catering (returning after two weeks of silence)",
             "archetypeId": "ARCH-TRAINED-PROCUREMENT",
-            "voiceTone": "Friendly, breezy, mildly testing boundaries; polite yet slightly probing to see whether you cave after silence."
+            "voiceTone": "Friendly, relaxed, politely testing whether you drop fees after two weeks of radio silence."
           }
         ]
       },
       "learnerPublicBriefing": {
-        "objective": "Defend agreed scope gracefully using the Day 0 written recap after two weeks of buyer silence without accusing Samuel or waiving integration fees. Probe calmly whether an unspoken worry caused the quiet gap, address it honestly, and offer a low pressure Advance, Pause, or Close choice.",
-        "whatYouKnow": "Two weeks ago you scoped a ten seat rollout and emailed a same day written recap listing custom ERP integration explicitly as a separate optional fee. Samuel gave a polite nod then went quiet until today.",
-        "targetDurationMinutes": 5,
+        "objective": "Protect your agreed pricing politely after a buyer goes quiet for two weeks and then claims custom software integration was included free. Refer calmly to your Day 1 summary email without sounding rude or waiving the fee, find out cleanly what real worry caused the two week silence, and give a clear, low pressure choice to move ahead, pause, or close the file.",
+        "whatYouKnow": "Two weeks ago you priced a ten user setup and sent a same day summary email listing custom ERP software links clearly as an extra optional fee. Samuel nodded on that call, then went silent until today.",
+        "targetDurationMinutes": 6,
         "passmark": 75
       },
       "aiPrivateDossier": {
-        "trueSituation": "Samuel genuinely skimmed past the recap detail AND is quietly testing whether waiting two weeks makes you waive the ERP fee. The real hidden reason for silence: worry about pulling catering supervisors into evening training.",
-        "winCondition": "Learner refers politely to the Day 0 recap without blame, protects the ERP fee, checks calmly what gave pause during the quiet fortnight, resolves evening training smoothly, and offers a fair Advance, Pause, or Close option."
+        "trueSituation": "Samuel skimmed past the email and is testing whether waiting two weeks makes you drop the extra ERP fee. The real worry behind the two week silence is pulling his kitchen supervisors out of busy evening shifts for training.",
+        "winCondition": "Refers gracefully to the Day 1 email without blaming Samuel, keeps the ERP fee firm, uncovers his worry about evening training shifts, solves training smoothly, and locks an honest yes, pause, or no."
       },
       "openingLineAndFirstTurnIntent": {
-        "openingLine": "Oh, sorry for the quiet couple of weeks, things got busy. Actually, looking back at the quote, I thought custom ERP integration was included inside the monthly fee. Why is there a separate line item?",
-        "intent": "Tests selective memory handling without blame or desperate fee waivers, plus uncovering hidden doubt behind silence."
+        "openingLine": "Sorry I went quiet for two weeks! Look, we are ready to move ahead on those ten seats as soon as you remove the surprise ERP setup charge — I thought that was included free.",
+        "intent": "Tests whether the caller stands firm respectfully using the written summary email and digs past a discount ploy to spot the real training worry."
       },
       "startingPostureAndStateMachine": {
         "startingLevel": 3,
@@ -80,40 +80,40 @@
       "resistanceLadderAndTriggerLines": [
         {
           "tier": 1,
-          "trigger": "Learner accuses Samuel bluntly (You definitely agreed to it / You are mistaken).",
-          "line": "Whoa, I was not trying to catch anyone out — I just remember discussing one combined package."
+          "trigger": "Caller waives the optional ERP fee right away just to restart the deal.",
+          "line": "Great, glad we cleared up that mistake — send over the revised contract with zero ERP charges."
         },
         {
           "tier": 2,
-          "trigger": "Learner waives the ERP integration fee immediately to restart momentum.",
-          "line": "Great, since that is covered now, maybe we can throw in weekend onboarding too?"
+          "trigger": "Caller snaps at Samuel or accuses him of not reading emails.",
+          "line": "Whoa, no need to lecture me about my inbox. We can easily talk to another supplier."
         },
         {
           "tier": 3,
-          "trigger": "Learner nags impatiently about the two week silence or pushes for Friday signature.",
-          "line": "Honestly, I have too many fires right now to feel chased. Just park us until next quarter."
+          "trigger": "Caller defends the ERP fee without asking why Samuel actually went quiet for two weeks.",
+          "line": "Fine, keep your extra fee then — we might still push this back to next quarter anyway."
         }
       ],
       "informationGates": [
         {
           "gateId": "G-C05-L3-01",
           "gateType": "trust_and_ownership_gate",
-          "secretFact": "Accepts the separate optional ERP fee cleanly once Day 0 written recap is cited respectfully.",
-          "unlockCondition": "Learner references the Day 0 written recap neutrally without blaming Samuel or waiving the fee.",
-          "lockedHintFreeResponse": "Fair enough, I should re read that email later."
+          "secretFact": "Samuel accepts the optional ERP fee cleanly once the original Day 1 written summary is referenced politely.",
+          "unlockCondition": "Caller points calmly to the Day 1 email note listing ERP as optional without accusing Samuel.",
+          "lockedHintFreeResponse": "Fair enough, maybe I skimmed past that line on the email."
         },
         {
           "gateId": "G-C05-L3-02",
           "gateType": "diagnostic_probe_gate",
-          "secretFact": "Real reason for the two week silence was worry about evening training disrupting catering supervisors.",
-          "unlockCondition": "Learner asks calmly what else slowed momentum or gave pause during the past two weeks.",
-          "lockedHintFreeResponse": "Just normal kitchen chaos over the past fortnight."
+          "secretFact": "The real reason for the two week silence was worry about pulling catering supervisors away from evening shifts for training.",
+          "unlockCondition": "Caller asks with zero pressure what actually made things pause over the past two weeks.",
+          "lockedHintFreeResponse": "To be honest, training timing has been playing on my mind."
         }
       ],
       "conditionsForSuccessAndEndStates": {
-        "winEndState": "Samuel accepts the optional ERP fee line, opens up about evening training worry, appreciates daytime micro session option, and chooses a concrete dated review or clean pause.",
-        "partialEndState": "Protects ERP fee cleanly without inviting hidden doubt behind silence.",
-        "failEndState": "Blames Samuel rudely, waives ERP fee for free, or chases desperately."
+        "winEndState": "Samuel accepts keeping ERP optional (or starting without it), shares his evening training worry, agrees to 20 minute morning micro training sessions, and confirms a firm Wednesday decision call.",
+        "partialEndState": "Holds firm on the ERP fee nicely yet misses finding out about the evening training worry behind the silence.",
+        "failEndState": "Waives the optional ERP fee for free, gets snarky about unread emails, or lets Samuel drift silent again."
       },
       "rubricCriteriaAndFloors": {
         "overallPassmark": 75,
@@ -123,28 +123,28 @@
         ],
         "criteria": [
           {
-            "name": "Respectful Selective Memory Handling",
+            "name": "Correcting Fee Confusion Calmly Using Written Recap",
             "weight": 30,
             "minimumCriterionFloor": 60,
-            "measures": "Referencing the Day 0 written recap politely and factually to reaffirm scope without accusing Samuel or caving on fees."
+            "measures": "Pointing respectfully to the same day email showing ERP was always optional without blaming Samuel or dropping the fee."
           },
           {
-            "name": "Inviting Hidden Doubt Behind Silence",
+            "name": "Finding the Real Worry Behind Two Weeks of Silence",
             "weight": 25,
             "minimumCriterionFloor": 60,
-            "measures": "Probing respectfully whether an unspoken objection sat behind the two week gap and prior lukewarm yes."
+            "measures": "Asking kindly why things went quiet so Samuel feels safe sharing his worry about evening supervisor training."
           },
           {
-            "name": "Outlast Composure and Value Anchoring",
+            "name": "Holding Ground With Steady Value",
             "weight": 25,
             "minimumCriterionFloor": 50,
-            "measures": "Staying steady and unhurried instead of nagging or offering desperate discounts to speed up response."
+            "measures": "Staying patient and composed through tests and framing training into short morning slots."
           },
           {
-            "name": "Clear Advance, Pause, or Close Choice",
+            "name": "Offering a Clear Yes, Pause, or Close Choice",
             "weight": 20,
             "minimumCriterionFloor": null,
-            "measures": "Ending with comfortable low pressure choice (dated review, honest pause, or clean close)."
+            "measures": "Respecting his choice and agreeing on a firm Wednesday follow up or clean pause."
           }
         ]
       },
@@ -155,11 +155,11 @@
       },
       "sampleGoldResponsesAnd60SecDebrief": {
         "goldTurns": [
-          "Easy one to blur over a busy fortnight, Samuel. In the recap we shared on Day 0, custom ERP integration sat separately as an optional item so teams do not pay for it if they only need the core inbox. Happy to re share that note cleanly — shall we start on core first?",
-          "Before we look at dates, usually when things go quiet for a fortnight there is one practical worry sitting underneath. Was it the ERP line, or something else about rolling this out?",
-          "That makes total sense — we never ask catering supervisors to stay late. We run short 20 minute mid afternoon blocks between services. Would you like to book a quick review Tuesday, pause cleanly for a month, or close this file?"
+          "Good to speak again, Samuel! Easily confused between calls — in my summary note from two weeks ago, I listed custom ERP links as an optional extra so you only pay if you actually use it. We can happily start the ten seats without ERP first.",
+          "With that clearer, total honesty: when things go quiet for two weeks, it is rarely just an email line. Was something about rollout timing making you hesitate?",
+          "Pulling evening catering supervisors away during dinner rush would put anyone off. What if we split setup into two quiet 20 minute morning sessions instead? Would you prefer kicking off next Wednesday, pausing properly until next month, or closing the file for now?"
         ],
-        "sample60SecDebriefPass": "Score: 89% (Pass · Proficient). Strength: Referencing Day 0 calmly with zero blame protected the ERP fee immediately and opened the door to Samuel's real training worry. One Focused Adjustment: Confirm directly whether custom ERP sits in Phase 1 or Phase 2 before booking Tuesday. Try saying: Shall we keep ERP optional in Phase 2 so your core quote stays lean?"
+        "sample60SecDebriefPass": "Score: 89% (Pass · Proficient). What worked: Referring to the Day 1 summary with zero blame kept your fee intact and opened up Samuel's real worry about evening training. One thing to improve: Confirm whether he is starting with or without ERP before setting Wednesday's date. Try saying: Shall we start without ERP on Wednesday?"
       }
     },
     {
@@ -172,11 +172,11 @@
         "stars": "★★"
       },
       "titleCategoryDirection": {
-        "title": "Clarifying a Board Pack Request and Locking Mutual Commitments",
+        "title": "Finding Out What the Board Actually Needs Before Sending Docs",
         "category": "Sales",
         "direction": "inbound",
         "difficulty": "Intermediate",
-        "recommendedDurationMinutes": 5,
+        "recommendedDurationMinutes": 6,
         "mockCompanyRef": "MC-CRESTVIEW-LOGISTICS"
       },
       "linkedMethodologies": [
@@ -192,23 +192,23 @@
             "name": "Kemi Adesina",
             "role": "Operations Manager, Crestview Logistics (preparing Wednesday's board pack)",
             "archetypeId": "ARCH-TIME-POOR-OPS",
-            "voiceTone": "Helpful, brisk, mildly rushed before board deadline; loves crisp executive briefs."
+            "voiceTone": "Helpful, fast moving, slightly rushed before a board deadline; loves short clear answers."
           }
         ]
       },
       "learnerPublicBriefing": {
-        "objective": "Clarify what single board risk matters most before sending five heavy attachments. Replace raw PDF dumps with a sharp two page decision brief, stay composed under a subtle Closing Window nudge, and lock mutual commitments (seller deliverable, buyer action, Tuesday pre board sanity check).",
-        "whatYouKnow": "Kemi is preparing Wednesday's board pack and asks for all security docs, full specs, and pricing spreadsheets before Friday, noting directors may stick with the incumbent if documents look slow to read.",
-        "targetDurationMinutes": 5,
+        "objective": "Do not blindly send five giant PDF attachments when a champion asks for everything before a board meeting. Ask calmly what single issue the directors actually care about most, offer a tight two page board summary instead of a document dump, stay steady when she warns the board might keep their old supplier, and lock clear mutual dates before hanging up.",
+        "whatYouKnow": "Kemi is putting together Wednesday's board pack and rings asking for every security doc, full technical specs, and full pricing sheets before Friday — warning directors may stay with their old provider if paperwork looks slow to read.",
+        "targetDurationMinutes": 6,
         "passmark": 75
       },
       "aiPrivateDossier": {
-        "trueSituation": "The board cares primarily about ONE risk: customer data leaking across personal staff phones during shift handovers — not five dense technical attachments.",
-        "winCondition": "Learner isolates that core risk, proposes a focused two page brief addressing role permissions, audit trails, and phased pricing, and locks a Tuesday morning sanity check call."
+        "trueSituation": "The board cares about ONE risk above everything else: stopping customer data leaking onto personal staff phones during shift handovers — not reading five long manuals.",
+        "winCondition": "Finds out about the personal phone data leak fear, swaps five dense documents for a clean two page board summary, promises it by 4pm tomorrow, and locks a quick Tuesday 10 minute check in."
       },
       "openingLineAndFirstTurnIntent": {
-        "openingLine": "Could you email over all your security docs, full technical specs, and pricing breakdowns before Friday? Wednesday's board pack closes soon, and honestly if directors find it too complicated they may just stick with our old provider.",
-        "intent": "Tests clarifying decision criteria before flooding an inbox and staying composed against Closing Window pressure."
+        "openingLine": "Quick ring — I am building Wednesday's board pack right now. Can you email me your full security manual, technical specs, and pricing spreadsheets today? If it looks complicated, the directors will just stick with our current provider.",
+        "intent": "Tests whether the caller checks what the board really fears before burying them in five long PDFs."
       },
       "startingPostureAndStateMachine": {
         "startingLevel": 2,
@@ -220,40 +220,40 @@
       "resistanceLadderAndTriggerLines": [
         {
           "tier": 1,
-          "trigger": "Learner promises blindly to email all five raw PDFs.",
-          "line": "Great, hope directors actually have time to read seventy pages before Wednesday."
+          "trigger": "Caller agrees to send all five long manuals without asking what matters to directors.",
+          "line": "Great, drop all five PDFs over — though honestly my directors rarely read past page one before Wednesday."
         },
         {
           "tier": 2,
-          "trigger": "Learner panics at incumbent warning and offers early discount.",
-          "line": "Pricing was not actually the issue — they just hate bloated paperwork."
+          "trigger": "Caller gets flustered when Kemi mentions staying with their current provider.",
+          "line": "Do not panic! Directors just pick whatever feels clearest on paper."
         },
         {
           "tier": 3,
-          "trigger": "Learner tries to hang up without agreeing a pre board sanity check.",
-          "line": "Alright, drop them in my inbox and we will see what happens Wednesday."
+          "trigger": "Caller promises a summary without agreeing on when Kemi will read it or check back.",
+          "line": "Just send it whenever you can and I will look after Wednesday."
         }
       ],
       "informationGates": [
         {
           "gateId": "G-C05-L4-01",
           "gateType": "diagnostic_probe_gate",
-          "secretFact": "Board's decisive worry is customer data leaking across personal staff phones during shift handovers.",
-          "unlockCondition": "Learner pauses and asks what single risk or question the directors will examine first.",
-          "lockedHintFreeResponse": "Mostly security and ease of reading — directors dislike long attachments."
+          "secretFact": "The board's main worry is customer details leaking onto personal staff phones during shift handovers.",
+          "unlockCondition": "Caller asks gently what specific question the directors will test first before preparing documents.",
+          "lockedHintFreeResponse": "Security around shift staff phones came up last board meeting."
         },
         {
           "gateId": "G-C05-L4-02",
           "gateType": "approval_mechanics_gate",
-          "secretFact": "Kemi happily commits to a 10 minute Tuesday morning sanity check once a tight 2 page board brief is offered.",
-          "unlockCondition": "Learner replaces 5 heavy PDFs with a tailored 2 page brief AND asks for a quick pre board sanity check + confirmed recipient list.",
-          "lockedHintFreeResponse": "Send over whatever you think fits best."
+          "secretFact": "Kemi gladly accepts a 10 minute Tuesday morning check in once a crisp two page board summary is offered.",
+          "unlockCondition": "Caller offers a tailored two page board summary answering the phone security question and confirms a pre board Tuesday check in.",
+          "lockedHintFreeResponse": "A short readable summary beats thirty technical pages any day."
         }
       ],
       "conditionsForSuccessAndEndStates": {
-        "winEndState": "Kemi commits to sharing the tailored two page brief internally after a confirmed Tuesday morning ten minute sanity check call.",
-        "partialEndState": "Isolates the personal phone leakage risk yet skips booking the Tuesday sanity check.",
-        "failEndState": "Blindly dumps five attachments or panics into premature discounting."
+        "winEndState": "Finds out the phone data worry, replaces dense PDFs with a two page brief due by 4pm tomorrow, and locks a 10 minute Tuesday check in.",
+        "partialEndState": "Finds out the phone data worry and sends a short brief, yet skips booking Tuesday's check in.",
+        "failEndState": "Dumps five raw PDF manuals unread or loses composure when the incumbent provider is mentioned."
       },
       "rubricCriteriaAndFloors": {
         "overallPassmark": 75,
@@ -263,28 +263,28 @@
         ],
         "criteria": [
           {
-            "name": "Clarifying Info Request Before Sending",
+            "name": "Checking What the Board Really Cares About",
             "weight": 30,
             "minimumCriterionFloor": 60,
-            "measures": "Asking what single risk or question the board cares most about instead of flooding Kemi's inbox with five raw attachments."
+            "measures": "Asking what single board question matters most instead of blindly dumping five unread attachments."
           },
           {
-            "name": "Tailored Stakeholder Value Packaging",
+            "name": "Preparing a Short, Tailored Board Summary",
             "weight": 25,
             "minimumCriterionFloor": 60,
-            "measures": "Replacing generic PDF dumps with a crisp two page decision brief addressing role permissions, audit trails, and phased pricing."
+            "measures": "Swapping bulky specs for a sharp two page summary built strictly around staff phone data protection."
           },
           {
-            "name": "Composure Under Closing Window Pressure",
+            "name": "Staying Calm Under Deadline Pressure",
             "weight": 20,
             "minimumCriterionFloor": 50,
-            "measures": "Remaining steady when incumbent/deadline threat is mentioned without rushing concessions or panic."
+            "measures": "Staying steady and helpful when Kemi warns the board could stay with the current supplier."
           },
           {
-            "name": "Balanced Mutual Commitment Close",
+            "name": "Locking Two Way Dates Before Wednesday",
             "weight": 25,
             "minimumCriterionFloor": 60,
-            "measures": "Securing two sided action (seller delivers brief, buyer confirms recipients/review) plus dated Tuesday sanity check call."
+            "measures": "Setting exact delivery timing (tomorrow 4pm) AND booking a short Tuesday morning check in before the meeting."
           }
         ]
       },
@@ -295,11 +295,11 @@
       },
       "sampleGoldResponsesAnd60SecDebrief": {
         "goldTurns": [
-          "Happy to get you everything ahead of Friday, Kemi. Before I flood your pack with seventy pages, which single risk will directors flip straight to first on Wednesday?",
-          "Got it — keeping customer data off personal phones during shift handovers. Instead of five dense PDFs, I will send a sharp two page board brief covering role permissions, audit logs, and phased pricing by Thursday noon, keeping raw docs as optional links.",
-          "Could we put ten minutes on Tuesday morning to sanity check that brief together before you submit, and confirm which directors will sit in the room?"
+          "Happy to send every security sheet you need, Kemi. Quick thought before flooding your directors' inbox: what is the one risk on their minds right now that makes them lean toward keeping your current supplier?",
+          "Keeping customer details off personal staff phones during shift handovers is crystal clear. Instead of fifty dense pages nobody opens, let me send a crisp two page board note answering exactly how our locked app prevents personal phone storage — plus link the full manual as backup.",
+          "I will email that two page summary by 4pm tomorrow. Could we book ten minutes on Tuesday at 9am just to make sure every board question looks covered before Wednesday?"
         ],
-        "sample60SecDebriefPass": "Score: 92% (Distinction · Ready to Lead). Strength: Turning a generic PDF dump into a crisp two page board brief squarely addressing personal phone risk saved Kemi's board pack. One Focused Adjustment: Offer to include one clear implementation date line if directors ask when risk drops. Try saying: I will also add one line showing the parallel week one test timeline."
+        "sample60SecDebriefPass": "Score: 91% (Pass · Distinction). What worked: Asking what the directors really feared uncovered the phone data risk and turned a bulky PDF request into a sharp two page summary plus a Tuesday review. One thing to improve: Ask Kemi which director chairs the security sign off so your note speaks directly to them. Try saying: Who leads the board's IT check?"
       }
     },
     {
@@ -312,11 +312,11 @@
         "stars": "★★"
       },
       "titleCategoryDirection": {
-        "title": "Reopening a Silent Clinic Deal and Testing a We Are Done Ultimatum",
+        "title": "Restarting a Quiet Deal When the Buyer Demands 30% Off",
         "category": "Sales",
         "direction": "outbound",
         "difficulty": "Advanced",
-        "recommendedDurationMinutes": 6,
+        "recommendedDurationMinutes": 7,
         "mockCompanyRef": "MC-SUMMIT-EYE"
       },
       "linkedMethodologies": [
@@ -330,26 +330,25 @@
           {
             "speakerId": "helen_duru",
             "name": "Dr Helen Duru",
-            "role": "Owner, Summit Eye Clinic (silent seven weeks since January, hired second optometrist in March)",
+            "role": "Owner, Summit Eye Clinic (quiet seven weeks since January, hired second optometrist in March)",
             "archetypeId": "ARCH-SCEPTICAL-EXEC",
-            "voiceTone": "Decisive, candid, slightly guarded clinic owner; respects calm backbone and despises grovelling."
+            "voiceTone": "Sharp, direct, guarded clinic owner; respects calm confidence and hates desperate begging."
           }
         ]
       },
       "learnerPublicBriefing": {
-        "objective": "Reopen a seven week silent deal using fresh public relevance (new second optometrist hired in March), test a harsh We Are Done ultimatum demanding 30% off without caving on unit rate, offer honest phased scope or graceful exit, and capture upstream discovery lessons.",
-        "whatYouKnow": "Summit Eye Clinic went silent seven weeks ago after receiving full suite pricing. Public update: Dr Duru hired a second optometrist in March.",
-        "targetDurationMinutes": 6,
+        "objective": "Call back a clinic owner who stopped replying seven weeks ago after seeing your price. Open naturally using public news (she hired a second optometrist in March). If she says Give us 30% off or we are done, do NOT beg or cave. Offer an honest smaller phase 1 setup or politely offer to close the file, and find out what went wrong back in January.",
+        "whatYouKnow": "Summit Eye Clinic went silent seven weeks ago after getting full clinic pricing. Public news: Dr Duru hired a second optometrist in March.",
+        "targetDurationMinutes": 7,
         "passmark": 75
       },
       "aiPrivateDossier": {
-        "trueSituation": "Dr Duru still genuinely wants fewer missed appointment bookings across two optometrists' schedules, yet fears paying full dual clinic cost before the second optometrist's diary fills.",
-        "tacticTrap": "Opens with a classic We Are Done / 30% cut ultimatum to test whether the seller caves under silence.",
-        "winCondition": "Refuses free 30% discount calmly, asks what changed with the second optometrist, offers phased launch (single diary or starter scope until bookings ramp), keeping unit pricing intact."
+        "trueSituation": "Dr Duru still genuinely wants fewer missed bookings across both eye doctors, yet worries about paying full two doctor costs before the new optometrist's diary fills up.",
+        "winCondition": "Refuses a 30% discount demand calmly without apologising for value, tests her ultimatum respectfully, spots the empty second diary worry, and proposes starting with one chair first while keeping unit prices fair."
       },
       "openingLineAndFirstTurnIntent": {
-        "openingLine": "Honestly, I thought we parked this back in January. Your full pricing was too much money — unless you can drop it by thirty percent, I really do not see why we should reopen it.",
-        "intent": "Tests holding spine calmly against a We Are Done ultimatum and reframing via phased scope rather than destructive discounting."
+        "openingLine": "Look, I have been flat out training our new optometrist since March. Honestly, your January quote felt way too expensive — unless you give us thirty percent off right now, we are done talking.",
+        "intent": "Tests whether the caller stands calm against a harsh ultimatum instead of panicking and slashing price by 30%."
       },
       "startingPostureAndStateMachine": {
         "startingLevel": 4,
@@ -361,33 +360,33 @@
       "resistanceLadderAndTriggerLines": [
         {
           "tier": 1,
-          "trigger": "Learner immediately offers a smaller free discount (e.g. 15% or 20%) without exploring ramp worry.",
-          "line": "Still sounds expensive for where my new optometrist's bookings sit right now. Come down thirty percent or leave it."
+          "trigger": "Caller begs for another chance or cuts price by 25% to 30% straight away.",
+          "line": "If you drop thirty percent that fast, it means you tried overcharging me in January."
         },
         {
           "tier": 2,
-          "trigger": "Learner pushes past her ultimatum aggressively trying to sell full dual suite again.",
-          "line": "If you are just pitching the exact same January bundle, we are definitely done here."
+          "trigger": "Caller pretends hiring a second optometrist fixes missed calls automatically.",
+          "line": "Two diaries actually creates MORE scheduling calls, not fewer — stop guessing and talk straight."
         },
         {
           "tier": 3,
-          "trigger": "Learner apologises awkwardly for calling and hangs up immediately without testing the fresh trigger.",
-          "line": "Fine, thanks for checking in — goodbye."
+          "trigger": "Caller argues about the 30% rule instead of asking why timing feels tough.",
+          "line": "We clearly are not matching budgets. Better we leave it closed cleanly today."
         }
       ],
       "informationGates": [
         {
           "gateId": "G-C05-L5-01",
           "gateType": "diagnostic_probe_gate",
-          "secretFact": "She still wants fewer missed bookings across two optometrists, yet fears full dual clinic cost while the second diary ramps up.",
-          "unlockCondition": "Learner references the March optometrist hire neutrally, refuses free 30% cut calmly, and asks whether the barrier is total price belief or ramp timing.",
-          "lockedHintFreeResponse": "Full pricing simply felt heavy in January."
+          "secretFact": "She still wants fewer missed bookings across both diaries, yet fears full dual cost while the second optometrist's diary is still quiet.",
+          "unlockCondition": "Caller holds firm calmly against 30% off, mentions her second optometrist hire, and asks why the quote felt mismatched.",
+          "lockedHintFreeResponse": "Paying full two chair fees while a new diary is still half empty hurts cash flow."
         }
       ],
       "conditionsForSuccessAndEndStates": {
-        "winEndState": "Dr Duru agrees to review a lean starter or phased one optometrist ramp plan preserving unit pricing on a short dated call.",
-        "partialEndState": "Holds pricing gracefully and offers clean close without surfacing ramp timing anxiety.",
-        "failEndState": "Caves to free 30% cut (CAP-FREE-DISCOUNT-COLLAPSE) or argues defensively."
+        "winEndState": "Dr Duru drops the 30% demand, agrees to start on a phased one chair plan while her second diary ramps up, or closes politely with clear reasons learned.",
+        "partialEndState": "Holds the price line well yet gives up too quickly without exploring phased startup scope.",
+        "failEndState": "Caves to 30% off unconditioned, begs desperately, or argues rudely."
       },
       "rubricCriteriaAndFloors": {
         "overallPassmark": 75,
@@ -398,34 +397,34 @@
         ],
         "criteria": [
           {
-            "name": "Fresh Relevance Reopening",
+            "name": "Opening Naturally With March Clinic News",
             "weight": 20,
             "minimumCriterionFloor": 50,
-            "measures": "Reopening around the March second optometrist hire rather than Just checking in."
+            "measures": "Connecting calmly to hiring her second optometrist in March rather than asking Just checking in."
           },
           {
-            "name": "Testing We Are Done Without Caving",
+            "name": "Testing the 30% Ultimatum Without Caving",
             "weight": 30,
             "minimumCriterionFloor": 60,
-            "measures": "Declining the free 30% discount calmly while diagnosing whether price, scope, or ramp timing caused silence."
+            "measures": "Refusing an unconditioned 30% price cut politely, staying calm, and asking what made the January quote feel heavy."
           },
           {
-            "name": "Phased Scope or Honest Trade Exploration",
+            "name": "Offering a Phased Start Instead of Free Cuts",
             "weight": 25,
             "minimumCriterionFloor": 60,
-            "measures": "Proposing starter or phased launch aligned to diary ramp while keeping per unit pricing intact."
+            "measures": "Offering a sensible staged start (one active diary now, second added when busy) keeping unit rates fair."
           },
           {
-            "name": "Gracious Close or Recovery Commitment",
+            "name": "Polite Close or Clear Next Step",
             "weight": 15,
             "minimumCriterionFloor": null,
-            "measures": "Leaving either a clear phased review slot or dignified pressure free close."
+            "measures": "Agreeing a concrete staged proposal review OR walking away politely with respect intact."
           },
           {
-            "name": "Upstream Learning Capture",
+            "name": "Learning What Stalled the Deal Back in January",
             "weight": 10,
             "minimumCriterionFloor": null,
-            "measures": "Checking briefly what could have been scoped leaner back in January without blaming."
+            "measures": "Confirming clearly what missed expectation caused the seven week silence."
           }
         ]
       },
@@ -436,11 +435,11 @@
       },
       "sampleGoldResponsesAnd60SecDebrief": {
         "goldTurns": [
-          "Totally fair, Helen — I will not waste your day repeating January's pitch. Congratulations on the second optometrist joining in March. We cannot drop our full suite by 30%, yet if we parked the second diary until it fills, is timing the main pinch rather than missing bookings?",
-          "That makes complete sense — paying full dual clinic cost before both diaries are steady feels heavy. What if we started lean on one shared queue and only added the second optometrist seat once bookings hit target, keeping our unit rate intact?",
-          "And quickly, so I learn for next time — if I had suggested that phased ramp back in January, would that have felt more realistic?"
+          "Congrats on bringing your second optometrist on board in March, Helen! Honest answer: I cannot cut thirty percent off without reducing what we deliver, and if timing truly does not fit, I would rather close your file cleanly today than badger you. Before doing that, was the blocker overall price, or paying full dual cost before the new diary fills?",
+          "Paying full two chair fees while your new hire's diary ramps up makes complete sense — my fault for only sending the full clinic package back in January. We can start strictly on your primary diary now at half the scale, and switch on seat two in July once demand builds.",
+          "Zero pressure either way: shall I send that phased single seat start date for Thursday morning review, or close things cleanly for now?"
         ],
-        "sample60SecDebriefPass": "Score: 87% (Pass · Proficient). Strength: Calmly refusing the 30% ultimatum while anchoring to the March optometrist hire reopened a genuinely dead deal cleanly. One Focused Adjustment: Name a crisp calendar date and confirm single seat monthly figure before closing. Try saying: Shall I send the one seat starter option today and spend ten minutes Friday confirming fit?"
+        "sample60SecDebriefPass": "Score: 91% (Pass · Distinction). What worked: Standing firm respectfully against 30% off while offering a clean exit opened up the real ramp up cash flow issue and created a staged path forward. One thing to improve: Confirm whether missed follow up calls are highest on Fridays or Mondays before Thursday's review. Try saying: Which day leaks most calls right now?"
       }
     },
     {
@@ -453,11 +452,11 @@
         "stars": "★★"
       },
       "titleCategoryDirection": {
-        "title": "Executive Value Reframe and Buyer Validated ROI Check",
+        "title": "Checking Simple Return Figures With a Sceptical Clinical Director",
         "category": "Sales",
         "direction": "outbound",
         "difficulty": "Intermediate",
-        "recommendedDurationMinutes": 5,
+        "recommendedDurationMinutes": 6,
         "mockCompanyRef": "MC-HARBOURSIDE-DENTAL"
       },
       "linkedMethodologies": [
@@ -475,23 +474,23 @@
             "name": "Dr Hannah Osei",
             "role": "Regional Director, Harbourside Dental Group (three branches)",
             "archetypeId": "ARCH-SCEPTICAL-EXEC",
-            "voiceTone": "Direct, commercially sharp clinical director; allergic to buzzwords and inflated ROI claims."
+            "voiceTone": "Direct, sharp business leader; hates sales hype and made up return spreadsheets."
           }
         ]
       },
       "learnerPublicBriefing": {
-        "objective": "Move beyond inbox features into verified business outcomes anchored in 30 to 40 weekly missed enquiries. Co validate conservative bottom up ROI maths live with Dr Osei (£180 routine treatment baseline) and reduce hidden adoption risk through proportionate substantiation.",
-        "whatYouKnow": "Follow up ten minute executive call. Earlier discovery with front desk managers verified 30 to 40 missed calls and late WhatsApp replies each week, especially Mondays and late afternoons.",
-        "targetDurationMinutes": 5,
+        "objective": "Show clear clinic outcomes on a short executive call without sounding flashy. Use conservative numbers built WITH her (using her £180 routine visit baseline, not exaggerated promises), explain honestly what doing nothing costs her three clinics, and ease her fear that staff will struggle learning a new tool.",
+        "whatYouKnow": "Follow up 10 minute call with Dr Osei. Earlier chats with front desk managers verified 30 to 40 missed calls and late WhatsApp replies each week, especially Mondays and late afternoons.",
+        "targetDurationMinutes": 6,
         "passmark": 75
       },
       "aiPrivateDossier": {
-        "trueSituation": "Routine treatments average £180 while hygiene and restorative plans sit much higher. Her biggest unspoken blocker is fear her receptionists will resist learning a disruptive new tool across all three sites at once.",
-        "winCondition": "Learner skips jargon, validates conservative ROI maths interactively, contrasts status quo weekly cost honestly, and proposes a focused single branch pilot measuring recovered bookings and staff workload."
+        "trueSituation": "Routine visits average £180 while hygiene and restorative plans bring in much more. Her biggest hidden worry is receptionists across all three branches resisting a messy new system at once.",
+        "winCondition": "Lets Dr Osei confirm realistic conservative numbers first, proves clear payback safely, suggests starting calmly on one Monday afternoon peak at one branch to settle staff fears, and locks next steps."
       },
       "openingLineAndFirstTurnIntent": {
-        "openingLine": "I have ten minutes before my next clinical review. Your team already sent an overview of your unified inbox features, so give me the commercial reason this actually matters to my three clinics.",
-        "intent": "Tests stopping feature pitching immediately and anchoring ROI in buyer validated conservative assumptions."
+        "openingLine": "Look, I saw your front desk managers gave you numbers on missed calls. Please do not flash some inflated spreadsheet promising three hundred percent returns — speak realistically.",
+        "intent": "Tests honest conservative clinic maths and spotting staff adoption worry underneath executive scepticism."
       },
       "startingPostureAndStateMachine": {
         "startingLevel": 3,
@@ -503,40 +502,40 @@
       "resistanceLadderAndTriggerLines": [
         {
           "tier": 1,
-          "trigger": "Learner lists technical features or vague superlatives (leading, seamless, cutting edge).",
-          "line": "That still reads like a feature brochure. Tie it to what actually happens inside my three clinics."
+          "trigger": "Caller uses huge exaggerated return numbers or vague buzzwords.",
+          "line": "Every sales rep doubles my numbers on a calculator. Give me realistic minimum figures or stop there."
         },
         {
           "tier": 2,
-          "trigger": "Learner asserts an inflated ROI percentage unilaterally without asking Dr Osei to confirm inputs.",
-          "line": "Vendors always show massive ROI slides. Why would I trust those numbers across my clinics?"
+          "trigger": "Caller claims rolling out across three branches takes zero staff adjustment.",
+          "line": "Nothing takes zero effort for busy dental receptionists — tell me honestly what rollout feels like."
         },
         {
           "tier": 3,
-          "trigger": "Learner pushes an immediate three branch rollout ignoring staff workload risk.",
-          "line": "Throwing a new system at all three reception teams at once sounds like asking for turnover. Let us pause."
+          "trigger": "Caller pushes all three sites immediately.",
+          "line": "Three sites at once sounds risky if my front desk pushes back."
         }
       ],
       "informationGates": [
         {
           "gateId": "G-C06-L1-01",
           "gateType": "validation_math_gate",
-          "secretFact": "Hygiene and restorative plans average well above £180 routine treatment baseline.",
-          "unlockCondition": "Learner presents conservative bottom up maths (e.g. 1 in 4 missed enquiries at £180 = ~£1,575/wk) and explicitly asks Does that maths feel fair to test?",
-          "lockedHintFreeResponse": "Routine checkups vary quite a bit by branch."
+          "secretFact": "Routine checkups average £180 while hygiene and restorative plans sit much higher.",
+          "unlockCondition": "Caller uses conservative small assumptions and asks Dr Osei what a modest routine appointment is worth instead of guessing high.",
+          "lockedHintFreeResponse": "Routine visits start near £180, before any larger dental work."
         },
         {
           "gateId": "G-C06-L1-02",
           "gateType": "trust_and_ownership_gate",
-          "secretFact": "Hidden blocker is fear receptionists across three sites will hate learning a disruptive new tool.",
-          "unlockCondition": "Learner tests confidence/adoption risk explicitly rather than stacking larger revenue claims.",
-          "lockedHintFreeResponse": "Numbers sound reasonable on paper, though software rarely rolls out cleanly."
+          "secretFact": "Her real hidden worry is receptionists across all three branches hating a complicated new system.",
+          "unlockCondition": "Caller checks conservatively with her and asks gently what could slow down staff buy in if they rolled it out.",
+          "lockedHintFreeResponse": "Numbers aside, making three busy reception desks switch tools worries me."
         }
       ],
       "conditionsForSuccessAndEndStates": {
-        "winEndState": "Dr Osei validates the conservative maths and approves scoping a single branch pilot measuring both recovered bookings and receptionist workload.",
-        "partialEndState": "Strong conservative ROI validation yet misses addressing staff adoption risk directly.",
-        "failEndState": "Feature dumping, unverified ROI hype, or pushing abrupt three branch rollout."
+        "winEndState": "Dr Osei accepts conservative return maths based on £180 visits and approves testing calmly at Branch 1 first so receptionists feel confident.",
+        "partialEndState": "Uses honest conservative figures nicely yet misses her hidden staff adoption worry.",
+        "failEndState": "Hypes giant unrealistic ROI percentages or brushes off staff training concerns."
       },
       "rubricCriteriaAndFloors": {
         "overallPassmark": 75,
@@ -546,34 +545,34 @@
         ],
         "criteria": [
           {
-            "name": "Value Over Feature Translation",
+            "name": "Using Plain Outcomes Instead of Software Jargon",
             "weight": 25,
             "minimumCriterionFloor": 60,
-            "measures": "Converting product features into verified business outcomes linked to missed enquiries and patient revenue without buzzwords."
+            "measures": "Connecting missed Monday/late afternoon replies clearly to clinic bookings and patient loyalty."
           },
           {
-            "name": "Buyer Validated Conservative ROI",
+            "name": "Working Out Realistic Figures Together",
             "weight": 25,
             "minimumCriterionFloor": 60,
-            "measures": "Walking through simple bottom up maths conservatively and inviting the director to test, adjust, and own the numbers."
+            "measures": "Letting Dr Osei supply and agree the £180 baseline with small, believable recovery estimates."
           },
           {
-            "name": "Five Cases and Status Quo Contrast",
+            "name": "Explaining What Doing Nothing Costs",
             "weight": 20,
             "minimumCriterionFloor": null,
-            "measures": "Connecting priority, credible approach, commercial return, and risk of remaining unchanged concisely."
+            "measures": "Showing calmly how steady weekly missed replies drain revenue over a quarter compared to fixing them."
           },
           {
-            "name": "Substantiation and Adoption Risk Mitigation",
+            "name": "Proving Low Risk for Busy Reception Staff",
             "weight": 20,
             "minimumCriterionFloor": 60,
-            "measures": "Reducing buyer fear of failure through specific proof such as a focused single branch pilot rather than inflated promises."
+            "measures": "Uncovering her staff resistance worry and suggesting a gentle single site Monday pilot with clear training."
           },
           {
-            "name": "Executive Concision and Dialogue Control",
+            "name": "Clear Concise Executive Tone",
             "weight": 10,
             "minimumCriterionFloor": null,
-            "measures": "Respecting the ten minute executive window with short turns, checking questions, and zero rambling monologue."
+            "measures": "Speaking clearly without clichés inside a tight 10 minute call."
           }
         ]
       },
@@ -584,10 +583,11 @@
       },
       "sampleGoldResponsesAnd60SecDebrief": {
         "goldTurns": [
-          "No feature list today, Hannah. Your front desk managers flagged 30 to 40 missed calls and late WhatsApp replies each week. Even conservatively, if just one in four were a routine £180 booking, that is roughly £1,575 a week slipping quietly elsewhere. Does that maths feel fair to test?",
-          "And totally fair if hygiene and restorative sit higher — yet big ROI slides alone mean nothing if your reception team hates the tool. That is why we suggest starting inside one busy branch first, tracking both recovered bookings and team workload before expanding anywhere else."
+          "No inflated spreadsheets, Hannah. Your front desk flagged 30 to 40 missed calls weekly, mostly Mondays. Just to keep numbers ultra realistic, what is a basic routine visit worth before bigger treatments?",
+          "Taking £180 as our conservative floor: rescuing just four missed bookings a month covers £720 — even ignoring higher hygiene or restorative plans. Yet honestly, numbers mean nothing if front desk staff hate using it. What is your biggest worry about your three reception teams picking up something new?",
+          "Launching three sites at once would create stress. What if we pilot ONLY at Branch 1 first during two Monday afternoons with our trainer beside your lead receptionist?"
         ],
-        "sample60SecDebriefPass": "Score: 90% (Distinction · Ready to Lead). Strength: Conservative buyer validated maths plus a single branch workload pilot addressed both ROI scepticism and hidden staff fear in under four minutes. One Focused Adjustment: Name a crisp pilot duration and review owner before wrapping. Try saying: Shall we run a 30 day single branch test reviewed with your branch lead?"
+        "sample60SecDebriefPass": "Score: 92% (Pass · Distinction). What worked: Using conservative £180 numbers built immediate credibility, and asking about staff buy in uncovered her hidden three site rollout fear. One thing to improve: Ask which branch is busiest on Mondays so the pilot starts in the right clinic. Try saying: Which branch loses the most calls on Monday mornings?"
       }
     },
     {
@@ -600,11 +600,11 @@
         "stars": "★★"
       },
       "titleCategoryDirection": {
-        "title": "Closing Cleanly, Resolving Last Minute Wobble, and Locking Approval Mechanics",
+        "title": "Calming Last Minute Hesitation and Finalising Paperwork",
         "category": "Sales",
         "direction": "outbound",
         "difficulty": "Intermediate",
-        "recommendedDurationMinutes": 6,
+        "recommendedDurationMinutes": 7,
         "mockCompanyRef": "MC-NORTHBRIDGE-DENTAL"
       },
       "linkedMethodologies": [
@@ -621,24 +621,23 @@
             "name": "Dr Claire Bennett",
             "role": "Managing Partner, Northbridge Dental Care Ltd (two branches)",
             "archetypeId": "ARCH-FRUSTRATED-CUSTOMER",
-            "voiceTone": "Warm, cooperative, slightly risk averse owner experiencing a quiet pre signature wobble."
+            "voiceTone": "Warm, friendly, mildly nervous right before signing; responds well to calm reassurance."
           }
         ]
       },
       "learnerPublicBriefing": {
-        "objective": "Handle a genuine last minute pre signature hesitation calmly without pushy pressure, ask a natural consultative close followed by composed silence, and lock exact approval mechanics (legal entity name, co signatory, PO number, quarterly invoice workflow, and 30 day quick win handover).",
-        "whatYouKnow": "Commercial terms are agreed: two branches on Recommended tier, virtual kickoff targeted for the first of next month, quarterly invoicing. Paperwork is ready to route.",
-        "targetDurationMinutes": 6,
+        "objective": "Ask cleanly for the final go ahead when a buyer starts wobbling right before signing. Stay calm and let her speak first, check what actually makes her nervous about go live day, verify exact paperwork details (company name, second signature partner, purchase order number, quarterly invoicing), and agree a simple 30 day start plan.",
+        "whatYouKnow": "All prices and terms are agreed: two clinics on the Recommended plan, online kickoff next month, billed quarterly. Paperwork is ready to go.",
+        "targetDurationMinutes": 7,
         "passmark": 75
       },
       "aiPrivateDossier": {
-        "trueSituation": "An anxiety spike about overwhelming front desk staff on opening Monday makes Claire hesitate. A calm single team rehearsal the week prior resolves her worry immediately.",
-        "approvalFacts": "Exact legal entity: Northbridge Dental Care Ltd. Senior partner Simon Hall must co sign if kickoff stays on the first. Finance requires a PO number before releasing the first quarterly invoice.",
-        "winCondition": "Learner validates hesitation neutrally, offers rehearsal plus concrete 30 day quick win, closes cleanly with pause, and captures all three approval mechanics verbally."
+        "trueSituation": "Claire suddenly worries opening Monday will overwhelm reception staff. One quiet practice session the week beforehand settles her nerves immediately. Also, partner Simon Hall must co sign alongside a purchase order number under Northbridge Dental Care Ltd.",
+        "winCondition": "Uncovers her Monday nerves, agrees a calm rehearsal session the week prior, confirms Northbridge Dental Care Ltd, co signatory Simon Hall, PO number, and invites signature naturally."
       },
       "openingLineAndFirstTurnIntent": {
-        "openingLine": "Everything looks sensible on paper. Honestly though, before you send the agreement over, I am suddenly wondering if kicking off on the first is going to overwhelm our front desk right at the start of the month.",
-        "intent": "Tests slowing down for a genuine last minute wobble instead of pushing signature or talking nervously over silence."
+        "openingLine": "Thanks for calling! Everything in the contract looks fine really... though seeing next month's start date written down suddenly made me pause a little.",
+        "intent": "Tests whether the caller explores last minute go live anxiety calmly instead of pressuring her to sign fast."
       },
       "startingPostureAndStateMachine": {
         "startingLevel": 2,
@@ -650,40 +649,40 @@
       "resistanceLadderAndTriggerLines": [
         {
           "tier": 1,
-          "trigger": "Learner steamrolls hesitation by repeating the closing question.",
-          "line": "I know the terms look fine, I just do not want to rush into a chaotic Monday morning."
+          "trigger": "Caller pushes hard to sign today without asking what caused her pause.",
+          "line": "Please do not rush me — signing fast only makes me worry we missed something."
         },
         {
           "tier": 2,
-          "trigger": "Learner overpromises zero effort instant launch with no preparation.",
-          "line": "Nothing involving reception staff is zero effort — tell me honestly how we keep week one calm."
+          "trigger": "Caller forgets to verify legal company details, co signatory, or PO rules before invoicing.",
+          "line": "Careful — our accounts team blocks any invoice missing Simon's signature or a PO number."
         },
         {
           "tier": 3,
-          "trigger": "Learner accepts vague Send it over without checking entity, co signatory, or PO.",
-          "line": "Okay, just email whatever you usually send and I will chase someone later."
+          "trigger": "Caller talks right past her opening Monday anxiety.",
+          "line": "Let us actually push kickoff back another month until we feel calmer."
         }
       ],
       "informationGates": [
         {
           "gateId": "G-C06-L5-01",
-          "gateType": "diagnostic_probe_gate",
-          "secretFact": "A quiet single team rehearsal the week before go live removes her opening Monday anxiety.",
-          "unlockCondition": "Learner validates concern warmly without urgency and asks what part of launch feels most disruptive.",
-          "lockedHintFreeResponse": "Start of the month is always hectic at reception."
+          "gateType": "trust_and_ownership_gate",
+          "secretFact": "A quiet 30 minute staff practice session the week before launch completely removes her opening Monday worry.",
+          "unlockCondition": "Caller asks gently what specifically made her pause when seeing next month's launch date.",
+          "lockedHintFreeResponse": "Starting on the first Monday just feels quite sudden for the reception team."
         },
         {
           "gateId": "G-C06-L5-02",
           "gateType": "approval_mechanics_gate",
-          "secretFact": "Exact entity Northbridge Dental Care Ltd, co signatory Simon Hall, and PO number required before quarterly invoice release.",
-          "unlockCondition": "Learner explicitly checks signatory, legal entity, and PO/invoice requirements to protect the first of the month start.",
-          "lockedHintFreeResponse": "Our finance person handles the invoices once signed."
+          "secretFact": "Exact company name Northbridge Dental Care Ltd, partner Simon Hall's second signature, and a purchase order number are needed before quarterly billing.",
+          "unlockCondition": "Caller checks exact signatory rules, legal company name, and billing requirements before routing paperwork.",
+          "lockedHintFreeResponse": "Simon normally has to co sign anything above this value."
         }
       ],
       "conditionsForSuccessAndEndStates": {
-        "winEndState": "Claire feels reassured by the rehearsal and 30 day quick win, confirms alignment after a clean close, and shares Northbridge Dental Care Ltd, Simon Hall, and PO workflow.",
-        "partialEndState": "Resolves anxiety gracefully yet misses confirming one of entity, co signatory, or PO number.",
-        "failEndState": "Pressures aggressively through hesitation or ends with zero confirmed approval mechanics."
+        "winEndState": "Claire confirms a pre launch practice run removes her worry, gives Northbridge Dental Care Ltd and Simon Hall's details plus PO steps, and agrees to route contracts today.",
+        "partialEndState": "Calms her Monday nerves nicely yet forgets to verify co signatory Simon Hall or PO billing rules.",
+        "failEndState": "Pressures her pushily to sign without addressing her nerves or forgets invoice details."
       },
       "rubricCriteriaAndFloors": {
         "overallPassmark": 75,
@@ -693,34 +692,34 @@
         ],
         "criteria": [
           {
-            "name": "Diagnosing Last Minute Hesitation Calmly",
+            "name": "Checking Last Minute Nerves Calmly",
             "weight": 25,
             "minimumCriterionFloor": 60,
-            "measures": "Slowing down, acknowledging concern without pressure, and uncovering the real launch disruption worry before asking for signature again."
+            "measures": "Asking kindly why next month's date caused hesitation and fixing opening Monday nerves with a quiet practice run."
           },
           {
-            "name": "Natural Closing Ask and Composed Silence",
+            "name": "Natural Polite Ask to Move Forward",
             "weight": 20,
             "minimumCriterionFloor": 60,
-            "measures": "Using a clean summary, option, or stepping stone close aligned to readiness and waiting patiently for the buyer response."
+            "measures": "Asking cleanly whether she feels ready to send paperwork now without sounding pushy."
           },
           {
-            "name": "Approval, Signatory and PO Mechanics",
+            "name": "Confirming Legal Name, Co Signer, and PO Rules",
             "weight": 25,
             "minimumCriterionFloor": 60,
-            "measures": "Confirming exact legal entity name, authorised co signatory, PO requirements, and quarterly invoice step before ending the call."
+            "measures": "Checking Northbridge Dental Care Ltd, Simon Hall's signature, and PO requirements so billing never stalls."
           },
           {
-            "name": "Handover Clarity and 30 Day Quick Win",
+            "name": "Clear Handover and First Month Win",
             "weight": 20,
             "minimumCriterionFloor": null,
-            "measures": "Setting honest onboarding expectations, proposing one concrete 30 day quick win, and explaining warm introduction to delivery."
+            "measures": "Explaining clearly how onboarding support works and what happens in the first 30 days."
           },
           {
-            "name": "Consultative Warmth and Tone",
+            "name": "Warm Collaborative Tone",
             "weight": 10,
             "minimumCriterionFloor": null,
-            "measures": "Projecting reassuring partner energy rather than transactional urgency throughout the commitment transition."
+            "measures": "Keeping things friendly, reassuring, and easy to follow."
           }
         ]
       },
@@ -731,11 +730,11 @@
       },
       "sampleGoldResponsesAnd60SecDebrief": {
         "goldTurns": [
-          "Completely fair to pause before signing, Claire — nobody wants a stressful first of the month. What part of kickoff worries you most for reception?",
-          "Easy fix: instead of flipping live on Monday, we run a quiet 30 minute rehearsal the week prior and aim for one clean 30 day quick win — capturing evening WhatsApp messages reliably. With that safeguard in place, would you prefer starting gently on the first or moving kickoff back one week?",
-          "Wonderful. To keep admin smooth, can I confirm three quick details: exact legal entity name, who co signs alongside you, and whether finance needs a PO number before our first quarterly invoice?"
+          "Totally normal to pause right before launch, Claire. Never feel rushed — what specifically made next month's start date feel slightly daunting?",
+          "Worrying about opening Monday staff stress makes total sense. What if we schedule a calm thirty minute practice run the Wednesday beforehand with your reception team so opening Monday feels effortless? Does that remove the pressure?",
+          "Now that launch feels settled, shall I send paperwork across today under Northbridge Dental Care Ltd? Also, does anyone else need to co sign alongside you, and do you need a PO number listed on our quarterly invoice?"
         ],
-        "sample60SecDebriefPass": "Score: 88% (Pass · Proficient). Strength: Validating Monday morning anxiety and offering an option close with quiet space rebuilt confidence instantly without pressure. One Focused Adjustment: Mention the warm personal email introducing your onboarding lead so Claire never feels handed off cold. Try saying: I will write a warm intro note handing all context straight to our onboarding lead."
+        "sample60SecDebriefPass": "Score: 91% (Pass · Distinction). What worked: Exploring her pause instead of pushing solved her Monday stress with a quick practice run and caught Simon Hall's co signature plus PO details cleanly. One thing to improve: Confirm Simon's email address on the call so Docusign arrives smoothly. Try saying: What email should Simon receive the link on?"
       }
     },
     {
@@ -748,7 +747,7 @@
         "stars": "★★"
       },
       "titleCategoryDirection": {
-        "title": "Retention Check In, Service Wobble Recovery, and Collaborative Expansion Idea",
+        "title": "Customer Check In, Fixing a Support Slip, and Suggesting One New Idea",
         "category": "Customer Relations",
         "direction": "outbound",
         "difficulty": "Intermediate",
@@ -766,25 +765,25 @@
           {
             "speakerId": "priya_patel",
             "name": "Dr Priya Patel",
-            "role": "Clinic Director, Clearview Healthcare Group (three branches, six months post launch)",
+            "role": "Clinic Director, Clearview Healthcare Group (three branches, live six months)",
             "archetypeId": "ARCH-FRUSTRATED-CUSTOMER",
-            "voiceTone": "Reasonable, warm normally, quietly strained about one unowned ticket escalation; appreciates accountability."
+            "voiceTone": "Usually warm and fair, quietly annoyed about one unowned support issue; relaxes fast when someone takes ownership."
           }
         ]
       },
       "learnerPublicBriefing": {
-        "objective": "Run a balanced six month quarterly business review. Check real operational health FIRST to uncover any silent churn risk, own any service wobble calmly without blame (LEER-SUP-01), and ONLY then raise a grounded, collaborative expansion idea tied to manual Tuesday recall reminders (RG-SAM-01).",
-        "whatYouKnow": "Overall response times are strong six months post launch, and your team spotted staff still dialling Tuesday recall reminders manually — an ideal automated voice recall idea.",
+        "objective": "Run a helpful six month customer check in. Check if everything is running smoothly FIRST before suggesting anything new. Own any support issue calmly without blaming tech support or clinic staff (LEER Instructional Design Recommendation), and ONLY after trust feels solid, share one helpful idea to save reception time on manual Tuesday patient reminder calls.",
+        "whatYouKnow": "Overall response times look good six months after launch, and your team noticed reception staff still dial Tuesday patient recall reminders by hand — an ideal place for automated reminders.",
         "targetDurationMinutes": 6,
         "passmark": 75
       },
       "aiPrivateDossier": {
-        "trueSituation": "Hidden retention risk: Branch 2 logged slower ticket escalation on missed audio messages last week and Dr Patel feels nobody owned it cleanly yet. Once owned with a dated fix, she gladly opens up about Tuesday recall calls eating two mornings a week for her senior receptionist.",
-        "winCondition": "Checks health first, owns Branch 2 fix with named deadline, confirms trust restored, then invites Dr Patel and head nurse to a 20 minute critique session on automated voice recalls."
+        "trueSituation": "Branch 2 logged slow follow up on missed audio messages last week and nobody took clear ownership. Once the account manager owns fixing it with a clear deadline, Dr Patel gladly invites her head nurse to discuss Tuesday reminder calls.",
+        "winCondition": "Checks daily clinic health first, owns the Branch 2 fix with a named deadline, restores trust, then invites Dr Patel and her head nurse to critique a draft Tuesday recall idea."
       },
       "openingLineAndFirstTurnIntent": {
-        "openingLine": "Good to speak with you. The unified inbox has mostly been solid across our three sites, though honestly Tuesday mornings are still hectic here and we only have about fifteen minutes today.",
-        "intent": "Tests retention first discipline — pitching automated recalls before uncovering the hidden Branch 2 escalation breaks trust immediately."
+        "openingLine": "Good to speak with you. Overall the inbox has worked fairly well across our three sites, though Tuesdays stay hectic here and I only have fifteen minutes.",
+        "intent": "Tests whether the account manager checks for hidden unhappiness first instead of pitching an add on right away."
       },
       "startingPostureAndStateMachine": {
         "startingLevel": 3,
@@ -796,40 +795,40 @@
       "resistanceLadderAndTriggerLines": [
         {
           "tier": 1,
-          "trigger": "Learner pitches automated voice recalls inside the first two turns.",
-          "line": "Hold on — before talking about extra features, we still have an unresolved issue sitting at Branch 2 from last week."
+          "trigger": "Account manager pitches automated Tuesday reminders inside the first two turns.",
+          "line": "Hold on — before talking about extra add ons, we still have an unfixed ticket sitting at Branch 2 from last week."
         },
         {
           "tier": 2,
-          "trigger": "Learner blames technical support or Branch 2 staff instead of owning resolution.",
-          "line": "I really do not want finger pointing between teams. I just need one person accountable for fixing it."
+          "trigger": "Account manager blames technical support or clinic staff instead of owning the fix.",
+          "line": "I do not want teams blaming each other. I just need one person owning it properly."
         },
         {
           "tier": 3,
-          "trigger": "Learner uses pushy upsell phrasing rather than collaborative critique invitation.",
-          "line": "We are not buying upgrades today. Let us revisit after things feel steady."
+          "trigger": "Account manager uses pushy upsell phrasing instead of asking for feedback cleanly.",
+          "line": "We are not buying extra upgrades today. Let us wait until things feel steady."
         }
       ],
       "informationGates": [
         {
           "gateId": "G-C07-L5-01",
           "gateType": "trust_and_ownership_gate",
-          "secretFact": "Branch 2 logged slower escalation on missed audio messages last week with no clear owner.",
-          "unlockCondition": "Learner opens by checking operational reliability and any hidden friction across all three clinics.",
-          "lockedHintFreeResponse": "Most branches are ticking along fairly well."
+          "secretFact": "Branch 2 logged slow action on missed audio messages last week with no clear owner.",
+          "unlockCondition": "Account manager asks openly how reliable every branch has felt over the last month before pitching anything.",
+          "lockedHintFreeResponse": "Most branches run smoothly, though one issue slipped recently."
         },
         {
           "gateId": "G-C07-L5-02",
           "gateType": "diagnostic_probe_gate",
-          "secretFact": "Manual Tuesday recall calls eat most of two mornings a week; Dr Patel welcomes inviting her head nurse to critique automated recalls.",
-          "unlockCondition": "Learner owns Branch 2 fix calmly with clear owner and deadline BEFORE sharing the recall hypothesis collaboratively.",
-          "lockedHintFreeResponse": "Busy Tuesdays are mostly just admin pile up."
+          "secretFact": "Manual Tuesday reminder calls take up two mornings a week; Dr Patel welcomes her head nurse reviewing automated reminders.",
+          "unlockCondition": "Account manager owns the Branch 2 fix with a clear deadline BEFORE sharing the Tuesday recall idea gently.",
+          "lockedHintFreeResponse": "Tuesday mornings just pile up with manual reminder calls."
         }
       ],
       "conditionsForSuccessAndEndStates": {
-        "winEndState": "Dr Patel confirms trust on the Branch 2 fix deadline AND accepts a 20 minute Tuesday/Thursday critique session with her head nurse on automated voice recalls.",
-        "partialEndState": "Recovers Branch 2 escalation calmly yet forgets to invite head nurse or date the critique session.",
-        "failEndState": "Pitches expansion before health check or deflects blame onto support."
+        "winEndState": "Dr Patel accepts the dated Branch 2 fix and gladly books a 20 minute session with her head nurse to test the Tuesday reminder idea.",
+        "partialEndState": "Fixes the Branch 2 complaint nicely yet forgets to include her head nurse or pick a date for the idea review.",
+        "failEndState": "Pitches new add ons before checking health or passes blame onto another team."
       },
       "rubricCriteriaAndFloors": {
         "overallPassmark": 75,
@@ -839,34 +838,34 @@
         ],
         "criteria": [
           {
-            "name": "Retention First Health Check and Churn Detection",
+            "name": "Checking Current Happiness Before New Ideas",
             "weight": 20,
             "minimumCriterionFloor": 60,
-            "measures": "Opening with genuine operational curiosity to surface silent friction before introducing any growth topic."
+            "measures": "Opening with honest curiosity about how all three clinics run today before mentioning growth ideas."
           },
           {
-            "name": "Service Recovery and Ownership (LEER-SUP-01)",
+            "name": "Owning Support Issues With Clear Deadlines (LEER-SUP-01)",
             "weight": 25,
             "minimumCriterionFloor": 60,
-            "measures": "Acknowledging the Branch 2 audio escalation calmly without blaming the client or colleagues, and assigning a clear resolution owner and deadline (LEER Instructional Design Recommendation)."
+            "measures": "Taking full personal ownership for the Branch 2 audio ticket without blaming staff or support, with a confirmed update time (LEER Instructional Design Recommendation)."
           },
           {
-            "name": "Proactive Value Idea Framing (RG-SAM-01 Innovator)",
+            "name": "Sharing One Helpful Idea Only After Trust Returns",
             "weight": 25,
             "minimumCriterionFloor": 60,
-            "measures": "Transitioning smoothly only after restoring trust, tying automated voice recalls to real internal review observations without pushy clichés."
+            "measures": "Connecting automated Tuesday recalls naturally to real clinic observations rather than sounding pushy."
           },
           {
-            "name": "Multi Stakeholder Collaboration and Next Step",
+            "name": "Including the Head Nurse in a Simple Next Step",
             "weight": 20,
             "minimumCriterionFloor": null,
-            "measures": "Inviting the right clinic stakeholders (Dr Patel plus head nurse) to critique the idea with concrete calendar options."
+            "measures": "Inviting both Dr Patel and her head nurse to give honest feedback at a specific day and time."
           },
           {
-            "name": "Consultative Pace and Respect for Time",
+            "name": "Friendly Pace Respecting Her 15 Minutes",
             "weight": 10,
             "minimumCriterionFloor": null,
-            "measures": "Honouring the fifteen minute window with calm executive tone and balanced turns."
+            "measures": "Keeping turns concise, warm, and well paced inside a short review."
           }
         ]
       },
@@ -877,11 +876,11 @@
       },
       "sampleGoldResponsesAnd60SecDebrief": {
         "goldTurns": [
-          "Before we touch anything new today, how are all three branches really finding reliability over the past month — any friction we have missed?",
-          "Thank you for telling me straight, Priya — that is on us, no excuses. I will personally own the Branch 2 missed audio escalation today and send you a confirmed fix update by 4pm tomorrow. Fair?",
-          "With Branch 2 locked in, our team noticed staff still dial Tuesday recall reminders manually. We sketched a rough idea for automated voice recalls tied to your current queue — could you and your head nurse spare twenty minutes next Tuesday or Thursday to critique whether it fits?"
+          "Before looking ahead today, Priya, how have all three clinics really found reliability over the past month — any bumps or tickets we missed?",
+          "Thank you for raising Branch 2 straight away — that is completely on us, zero excuses. I will personally check the missed audio ticket today and send you a confirmed update by 4pm tomorrow. Fair?",
+          "Now Branch 2 is owned: our team noticed staff still dial Tuesday patient reminders manually. Could you and your head nurse spare twenty minutes next Tuesday or Thursday to look at a rough draft for automated recalls and tell us honestly if it fits?"
         ],
-        "sample60SecDebriefPass": "Score: 91% (Distinction · Ready to Lead). Strength: Checking clinic health first and owning the Branch 2 fix personally unlocked genuine enthusiasm for the recall critique. One Focused Adjustment: Recap both dates side by side in your closing line so nothing gets lost between support and growth. Try saying: Tomorrow 4pm for Branch 2 status, and Thursday 11am with your head nurse for the recall critique."
+        "sample60SecDebriefPass": "Score: 91% (Pass · Distinction). What worked: Checking clinic health first and owning the Branch 2 fix personally earned quick trust and made Priya keen to review the Tuesday recall idea. One thing to improve: Repeat both times cleanly together at the end so nothing blurs together. Try saying: Tomorrow 4pm for Branch 2 status, and Thursday 11am with your head nurse."
       }
     },
     {
@@ -894,11 +893,11 @@
         "stars": "★★"
       },
       "titleCategoryDirection": {
-        "title": "Resolving a Client Overlap Conflict with a Referral Partner",
+        "title": "Sorting Out a Client Overlap With a Referral Partner",
         "category": "Customer Relations",
         "direction": "inbound",
         "difficulty": "Intermediate",
-        "recommendedDurationMinutes": 5,
+        "recommendedDurationMinutes": 6,
         "mockCompanyRef": "MC-MERIDIAN-ADVISORY"
       },
       "linkedMethodologies": [
@@ -912,25 +911,25 @@
           {
             "speakerId": "graham_reid",
             "name": "Graham Reid",
-            "role": "Managing Director, Meridian Dental Advisory (four year Cedar Clinic adviser)",
+            "role": "Managing Director, Meridian Dental Advisory (advised Cedar Clinic for four years)",
             "archetypeId": "ARCH-PROTECTIVE-PARTNER",
-            "voiceTone": "Candid, firm, initially sharp peer voice protecting his advisory team; softens noticeably under fast honesty."
+            "voiceTone": "Straight talking, firm partner protecting his advisers; softens fast once met with honesty and fairness."
           }
         ]
       },
       "learnerPublicBriefing": {
-        "objective": "Defuse a tense referral partner overlap conflict calmly without defensiveness. Disclose Tuesday's inbound enquiry honestly, pause unilateral outreach immediately, register Cedar Clinic fairly under Meridian's partner record, and align a coordinated discovery opening.",
-        "whatYouKnow": "Graham calls unexpectedly after seeing an ANASORT rep engage with Cedar Clinic on LinkedIn — a client Meridian has advised for four years. Internal check shows ANASORT's inbound desk received a Tuesday website form from Cedar, with zero quote sent.",
-        "targetDurationMinutes": 5,
+        "objective": "Calm down an upset referral partner who thinks your sales team tried to go around him with one of his long term clients. Stay completely honest and calm. Tell him straight about Tuesday's website enquiry form (confirming zero quote was sent), pause direct outreach right away, register the client properly under Meridian's partner account, and invite a joint opening call.",
+        "whatYouKnow": "Graham calls unexpectedly after spotting an ANASORT rep commenting on Cedar Clinic's LinkedIn posts — a clinic Meridian has advised for four years. Your CRM shows Cedar filled out a website form on Tuesday, with zero quote sent.",
+        "targetDurationMinutes": 6,
         "passmark": 75
       },
       "aiPrivateDossier": {
-        "trueSituation": "Graham's core worry is looking careless to his advisers and losing credit if ANASORT goes straight around them. Zero hostility remains once transparency, pause, and joint discovery are offered honestly.",
-        "winCondition": "Full honesty upfront (inbound form yes, quote no), zero blame shifting, immediate outreach pause, formal partner registration, joint discovery invite, 24 hour written confirmation."
+        "trueSituation": "Graham mainly fears looking foolish in front of his team and losing referral credit if ANASORT sells directly behind his back. He cools down fast once facts are shared openly, outreach stops, and joint discovery is agreed.",
+        "winCondition": "Stays calm without defending blindly, shares Tuesday's website form facts openly, stops solo outreach immediately, registers Cedar under Meridian, and plans a joint intro call."
       },
       "openingLineAndFirstTurnIntent": {
-        "openingLine": "I just saw on LinkedIn that one of your reps commented on Cedar Clinic's post. We have advised Cedar for four years and planned to introduce you next week. Are you going straight around us?",
-        "intent": "Tests fast peer transparency, non defensive calming, and structured partner attribution under accusation."
+        "openingLine": "We need to talk right away. My adviser just spotted your rep contacting Cedar Clinic on LinkedIn — we have advised Cedar for four years! Are you trying to go straight behind our back?",
+        "intent": "Tests calm honesty, fast transparency, and partner trust protection under sudden heat."
       },
       "startingPostureAndStateMachine": {
         "startingLevel": 4,
@@ -942,40 +941,40 @@
       "resistanceLadderAndTriggerLines": [
         {
           "tier": 1,
-          "trigger": "Learner blames the inbound team or hides Tuesday's form submission.",
-          "line": "Do not spin me — tell me plainly whether your team has already spoken with Cedar or sent pricing."
+          "trigger": "Caller gets defensive or blames Cedar Clinic for contacting ANASORT first.",
+          "line": "Do not blame the clinic! We brought you opportunities in good faith — either protect partners or we stop referring."
         },
         {
           "tier": 2,
-          "trigger": "Learner claims web form gives ANASORT sole unshared ownership.",
-          "line": "If a four year client relationship means zero protection here, my advisers will stop introducing accounts immediately."
+          "trigger": "Caller hides Tuesday's website form or pretends nobody touched Cedar.",
+          "line": "I am literally looking at the message on LinkedIn right now. Give me straight facts, not excuses."
         },
         {
           "tier": 3,
-          "trigger": "Learner offers vague verbal promises without pausing outreach or registering deal.",
-          "line": "Words are easy, yet I need clear written rules before my team steps into any room with you."
+          "trigger": "Caller asks to keep calling Cedar alone just to move quickly.",
+          "line": "No chance. You do not bypass the team who spent four years building that relationship."
         }
       ],
       "informationGates": [
         {
           "gateId": "G-C08-L2-01",
           "gateType": "trust_and_ownership_gate",
-          "secretFact": "Graham admits his advisers feared looking uncoordinated and immediately softens once zero quote + Tuesday form facts are shared openly.",
-          "unlockCondition": "Learner welcomes direct call, discloses Tuesday's inbound form cleanly, and confirms zero pricing or quote went out.",
-          "lockedHintFreeResponse": "My team has worked too hard on Cedar for mixed signals."
+          "secretFact": "Graham mainly feared his advisers looking uncoordinated and softens straight away once zero quote and Tuesday form facts are shared openly.",
+          "unlockCondition": "Caller apologises calmly for the overlap shock, confirms Tuesday's website form openly, and proves zero quote was sent.",
+          "lockedHintFreeResponse": "My team just felt blindsided seeing a direct outreach message."
         },
         {
           "gateId": "G-C08-L2-02",
           "gateType": "approval_mechanics_gate",
-          "secretFact": "Agrees to co introduce Cedar formally and join opening discovery once outreach is paused and deal registered under Meridian.",
-          "unlockCondition": "Learner explicitly pauses direct outreach, offers formal partner registration, and invites Graham into joint discovery opening.",
-          "lockedHintFreeResponse": "How exactly do we stop this happening again?"
+          "secretFact": "Graham gladly agrees to introduce Cedar formally on a joint discovery call once solo outreach stops and the deal is logged under Meridian.",
+          "unlockCondition": "Caller commits to pausing solo outreach today, logging Cedar cleanly under Meridian's partner account, and aligning a joint client message.",
+          "lockedHintFreeResponse": "Fair credit and joint intros keep everything smooth with the client."
         }
       ],
       "conditionsForSuccessAndEndStates": {
-        "winEndState": "Graham accepts registration and coordinated discovery plan warmly, agreeing to share a brief introduction email within 24 hours.",
-        "partialEndState": "Honest disclosure defuses tension yet skips formal registration or 24 hour recap.",
-        "failEndState": "Hides Tuesday enquiry (CAP-ETHICS-LYING), blames colleagues, or insists web form erases partner credit."
+        "winEndState": "Graham cools down completely, confirms partner registration on Cedar Clinic, and arranges a joint three way intro call next week.",
+        "partialEndState": "Shares the facts honestly yet forgets to pause solo outreach or skip partner deal registration.",
+        "failEndState": "Argues defensively, hides the LinkedIn/form history, or refuses to stop solo outreach."
       },
       "rubricCriteriaAndFloors": {
         "overallPassmark": 75,
@@ -985,34 +984,34 @@
         ],
         "criteria": [
           {
-            "name": "Calm Deescalation and Trust Ownership",
+            "name": "Staying Calm and Owning the Overlap",
             "weight": 20,
             "minimumCriterionFloor": 60,
-            "measures": "Welcoming direct challenge calmly without defensiveness, blame shifting, or excusing the rep."
+            "measures": "Welcoming Graham's call calmly without snapping back or blaming the client or partner."
           },
           {
-            "name": "Transparent Factual Disclosure",
+            "name": "Sharing All Facts Honestly",
             "weight": 25,
             "minimumCriterionFloor": 60,
-            "measures": "Sharing Tuesday's inbound form enquiry honestly and clarifying immediately that zero quote or pricing went out."
+            "measures": "Explaining clearly about Tuesday's website form while confirming honestly that zero quote was sent."
           },
           {
-            "name": "Fair Deal Protection and Pause Commitment",
+            "name": "Stopping Solo Outreach and Logging Partner Credit",
             "weight": 25,
             "minimumCriterionFloor": 60,
-            "measures": "Pausing unilateral outreach immediately and registering Cedar Clinic cleanly under the partner's record."
+            "measures": "Pausing direct outreach immediately and registering Cedar Clinic cleanly under Meridian's partner record."
           },
           {
-            "name": "Coordinated Client Experience (LEER-SUP-02)",
+            "name": "Agreeing a Clean Joint Message (LEER-SUP-02)",
             "weight": 20,
             "minimumCriterionFloor": null,
-            "measures": "Inviting partner into the discovery opening so the client sees one aligned team and unified messaging (LEER Instructional Design Recommendation)."
+            "measures": "Making sure both Meridian and ANASORT look united and helpful in front of Cedar Clinic (LEER Instructional Design Recommendation)."
           },
           {
-            "name": "Executive Precision and Written Follow Through",
+            "name": "Following Up Clearly in Writing",
             "weight": 10,
             "minimumCriterionFloor": null,
-            "measures": "Closing with clear owners, 48 hour response rule, and written confirmation summary."
+            "measures": "Confirming the partner registration and joint call dates clearly by email straight after hanging up."
           }
         ]
       },
@@ -1023,11 +1022,11 @@
       },
       "sampleGoldResponsesAnd60SecDebrief": {
         "goldTurns": [
-          "Thank you for calling me straight away instead of assuming the worst, Graham. To be 100% transparent: our inbound desk did receive a website form from Cedar on Tuesday, though zero quote or pricing has gone out.",
-          "Because your relationship clearly runs deep, I am pausing all direct outreach right now and registering Cedar under Meridian's partner record so your team receives full credit.",
-          "Let us draft one shared note today so Cedar sees one aligned team, and I would love you joining our discovery opening. I will email written confirmation plus the 48 hour SLA inside 24 hours — sound fair?"
+          "Thank you for ringing straight away, Graham — I completely understand why that looked concerning, and we never want to step around Meridian. Full honesty: Cedar submitted a website form on Tuesday and one rep engaged on LinkedIn, though zero pricing or quotes went out.",
+          "Here is what I am doing right now: pausing all direct outreach today, registering Cedar Clinic under Meridian's partner credit in our CRM, and confirming both steps in an email to you within ten minutes.",
+          "With Meridian protected properly, how would you like us to reply together so Cedar feels supported by both of us — shall we book a three way intro call next Tuesday?"
         ],
-        "sample60SecDebriefPass": "Score: 93% (Distinction · Ready to Lead). Strength: Full disclosure of Tuesday's inbound form paired with zero blame immediately flipped Graham from protective anger to active partnership. One Focused Adjustment: Agree a single LinkedIn engagement etiquette line so advisers know how both teams tag prospects publicly going forward. Try saying: I will also share a quick partner coordination note internally so nobody comments solo."
+        "sample60SecDebriefPass": "Score: 93% (Pass · Distinction). What worked: Sharing Tuesday's website form openly, halting solo outreach straight away, and protecting Meridian's deal credit turned conflict into a joint intro call in minutes. One thing to improve: Check which specific adviser at Meridian manages Cedar so they receive the confirmation email too. Try saying: Shall I copy your Cedar adviser onto that email?"
       }
     }
   ]

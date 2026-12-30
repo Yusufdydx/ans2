@@ -4,16 +4,16 @@
   "title": "Professional Sales Certification & Capstone",
   "certificationTier": "Certification 4 · LEER Certified Sales and Business Development Professional",
   "version": "1.0",
-  "objective": "Assess and certify learners' ability to independently execute the complete B2B sales and business development cycle — from market research and multichannel outreach through discovery, objection handling, commercial negotiation, CRM forecasting, account retention, sales playbooks, and simulated multi persona capstone evaluation.",
+  "objective": "Assess and certify learners' ability to independently execute the complete B2B sales and business development cycle. From market research and multichannel outreach through discovery, objection handling, commercial negotiation, CRM forecasting, account retention, sales playbooks, and simulated multi persona capstone evaluation.",
   "lessons": [
     {
       "lessonNumber": 1,
       "title": "Market Research & Prospecting Assessment",
       "estimatedReadMinutes": 19,
-      "learningObjective": "Demonstrate independent mastery of B2B industry selection, Ideal Customer Profile design, stakeholder mapping, contact data verification, and sales playbook documentation ready for capstone evaluation.",
+      "learningObjective": "Demonstrate independent mastery of B2B industry selection, Ideal Customer Profile design, decision maker mapping, contact data verification, and sales playbook documentation ready for capstone evaluation.",
       "expectedOutcomes": [
         "Build a structured Ideal Customer Profile grounded in verified operational triggers and explicit disqualifiers.",
-        "Research ten to twenty target organisations using public evidence and map key buying committee roles.",
+        "Research ten to twenty target organisations using public evidence and map key buying group roles.",
         "Compile a clean, verified prospect database free of bounces, stale titles, or unverified shortcuts.",
         "Document market research standards inside the opening three sections of a digital sales playbook."
       ],
@@ -131,10 +131,10 @@
         {
           "partLabel": "Part 1 of 4",
           "h2": "Why certification rewards proof over attendance",
-          "whyItMatters": "Employers rarely ask how many videos a candidate watched; they inspect what clean work you can produce independently.",
+          "whyItMatters": "Employers rarely ask how many videos a candidate watched. They inspect what clean work you can produce independently.",
           "paragraphs": [
-            "In RAIN Group's guide Your Guide to Creating a Sales Playbook, global research reveals that 84% of sellers have attended sales training workshops — yet effectiveness varies enormously. Top Performing Sellers are far more likely to report truly effective training (71% versus only 45% for The Rest), driving an average proposed deal win rate 11 percentage points higher.",
-            "That is why Course 09 shifts strictly to assessment driven certification. You already hold the theory from Courses 01 through 08; now you prove you can assemble clean research, run realistic conversations, defend commercial margins, update CRM records accurately, and execute a full simulated sales project from zero."
+            "In Your Guide to Creating a Sales Playbook, RAIN Group notes that while most sellers have sat through workshops, results vary widely. Top performers are far more likely to get effective training—lifting their proposed deal win rates substantially ahead of peers.",
+            "That is why Course 09 shifts strictly to assessment driven certification. You already hold the theory from Courses 01 through 08. Now you prove you can assemble clean research, run realistic conversations, defend commercial margins, update CRM records accurately, and execute a full simulated sales project from zero."
           ],
           "visual": {
             "type": "barChart",
@@ -178,8 +178,8 @@
           "h2": "Documenting research inside a real Sales Playbook",
           "whyItMatters": "Codifying what top performers inspect turns personal intuition into a repeatable standard anyone on the team can follow.",
           "paragraphs": [
-            "RAIN Group defines a sales playbook as a comprehensive, living single source of truth outlining methodology, best practices, tools, and proven strategies. Remember the five core benefits: consistent processes, faster onboarding for new hires, stronger performance, better buyer experiences, and cleaner data driven decisions.",
-            "Your Market Research & Prospecting Assessment populates the exact opening three sections of RAIN Group's Sales Playbook Template: Company Overview and Value Proposition (mission, market context, value case, target market), Ideal Customer Profiles (industry, size, key decision makers, common pain points, explicit exclusions), and Competitive Intelligence (main rivals, strengths, weaknesses, and clear differentiation)."
+            "RAIN Group defines a sales playbook as one clear, living guide covering your sales steps, best habits, tools, and proven plays. A good playbook delivers five benefits: steady team habits, faster onboarding for new hires, stronger win rates, smoother buyer experiences, and cleaner tracking.",
+            "Your Market Research assessment fills in the first three parts of RAIN Group's Sales Playbook Template. First comes Company Overview and Value (what you solve and who you serve). Second comes Ideal Customer Profiles (industry, size, key buyers, common headaches, and clear exclusions). Third comes Competitor Notes (top rivals, strengths, weak spots, and how you stand out)."
           ],
           "visual": {
             "type": "table",
@@ -222,7 +222,7 @@
           "whyItMatters": "One clean column structure lets your outreach, CRM import, and manager review run seamlessly with zero cleanup rework.",
           "paragraphs": [
             "Remember the rule from Course 02 and Course 07: store one fact per column, format dates consistently, never merge table cells, and record the exact public source where you verified every business contact. Avoid personal mobile scraping or borrowed lists from prior employers — ethical sourcing protects both brand trust and legal compliance.",
-            "Include these twelve clean columns in your deliverable spreadsheet: Account Name, Sector, Branch/Employee Count, City/Region, ICP Fit Rating (A/B/Disqualified), Public Trigger Signal, Trigger Date, Primary Contact Name & Title, Decision Role (Approver / Business Driver / Evaluator), Secondary Stakeholder, Verified Work Email or Channel, and Verification Source & Date."
+            "Include these twelve clean columns in your deliverable spreadsheet: Account Name, Sector, Branch/Employee Count, City/Region, ICP Fit Rating (A/B/Disqualified), Public Trigger Signal, Trigger Date, Primary Contact Name & Title, Decision Role (Approver / Business Driver / Evaluator), Secondary decision maker, Verified Work Email or Channel, and Verification Source & Date."
           ],
           "visual": {
             "type": "flow",
@@ -265,7 +265,7 @@
           "whyItMatters": "Knowing the exact pass bar removes guesswork and teaches you how sales managers audit pipeline research.",
           "paragraphs": [
             "Every Course 09 practical deliverable is assessed across three clear tiers: Not Yet Ready (gaps creating compliance, accuracy, or focus risk), Competent (clean, repeatable work ready for live selling with normal coaching), and Distinction (sharp commercial judgement strong enough to become a team template).",
-            "Remember the ANASORT capstone context: never assume every clinic or service company definitely suffers missed enquiries. Your research notes should label public clues carefully as hypotheses to verify politely during discovery rather than guaranteed facts."
+            "Remember the ANASORT capstone context: never assume every clinic or service company definitely suffers missed enquiries. Your research notes should label public clues carefully as early guesses to verify politely during discovery rather than guaranteed facts."
           ],
           "visual": {
             "type": "impactBoard",
@@ -364,7 +364,7 @@
         "steps": [
           "Complete Sections 1, 2, and 3 of RAIN Group's Sales Playbook Template (value proposition, two ICPs with disqualifiers, two main competitors).",
           "Build a flat twelve column spreadsheet containing fifteen to twenty verified target organisations and two named decision roles per account.",
-          "Attach a dated public trigger signal and one neutral discovery hypothesis (never an assumed crisis) to every row.",
+          "Attach a dated public trigger signal and one neutral discovery early guess (never an assumed crisis) to every row.",
           "Include an explicit Disqualified tab holding three researched businesses you chose NOT to pursue and explaining why.",
           "Run a final ethics check confirming 100% public, lawful sources with zero generic scraped blasts."
         ],
@@ -372,62 +372,62 @@
       },
       "knowledgeCheck": [
         {
-          "question": "According to RAIN Group research, how much higher is the average win rate on proposed sales for sellers receiving effective training?",
+          "question": "Why does Course 09 shift from reading lessons into hands on practical assessments?",
           "options": [
-            "2 percentage points",
-            "35 percentage points",
-            "No measurable difference",
-            "11 percentage points"
+            "Training workshops rarely affect deal win rates",
+            "Course 09 removes CRM and research checks completely",
+            "Buyers ignore research once you know software pricing",
+            "True mastery means proving skills live, not just reading"
           ],
           "correctIndex": 3,
-          "explanation": "71% of Top Performers rate training extremely/very effective (vs 45% of The Rest), yielding an average win rate 11 percentage points higher."
+          "explanation": "Reading theory alone is not enough—effective, practised training lifts real proposed deal win rates by 11 percentage points."
         },
         {
-          "question": "Why should a researched prospect database include an explicit Disqualified tab or exclusion criteria?",
+          "question": "Why must a researched prospect list include a clear Disqualified tab or exclusion notes?",
           "options": [
-            "To conceal missed outbound call targets from evaluators.",
-            "Because sales leaders prohibit targeting multi site firms.",
-            "To prove disciplined ICP judgement and protect selling hours.",
-            "To inflate total spreadsheet row counts inside assessments."
-          ],
-          "correctIndex": 2,
-          "explanation": "Knowing clearly who NOT to pursue is a core hallmark of professional B2B targeting."
-        },
-        {
-          "question": "How should a candidate phrase a public trigger such as a clinic hiring an evening receptionist inside research notes?",
-          "options": [
-            "As blunt criticism highlighting weak clinic administration.",
-            "As a neutral hypothesis worth testing politely in discovery.",
-            "Left blank entirely until after sending a formal quotation.",
-            "As a guaranteed crisis demanding an immediate product buy."
+            "Sales leaders forbid targeting multi branch companies",
+            "It shows honest judgement and saves selling hours",
+            "It makes spreadsheets look bigger for grading",
+            "It hides missed cold call targets from evaluators"
           ],
           "correctIndex": 1,
-          "explanation": "Signals suggest possibility, never proof — honest hypotheses keep outreach respectful and accurate."
+          "explanation": "Spotting poor fits early proves real discipline—so you do not waste weeks chasing clinics that do not need or cannot afford help."
         },
         {
-          "question": "Which item must accompany every business contact inside a certified capstone database?",
+          "question": "When you spot a public clue—like a clinic hiring an evening receptionist—how should your notes phrase it?",
           "options": [
-            "Guessed mailbox password for test outreach",
-            "Private home address and personal postcode",
-            "Public verification source and date checked",
-            "Copied CRM notes from a previous employer"
+            "As proof they urgently need to buy right today",
+            "As harsh criticism of sloppy clinic management",
+            "As a polite idea to test gently during discovery",
+            "Left blank completely until after sending quotes"
           ],
           "correctIndex": 2,
-          "explanation": "Logging clean public sources and check dates ensures legal compliance, freshness, and auditability."
+          "explanation": "Public clues are starting ideas, never proven facts—test them politely as open questions on the call."
         },
         {
-          "question": "Which three Sales Playbook Template sections map directly onto Market Research & Prospecting?",
+          "question": "What proof must sit beside every verified business contact in your capstone list?",
           "options": [
-            "Company overview, ICPs, and competitive intelligence",
-            "Pricing rebates, bonuses, and annual leave policies",
-            "Office events, chat emojis, and brand signatures",
-            "Historical invoices, disputes, and building leases"
+            "The public source and date you checked it",
+            "A guessed email password for test outreach",
+            "Their private home address and postcode",
+            "Copied CRM notes from a previous employer"
           ],
           "correctIndex": 0,
-          "explanation": "Sections 1 to 3 of RAIN Group's Sales Playbook Template establish clear market, ICP, and competitor foundations."
+          "explanation": "Recording the exact public link and verification date proves contacts were collected lawfully and accurately."
+        },
+        {
+          "question": "Which three Sales Playbook sections match Assessment 1 (Market Research & Prospecting)?",
+          "options": [
+            "Office parties, chat emojis, and email signatures",
+            "Past invoices, disputes, and building leases",
+            "Staff bonuses, rebates, and holiday schedules",
+            "Company value, ideal customers, and competitor notes"
+          ],
+          "correctIndex": 3,
+          "explanation": "Research starts with knowing your own value case, defining ideal fit vs poor fit buyers, and mapping competitors cleanly."
         }
       ],
-      "summary": "Assessment 1 verifies that your commercial execution starts on solid ground: clean ethics, sharp Ideal Customer Profiles, explicit disqualifiers, verified multi role stakeholder maps, and repeatable documentation inside a living sales playbook."
+      "summary": "Assessment 1 verifies that your commercial execution starts on solid ground: clean ethics, sharp Ideal Customer Profiles, explicit disqualifiers, verified multi role decision maker maps, and repeatable documentation inside a living sales playbook."
     },
     {
       "lessonNumber": 2,
@@ -560,7 +560,7 @@
         {
           "partLabel": "Part 1 of 4",
           "h2": "Evaluating your complete multichannel outreach kit",
-          "whyItMatters": "Prospects rarely read one message in isolation; consistent tone across phone, email, and LinkedIn builds quiet credibility.",
+          "whyItMatters": "Prospects rarely read one message in isolation. Consistent tone across phone, email, and LinkedIn builds quiet credibility.",
           "paragraphs": [
             "Assessment 2 inspects four written pieces side by side: a concise prospecting strategy naming target channel timing, a natural thirty second cold call opener that requests permission before talking, a short mobile friendly cold email anchored to one verified public trigger, and a non pitchy LinkedIn connection or introduction note.",
             "Every single asset must avoid fake urgency, generic flattery, and product brochure dumps. Check coherence: if your LinkedIn note mentions branch expansion, your follow up call and email should echo that same honest observation cleanly instead of sounding like three disconnected robots."
@@ -608,10 +608,10 @@
         {
           "partLabel": "Part 2 of 4",
           "h2": "Leading structured discovery, SPIN questioning, and qualification",
-          "whyItMatters": "Today's B2B deals average 13 stakeholders, with 77% of buyers calling buying very complex — shallow discovery loses to no decision.",
+          "whyItMatters": "Today's B2B deals average 13 decision makers, with 77% of buyers calling buying very complex — shallow discovery loses to no decision.",
           "paragraphs": [
             "During your simulated discovery conversation, evaluators score five concrete habits: setting a collaborative agenda in thirty seconds, balancing open listening against advocacy (aiming for the buyer speaking more than half the time), layering Situation, Problem, Implication, and Need payoff (SPIN) questions naturally, checking qualification honestly across BANT (Budget, Authority, Need, Timeline) or FAINT, and securing a clear mutually agreed next step.",
-            "Remember the golden balance when qualifying: never bark budget demands in minute two. Earn the right to discuss funds, timing, and wider stakeholders only after the buyer themselves names a meaningful operational gap worth solving."
+            "Remember the golden balance when qualifying: never bark budget demands in minute two. Earn the right to discuss funds, timing, and wider decision makers only after the buyer themselves names a meaningful operational gap worth solving."
           ],
           "visual": {
             "type": "triad",
@@ -641,7 +641,7 @@
         {
           "partLabel": "Part 3 of 4",
           "h2": "Practice makes revenue: AI coaching and safe roleplay sprints",
-          "whyItMatters": "There are no second chances with high stakes buyers; rehearsal turns fragile theory into calm instinct.",
+          "whyItMatters": "There are no second chances with high stakes buyers. Rehearsal turns fragile theory into calm instinct.",
           "paragraphs": [
             "RAIN Group's The AI Sales Coaching Revolution highlights a striking gap: Top Performing teams are 51% more likely to maintain regular coaching, yet less than 8% of a manager's week goes to coaching, and only 49% of average managers feel confident coaching (versus 82% of Top Performers). Leading organisations close that gap with structured practice — 56% with highly effective training use online roleplays or simulations, and 44% rely on online coaching.",
             "Apply the exact 15 minute, 3 times per week practice habit from RAIN Group's AI Sales Coaching & Roleplay Checklist (or practise live with a peer acting as buyer). Focus on one skill per sprint — just like Ana in the guide, whose discovery simulation jumped from 68% on attempt one to 91% by attempt three. Always keep simulations grounded in your real buyer personas, never robotic off the shelf scripts."
@@ -684,7 +684,7 @@
           "h2": "Documenting crisp discovery findings for buyers and colleagues",
           "whyItMatters": "Clean post call notes stop buyers from ever repeating themselves and anchor every future proposal to confirmed truth.",
           "paragraphs": [
-            "Close Assessment 2 by submitting a one page discovery recap showing five clear blocks: Confirmed Buyer Situation & Channels, Explicitly Stated Pain & Quantified Impact Hypotheses, Buying Committee Roles (Approver, Business Driver, Champion, Evaluator), Qualification Status (FAINT/BANT gaps labelled honestly as Unknown rather than invented), and Mutually Agreed Next Step with owner and date.",
+            "Close Assessment 2 by submitting a one page discovery recap showing five clear blocks: Confirmed Buyer Situation & Channels, Explicitly Stated Pain & Quantified Impact early guesses, buying group Roles (Approver, Business Driver, Champion, Evaluator), Qualification Status (FAINT/BANT gaps labelled honestly as Unknown rather than invented), and Mutually Agreed Next Step with owner and date.",
             "Adopt the 60 Second Feedback protocol from RAIN Group's Playbook Guide right after every practice call: name exactly one playbook aligned strength you executed cleanly and one specific behaviour to sharpen on the very next round. Small rapid loops beat vague annual appraisals."
           ],
           "comparison": {
@@ -750,59 +750,59 @@
       },
       "knowledgeCheck": [
         {
-          "question": "According to Forrester and Gartner research cited in The AI Sales Coaching Revolution, roughly how many stakeholders join an average B2B purchase today?",
+          "question": "Why do modern B2B deals require strong discovery and relationship skills across more people?",
           "options": [
-            "5 stakeholders",
-            "2 stakeholders",
-            "30 stakeholders",
-            "13 stakeholders"
-          ],
-          "correctIndex": 3,
-          "explanation": "Average B2B buying committees now span 13 stakeholders across departments, with 77% calling the process very complex."
-        },
-        {
-          "question": "Less than what share of a typical sales manager's workload is actually spent coaching sellers?",
-          "options": [
-            "Roughly 35%",
-            "Around 70%+",
-            "Less than 8%",
-            "Roughly 50%"
-          ],
-          "correctIndex": 2,
-          "explanation": "Top performing teams are 51% more likely to coach regularly, yet managers devote under 8% of their workload to coaching — creating a major practice gap."
-        },
-        {
-          "question": "What is the recommended cadence in RAIN Group's AI Coaching & Roleplay Checklist for building conversational skill habits safely?",
-          "options": [
-            "15 minute sessions roughly three times weekly on one skill.",
-            "One full six hour annual classroom lecture with no drills.",
-            "Memorising ten page rigid word for word discovery scripts.",
-            "Practising exclusively live on flagship executive accounts."
-          ],
-          "correctIndex": 0,
-          "explanation": "Short, spaced, single skill practice sprints build calm instinct without overwhelming sellers."
-        },
-        {
-          "question": "In discovery assessment, what makes asking about budget immediately in minute two fail competency standards?",
-          "options": [
-            "Financial budgets hold zero relevance in B2B conversations.",
-            "It feels transactional before uncovering any need worth funding.",
-            "Only qualified finance directors may raise pricing topics.",
-            "Commercial proposals should stay completely free of charge."
+            "Buyers skip discovery completely when reading emails",
+            "A dozen or more decision makers often join each purchase",
+            "Contracts automatically renew with no internal reviews",
+            "Only one junior manager checks software tools alone"
           ],
           "correctIndex": 1,
-          "explanation": "Earn the right to qualify funding, authority, and urgency after the buyer confirms meaningful operational friction."
+          "explanation": "Research cited by RAIN Group shows around 13 people are commonly involved across modern B2B purchases—making clear alignment essential."
         },
         {
-          "question": "How does the 60 Second Feedback protocol sharpen post roleplay debriefs?",
+          "question": "Why is short, frequent roleplay practice so valuable for building sales confidence?",
           "options": [
-            "Reading generic sales textbook chapters aloud uninterrupted.",
-            "Skipping post roleplay critique entirely to save minutes.",
-            "Highlighting one clear strength and one next round improvement.",
-            "Listing fifteen separate conversational flaws all at once."
+            "Most managers spend very little time coaching each week",
+            "Practising on top flagship accounts carries zero risk",
+            "Buyers love hearing sellers read ten page scripts",
+            "One long annual lecture builds permanent phone skills"
+          ],
+          "correctIndex": 0,
+          "explanation": "Managers spend less than 8% of their week coaching—so short 15 minute roleplay sprints three times a week build real fluency fast."
+        },
+        {
+          "question": "What is the smart practice routine from RAIN Group's Roleplay Checklist?",
+          "options": [
+            "One six hour yearly lecture with no live practice",
+            "Memorising ten page rigid word for word scripts",
+            "Practising strictly on real flagship customer calls",
+            "15 minute sprints three times a week on one skill"
+          ],
+          "correctIndex": 3,
+          "explanation": "Short, frequent sprints focused on one habit at a time build real confidence rapidly without feeling overwhelming."
+        },
+        {
+          "question": "Why does demanding budget numbers in minute two of a discovery call hurt your score?",
+          "options": [
+            "Only qualified accountants may ask about pricing",
+            "Software proposals should always be offered for free",
+            "It feels pushy before uncovering any need worth paying for",
+            "Money budgets never matter in business software sales"
           ],
           "correctIndex": 2,
-          "explanation": "Targeted, actionable feedback lets the learner immediately test one clear upgrade on their very next repetition."
+          "explanation": "Earn the right to check budget and timing only after the buyer shares a genuine operational pain or goal worth solving."
+        },
+        {
+          "question": "How does the 60 Second Feedback method make post practice debriefs stick?",
+          "options": [
+            "List fifteen separate flaws all at once",
+            "Read long textbook chapters out loud uninterrupted",
+            "Skip feedback completely to move faster",
+            "Name one clear strength and one habit to sharpen next"
+          ],
+          "correctIndex": 3,
+          "explanation": "Highlighting one thing done well plus one focused tweak makes the very next practice round noticeably sharper."
         }
       ],
       "summary": "Assessment 2 certifies that your preparation translates into real, human conversations. Combining disciplined multichannel outreach, calm SPIN discovery, honest qualification, clean written recaps, and repeated simulation practice builds the poise needed when real buyers only give you one shot."
@@ -940,7 +940,7 @@
           "h2": "Handling objections across the full buying committee",
           "whyItMatters": "One generic comeback fails when Finance worries about ROI, IT worries about data risk, and Operations worries about staff overload.",
           "paragraphs": [
-            "Drawing straight from RAIN Group's The AI Sales Coaching Revolution multi persona guidance (pp. 13–15), map four to six high priority personas across any deal and prepare targeted proof for each: Finance demands ROI and payback clarity, Security/IT scrutinises data protocols and access controls, Operations evaluates rollout effort and staff adoption, and Procurement tests price competitiveness and contract flexibility.",
+            "Drawing straight from RAIN Group's The AI Sales Coaching Revolution multi persona guidance (pp. 13–15), map four to six high priority personas across any deal and prepare targeted proof for each: Finance demands ROI and payback clarity, Security/IT scrutinises data protocols and access controls, Operations evaluates rollout effort and staff adoption, and purchasing tests price competitiveness and contract flexibility.",
             "Always run the calm four step objection sequence from Course 05: Listen without sighing or interrupting, Understand by restating and asking What else, Respond concisely to the real root concern (Need, Urgency, Trust, or Money), and Confirm explicitly that no hidden objection still lingers underneath."
           ],
           "visual": {
@@ -978,7 +978,7 @@
           "h2": "Presenting a tailored value case and scope protected proposal",
           "whyItMatters": "Vague one page lump sum quotes invite costly scope creep and erode trust inside the first fortnight after kickoff.",
           "paragraphs": [
-            "Your Assessment 3 presentation must follow RAIN Group's five step Convincing Story arc — Change Is Undeniable, Success vs Failure, Tantalising Opportunity, Breakthrough Approach, and It Will Work — aiming explicitly for Learn, Feel, and Do outcomes. Never read bullet dense slides word for word; invite reactions every few minutes so executives feel like co authors.",
+            "Your Assessment 3 presentation must follow RAIN Group's five step Convincing Story arc — Change Is Undeniable, Success vs Failure, Tantalising Opportunity, Breakthrough Approach, and It Will Work — aiming explicitly for Learn, Feel, and Do outcomes. Never read bullet dense slides word for word. Invite reactions every few minutes so executives feel like co authors.",
             "Follow immediately with a tidy, decision ready commercial proposal and quotation containing seven mandatory blocks: Executive Summary (quoting the buyer's exact priorities), Recommended Scope & Phased Timeline, Explicit Inclusions, Explicit Exclusions & Optional Add ons, Transparent Pricing & Payment Milestones, Simple ROI Assumptions Table (clearly labelled for buyer verification), and Clear Next Step & Signature Block."
           ],
           "visual": {
@@ -1051,7 +1051,7 @@
           "h2": "Assessment 3 grading rubric & playbook assets",
           "whyItMatters": "Your finished proposal, objection sheet, and trade sheet double as Sections 4 to 7 of your personal Sales Playbook.",
           "paragraphs": [
-            "Evaluators review both live simulation poise and written commercial precision. A persuasive slide deck paired with a sloppy lump sum quote fails competency; similarly, airtight terms delivered defensively during buyer pushback require a second practice attempt.",
+            "Evaluators review both live simulation poise and written commercial precision. A persuasive slide deck paired with a sloppy lump sum quote fails competency. Similarly, airtight terms delivered defensively during buyer pushback require a second practice attempt.",
             "Use the rubric below alongside RAIN Group's Sales Playbook Template Sections 4 through 7 (Customer Needs, Product/Service Info, Sales Process/Stage Checklists, and Core Commercial Templates) to keep your entire portfolio crisp and employer ready."
           ],
           "visual": {
@@ -1120,7 +1120,7 @@
         "title": "Complete Capstone Deliverable 3: Commercial Engagement Pack",
         "prompt": "Build the full commercial engagement suite for one qualified target opportunity carried forward from Assessment 2.",
         "steps": [
-          "Write a one page Customer Specific Value Proposition passing Resonate, Differentiate, and Substantiate tests.",
+          "Write a one page Customer Specific Value Proposition passing Resonate, Differentiate, and back up with proof tests.",
           "Prepare an eight slide Convincing Story presentation outline including planned interactive pause questions.",
           "Draft a clean commercial proposal and quotation PDF featuring explicit inclusions, exclusions, assumptions, payment milestones, and validity date.",
           "Complete a private one page Negotiation Prep Sheet (target, walk away floor, four give and get trades, answers to three persona objections).",
@@ -1130,59 +1130,59 @@
       },
       "knowledgeCheck": [
         {
-          "question": "When a buyer says a rival's proposal is 15% cheaper, what should a certified seller verify first before changing price?",
+          "question": "When a buyer says a competitor's quote is 15% cheaper, what should you check first before lowering price?",
           "options": [
-            "Disparage the rival vendor directly during the buyer call.",
-            "Compare scope, migration, training, and support line by line.",
-            "Cut your quoted price 20% immediately to secure signature.",
-            "End the commercial evaluation abruptly over price gaps."
+            "End the conversation straight away over price differences",
+            "Criticise the competitor harshly during the buyer call",
+            "Compare scope, setup, training, and support side by side",
+            "Cut your quoted price 20% immediately to close faster"
+          ],
+          "correctIndex": 2,
+          "explanation": "Often a cheaper rival quote leaves out onboarding, support, or core channels—checking apples to apples exposes hidden value."
+        },
+        {
+          "question": "Why must every commercial proposal include a clear Exclusions section?",
+          "options": [
+            "It sounds formal enough to stop buyer questions",
+            "It prevents unspoken assumptions and unpaid extra work",
+            "It avoids showing headline fees inside quotes",
+            "Company lawyers forbid listing standard inclusions"
           ],
           "correctIndex": 1,
-          "explanation": "Low headline prices frequently exclude onboarding, migration, or support that become surprise post signature bills."
+          "explanation": "Spelling out what is NOT covered protects both customer expectations and delivery team time."
         },
         {
-          "question": "Why must every commercial proposal include an explicit Exclusions section?",
+          "question": "Which rule captures disciplined give and get negotiation?",
           "options": [
-            "To prevent unspoken scope assumptions and unpaid extra work.",
-            "To sound authoritative and deter casual buyer questions.",
-            "To avoid publishing headline fees inside written quotes.",
-            "Because commercial lawyers prohibit standard inclusions."
+            "Trade price adjustments for scope or clear buyer value",
+            "Hide your walk away floor even from your manager",
+            "Offer discounts before asking what else sits open",
+            "Grant the very first requested cut fast to keep ease"
           ],
           "correctIndex": 0,
-          "explanation": "Clear boundaries protect both client expectations and company delivery margins equally."
+          "explanation": "Every giveback should earn something fair back—like annual upfront billing, trimmed pilot scope, or a named case study."
         },
         {
-          "question": "Which rule governs disciplined give and get commercial negotiation?",
+          "question": "What separates an assumed verbal 'yes' from a properly verified close?",
           "options": [
-            "Grant the very first requested discount rapidly to build ease.",
-            "Conceal your walk away floor strictly even from management.",
-            "Skip asking what else sits open before making a trade offer.",
-            "Trade concessions strictly for scope shifts or clear buyer value."
+            "Sending an invoice the second a buyer smiles live",
+            "Offering surprise rebates right after shaking hands",
+            "Skipping written contracts for smaller accounts",
+            "Checking who signs, PO timing, remaining doubts, and kickoff"
           ],
           "correctIndex": 3,
-          "explanation": "Unconditioned concessions invite further squeezing and train buyers to doubt initial price integrity."
+          "explanation": "Confirming legal names, purchase orders, remaining questions, and kickoff owners avoids late administrative stalls."
         },
         {
-          "question": "What separates an assumed verbal close from a verified professional close?",
+          "question": "What three reactions should a Convincing Story presentation deliberately spark?",
           "options": [
-            "Confirming signatories, PO dates, doubts, and onboarding kickoff.",
-            "Offering extra unprompted rebates after handshake agreement.",
-            "Skipping formal written agreements across smaller accounts.",
-            "Issuing an immediate invoice the second a buyer smiles live."
-          ],
-          "correctIndex": 0,
-          "explanation": "Verifying final approval mechanics ensures warm nods actually turn into signed, delivered revenue."
-        },
-        {
-          "question": "Which three outcomes should a Convincing Story presentation deliberately trigger?",
-          "options": [
-            "Learn, Feel, and Do",
             "Scroll, Skip, and Forward",
             "Click, Share, and Discount",
+            "Learn, Feel, and Do",
             "Pitch, Rush, and Close"
           ],
-          "correctIndex": 0,
-          "explanation": "RAIN Group's framework pairs rational learning with emotional conviction and a crystal clear collaborative next step."
+          "correctIndex": 2,
+          "explanation": "Great stories make buyers Learn the logic, Feel why acting matters, and Do a clear agreed next step."
         }
       ],
       "summary": "Assessment 3 proves you can protect commercial value right through buyer pressure. Handling multi persona objections cleanly, pitching collaborative Convincing Stories, writing scope protected proposals, negotiating conditionally, and closing on verified paperwork prepares you for real enterprise responsibility."
@@ -1191,12 +1191,12 @@
       "lessonNumber": 4,
       "title": "CRM, Reporting & Account Management Assessment",
       "estimatedReadMinutes": 19,
-      "learningObjective": "Operate a clean CRM and sales pipeline portfolio, compute accurate conversion rates, margins, and weighted forecasts, produce crisp performance reports, execute structured onboarding handovers, and design proactive retention and expansion plans.",
+      "learningObjective": "Operate a clean CRM and sales pipeline portfolio, compute accurate conversion rates, margins, and weighted forecasts, produce crisp performance reports, execute structured onboarding handovers, and design forward looking retention and expansion plans.",
       "expectedOutcomes": [
         "Build and maintain tidy CRM records free of duplicates, missing next steps, or subjective stage inflation.",
         "Calculate conversion rates, gross margin impact, and honest weighted revenue forecasts with zero arithmetic errors.",
         "Write a concise performance report diagnosing pipeline gaps, slippage, and clear recovery actions.",
-        "Deliver a complete customer handover pack paired with a proactive 90 day onboarding and retention plan."
+        "Deliver a complete customer handover pack paired with a forward looking 90 day onboarding and retention plan."
       ],
       "lessonRoadmap": [
         {
@@ -1308,8 +1308,8 @@
           "h2": "Operating a clean CRM and buyer verified pipeline",
           "whyItMatters": "A CRM probability percentage means nothing if an approving decision role has never even been engaged.",
           "paragraphs": [
-            "Assessment 4 checks four non negotiable CRM hygiene rules drawn straight from Course 07 and RAIN Group's Sales Manager's Guide to Opportunity Management: clean unique Company/Contact/Opportunity records with zero duplicates, timestamped call/email/meeting logs recorded promptly, stages tied to buyer verified evidence rather than seller optimism, and a live Next Action with owner and date on every active deal.",
-            "Remember the four classic pipeline distortions evaluators actively hunt for inside your portfolio: Dead Wood (stalled silent deals left active), Happy Ears (high optimism lacking stakeholder verification), Whales (swing deals 3x+ average size distorting totals), and Sandbagging (hiding near term wins artificially low)."
+            "Assessment 4 checks four must have CRM hygiene rules drawn straight from Course 07 and RAIN Group's Sales Manager's Guide to Opportunity Management: clean unique Company/Contact/Opportunity records with zero duplicates, timestamped call/email/meeting logs recorded promptly, stages tied to buyer verified evidence rather than seller optimism, and a live Next Action with owner and date on every active deal.",
+            "Remember the four classic pipeline distortions evaluators actively hunt for inside your portfolio: Dead Wood (stalled silent deals left active), Happy Ears (high optimism lacking decision maker verification), Whales (swing deals 3x+ average size distorting totals), and Sandbagging (hiding near term wins artificially low)."
           ],
           "visual": {
             "type": "shieldLayers",
@@ -1399,7 +1399,7 @@
           "h2": "Customer handover packs and proactive retention plans",
           "whyItMatters": "A sloppy post sale handover turns a proud winning contract into month twelve quiet churn.",
           "paragraphs": [
-            "Every winning deal inside your CRM portfolio requires a one page Customer Handover Document covering: Commercial Summary (exact signed fee, billing terms, start date, renewal date), Scope & Exclusions (matching proposal word for word), Stakeholder Roles & Relationship Strength, Buyer Success Criteria (the exact KPIs defining win in ninety days), and Operational Risks (such as upcoming hiring turnover or peak booking months).",
+            "Every winning deal inside your CRM portfolio requires a one page Customer Handover Document covering: Commercial Summary (exact signed fee, billing terms, start date, renewal date), Scope & Exclusions (matching proposal word for word), decision maker Roles & Relationship Strength, Buyer Success Criteria (the exact KPIs defining win in ninety days), and Operational Risks (such as upcoming hiring turnover or peak booking months).",
             "Pair it with a crisp 90 Day Onboarding & Retention Plan marking Day 7 kickoff, Day 30 adoption audit (catching unused branches early), Day 60 quick value check tying usage back to recovered enquiries, Day 90 executive scorecard, and a mid year Value Lab check long before renewal paperwork arrives."
           ],
           "visual": {
@@ -1440,7 +1440,7 @@
         {
           "partLabel": "Part 4 of 4",
           "h2": "Sales Playbook Sections 9 & 10 and continuous improvement",
-          "whyItMatters": "Static binders die on shelves; living KPI loops keep processes sharp as buyers and markets evolve.",
+          "whyItMatters": "Static binders die on shelves. Living KPI loops keep processes sharp as buyers and markets evolve.",
           "paragraphs": [
             "Sections 9 and 10 of RAIN Group's Sales Playbook Template lock in ongoing discipline: Metrics and KPIs (exact definition, numeric target, and measurement frequency for every core indicator) alongside Continuous Improvement Process (feedback collection method, monthly/quarterly review rhythm, and update ownership).",
             "Notice how cleanly this links to the six AI Coaching Success Metrics in RAIN Group's guide (p. 19): Simulation Performance Improvement, Time to Mastery, Manager Hours Reclaimed, Multi Persona Engagement, No Decision Outcome Reduction, and Sales Cycle Acceleration — proving coaching and operations move the exact same revenue scoreboard."
@@ -1508,68 +1508,68 @@
       },
       "knowledgeCheck": [
         {
-          "question": "Why should a swing deal (whale) worth three times or more average deal size be separated from the core weighted forecast?",
+          "question": "Why keep giant 'whale' deals separate from your regular weighted sales forecast?",
           "options": [
-            "To keep flagship enterprise bids hidden from executive review.",
-            "One giant unpredictable deal can mask routine pipeline weakness.",
-            "Because whale deals rarely require structured discovery work.",
-            "Because standard spreadsheets struggle summing large figures."
+            "It hides flagship enterprise deals from leadership review",
+            "Large deals rarely need structured discovery work",
+            "Standard spreadsheets struggle adding bigger numbers",
+            "One unpredictable big deal can hide weak normal pipeline"
           ],
-          "correctIndex": 1,
-          "explanation": "Tracking swing deals alongside — rather than buried inside — core run rate keeps forecasting honest and resilient."
+          "correctIndex": 3,
+          "explanation": "Separating huge swing deals stops one slow giant bid from making an otherwise thin pipeline look healthy."
         },
         {
-          "question": "If a £20,000 sale carries £12,000 in direct delivery costs and you cut price by 10% (£2,000) without trimming cost, what happens to gross profit?",
+          "question": "If a £20,000 sale has £12,000 direct delivery costs and you cut price by 10% (£2,000), what happens to gross profit?",
           "options": [
-            "Remains unchanged at £8,000 total",
-            "Doubles sharply up to £16,000 net",
-            "Drops 25% from £8,000 to £6,000",
-            "Drops 10% from £8,000 to £7,200"
+            "It doubles sharply up to £16,000 net",
+            "It drops only 10%, down to £7,200",
+            "It drops 25%, from £8,000 down to £6,000",
+            "It stays completely unchanged at £8,000 total"
           ],
           "correctIndex": 2,
-          "explanation": "Every pound cut from price comes straight out of profit when direct costs stay fixed — erasing a quarter of profit from a 10% discount."
+          "explanation": "Because delivery costs remain £12,000, cutting £2,000 off price slashes gross profit by a quarter—not just 10%."
         },
         {
-          "question": "What is the single strongest reason to run a Day 30 adoption audit after winning a new account?",
+          "question": "What is the biggest reason to run a Day 30 usage check after winning a new customer?",
           "options": [
-            "Pitch an expensive multi year renewal contract in week four.",
-            "Archive and purge historical discovery records safely away.",
-            "Request a public testimonial before teams launch daily use.",
-            "Catch unused tools, turnover, or snags early before churn builds."
+            "Ask for a public testimonial before launch finishes",
+            "Spot unused tools, staff changes, or snags before churn grows",
+            "Pitch an expensive multi year renewal in week four",
+            "Delete historical discovery records cleanly away"
           ],
-          "correctIndex": 3,
-          "explanation": "Early visibility prevents the silent neglect that triggers surprise cancellations at renewal."
+          "correctIndex": 1,
+          "explanation": "Catching stalled setup or quiet branches in week four keeps retention high and builds trust long before renewal."
         },
         {
-          "question": "What boundary governs responsible AI use during CRM review preparation?",
+          "question": "What safety rule governs using AI tools when reviewing CRM notes?",
           "options": [
-            "Stop checking raw CRM notes altogether during deal audits.",
-            "Let AI approve quarterly forecasts with zero human review.",
-            "Paste client passwords and banking records freely into prompts.",
-            "Anonymise data and verify AI flags against real buyer facts."
+            "Remove private data and check AI flags against real facts",
+            "Stop reading raw CRM notes during deal reviews",
+            "Let AI sign off quarterly forecasts with zero review",
+            "Paste client passwords and bank records into prompts"
           ],
-          "correctIndex": 3,
-          "explanation": "As RAIN Group notes, AI speeds synthesis and flags blind spots while humans own verification, ethics, and final decisions."
+          "correctIndex": 0,
+          "explanation": "Never expose private customer details, and always verify AI suggestions against what the buyer actually confirmed."
         },
         {
-          "question": "Which two closing sections of RAIN Group's Sales Playbook Template lock in ongoing operational discipline?",
+          "question": "Which closing playbook sections lock in steady long term improvement?",
           "options": [
-            "Office Decor and Team Meeting Catering",
             "Unverified Rumours and Cold Downloads",
+            "Metrics/KPIs and Continuous Improvement",
             "Personal Diaries and Unlisted Contacts",
-            "Metrics/KPIs and Continuous Improvement"
+            "Office Decor and Team Meeting Catering"
           ],
-          "correctIndex": 3,
-          "explanation": "Clear KPI definitions plus a regular feedback and update rhythm keep playbooks living rather than stale."
+          "correctIndex": 1,
+          "explanation": "Clear measures paired with regular feedback loops turn individual wins into repeatable team excellence."
         }
       ],
-      "summary": "Assessment 4 certifies operational maturity: clean CRM records, formula checked commercial maths, honest weighted forecasts free of wishful thinking, seamless delivery handovers, and proactive retention care. Now only one final integrated challenge stands between you and full programme certification."
+      "summary": "Assessment 4 certifies operational maturity: clean CRM records, formula checked commercial maths, honest weighted forecasts free of wishful thinking, seamless delivery handovers, and forward looking retention care. Now only one final integrated challenge stands between you and full programme certification."
     },
     {
       "lessonNumber": 5,
       "title": "Final Professional Sales Simulation",
       "estimatedReadMinutes": 22,
-      "learningObjective": "Independently execute and defend a complete end to end B2B sales and business development simulation — uniting research, outreach, discovery, qualification, objection handling, presentation, proposal, negotiation, closing, CRM reporting, Value Lab expansion thinking, and evaluator presentation.",
+      "learningObjective": "Independently execute and defend a complete end to end B2B sales and business development simulation. Uniting research, outreach, discovery, qualification, objection handling, presentation, proposal, negotiation, closing, CRM reporting, Value Lab expansion thinking, and evaluator presentation.",
       "expectedOutcomes": [
         "Plan and deliver a complete end to end simulated ANASORT B2B sales engagement with minimal supervision.",
         "Synthesise all nine courses into one cohesive portfolio spanning research through post sale handover and expansion.",
@@ -1724,7 +1724,7 @@
           "h2": "Structuring your final evaluator presentation",
           "whyItMatters": "Brilliant field work loses impact if buried inside forty disorganised slides during your final defence.",
           "paragraphs": [
-            "Deliver your evaluator defence in ten crisp minutes followed by live Q&A: spend two minutes on target market, ICP, and ethical outreach choices; three minutes on discovery insights, buying committee roles, and qualification status; two minutes on value case, proposal boundaries, and margin protecting negotiation trades; two minutes on CRM hygiene, forecast maths, and retention handover; and one honest minute reflecting on what you would tighten next time.",
+            "Deliver your evaluator defence in ten crisp minutes followed by live Q&A: spend two minutes on target market, ICP, and ethical outreach choices. Three minutes on discovery insights, buying group roles, and qualification status. Two minutes on value case, proposal boundaries, and margin protecting negotiation trades. Two minutes on CRM hygiene, forecast maths, and retention handover. And one honest minute reflecting on what you would tighten next time.",
             "Remember RAIN Group's coaching advice from Course 09: self awareness multiplies growth faster than pretending every step went flawlessly. Naming one real blind spot you spotted and how you would correct it signals executive readiness immediately."
           ],
           "visual": {
@@ -1840,7 +1840,7 @@
           "whyItMatters": "The strongest professionals treat graduation as day one of deliberate compounding practice.",
           "paragraphs": [
             "After completing the compulsory nine course programme, choose where your natural strengths compound fastest across eight optional specialist pathways: Sales Development Representative (SDR), Business Development Representative (BDR), Account Executive (AE), Account Manager, Strategic Partnerships Specialist, Enterprise Sales Professional, Sales Operations Specialist, or Sales Team Leader.",
-            "Carry forward the habits from RAIN Group's Sales Playbook and AI Coaching Revolution checklists into your real career: maintain your own living digital playbook of proven emails, questions, and stories; commit to short weekly roleplay sprints sharpening one skill at a time; run regular territory reviews; and seek candid 60 second coaching feedback from trusted peers or managers."
+            "Carry forward the habits from RAIN Group's Sales Playbook and AI Coaching Revolution checklists into your real career: maintain your own living digital playbook of proven emails, questions, and stories. Commit to short weekly roleplay sprints sharpening one skill at a time. Run regular territory reviews. And seek candid 60 second coaching feedback from trusted peers or managers."
           ],
           "quote": {
             "text": "When it comes to driving top performance among sellers, training is rarely the problem — execution is. Turning knowledge into repeatable, real world performance takes deliberate practice.",
@@ -1889,59 +1889,59 @@
       },
       "knowledgeCheck": [
         {
-          "question": "Which courses must be completed and demonstrated to earn LEER Certification 4 (Sales & Business Development Professional)?",
+          "question": "What is required to earn Certification 4 (Sales & Business Development Professional)?",
           "options": [
-            "Courses 01 to 06 commercial modules only here",
-            "Courses 01 to 09 plus assessments and simulation",
-            "Watching summary slides inside Course 09 alone",
-            "Courses 01 to 03 foundations and outreach only"
+            "Courses 01 to 09 plus assessments and final simulation",
+            "Watching summary slides in Course 09 on their own",
+            "Completing Courses 01 to 03 outreach modules only",
+            "Finishing Courses 01 to 06 commercial units alone"
           ],
-          "correctIndex": 1,
-          "explanation": "Certification 4 requires demonstrated mastery across all nine courses culminating in the complete independent capstone simulation."
+          "correctIndex": 0,
+          "explanation": "Certification 4 requires completing all nine courses, passing every knowledge check, finishing portfolio assessments, and passing the live simulation."
         },
         {
-          "question": "Why should a final simulation candidate NOT force ANASORT Unified Inbox onto a business lacking genuine operational pain?",
+          "question": "Why should a final simulation candidate NOT force ANASORT software onto a clinic without real enquiry pain?",
           "options": [
-            "It avoids having to prepare a clean written discovery recap.",
-            "Capstone rules forbid naming any ANASORT software module.",
-            "Consultative selling diagnoses honestly and fits real value.",
-            "Healthcare clinics rarely rely on WhatsApp enquiries today."
+            "Clinics almost never use WhatsApp messages today",
+            "Simulation rules ban naming ANASORT software features",
+            "It avoids writing a short post call discovery summary",
+            "Honest selling fits real problems instead of forcing tools"
+          ],
+          "correctIndex": 3,
+          "explanation": "Professional selling diagnoses honestly—recommending deferred or narrow scope where fit is weak builds lasting credibility."
+        },
+        {
+          "question": "What impresses evaluators most during your final one minute self reflection?",
+          "options": [
+            "Repeating headline pricing numbers one more time",
+            "Claiming every single call went flawlessly with zero gaps",
+            "Naming one honest blind spot and how you will fix it",
+            "Blaming the buyer persona for being too busy"
           ],
           "correctIndex": 2,
-          "explanation": "Recommending honestly protects buyer trust, brand reputation, retention, and certification ethics."
+          "explanation": "Spotlighting one honest improvement habit signals real maturity and coachability far better than pretending perfection."
         },
         {
-          "question": "What impresses a certification evaluator most during the final self reflection minute?",
+          "question": "Which habit keeps sales skills growing smoothly after finishing Course 09?",
           "options": [
-            "Skipping reflection completely to repeat pricing figures again.",
-            "Naming one real blind spot and the habit fixing it next time.",
-            "Claiming every single buyer call ran perfectly with zero gaps.",
-            "Blaming the fictional buyer persona for slow internal replies."
+            "Reusing old scripts forever without testing replies",
+            "Keeping a living playbook and running short weekly drills",
+            "Ignoring conversion rates until targets get missed",
+            "Packing course notes away permanently once certified"
           ],
           "correctIndex": 1,
-          "explanation": "Calm self awareness and continuous improvement prove readiness for real world commercial autonomy."
+          "explanation": "Updating your own playbook and practising one focused skill in short weekly sprints keeps your edge sharp."
         },
         {
-          "question": "Which habit from RAIN Group's checklists keeps skills sharp after graduation?",
+          "question": "How are all four LEER academy certificates earned?",
           "options": [
-            "Keeping a living playbook and running focused practice sprints.",
-            "Filing course notes permanently away once certified online.",
-            "Copying early outreach scripts forever without buyer testing.",
-            "Ignoring funnel conversion rates until quota gets missed."
+            "Proven skill across quizzes, tasks, and live simulations",
+            "Highest number of bulk cold emails sent in a week",
+            "Total hours spent watching recorded video sessions",
+            "Clicking fastest through slides across all nine courses"
           ],
           "correctIndex": 0,
-          "explanation": "Execution compounds through living playbooks, repeated simulation practice, and disciplined feedback loops."
-        },
-        {
-          "question": "On what basis must LEER certificates be awarded according to programme standards?",
-          "options": [
-            "Verified competence across tasks, simulations, and quizzes.",
-            "Total logged attendance hours inside recorded live sessions.",
-            "Fastest slide completion speed across all nine course units.",
-            "Highest raw volume of cold emails sent regardless of bounces."
-          ],
-          "correctIndex": 0,
-          "explanation": "LEER certifies genuine workplace competence so graduates can contribute independently from day one."
+          "explanation": "Certificates reward verified competence—clear thinking, honest research, commercial judgement, and confident live conversations."
         }
       ],
       "summary": "Congratulations on completing the full nine course ANASORT LEER curriculum — from Sales Foundations through Business Development and the Final Professional Sales Simulation. Carry forward honest curiosity, disciplined maths, clean records, calm multi persona poise, and lifelong deliberate practice."

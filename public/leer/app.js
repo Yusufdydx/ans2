@@ -15,6 +15,7 @@
   let catalogueCache = null;
   const courseCache = new Map();
   const voiceAuditCache = new Map();
+  const voiceScenarioCache = new Map();
   const VOICE_SCENARIO_BY_LESSON = {
     "C03-L2": "VT-C03-L2-COLDCALL",
     "C04-L2": "VT-C04-L2-DISCOVERY",
@@ -38,6 +39,30 @@
     "C08-L2": "VT-C08-L2-PARTNER"
   };
 
+  const F2_PART1_LESSONS = new Set(["C01-L2", "C01-L3", "C02-L4", "C03-L1", "C04-L1", "C04-L4", "C05-L1"]);
+
+  async function getVoiceScenarioForLesson(lessonId, tier) {
+    const scenarioId = VOICE_SCENARIO_BY_LESSON[lessonId];
+    if (!scenarioId) return null;
+    const file = tier === "core_voice"
+      ? "deliverable-f1-core-scenarios.json"
+      : F2_PART1_LESSONS.has(lessonId)
+        ? "deliverable-f2-supporting-part1.json"
+        : "deliverable-f3-supporting-part2.json";
+    try {
+      let pack = voiceScenarioCache.get(file);
+      if (!pack) {
+        const res = await fetch(resolveAsset("voice-training/" + file));
+        if (!res.ok) return null;
+        pack = await res.json();
+        voiceScenarioCache.set(file, pack);
+      }
+      return (pack.scenarios || []).find((s) => s.scenarioId === scenarioId) || null;
+    } catch (_err) {
+      return null;
+    }
+  }
+
   async function hydrateLessonVoicePanel(courseId, lessonNumber, targetEl) {
     if (!targetEl) return;
     const cid = String(courseId).padStart(2, "0");
@@ -53,21 +78,38 @@
       if (!entry || !entry.voicePlacement) return;
       const vp = entry.voicePlacement;
       const tier = vp.tier || "written_only";
-      const tierLabel = tier === "core_voice" ? "Core Voice · Mandatory" : tier === "supporting_voice" ? "Supporting Voice · Practice" : "Written Only · No Live Call Required";
-      const tierCls = tier === "core_voice" ? "vt-tier-core" : tier === "supporting_voice" ? "vt-tier-supporting" : "vt-tier-written";
       const scenarioId = VOICE_SCENARIO_BY_LESSON[entry.lessonId] || null;
+      const scenario = scenarioId ? await getVoiceScenarioForLesson(entry.lessonId, tier) : null;
+
+      const tierLabel = tier === "core_voice"
+        ? "Required Voice Call"
+        : tier === "supporting_voice"
+          ? "Optional Voice Practice"
+          : "Written Lesson Only";
+      const tierCls = tier === "core_voice" ? "vt-tier-core" : tier === "supporting_voice" ? "vt-tier-supporting" : "vt-tier-written";
       const studioBase = resolveAsset("voice-training/index.html");
       const simHref = scenarioId ? studioBase + "?scenario=" + encodeURIComponent(scenarioId) + "#simulator" : null;
       const auditHref = studioBase + "?audit=" + encodeURIComponent(cid) + "#audits";
-      const methods = (entry.linkedMethodologyIds || []).join(" · ");
-      const rationale = vp.hybridPlacementRationale || vp.keepWrittenReason || "";
-      const btnLabel = tier === "core_voice" ? "Start Core Voice Roleplay" : "Open Practice Roleplay";
-      const passNote = entry.assessmentFramework && entry.assessmentFramework.overallPassmark
-        ? " · Passmark " + escapeHtml(entry.assessmentFramework.overallPassmark) + "%"
+      const durationMin = scenario && scenario.learnerPublicBriefing && scenario.learnerPublicBriefing.targetDurationMinutes
+        ? scenario.learnerPublicBriefing.targetDurationMinutes
+        : null;
+      const passPct = scenario && scenario.learnerPublicBriefing && scenario.learnerPublicBriefing.passmark
+        ? scenario.learnerPublicBriefing.passmark
+        : (entry.assessmentFramework && entry.assessmentFramework.overallPassmark ? entry.assessmentFramework.overallPassmark : null);
+      const metaBits = [durationMin ? durationMin + " min call" : null, passPct ? "Passmark " + passPct + "%" : null].filter(Boolean).join(" · ");
+
+      const rawTitle = (scenario && scenario.titleCategoryDirection && scenario.titleCategoryDirection.title)
+        || (entry.proposedVoiceScenario && entry.proposedVoiceScenario.title)
+        || "";
+      const scenarioTitle = rawTitle
+        ? '<p class="vt-lesson-scenario"><strong>Call scenario:</strong> ' + escapeHtml(rawTitle) + "</p>"
         : "";
-      const scenarioTitle = entry.proposedVoiceScenario && entry.proposedVoiceScenario.title
-        ? '<p class="vt-lesson-scenario"><strong>Scenario:</strong> ' + escapeHtml(entry.proposedVoiceScenario.title) + "</p>"
-        : "";
+      const description = scenario && scenario.learnerPublicBriefing && scenario.learnerPublicBriefing.objective
+        ? scenario.learnerPublicBriefing.objective
+        : tier === "written_only"
+          ? "This lesson builds your thinking and written skills, so there is no live voice call needed here. Complete the reading and quiz above to move on."
+          : "Practise handling this situation out loud in a realistic buyer call before moving to the next lesson.";
+      const btnLabel = tier === "core_voice" ? "Start Voice Call" : "Practise This Call";
 
       targetEl.innerHTML =
         '<div class="vt-lesson-card">' +
@@ -75,15 +117,14 @@
         '<span class="mono">' + escapeHtml(entry.lessonId) + "</span>" +
         '<span class="sep" aria-hidden="true">·</span>' +
         '<span class="' + tierCls + '">' + escapeHtml(tierLabel) + (vp.stars ? " " + escapeHtml(vp.stars) : "") + "</span>" +
-        passNote +
+        (metaBits ? '<span class="sep" aria-hidden="true">·</span><span>' + escapeHtml(metaBits) + "</span>" : "") +
         "</div>" +
-        '<h3 class="vt-lesson-title">Voice Training Practice</h3>' +
+        '<h3 class="vt-lesson-title">Voice Practice</h3>' +
         scenarioTitle +
-        '<p class="vt-lesson-desc">' + escapeHtml(rationale) + "</p>" +
-        (methods ? '<p class="vt-lesson-methods">Linked methodologies: ' + escapeHtml(methods) + "</p>" : "") +
+        '<p class="vt-lesson-desc">' + escapeHtml(description) + "</p>" +
         '<div class="vt-lesson-actions">' +
         (simHref ? '<a class="btn-primary" href="' + escapeHtml(simHref) + '">' + escapeHtml(btnLabel) + "</a>" : "") +
-        '<a class="btn-secondary" href="' + escapeHtml(auditHref) + '">View Course ' + escapeHtml(cid) + " Audit</a>" +
+        '<a class="btn-secondary" href="' + escapeHtml(auditHref) + '">View Course ' + escapeHtml(cid) + " Plan</a>" +
         "</div></div>";
       targetEl.hidden = false;
     } catch (_err) {

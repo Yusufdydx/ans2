@@ -161,7 +161,7 @@
         {
           "heading": "Why CRM systems exist beyond management surveillance",
           "paragraphs": [
-            "New sellers sometimes mistake Customer Relationship Management software for a scoreboard designed purely for managers to check daily activity. Used properly, a CRM works primarily for the seller: it remembers every stakeholder, tracks promises made months earlier, surfaces overdue follow ups automatically, protects commissions when territories shift, and lets colleagues step in smoothly when you are away.",
+            "New sellers sometimes mistake Customer Relationship Management software for a scoreboard designed purely for managers to check daily activity. Used properly, a CRM works primarily for the seller: it remembers every decision maker, tracks promises made months earlier, surfaces overdue follow ups automatically, protects commissions when territories shift, and lets colleagues step in smoothly when you are away.",
             "As RAIN Group's Sales Manager's Guide to Opportunity Management emphasises, the CRM gives everyone a shared view of the pipeline — yet its reliability depends entirely on the quality of information stored behind each record. A neatly populated dashboard cannot rescue incomplete notes or optimistic guesses.",
             "Think of the CRM as the commercial memory of the business. Whether a team uses a full enterprise platform or a structured lightweight workspace, the same underlying habits separate trustworthy records from cluttered noise."
           ],
@@ -229,7 +229,7 @@
         {
           "heading": "Logging communication history and buyer verified truth",
           "paragraphs": [
-            "Good activity notes are brief, factual, and written for someone else reading them six months later. Record what problem the buyer confirmed, which stakeholders attended, what questions stayed unresolved, what exact commitment both sides accepted, and the date of the next agreed step. Avoid emotional filler or vague reminders such as \"great chat\" or \"follow up later.\"",
+            "Good activity notes are brief, factual, and written for someone else reading them six months later. Record what problem the buyer confirmed, which decision makers attended, what questions stayed unresolved, what exact commitment both sides accepted, and the date of the next agreed step. Avoid emotional filler or vague reminders such as \"great chat\" or \"follow up later.\"",
             "Remember a vital caution highlighted in RAIN Group's Opportunity Management Handbook for Sellers: a completed CRM field or confident stage selection is not buyer confirmation. Likewise, as The Complete Guide to Sales Forecasting advises, updating the CRM in real time during reviews and straight after calls works vastly better than promising to clean everything on Friday afternoon — when half the details have already faded."
           ],
           "subheadings": [
@@ -245,7 +245,7 @@
           "heading": "Maintaining CRM data quality and eliminating common pitfalls",
           "paragraphs": [
             "Poor CRM hygiene sneaks in quietly through duplicate company spellings, old job titles, missing close dates, and unlogged deals. In The Complete Guide to Sales Forecasting & Pipeline Management, RAIN Group warns about a subtle problem: some sellers intentionally keep deals out of the CRM until late stages so early losses do not lower their win rate, making signed deals appear out of thin air and making planning impossible.",
-            "Adopt four simple weekly habits: search carefully before creating any new company or contact record to prevent duplicates; standardise naming conventions (for example, \"Northbridge Dental Group | 3 Branch Launch | 2027\"); archive contacts who leave their role and link them to their new employer cleanly rather than deleting history; and keep every active opportunity paired with a live dated task so nothing sits orphaned."
+            "Adopt four simple weekly habits: search carefully before creating any new company or contact record to prevent duplicates. Standardise naming conventions (for example, \"Northbridge Dental Group | 3 Branch Launch | 2027\"). Archive contacts who leave their role and link them to their new employer cleanly rather than deleting history. And keep every active opportunity paired with a live dated task so nothing sits orphaned."
           ],
           "visual": {
             "type": "flow",
@@ -330,59 +330,59 @@
       },
       "knowledgeCheck": [
         {
-          "question": "Why should sellers keep early opportunities in the CRM instead of waiting until signature looks certain?",
+          "question": "Why should reps log early deals in the CRM rather than waiting until signing looks certain?",
           "options": [
-            "Hidden deals distort forecasts and prevent timely manager coaching.",
-            "Because CRM platforms automatically purge unlogged records weekly.",
-            "So team proposal win rates look deliberately lower on board slides.",
-            "So managers can send extra promotional emails straight to prospects."
+            "It makes monthly win rates look lower on reports",
+            "Managers can send promo emails straight to buyers",
+            "Hidden deals break forecasts and block early coaching",
+            "CRM systems delete unlogged deals every Friday"
           ],
-          "correctIndex": 0,
-          "explanation": "RAIN Group highlights that hiding deals blocks accurate forecasting, prevents coaching while influence still matters, and hurts team visibility."
+          "correctIndex": 2,
+          "explanation": "Keeping active deals visible early lets managers coach while you can still shape the deal and keeps team forecasts honest."
         },
         {
-          "question": "Which combination represents the four core record types inside a standard CRM?",
+          "question": "What are the four core record types kept inside a standard CRM?",
           "options": [
-            "Running weekly video calls with regional account teams",
-            "Keeping data current, accurate, and clearly structured",
-            "Exporting raw customer records onto personal USB drives",
-            "Adding decorative dashboard charts across every quarter"
+            "Social posts, adverts, logos, and job adverts",
+            "Accounts, contacts, opportunities, and logged activities",
+            "Brochures, slide decks, staff rotas, and bank slips",
+            "Invoices, payroll tables, office leases, and budgets"
           ],
           "correctIndex": 1,
-          "explanation": "Separating accounts, people, pursuits, and timed interactions preserves clean history and accurate reporting."
+          "explanation": "Keeping Companies (Accounts), People (Contacts), Deals (Opportunities), and Calls/Emails (Activities) linked keeps history clean."
         },
         {
-          "question": "Which CRM note is genuinely useful to a colleague stepping in during your absence?",
+          "question": "Which CRM call note is actually useful to a teammate covering while you are away?",
           "options": [
-            "Sarah confirmed 35 missed msgs/wk; CFO intro booked for 14 May.",
-            "Seemed friendly overall and might look closely at pricing soon.",
-            "Warm chat today, team sounds keen, follow up again next month.",
-            "Product walkthrough completed smoothly; awaiting their feedback."
+            "Sarah confirmed 35 missed msgs/wk; CFO call 14 May",
+            "Nice chat today and they might check pricing soon",
+            "Team seemed keen, try calling again next month",
+            "Demo finished fine and waiting to hear back"
           ],
           "correctIndex": 0,
-          "explanation": "Specific facts, buyer confirmed pain, stakeholder gaps, and a dated next step keep momentum alive seamlessly."
+          "explanation": "Clear facts, exact numbers, named approvers, and dated next steps let any colleague pick up the deal in ten seconds."
         },
         {
-          "question": "What does least privilege access mean for CRM permissions?",
+          "question": "What does 'least privilege access' mean when setting up CRM permissions?",
           "options": [
-            "Users hold only the access rights needed for their specific role.",
-            "Marketing consent flags stay switched off to speed up prospecting.",
-            "Sellers are prevented from reading notes on their own active deals.",
-            "Every employee receives full admin export and permanent delete rights."
-          ],
-          "correctIndex": 0,
-          "explanation": "Least privilege access protects customer privacy, prevents accidental bulk deletion, and limits exposure of sensitive commercial data."
-        },
-        {
-          "question": "When is the most reliable moment to update CRM fields and notes?",
-          "options": [
-            "Once at the close of each quarter just before commission runs.",
-            "After archiving and deleting all preceding buyer email exchanges.",
-            "Only when an active deal finishes closed lost against a competitor.",
-            "In real time during reviews and straight after key interactions."
+            "Reps cannot read notes on their own active deals",
+            "Every employee gets full admin export and delete rights",
+            "Opt out rules get switched off to help outreach",
+            "Users only see data needed for their actual job"
           ],
           "correctIndex": 3,
-          "explanation": "Real time updates capture exact buyer wording and commitments before memory fades or details blur."
+          "explanation": "Giving staff only the access needed for their role protects customer privacy and prevents accidental exports or edits."
+        },
+        {
+          "question": "When is the best time to update CRM notes and deal stages?",
+          "options": [
+            "Only when a deal closes as lost to a competitor",
+            "Once at quarter end right before bonuses run",
+            "Right after calls and during live pipeline reviews",
+            "After deleting all earlier customer emails"
+          ],
+          "correctIndex": 2,
+          "explanation": "Updating notes straight after important calls keeps facts fresh and saves hours of messy catching up later."
         }
       ],
       "summary": "A trustworthy CRM separates companies, contacts, opportunities, and activities cleanly, records factual buyer verified history in real time, prevents duplicates and hidden deals, and protects customer information through disciplined access controls."
@@ -537,7 +537,7 @@
           "heading": "Pipeline stages, stage gates, and buyer verifications",
           "paragraphs": [
             "A sales pipeline maps active opportunities across repeatable stages — typically Needs Discovery, Solution Crafting, Proposal, and Win (with prospecting kept separate before real needs discovery begins). Stage gates define what must be true before advancing a deal. Even better, RAIN Group recommends inspecting stages through buyer verifications rather than seller checklists alone.",
-            "Remember the difference: sending a proposal is seller activity; the buyer confirming the value case, decision criteria, and approval process that the proposal must satisfy is buyer verified progress. Advancing deals on seller activity alone fills pipelines with \"dead wood\" and creates painful end of quarter surprises."
+            "Remember the difference: sending a proposal is seller activity. The buyer confirming the value case, decision criteria, and approval process that the proposal must satisfy is buyer verified progress. Advancing deals on seller activity alone fills pipelines with \"dead wood\" and creates painful end of quarter surprises."
           ],
           "visual": {
             "type": "table",
@@ -649,7 +649,7 @@
         {
           "heading": "The six element Sales Opportunity Plan and five decision roles",
           "paragraphs": [
-            "For important deals, keep strategy living inside one concise six element plan: (1) Opportunity Snapshot (qualification, attractiveness, likelihood), (2) People (every stakeholder mapped across five decision roles), (3) Needs (rational and emotional priorities), (4) Opportunity Goals & Value Case (tested against the 4 Whys: Why Act, Why Now, Why Us, Why Trust), (5) Competitors (including the status quo), and (6) Advancing the Sale (reciprocal next steps).",
+            "For important deals, keep strategy living inside one concise six element plan: (1) Opportunity Snapshot (qualification, attractiveness, likelihood), (2) People (every decision maker mapped across five decision roles), (3) Needs (rational and emotional priorities), (4) Opportunity Goals & Value Case (tested against the 4 Whys: Why Act, Why Now, Why Us, Why Trust), (5) Competitors (including the status quo), and (6) Advancing the Sale (two way next steps).",
             "With 79.5% of B2B respondents reporting larger buying committees as very or somewhat challenging, mapping the five decision roles protects deals from blind spots: Business Driver (focuses on ROI and can create budget), Approver (holds final sign off), Evaluator (checks fit, risk, and practical flaws), Champion (advocates actively inside the company), and Domino (influences others to follow). Remember: a friendly contact who cannot generate internal action is a supporter, not a Champion. Top Performing Sellers are 43% more likely to uncover decision makers and 57% more likely to develop true Champions."
           ],
           "visual": {
@@ -777,7 +777,7 @@
         "title": "How a 30 minute strategy check uncovered the real risk",
         "paragraphs": [
           "An account executive preparing for a final review believed price was her biggest threat against a lower cost competitor. Rather than cutting fees immediately, her team ran a brief Win Lab using the six element Sales Opportunity Plan.",
-          "Challenging her assumptions exposed a far bigger danger: she had spoken only with operations managers and never met the regional commercial director — a Domino stakeholder with a longstanding relationship with the rival supplier. Price had barely been mentioned on previous calls.",
+          "Challenging her assumptions exposed a far bigger danger: she had spoken only with operations managers and never met the regional commercial director — a Domino decision maker with a longstanding relationship with the rival supplier. Price had barely been mentioned on previous calls.",
           "Shifting strategy completely, the seller asked her Champion to co host a fifteen minute executive briefing focused on implementation risk and regional reporting continuity. Meeting the Domino early neutralised incumbent bias and won the contract without granting a flat discount."
         ]
       },
@@ -789,68 +789,68 @@
           "Map all five decision roles (Approver, Business Driver, Champion, Evaluator, Domino), noting relationship strength.",
           "Test the buyer's internal case across the 4 Whys (Why Act, Why Now, Why Us, Why Trust) citing concrete buyer words only.",
           "Assign a CARE pursuit recommendation: Accelerate, Advance with conditions, or Deprioritise.",
-          "Write one reciprocal next step clarifying both your action and the buyer's commitment with an exact deadline."
+          "Write one two way next step clarifying both your action and the buyer's commitment with an exact deadline."
         ],
         "deliverable": "A one page completed Opportunity Inspection & Action Sheet ready for a manager review or Win Lab."
       },
       "knowledgeCheck": [
         {
-          "question": "Which event is the strongest buyer verified signal to advance a deal into Proposal?",
+          "question": "When should a deal move forward into the Proposal stage inside your pipeline?",
           "options": [
-            "Monthly commercial reporting cut off arrives within forty eight hours.",
-            "Seller logs three unanswered voicemails inside one quiet afternoon.",
-            "Seller completes designing a polished thirty slide presentation deck.",
-            "Buyer confirms needs, value logic, and proposal decision criteria."
+            "As soon as you finish building a thirty slide deck",
+            "When monthly reporting closes in two days",
+            "After leaving three unanswered voicemails",
+            "Once the buyer confirms need, value, and how they decide"
           ],
           "correctIndex": 3,
-          "explanation": "Pipeline stages reflect what the buyer has confirmed and committed to, never purely seller effort."
+          "explanation": "Stages should match what the buyer has clearly confirmed—not seller optimism or month end deadlines."
         },
         {
-          "question": "What does the F stand for in RAIN Group's FAINT qualification framework?",
+          "question": "In RAIN Group's FAINT qualification check, what does Funds mean beyond a formal preset budget?",
           "options": [
-            "Features — technical product checklist match confirmed live.",
-            "Funds — financial capacity to act even without set budget.",
-            "Forecast — optimistic expected close month chosen by sellers.",
-            "Follow up — automated weekly email reminders scheduled ahead."
+            "Matching every technical button during a live demo",
+            "Picking an optimistic closing date on the calendar",
+            "Ability to pay even if money sits in another budget",
+            "Scheduling automatic follow up reminder emails"
+          ],
+          "correctIndex": 2,
+          "explanation": "Funds checks whether the company actually has financial capacity to invest when strong value is proven, even without a line item yet."
+        },
+        {
+          "question": "What helps sellers avoid pouring endless hours into deals with tiny payoff?",
+          "options": [
+            "Remembering how many hours were already spent",
+            "Weighing deal attractiveness against the effort required",
+            "Adding extra feature slides before every call",
+            "Listing company awards across proposal covers"
           ],
           "correctIndex": 1,
-          "explanation": "FAINT checks Funds (capacity to create or allocate investment), making it ideal for complex demand driven selling."
+          "explanation": "Balancing how attractive a deal is against the work it takes keeps your time focused on worthwhile customers."
         },
         {
-          "question": "Which CARE factor stops sellers from pouring endless hours into a deal that will yield tiny reward?",
+          "question": "Among buying roles, who is 'the Domino' inside a customer company?",
           "options": [
-            "Company awards featured across sales brochures",
-            "Total presentation slides prepared previously",
-            "Sunk hours already invested chasing the lead",
-            "Attractiveness weighed honestly against Effort"
+            "The respected leader whose backing rallies everyone else",
+            "The purchasing clerk logging invoice numbers",
+            "The receptionist answering the main desk line",
+            "The external tax auditor checking yearly accounts"
           ],
-          "correctIndex": 3,
-          "explanation": "CARE balances Competitive position, Attractiveness, Relationship strength, and Effort to win — sunk cost alone never justifies continuing."
+          "correctIndex": 0,
+          "explanation": "Winning support from the Domino moves hesitant colleagues forward quickly—even if another person signs the final form."
         },
         {
-          "question": "In the five decision roles (ABCDE), who influences others to follow their lead despite not always holding formal final signature authority?",
+          "question": "Why move stalled deals out of active stages onto a separate stalled list?",
           "options": [
-            "Vendor clerk",
-            "Domino",
-            "Accountant",
-            "Approver"
+            "To permanently erase quiet contacts from memory",
+            "To keep forecasts honest and plan gentle check ins",
+            "Because CRM vendors charge extra for quiet rows",
+            "To hide slipped opportunities from sales managers"
           ],
           "correctIndex": 1,
-          "explanation": "The Domino shapes peer opinion; overlooking a Domino who favours a rival can stall or sink a deal silently."
-        },
-        {
-          "question": "Why should stalled opportunities be moved to a separate stalled list rather than sitting inside active pipeline stages?",
-          "options": [
-            "To delete dormant company contacts permanently from every report.",
-            "Because CRM vendors bill surcharge fees for inactive deal rows.",
-            "To keep stalled opportunities hidden from frontline sales leaders.",
-            "To clear dead wood noise and assign targeted re engagement steps."
-          ],
-          "correctIndex": 3,
-          "explanation": "Separating stalled deals keeps active stage visibility accurate while preserving a structured list for thoughtful revival efforts."
+          "explanation": "Separating silent deals clears dead wood from active forecasts while keeping a clear plan for when to revisit them."
         }
       ],
-      "summary": "Disciplined pipeline operations rely on buyer verified stage gates, FAINT and CARE prioritisation, living six element opportunity plans, five role stakeholder mapping, Win Labs to challenge blind spots, and clean SOPs across territories and teams."
+      "summary": "Disciplined pipeline operations rely on buyer verified stage gates, FAINT and CARE prioritisation, living six element opportunity plans, five role decision maker mapping, Win Labs to challenge blind spots, and clean SOPs across territories and teams."
     },
     {
       "lessonNumber": 3,
@@ -1061,7 +1061,7 @@
         {
           "heading": "Choosing meaningful KPIs from the Essential List of Sales Metrics",
           "paragraphs": [
-            "Tracking fifty numbers creates clutter; tracking only closed revenue arrives too late to fix a weak quarter. Strong commercial teams pair lagging indicators (results already finished, such as win rate, average sale size, and gross margin) with leading indicators (controllable activities creating future revenue, such as response speed to inbound leads, qualified opportunities added, and percentage of major deals holding live opportunity plans).",
+            "Tracking fifty numbers creates clutter. Tracking only closed revenue arrives too late to fix a weak quarter. Strong commercial teams pair lagging indicators (results already finished, such as win rate, average sale size, and gross margin) with leading indicators (controllable activities creating future revenue, such as response speed to inbound leads, qualified opportunities added, and percentage of major deals holding live opportunity plans).",
             "RAIN Group's Essential List of Sales Metrics organiser highlights five vital operational groups every seller should recognise: Lead Generation (new opportunities added, inbound response time, lead follow up rate, CAC), Opportunity Management (win rate, losses to competitor versus no decision, sales cycle length, total and weighted pipeline), Account Management (average revenue/margin per account, loyalty/churn, wallet share, cross sell ratio, NPS), Sales Force Productivity (% hitting quota, time spent selling versus admin), and Operations & Process Adoption (forecasting accuracy, pricing policy adherence, CRM adoption)."
           ],
           "visual": {
@@ -1156,7 +1156,7 @@
           },
           {
             "speaker": "Manager",
-            "line": "That £45,000 tender is more than four times our average deal size — a classic whale. If procurement slips it two weeks past quarter end, we miss by nearly half. Let us pull it onto a separate upside line so we inspect the core pipeline cleanly."
+            "line": "That £45,000 tender is more than four times our average deal size — a classic whale. If purchasing team slips it two weeks past quarter end, we miss by nearly half. Let us pull it onto a separate upside line so we inspect the core pipeline cleanly."
           },
           {
             "speaker": "Seller",
@@ -1192,59 +1192,59 @@
       },
       "knowledgeCheck": [
         {
-          "question": "A £20,000 sale carries £12,000 in direct costs (40% gross margin). If you cut the price by 10% (£2,000), what happens to gross profit?",
+          "question": "If a £20,000 deal has £12,000 in fixed delivery costs and you cut price by 10% (£2,000), what happens to profit?",
           "options": [
-            "It falls from £8,000 to £6,000 (a 25% profit drop).",
-            "It falls by exactly 10% from £8,000 down to £7,200.",
-            "It rises to £10,000 raising gross margin above 50%.",
-            "It stays flat at £8,000 once delivery speeds increase."
+            "Gross profit drops 25%, from £8,000 down to £6,000",
+            "Gross profit drops only 10%, down to £7,200",
+            "Profit rises up to £10,000 once onboarding finishes",
+            "Profit stays unchanged at £8,000 for the year"
           ],
           "correctIndex": 0,
-          "explanation": "Direct costs remain £12,000, so the full £2,000 discount comes straight out of £8,000 profit — cutting it by one quarter."
+          "explanation": "Because delivery costs stay £12,000, every £2,000 taken off price comes straight out of profit—cutting profit by a full quarter."
         },
         {
-          "question": "Which combination correctly pairs one leading KPI with one lagging KPI?",
+          "question": "Which pair correctly shows one early Leading indicator alongside one final Lagging outcome?",
           "options": [
-            "Annual revenue and total closed contracts",
-            "Logo churn rate and annual renewal losses",
-            "Lead response time and quarterly win rate",
-            "Gross profit dollars and net profit margin"
-          ],
-          "correctIndex": 2,
-          "explanation": "Response speed drives future outcomes (leading), while quarterly win rate measures finished outcomes (lagging)."
-        },
-        {
-          "question": "What does \"sandbagging\" mean in sales forecasting?",
-          "options": [
-            "Overestimating deal probabilities due to seller excitement.",
-            "Tracking whale deals inside a separate forecast worksheet.",
-            "Adding unexpected fast moving bluebird deals early in Q1.",
-            "Deliberately underestimating deals to look stronger later."
+            "Customer cancellations and annual renewals",
+            "Total gross profit and net profit percentage",
+            "Annual revenue and total signed contracts",
+            "Lead reply speed and quarterly deal win rate"
           ],
           "correctIndex": 3,
-          "explanation": "Sandbagging hides real upside, preventing leaders from planning staffing, inventory, and cash accurately."
+          "explanation": "Leading numbers (like reply speed or meetings booked) can be improved today; lagging numbers (win rate, revenue) arrive later."
         },
         {
-          "question": "In RAIN Group's forecasting guidance, what is a \"bluebird\"?",
+          "question": "What does 'sandbagging' mean when reporting a sales forecast?",
           "options": [
-            "A stagnant opportunity left untouched for over six full months.",
-            "A rival offering unrealistically low pricing to grab market share.",
-            "An unexpected deal that enters and closes fast inside period.",
-            "An existing renewal account cancelled abruptly with zero notice."
+            "Adding surprise quick wins early in the quarter",
+            "Exaggerating weak deals out of pure excitement",
+            "Hiding likely wins low to look better later",
+            "Tracking giant deals on a separate forecast tab"
           ],
           "correctIndex": 2,
-          "explanation": "Forecasts become more accurate when subtracting typical push to the right slippage and adding historical bluebird inflows."
+          "explanation": "Sandbagging hides near term deals artificially low, making staffing, onboarding, and cash planning inaccurate."
         },
         {
-          "question": "Which three numbers must a pipeline stress test confirm for every active opportunity?",
+          "question": "In sales forecasting, what is a 'bluebird'?",
           "options": [
-            "Total slide count, outbound emails, and casual coffee chats.",
-            "Rival staff count, founding year, and regional office leases.",
-            "Seller tenure, bonus multiplier tier, and planned leave dates.",
-            "Likely revenue, likely close date, and close probability %."
+            "A silent deal left untouched for six full months",
+            "An unexpected deal that arrives and closes quickly",
+            "A rival dropping prices wildly to win market share",
+            "A happy customer cancelling suddenly with no warning"
           ],
-          "correctIndex": 3,
-          "explanation": "Stress testing validates realistic contract size, realistic timing, and evidence backed closing probability."
+          "correctIndex": 1,
+          "explanation": "Bluebirds are welcome surprise wins that move fast—worth noting cautiously rather than counting on them to hit targets."
+        },
+        {
+          "question": "What three core details must every active deal pass during a pipeline stress test?",
+          "options": [
+            "Realistic deal size, close date, and real odds",
+            "Rival staff numbers, company age, and office rent",
+            "Rep start date, bonus tier, and holiday plans",
+            "Slide count, cold emails sent, and coffee chats"
+          ],
+          "correctIndex": 0,
+          "explanation": "Checking whether amount, close date, and win likelihood match verified buyer facts keeps forecasts trustworthy."
         }
       ],
       "summary": "Commercial literacy blends accurate sales maths (margins, discounts, ratios, CAC) with balanced leading and lagging KPIs, three source weighted forecasting, honest stress tests accounting for whales and slippage, and blame free reporting."
@@ -1478,7 +1478,7 @@
           "heading": "AI assisted research and productivity with human judgement",
           "paragraphs": [
             "Modern AI tools accelerate preparation enormously when used thoughtfully as an assistant — never as a replacement for real buyer conversations or verification. Across the uploaded 2026 Opportunity Management Handbook for Sellers and Sales Manager's Guide, RAIN Group highlights four high value places where AI strengthens daily execution while preserving strict human accountability.",
-            "First, assessing qualification gaps: comparing approved CRM notes against FAINT criteria to highlight missing facts. Second, preparing for Win Labs or manager reviews: synthesising scattered call summaries and research into one crisp working brief. Third, pressure testing value logic: reviewing your 4 Whys to spot weak assumptions a sceptical CFO might challenge. Fourth, separating seller activity from buyer commitments inside raw call notes. Always remember RAIN Group's golden boundary: an AI generated inference is never buyer confirmation. Treat every suggestion as a hypothesis to verify directly with the buyer and never paste restricted personal data or confidential client documents into unapproved public tools."
+            "AI helps most in four places. First, checking your notes against qualification rules to spot what you still need to ask. Second, pulling messy call summaries into one neat prep sheet. Third, testing your Four Whys to spot weak points a tough finance chief might question. Fourth, separating what you said from what the buyer actually agreed. Remember RAIN Group's golden rule: an AI suggestion is never proof. Always confirm assumptions directly with the buyer, and never paste private client details into unapproved public tools."
           ],
           "visual": {
             "type": "flow",
@@ -1512,7 +1512,7 @@
         {
           "heading": "Managing business communications securely",
           "paragraphs": [
-            "Every salesperson is a front line cybersecurity gatekeeper because attackers routinely target commercial email threads containing invoices, bank details, and contract links. Follow four non negotiable safeguards every day: enable multi factor authentication (MFA) on every work account with strong unique passwords inside a company password manager; inspect sender domains carefully before clicking links, downloading attachments, or approving urgent bank change requests (verify any payment change by known telephone number!); lock laptops whenever stepping away and avoid sensitive CRM edits on unsecured public Wi Fi; and share customer documents through permission controlled links instead of personal accounts or forwarded attachments."
+            "Every rep plays an important role in keeping company data safe because scammers often target sales emails containing invoices and bank links. Follow four basic safety rules every day. Turn on two step verification with strong unique passwords. Check sender email addresses carefully before clicking links, and always confirm bank detail changes on a known phone number. Lock your screen whenever stepping away and avoid editing client records on open public Wi Fi. Finally, send sensitive documents through protected work links rather than personal email accounts."
           ]
         }
       ],
@@ -1562,59 +1562,59 @@
       },
       "knowledgeCheck": [
         {
-          "question": "Which spreadsheet layout works best for sorting, filtering, and reliable formulas?",
+          "question": "What spreadsheet layout works best for sorting, filtering, and avoiding formula mistakes?",
           "options": [
-            "Colour coded text comments replacing numerical sales figures.",
-            "Merged banner rows mixed inside data with manually typed sums.",
-            "Clean header row, typed columns, and live dynamic formulas.",
-            "Three undated duplicate spreadsheet copies saved on the desktop."
+            "Clean header row, one fact per column, live formulas",
+            "Merged banner cells mixed with typed totals",
+            "Three duplicate spreadsheets saved on your desktop",
+            "Colour coded text notes replacing number columns"
+          ],
+          "correctIndex": 0,
+          "explanation": "Clean headers in row 1, consistent formats, and live formulas (like SUM and AVERAGE) keep numbers accurate as data grows."
+        },
+        {
+          "question": "What is the golden rule when using AI tools to help review sales deals?",
+          "options": [
+            "Skip taking real discovery notes once AI writes recaps",
+            "Paste private client contracts into public chatbots",
+            "Check AI ideas against real facts and protect privacy",
+            "Copy AI close dates straight into forecasts unverified"
           ],
           "correctIndex": 2,
-          "explanation": "Flat, structured tables prevent broken calculations, enable clean filtering, and keep reports auditable."
+          "explanation": "AI suggestions are helpful drafts—not confirmed truth—and restricted client data must never go into unapproved tools."
         },
         {
-          "question": "What is the safest rule when using AI generated insights during opportunity management?",
+          "question": "An urgent email looks like it came from a client asking to pay into a new bank account. What should you do first?",
           "options": [
-            "Treat outputs as hypotheses to verify while protecting data.",
-            "Paste full confidential client contracts into public chatbots.",
-            "Copy AI estimates straight into CRM budgets and close dates.",
-            "Stop preparing discovery notes once AI drafts a call recap."
-          ],
-          "correctIndex": 0,
-          "explanation": "RAIN Group stresses that AI inferences are never buyer confirmation — humans interpret findings and confirm truth directly."
-        },
-        {
-          "question": "You receive an urgent email appearing to come from an existing customer asking to redirect an invoice payment to a new bank account. What should you do first?",
-          "options": [
-            "Open the embedded banking verification link inside that email.",
-            "Verify via a known trusted telephone number before changing.",
-            "Delete the message silently without alerting finance controls.",
-            "Reply swiftly confirming approval and ask finance to pay fast."
+            "Click the bank confirmation link inside that email",
+            "Call a known trusted number to verify before paying",
+            "Delete the email silently without telling finance",
+            "Reply quickly and ask finance to pay today"
           ],
           "correctIndex": 1,
-          "explanation": "Out of band phone verification defeats payment diversion phishing, one of the costliest B2B email attacks."
+          "explanation": "Payment redirect scams look realistic—always confirm any bank change verbally via a trusted number you already hold."
         },
         {
-          "question": "Which screen sharing habit protects professionalism during virtual sales presentations?",
+          "question": "Which screen sharing habit keeps virtual customer demos clean and professional?",
           "options": [
-            "Share your full desktop leaving incoming inbox alerts live.",
-            "Share only the prepared window with notifications silenced.",
-            "Display internal payroll spreadsheets to signal credibility.",
-            "Toggle rapidly across twelve untitled proposal tabs live."
+            "Leave internal staff payroll spreadsheets open",
+            "Flip rapidly across twelve untitled browser tabs",
+            "Share your full screen showing live chat popups",
+            "Share only the prepared window with alerts silenced"
           ],
-          "correctIndex": 1,
-          "explanation": "Focused window sharing prevents accidental leaks, distractions, and embarrassing pop ups."
+          "correctIndex": 3,
+          "explanation": "Silencing alerts and sharing a single clean window protects privacy and keeps focus squarely on the customer."
         },
         {
-          "question": "Why does batching email and protecting calendar blocks improve commercial results?",
+          "question": "Why does checking email in set blocks rather than every five minutes lift sales results?",
           "options": [
-            "Constant switching drains focus needed for outreach and prep.",
-            "Corporate email servers route outbound messages faster late.",
-            "Shared calendar invites replace CRM records for forecasting.",
-            "Prospects prefer waiting several weeks for routine replies."
+            "Fewer interruptions protect deep focus for calls and prep",
+            "Buyers prefer waiting weeks for simple replies",
+            "Company email servers block notes sent before noon",
+            "Calendar blocks replace updating CRM deal records"
           ],
           "correctIndex": 0,
-          "explanation": "Batching protects high value selling time while maintaining reliable, calm response windows."
+          "explanation": "Batching messages protects uninterrupted blocks for thoughtful research, outreach, and call preparation."
         }
       ],
       "summary": "Everyday digital productivity keeps sellers sharp and credible: protect focus blocks, use flat formula driven spreadsheets and dated folders, know what each tool category accomplishes, apply AI safely to expose blind spots, and guard communication security rigorously."
@@ -1628,7 +1628,7 @@
         "Coordinate a structured post sale handover and onboarding plan that turns early expectations into quick wins.",
         "Handle complaints, escalations, and churn signals calmly before renewal risk turns into cancellation.",
         "Apply RAIN Group's How / Who / What model and six SAM roles — especially Project Manager, Innovator, and Results Driver.",
-        "Initiate proactive value conversations with existing customers using conversational outreach and account planning questions."
+        "Initiate forward looking value conversations with existing customers using conversational outreach and account planning questions."
       ],
       "lessonRoadmap": [
         {
@@ -1768,8 +1768,8 @@
         {
           "heading": "Post sale handover, onboarding, and expectation setting",
           "paragraphs": [
-            "Customer loyalty begins inside the first thirty days after signature. A reliable handover moves every verified fact from sales to delivery — original problem, ROI goals, exact scope and exclusions, stakeholder personalities, traded promises, and known anxieties — so the customer never repeats discovery answers from scratch.",
-            "Set crystal clear expectations on kickoff: name the single day to day contact, agree milestone dates and customer inputs needed (data exports, phone routing access, staff training slots), define normal support response times, and establish a simple 30 day quick win to celebrate together. Remember RAIN Group's insight on keeping roles balanced: operational day to day support belongs primarily with customer service or implementation teams so account managers keep capacity focused on relationship health and proactive value growth."
+            "Customer loyalty begins inside the first thirty days after signature. A reliable handover moves every verified fact from sales to delivery — original problem, ROI goals, exact scope and exclusions, decision maker personalities, traded promises, and known anxieties — so the customer never repeats discovery answers from scratch.",
+            "Set crystal clear expectations on kickoff: name the single day to day contact, agree milestone dates and customer inputs needed (data exports, phone routing access, staff training slots), define normal support response times, and establish a simple 30 day quick win to celebrate together. Remember RAIN Group's insight on keeping roles balanced: operational day to day support belongs primarily with customer service or implementation teams so account managers keep capacity focused on relationship health and forward looking value growth."
           ],
           "visual": {
             "type": "flow",
@@ -1803,7 +1803,7 @@
         {
           "heading": "Handling complaints, spotting churn risks, and protecting renewals",
           "paragraphs": [
-            "Silence is often more dangerous than a complaint. A customer raising a sharp issue is still telling you they want the relationship to work; a customer who quietly stops logging in, cancels check in meetings, or skips training is drifting toward churn. Watch early warning signs closely: falling active user counts, unresolved support tickets, champion departures, leadership changes, budget freezes, or delayed invoice payments.",
+            "Silence is often more dangerous than a complaint. A customer raising a sharp issue is still telling you they want the relationship to work. A customer who quietly stops logging in, cancels check in meetings, or skips training is drifting toward churn. Watch early warning signs closely: falling active user counts, unresolved support tickets, champion departures, leadership changes, budget freezes, or delayed invoice payments.",
             "When complaints arise, respond fast and calmly: listen without defensiveness, acknowledge the frustration plainly, take ownership of coordinating the fix (even if another department caused it), share realistic recovery milestones rather than empty promises, and follow up after resolution to confirm trust is restored. Start renewal conversations ninety to one hundred and twenty days ahead of expiry — reviewing documented value delivered before asking for continuation or expansion."
           ],
           "comparison": {
@@ -1948,8 +1948,8 @@
         {
           "heading": "Proactive value outreach and building written account plans",
           "paragraphs": [
-            "Many account managers hesitate to propose new ideas to existing clients for fear of sounding pushy or damaging trust. RAIN Group's research proves the exact opposite: 75% of purchases buyers view as strategic opportunities, yet sellers bring those ideas only 14% of the time — and when account managers proactively create new opportunities, 83% of buyers report significantly better client satisfaction (versus 37% same and 35% worse)!",
-            "Use the Grow Your Key Accounts checklist (57 planning questions grouped across team roles, account stakeholders, market trends, needs, competitors, and value offers) to keep living written plans current — remembering only 21% of The Rest have an effective growth and protection process compared with 53% of Top Performers (2.5x). When reaching out with a new idea, keep it warm and conversational: intrigue with a worthwhile possibility, stay straightforward, and invite collaboration — no stiff cold pitch needed when trust already exists."
+            "Many account managers hesitate to propose new ideas to existing clients for fear of sounding pushy or damaging trust. RAIN Group's research proves the exact opposite: 75% of purchases buyers view as strategic opportunities, yet sellers bring those ideas only 14% of the time — and when account managers early on create new opportunities, 83% of buyers report significantly better client satisfaction (versus 37% same and 35% worse)!",
+            "Use the Grow Your Key Accounts checklist (57 planning questions grouped across team roles, account decision makers, market trends, needs, competitors, and value offers) to keep living written plans current — remembering only 21% of The Rest have an effective growth and protection process compared with 53% of Top Performers (2.5x). When reaching out with a new idea, keep it warm and conversational: intrigue with a worthwhile possibility, stay straightforward, and invite collaboration — no stiff cold pitch needed when trust already exists."
           ]
         }
       ],
@@ -1992,66 +1992,66 @@
           "List five onboarding milestones across Days 1–90, naming one measurable 30 day quick win and who owns each action.",
           "Identify three early churn warning signs you will track monthly inside the CRM.",
           "Assign a real or role played colleague to each of the six SAM roles (Project Manager, Innovator, Results Driver, Collaborator, Relationship Lead, Technical Expert).",
-          "Draft five key planning questions borrowed from the Grow Your Key Accounts themes (team, stakeholders, trends, needs, competitors, value).",
+          "Draft five key planning questions borrowed from the Grow Your Key Accounts themes (team, decision makers, trends, needs, competitors, value).",
           "Write one short conversational email proposing a collaborative idea review meeting — no pushy sales clichés."
         ],
         "deliverable": "A one page 90 day onboarding and account growth plan ready to guide customer retention and expansion."
       },
       "knowledgeCheck": [
         {
-          "question": "In RAIN Group's study of 472 leaders and 397 organisations, where did \"strength of current offerings\" rank among 72 factors separating Top Performers from The Rest?",
+          "question": "What actually sets top account management teams apart when growing long term customers?",
           "options": [
-            "A raw unedited export of every email sent",
-            "Only the signed invoice PDF with no notes",
-            "A short verified summary plus first win date",
-            "Nothing until the customer logs a ticket"
-          ],
-          "correctIndex": 2,
-          "explanation": "Process discipline, written account plans, proactive value creation, and team roles — not offering superiority — drive top account growth."
-        },
-        {
-          "question": "Which three SAM roles MOST separate Top Performers from The Rest?",
-          "options": [
-            "Technical Expert, Relationship Lead, and Collaborator",
-            "Receptionist, Billing Clerk, and Designer",
-            "Project Manager, Innovator, and Results Driver",
-            "Legal Counsel, Auditor, and Recruiter"
-          ],
-          "correctIndex": 2,
-          "explanation": "Technical Expert, Relationship Lead, and Collaborator are price of entry; Project Manager, Innovator, and Results Driver separate top growers."
-        },
-        {
-          "question": "How do buyers respond when account managers proactively bring new growth opportunities?",
-          "options": [
-            "Overall satisfaction drops sharply whenever sellers pitch ideas.",
-            "Executives reject strategic concepts from existing suppliers.",
-            "83% report notably higher satisfaction from proactive ideas.",
-            "Most buyers cancel active renewals annoyed by extra outreach."
-          ],
-          "correctIndex": 2,
-          "explanation": "75% of purchases buyers view as strategic opportunities yet sellers bring ideas only 14% of the time — buyers genuinely value thoughtful ideas."
-        },
-        {
-          "question": "Which customer behaviour is the earliest subtle warning sign of potential churn?",
-          "options": [
-            "Asking detailed questions about adding two regional branches.",
-            "Quiet drop in usage, skipped reviews, or losing your Champion.",
-            "Requesting a structured quarterly ROI review ahead of renewal.",
-            "Submitting a straightforward billing question on day one."
+            "Offering automatic discounts every twelve months",
+            "Clear written account plans, process, and teamwork",
+            "Having far fancier software features than rivals",
+            "Sending automated invoices without review calls"
           ],
           "correctIndex": 1,
-          "explanation": "Silent disengagement, falling usage, and stakeholder turnover often signal renewal risk months before formal cancellation."
+          "explanation": "RAIN Group's study of 397 organisations found clear account planning, steady process, and proactive ideas drive growth—while product differences ranked dead last."
         },
         {
-          "question": "When should proactive renewal conversations ideally begin?",
+          "question": "Which three account team roles separate top performing key account managers most from average ones?",
           "options": [
-            "Immediately after sending an auto renewal bill",
-            "Only once the buyer emails asking to renew",
-            "90 to 120 days ahead anchored on proven value",
-            "Two business days after the current term ends"
+            "Receptionist, Billing Clerk, and Graphic Designer",
+            "Technical Expert, Relationship Lead, and Collaborator",
+            "Legal Counsel, Financial Auditor, and Recruiter",
+            "Project Manager, Innovator, and Results Driver"
+          ],
+          "correctIndex": 3,
+          "explanation": "Most reps play Technical Expert or Relationship Lead well. Top performers stand out by running plans tightly (Project Manager), bringing fresh ideas (Innovator), and driving measurable outcomes (Results Driver)."
+        },
+        {
+          "question": "How do existing customers respond when account managers thoughtfully bring them new ideas?",
+          "options": [
+            "Client satisfaction rises sharply and builds deeper trust",
+            "Executives reject new ideas from existing suppliers",
+            "Most customers cancel renewals after helpful reviews",
+            "Satisfaction drops whenever reps mention upgrades"
+          ],
+          "correctIndex": 0,
+          "explanation": "Over four in five buyers (83%) report higher satisfaction when their account manager brings worthwhile new opportunities."
+        },
+        {
+          "question": "Which quiet behaviour is often the earliest warning sign that a customer might cancel?",
+          "options": [
+            "Asking one straightforward billing question in week one",
+            "Asking detailed questions about adding two new clinics",
+            "Dropping usage, skipped check ins, or losing your supporter",
+            "Requesting a quarterly results review ahead of renewal"
           ],
           "correctIndex": 2,
-          "explanation": "Early value led reviews protect relationships, surface issues while time exists to fix them, and frame expansion naturally."
+          "explanation": "Quiet disengagement—fewer active users, missed check ins, or your main supporter leaving—signals churn risk far earlier than complaints."
+        },
+        {
+          "question": "When should proactive renewal discussions ideally begin?",
+          "options": [
+            "The day after sending an automatic renewal invoice",
+            "90 to 120 days early, focused on proven results",
+            "Only once the customer emails asking to renew",
+            "Two working days after the current contract ends"
+          ],
+          "correctIndex": 1,
+          "explanation": "Starting 3 to 4 months ahead gives plenty of time to show real payback, fix any small snags, and plan smooth expansion."
         }
       ],
       "summary": "Lasting revenue grows after the signature: hand promises cleanly into a 90 day onboarding plan, watch quiet churn signals early, recover complaints honestly, start renewals 90 to 120 days ahead, and execute all six SAM roles around a living written account plan."

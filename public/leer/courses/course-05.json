@@ -268,8 +268,8 @@
           "shortLabel": "Buyer tactic reality",
           "whyItMatters": "Understanding how often buyers deploy hardball tactics prevents naive surprise and explains why preparation pays back directly in margin.",
           "paragraphs": [
-            "To understand resistance beyond anecdotes, the RAIN Group Center for Sales Research surveyed 713 buyers and sellers globally, analysing 449 buyers in depth: 247 business buyers (55%) and 202 procurement professionals (45%) overseeing $2.59 billion in annual purchases across more than 26 industries. Their answers revealed a blunt truth: buyers are often better trained negotiators than sellers realise.",
-            "On average, sellers face three distinct buyer negotiation tactics in every single negotiation. Six out of ten sellers cave on pure price concessions without changing scope or deliverables, and 88% of buyers report receiving discounts. Even more revealing, all sixteen common buyer tactics studied were rated effective by at least 63% of buyers, and only 3% of buyers said they use anything outside that list of sixteen.",
+            "To understand resistance beyond anecdotes, the RAIN Group Center for Sales Research surveyed 713 buyers and sellers globally, analysing 449 buyers in depth: 247 business buyers (55%) and 202 purchasing professionals (45%) overseeing $2.59 billion in annual purchases across more than 26 industries. Their answers revealed a blunt truth: buyers are often better trained negotiators than sellers realise.",
+            "On average, sellers face three distinct buyer negotiation tactics in every single negotiation. Six out of ten sellers cave on pure price price cuts or givebacks without changing scope or deliverables, and 88% of buyers report receiving discounts. Even more revealing, all sixteen common buyer tactics studied were rated effective by at least 63% of buyers, and only 3% of buyers said they use anything outside that list of sixteen.",
             "Yet here is the encouraging paradox inside the very same study: only 20% to 30% of buyers are truly highly price sensitive, and 62% agree they had flexibility to pay more when a supplier clearly proved why the solution was worth it (only 16% disagreed). Buyers push hard on price because tactics work too often, not because cheapest always wins."
           ],
           "visual": {
@@ -432,59 +432,59 @@
       },
       "knowledgeCheck": [
         {
-          "question": "Why should a professional salesperson feel cautious when a prospect raises zero objections during a major evaluation?",
+          "question": "Why should a seller stay alert if a buyer raises zero questions or concerns during a deal?",
           "options": [
-            "Hidden doubts may stay unspoken and kill the deal silently later.",
-            "It removes the need for any written summary or booked next step.",
-            "It proves rival suppliers have already exited the buyer evaluation.",
-            "It reliably guarantees an immediate full price purchase agreement."
+            "Quiet doubts may stay hidden and stall the deal later",
+            "It guarantees an instant full price signature today",
+            "It proves every rival supplier already walked away",
+            "It removes the need for a written recap or next date"
           ],
           "correctIndex": 0,
-          "explanation": "Unvoiced objections rarely disappear. Explicit objections act as buying signals showing engagement and letting you address real barriers openly."
+          "explanation": "Friendly silence can hide unspoken worries—real objections show the buyer is taking the decision seriously."
         },
         {
-          "question": "Which objection category in the NUT$ model describes a buyer who sees value, trusts you, and has budget, yet keeps saying let us wait and see?",
+          "question": "In the NUT$ check, which issue is missing when a buyer likes your tool and has budget, yet keeps delaying?",
           "options": [
-            "Lack of Need (N)",
-            "Lack of Trust (T)",
-            "Lack of Urgency (U)",
-            "Lack of Money ($)"
-          ],
-          "correctIndex": 2,
-          "explanation": "Lack of Urgency appears when buyers acknowledge the problem and like the solution yet do not feel enough rational or emotional impact to act now."
-        },
-        {
-          "question": "Which statement best captures what the 449 buyer RAIN Group study found about price sensitivity and flexibility?",
-          "options": [
-            "Buyers rarely combine more than one tactic across five commercial deals.",
-            "Less than 10% of corporate buyers request fee concessions in negotiation.",
-            "Only 20% to 30% are highly price sensitive; 62% had flexibility on value.",
-            "Over 80% of buyers pick solely the lowest quoted fee regardless of risk."
-          ],
-          "correctIndex": 2,
-          "explanation": "Although 88% of buyers receive discounts and sellers face 3 tactics on average, only 20% to 30% are truly highly price sensitive and 62% can pay more when value is clearly demonstrated."
-        },
-        {
-          "question": "A buyer says, I received other proposals and yours is the highest. How should you interpret that remark according to the six money objection forms?",
-          "options": [
-            "Treat it as possible bluff, value gap, or partial truth, and clarify.",
-            "Close the meeting quickly because higher fees never win tenders.",
-            "Criticise competing providers openly to weaken buyer confidence.",
-            "Assume the quote matches directly and lower your fee right away."
-          ],
-          "correctIndex": 0,
-          "explanation": "Competitor Pressure carries three possibilities. Clarifying calmly uncovers whether you face real comparison, a negotiation posture, or an unverified claim."
-        },
-        {
-          "question": "Across all sixteen buyer negotiation tactics analysed by RAIN Group, what was the minimum effectiveness rating reported by buyers?",
-          "options": [
-            "At least 88%",
-            "At least 19%",
-            "At least 41%",
-            "At least 63%"
+            "Real business need",
+            "Trust in your company",
+            "Available money",
+            "Urgency to act now"
           ],
           "correctIndex": 3,
-          "explanation": "Every single one of the 16 tactics studied was rated effective by at least 63% of buyers, and only 3% used anything outside that list."
+          "explanation": "When Need, Trust, and Money exist yet they keep saying 'let us wait,' Urgency (U) is still unclear."
+        },
+        {
+          "question": "What did RAIN Group's study of nearly 450 buyers reveal about price sensitivity?",
+          "options": [
+            "Almost no buyers ever ask for a lower price",
+            "Buyers rarely use negotiation tactics on price",
+            "Most buyers pay more when clear value is proven",
+            "Over 80% always pick the very cheapest quote"
+          ],
+          "correctIndex": 2,
+          "explanation": "Only 20% to 30% of buyers are strictly price driven; 62% say they had flexibility to pay more when the seller showed real value."
+        },
+        {
+          "question": "A buyer says, 'Yours is the highest quote I received.' What is the best first response?",
+          "options": [
+            "Cut your price immediately before asking questions",
+            "Stay calm and ask politely what they are comparing",
+            "End the call because higher prices never win",
+            "Attack competitor reliability straight away"
+          ],
+          "correctIndex": 1,
+          "explanation": "A high price comment can be a bluff, a real scope mismatch, or a missing value point—ask calmly before touching your fee."
+        },
+        {
+          "question": "What should sellers know about common buyer negotiation tactics like asking for one last favour?",
+          "options": [
+            "Buyers use them often because they work on anxious reps",
+            "Only large government buyers ever use price tactics",
+            "Most buyer tactics rarely affect real deals",
+            "Sellers should mirror every tactic back aggressively"
+          ],
+          "correctIndex": 0,
+          "explanation": "All sixteen common buyer tactics tested strongly effective (at least 63%!), especially when sellers panic instead of pausing calmly."
         }
       ],
       "summary": "Objections are natural, respectable buying signals revealing where clarity, priority, confidence, or commercial justification still need work. Diagnosing resistance with NUT$, recognising the six money forms, and understanding how 449 surveyed buyers negotiate prepares you to handle friction calmly instead of reacting defensively."
@@ -493,11 +493,11 @@
       "lessonNumber": 2,
       "title": "Objection Handling & Reframing",
       "estimatedReadMinutes": 20,
-      "learningObjective": "Execute the four step objection handling sequence (Listen, Understand, Respond, Confirm), peel back hidden concerns using permission and What else prompts, reframe NUT$ concerns around rational and emotional value, apply the Six Essential Rules (ABLE To Prevail), and counter the top five buyer negotiation tactics using BATNA discipline.",
+      "learningObjective": "Execute the four step objection handling sequence (Listen, Understand, Respond, Confirm), peel back hidden concerns using permission and What else prompts, shift how they see NUT$ concerns around rational and emotional value, apply the Six Essential Rules (ABLE To Prevail), and counter the top five buyer negotiation tactics using BATNA discipline.",
       "expectedOutcomes": [
         "Apply Listen, Understand, Respond, and Confirm cleanly under pressure without defensiveness.",
         "Use permission checks, restatement, Why, and four variations of What else to surface the largest hidden barrier.",
-        "Reframe Need, Urgency, Trust, and Money objections using exact questions and rules such as never discussing cost structure.",
+        "shift how they see Need, Urgency, Trust, and Money objections using exact questions and rules such as never discussing cost structure.",
         "Apply the Six Essential Rules of Sales Negotiation remembered through ABLE To Prevail.",
         "Counter One Last Thing, Whack Back, Split the Difference, Anchoring, and tight timeframe pressure without caving."
       ],
@@ -695,7 +695,7 @@
           "paragraphs": [
             "Drawing on two decades of observing live negotiations and confirmed by the 449 buyer global study, RAIN Group distils winning negotiation conduct into six essential rules remembered easily through the acronym ABLE To Prevail.",
             "Always Be Willing to Walk protects calm leverage: you may want the sale, yet never need it. Build Value urges you to brainstorm creative options around objectives instead of cutting price. Lead the Negotiation means setting the agenda, framing parameters, and going first with pricing instead of waiting passively for low buyer budgets.",
-            "Effect Emotions reminds you negotiations are deeply human: inspire respect, connection, and relief in buyers while controlling your own anxiety, anger, or fear. Trade, Don't Cave ensures every concession comes paired with equal value. Plan to Win reinforces preparation as the single largest driver of success: know what you want, study what they want, and rehearse tactics before walking into the room."
+            "Effect Emotions reminds you negotiations are deeply human: inspire respect, connection, and relief in buyers while controlling your own anxiety, anger, or fear. Trade, Don't Cave ensures every price cut or giveback comes paired with equal value. Plan to Win reinforces preparation as the single largest driver of success: know what you want, study what they want, and rehearse tactics before walking into the room."
           ],
           "visual": {
             "type": "shieldLayers",
@@ -798,7 +798,7 @@
         },
         {
           "partLabel": "Part 5 of 5",
-          "h2": "Anchoring Your Calm With BATNA and Willingness to Walk",
+          "h2": "setting a clear first figure Your Calm With BATNA and Willingness to Walk",
           "shortLabel": "BATNA & walking away",
           "whyItMatters": "Anxious negotiators make poor deals; knowing your Plan B creates genuine emotional calm and clear boundaries.",
           "paragraphs": [
@@ -856,10 +856,10 @@
       ],
       "sampleScenario": {
         "title": "Countering One Last Thing Right Before Signature",
-        "context": "Minutes before signature at Crownfield Property Management, the procurement lead calls asking to remove the onboarding fee completely.",
+        "context": "Minutes before signature at Crownfield Property Management, the purchasing team lead calls asking to remove the onboarding fee completely.",
         "dialogue": [
           {
-            "speaker": "Procurement Lead",
+            "speaker": "purchasing team Lead",
             "side": "buyer",
             "line": "Good news, the directors are ready to approve today. If you can drop the onboarding fee completely, I will send the signed agreement over right away."
           },
@@ -869,7 +869,7 @@
             "line": "I am pleased we are ready to move. Onboarding covers workflow mapping for twelve leasing agents so adoption works cleanly in week one, so we cannot waive it entirely."
           },
           {
-            "speaker": "Procurement Lead",
+            "speaker": "purchasing team Lead",
             "side": "buyer",
             "line": "Is there any flexibility so I can keep cash flow smooth on this month's invoice?"
           },
@@ -879,7 +879,7 @@
             "line": "If we spread the onboarding fee across your first three monthly invoices on an annual agreement instead of waiving it, can we confirm this is the final item and proceed to signature today?"
           },
           {
-            "speaker": "Procurement Lead",
+            "speaker": "purchasing team Lead",
             "side": "buyer",
             "line": "That works well for our cash flow. No other changes remain, routing for signature now."
           }
@@ -901,7 +901,7 @@
         "steps": [
           "Column 1: Tick N, U, T, or $ (and name any buyer negotiation tactic involved).",
           "Column 2: Record the buyer's exact phrasing verbatim.",
-          "Column 3: Script your Step 2 clarifying questions (including one What else prompt), concise value reframe, and Step 4 confirmation check.",
+          "Column 3: Script your Step 2 clarifying questions (including one What else prompt), concise value shift how they see, and Step 4 confirmation check.",
           "Column 4: Write one proactive action to take earlier in discovery or anchoring so the objection appears less often.",
           "Add your pre planned trade option and exact BATNA floor so you never improvise under pressure."
         ],
@@ -909,59 +909,59 @@
       },
       "knowledgeCheck": [
         {
-          "question": "According to How to Handle Sales Objections, why should you avoid explaining your internal cost structure (hours, staffing, overhead) during a price objection?",
+          "question": "Why should you avoid breaking down your internal hourly staff costs when a buyer complains about price?",
           "options": [
-            "Cost breakdowns invite arbitrary cuts and pull focus off buyer value.",
-            "Finance directors are legally barred from reviewing staffing ratios.",
-            "Enterprise buyers focus strictly on supplier logos rather than scope.",
-            "Cutting fees silently without context reliably closes agreements faster."
+            "It invites line by line cuts and hides buyer value",
+            "Finance laws ban mentioning staff hours on calls",
+            "Buyers only look at brand logos instead of scope",
+            "Silent price drops always close contracts faster"
           ],
           "correctIndex": 0,
-          "explanation": "Defending price through internal cost structure turns your value into an arbitrary expense sheet instead of anchoring on measurable buyer outcomes."
+          "explanation": "Explaining internal overhead drags the talk onto your costs instead of the business problem and money you save the buyer."
         },
         {
-          "question": "Which question helps steer a money objection back toward shared goals?",
+          "question": "Which calm question helps steer a price complaint back toward what the buyer really wants?",
           "options": [
-            "Can you send me your internal competitor quote first?",
-            "If money were no object, what would be your ideal solution?",
-            "Why do you think we are overpriced compared to everyone else?",
-            "How low do you need our invoice to go so I can win this month?"
-          ],
-          "correctIndex": 1,
-          "explanation": "Asking what the buyer's ideal solution looks like moves the conversation away from haggling and back toward desired outcomes and impact."
-        },
-        {
-          "question": "What does the acronym ABLE To Prevail stand for in RAIN Group's Six Essential Rules of Sales Negotiation?",
-          "options": [
-            "Anchor First, Bluff Calmly, Listen Quietly, Explain Margin, Time Delays, Protect Your Discount",
-            "Always Be Willing to Walk, Build Value, Lead, Effect Emotions, Trade Don't Cave, Plan to Win",
-            "Ask Carefully, Bargain Early, Lower Price, End Quickly, Trade Lightly, Pause Negotiations Later",
-            "Agree Fast, Budget Tightly, Leverage Urgency, Evaluate Risks, Test Limits, Propose Final Terms"
-          ],
-          "correctIndex": 1,
-          "explanation": "ABLE To Prevail covers the six core disciplines separating top performing negotiators from reactive sellers."
-        },
-        {
-          "question": "Which buyer tactic do buyers admit using MORE frequently (41%) than sellers think they do (37%)?",
-          "options": [
-            "Split the Difference",
-            "Opening Low Anchoring",
-            "One Last Thing Tactic",
-            "Sudden Closing Window"
-          ],
-          "correctIndex": 0,
-          "explanation": "Split the Difference (79% effective) is the one tactic buyers report using more often (41%) than sellers realise (37%). Remember the middle depends on anchors and is not inherently fair."
-        },
-        {
-          "question": "How much more likely are Top Performers in Sales Negotiation to receive extremely effective negotiation training compared with The Rest?",
-          "options": [
-            "1.5 times more likely",
-            "5.0 times more likely",
-            "9.3 times more likely",
-            "2.3 times more likely"
+            "Why do you think we are too expensive today?",
+            "How low must we cut our price to close this week?",
+            "If money were no object, what would you ideally want?",
+            "Can you email me your competitor's secret quote first?"
           ],
           "correctIndex": 2,
-          "explanation": "RAIN Group's global study shows Top Performers are 9.3x more likely than The Rest to receive extremely effective negotiation training."
+          "explanation": "Asking what their ideal outcome looks like shifts the talk off discounts and shows which parts of the solution matter most."
+        },
+        {
+          "question": "What is the golden rule of negotiation inside the ABLE To Prevail habits?",
+          "options": [
+            "Hand every price discussion straight to finance",
+            "Trade fairly for something back instead of caving",
+            "Give quick discounts whenever buyers look hesitant",
+            "Talk faster when purchasing mentions cheaper quotes"
+          ],
+          "correctIndex": 1,
+          "explanation": "Strong negotiators build value, stay willing to walk if unfair, and always trade changes in price for scope, timing, or commitment—never caving for free."
+        },
+        {
+          "question": "Which negotiation tactic do buyers admit using MORE often than most sellers realise?",
+          "options": [
+            "Issuing sudden Friday cutoffs",
+            "Demanding extra items after signing",
+            "Starting with an ultra low anchor",
+            "Asking to split the difference"
+          ],
+          "correctIndex": 3,
+          "explanation": "Buyers use 'split the difference' 41% of the time—more often than sellers realise—usually after setting a clear first figure low first."
+        },
+        {
+          "question": "What separates top sales negotiators from average sellers besides calm confidence?",
+          "options": [
+            "Practising with strong, hands on negotiation training",
+            "Avoiding purchasing teams whenever possible",
+            "Cutting setup support to make totals look smaller",
+            "Sending lower initial quotes on every proposal"
+          ],
+          "correctIndex": 0,
+          "explanation": "Top negotiators are over nine times more likely to get effective negotiation training rather than improvising under pressure."
         }
       ],
       "summary": "Mastering resistance combines two calm disciplines: the four step sequence (Listen, Understand, Respond, Confirm) tuned to NUT$ gaps, and the Six Essential Rules (ABLE To Prevail) backed by prepared counter moves and clear BATNA boundaries. Practice turns pressure moments into confident commercial dialogue."
@@ -970,7 +970,7 @@
       "lessonNumber": 3,
       "title": "Professional Follow Up & Re Engagement",
       "estimatedReadMinutes": 16,
-      "learningObjective": "Craft concise, value driven follow up communication across outreach, unanswered calls, discovery meetings, and outstanding proposals; guard against selective memory through prompt written recaps; space messages thoughtfully; and handle delay tactics such as Outlast calmly without nagging.",
+      "learningObjective": "Craft concise, value driven follow up communication across outreach, unanswered calls, discovery meetings, and outstanding proposals. Guard against selective memory through prompt written recaps; space messages thoughtfully; and handle delay tactics such as Outlast calmly without nagging.",
       "expectedOutcomes": [
         "Explain why empty checking in nudges fail while value led follow up protects trust.",
         "Use prompt written recaps to prevent selective memory and late stage backtracking.",
@@ -1087,10 +1087,10 @@
           "partLabel": "Part 1 of 5",
           "h2": "Why Thoughtful Follow Up Matters More in Longer Cycles",
           "shortLabel": "Why follow up fails",
-          "whyItMatters": "More stakeholders and longer buying cycles mean few deals finish quickly, yet clumsy chasing quietly damages reputation.",
+          "whyItMatters": "More decision makers and longer buying cycles mean few deals finish quickly, yet clumsy chasing quietly damages reputation.",
           "paragraphs": [
             "In RAIN Group's 2026 research spanning more than 250 sales managers, leaders, and enablement specialists, 83% rated longer sales cycles as challenging, 80% cited larger buying committees, and 48% reported cycle lengths actually increased over the past year. When decisions involve more voices and tighter scrutiny, silence between touches is normal.",
-            "Most follow up breaks down because sellers write around their own anxiety: just checking in, circling back, or any update yet. To busy business and procurement buyers, those phrases carry zero fresh value and feel like clerical nagging.",
+            "Most follow up breaks down because sellers write around their own anxiety: just checking in, circling back, or any update yet. To busy business and purchasing buyers, those phrases carry zero fresh value and feel like clerical nagging.",
             "Professional follow up acts as quiet service. Every note does one clear job: confirming shared facts, easing an internal question, bringing a useful perspective, or inviting an honest timing update."
           ],
           "visual": {
@@ -1140,7 +1140,7 @@
           "whyItMatters": "Sending identical reminders after a cold email and after a pricing review confuses buyers and loses momentum.",
           "paragraphs": [
             "Following up after initial outreach should stay ultra brief and anchored in a single operational observation, because you have not yet earned extended reading time. Following up after an unanswered call adds one respectful sentence stating why you phoned so repeated missed calls never feel intrusive.",
-            "Following up after a business meeting carries an extra protective role. Send a crisp written recap the same working day confirming verified needs, pricing ranges, agreed concessions, owners, and next meeting date. As RAIN Group's 16 Tactics guide warns, written post meeting notes directly neutralise Selective Memory (Tactic 12), when buyers later claim they do not remember agreeing to a scope or term.",
+            "Following up after a business meeting carries an extra protective role. Send a crisp written recap the same working day confirming verified needs, pricing ranges, agreed price cuts or givebacks, owners, and next meeting date. As RAIN Group's 16 Tactics guide warns, written post meeting notes directly neutralise Selective Memory (Tactic 12), when buyers later claim they do not remember agreeing to a scope or term.",
             "Following up on an outstanding proposal shifts toward helping your contact win internal approval. Supply a one page rollout summary, concise security answers, or clear payback math shaped for finance or operations approvers who never attended the presentation."
           ],
           "visual": {
@@ -1219,7 +1219,7 @@
           "partLabel": "Part 4 of 5",
           "h2": "Managing Intervals Calmly and Recognising Outlast Delays",
           "shortLabel": "Spacing & Outlast",
-          "whyItMatters": "Impatience triggers hasty concessions, while inconsistent gaps erase familiarity across multi week reviews.",
+          "whyItMatters": "Impatience triggers hasty price cuts or givebacks, while inconsistent gaps erase familiarity across multi week reviews.",
           "paragraphs": [
             "Align communication intervals with actual deal warmth. Active evaluations with dated milestones fit neatly on one to four business day spacing. Accounts tied to seasonal cycles belong on patient monthly or quarterly check ins anchored to their stated calendar event. Coordinate touches across email, polite phone attempts, and consented messaging channels instead of repeating one channel four times silently.",
             "Stay alert during late stage silence for Outlast (Tactic 10 in RAIN Group's 16 buyer tactics list). Some buyers deliberately slow replies and stretch requests to wear sellers down until price drops. The disciplined counter matches their composure: signal calmly you are willing to wait for the right terms, avoid looking overly eager for signature, and focus strictly on urgency at their end. If they genuinely face urgency, delays resolve; if not, rushing only lowers your leverage."
@@ -1313,7 +1313,7 @@
         "steps": [
           "Write out one typical weak check in message you will retire and note why buyers ignore it.",
           "Draft a Day 0 same day written recap documenting scope, goals, and agreed dates to guard against Selective Memory.",
-          "Draft a Day 3 note supplying one concise decision aid tailored for a finance or IT stakeholder absent from the call.",
+          "Draft a Day 3 note supplying one concise decision aid tailored for a finance or IT decision maker absent from the call.",
           "Draft a brief Day 8 call opener inviting any unspoken objection behind a prior lukewarm yes.",
           "Draft a gracious Day 14 priority reset offering clear choice to advance, pause, or close."
         ],
@@ -1321,59 +1321,59 @@
       },
       "knowledgeCheck": [
         {
-          "question": "Which buyer negotiation tactic do prompt, written post meeting recaps directly guard against?",
+          "question": "Which buyer habit do prompt written follow up summaries prevent right after a meeting?",
           "options": [
-            "False Red Herring",
-            "Selective Memory",
-            "Sudden Outbursts",
-            "Low Fee Anchoring"
+            "Sudden angry calls from reception staff",
+            "Selective memory changing agreed terms later",
+            "Low initial budget quotes during outreach",
+            "Cold silence before first discovery calls"
           ],
           "correctIndex": 1,
-          "explanation": "RAIN Group's 16 Tactics guide advises keeping and sharing clear notes after all meetings so buyers cannot conveniently forget agreed terms (Selective Memory)."
+          "explanation": "Sending a clear written summary straight away locks what both sides agreed so nobody remembers terms differently weeks later."
         },
         {
-          "question": "How should you respond when you suspect a buyer is deliberately delaying replies (Outlast) to force a lower fee?",
+          "question": "How should you respond if you suspect a buyer is delaying replies just to force a discount?",
           "options": [
-            "Threaten to close their evaluation file permanently within 24 hours.",
-            "Send impatient daily chase messages requesting an immediate reply.",
-            "Drop the quoted fee by 15% right away to prove commercial eagerness.",
-            "Show calm willingness to wait and anchor on urgency at their end."
+            "Cut your fee 15% immediately to win a quick answer",
+            "Threaten to delete their account within 24 hours",
+            "Send frustrated chase emails every morning",
+            "Stay patient and remind them calmly of their own timeline"
           ],
           "correctIndex": 3,
-          "explanation": "Staying composed and unhurried neutralises Outlast pressure and keeps leverage balanced while testing genuine urgency."
+          "explanation": "Waiting calmly instead of panicking takes power away from delay tactics and ties next steps back to their own goals."
         },
         {
-          "question": "What often hides behind sudden silence right after a prospect gave a polite lukewarm yes on a call?",
+          "question": "What often causes a prospect to go silent right after giving a polite 'yes' on a call?",
           "options": [
-            "Zero interest in receiving any concise written recap afterwards.",
-            "Complete buyer alignment across every legal and pricing clause.",
-            "An unspoken objection that never surfaced honestly on the call.",
-            "A strong private plan to sign immediately at double the volume."
+            "An unspoken worry they felt awkward raising live",
+            "Total agreement across every contract clause",
+            "An immediate plan to double their order size",
+            "Dislike of receiving short written summaries"
+          ],
+          "correctIndex": 0,
+          "explanation": "Polite half yeses often mask hidden doubts—inviting honest pushback gently makes it safe for them to tell you what feels off."
+        },
+        {
+          "question": "Which follow up closing question makes it easiest for a busy buyer to give an honest answer?",
+          "options": [
+            "Just checking in—any fresh updates on your side?",
+            "Please send written comments on every attached page.",
+            "Should we speak Thursday, or pause until next quarter?",
+            "Why have my last three chase emails gone unanswered?"
           ],
           "correctIndex": 2,
-          "explanation": "How to Handle Sales Objections warns never to accept a lukewarm yes, because once off the call the real objection keeps blocking progress."
+          "explanation": "Giving two clear choices—such as booking Thursday or pausing openly—makes replying quick and removes awkward guilt."
         },
         {
-          "question": "Which follow up closing line makes honest replies easiest for a quiet prospect?",
+          "question": "Why does writing 'just checking in' get so few replies in business sales?",
           "options": [
-            "Could you explain plainly why my last three messages went ignored?",
-            "Checking back politely to see whether there are any fresh updates?",
-            "Please send written notes reviewing every single page I attached.",
-            "Should we hold a brief review Thursday, or pause until next quarter?"
+            "It lets competitors lower their quotes right away",
+            "It adds work for the buyer while offering zero fresh value",
+            "Spam filters automatically block the word checking",
+            "It exposes private profit figures too early"
           ],
-          "correctIndex": 3,
-          "explanation": "Clear low friction options respect buyer autonomy and remove the awkwardness of replying with a delay or honest no."
-        },
-        {
-          "question": "Why does writing just checking in hurt response rates in B2B selling?",
-          "options": [
-            "It reveals confidential ROI calculations far too early in discovery.",
-            "It allows rival suppliers to undercut quoted pricing automatically.",
-            "It puts effort on the buyer while offering zero fresh decision value.",
-            "It always triggers corporate spam filters regardless of subject line."
-          ],
-          "correctIndex": 2,
-          "explanation": "Empty nudges serve the seller's curiosity rather than solving a question sitting on the buyer's desk."
+          "correctIndex": 1,
+          "explanation": "Every follow up message should bring one fresh, useful reason to engage rather than asking the buyer to carry the conversation."
         }
       ],
       "summary": "Effective follow up pairs useful timing with written discipline. Recap agreements promptly against Selective Memory, adapt each message to its stage, stay calm against Outlast delays, invite unspoken doubts gently, and always make pausing or advancing comfortable."
@@ -1382,10 +1382,10 @@
       "lessonNumber": 4,
       "title": "Maintaining Prospect Interest & Commitment",
       "estimatedReadMinutes": 16,
-      "learningObjective": "Distinguish real buying signals from social warmth, sustain momentum across business and procurement stakeholders using rational and emotional value, handle extra info requests cleanly, anchor every meeting on mutual commitments, and resist tight timeframe squeeze while pacing delayed deals.",
+      "learningObjective": "Distinguish real buying signals from social warmth, sustain momentum across business and purchasing decision makers using rational and emotional value, handle extra info requests cleanly, anchor every meeting on mutual commitments, and resist tight timeframe squeeze while pacing delayed deals.",
       "expectedOutcomes": [
         "Separate effort based buying signals from polite social enthusiasm.",
-        "Tailor interim updates accurately for business buyers (55%) versus procurement stakeholders (45%).",
+        "Tailor interim updates accurately for business buyers (55%) versus purchasing decision makers (45%).",
         "Apply the 62% value flexibility insight by reinforcing both rational ROI and emotional goals between calls.",
         "Clarify information requests before sending attachments and lock mutual commitments at every meeting close.",
         "Protect deal pacing against Closing Window pressure while separating genuine nurture from dead hope."
@@ -1505,7 +1505,7 @@
           "partLabel": "Part 1 of 5",
           "h2": "Spotting Authentic Buying Signals Beneath Friendly Talk",
           "shortLabel": "Reading buying signals",
-          "whyItMatters": "Polite compliments feel reassuring yet rarely convert into revenue unless matched by concrete stakeholder effort.",
+          "whyItMatters": "Polite compliments feel reassuring yet rarely convert into revenue unless matched by concrete decision maker effort.",
           "paragraphs": [
             "Enjoyable conversations build rapport, yet friendliness alone never proves buying intent. Authentic buying signals show the buyer is mentally placing your solution inside daily operations: asking about training minutes, checking security permissions, introducing a finance approver, or debating phased branch rollouts.",
             "Remember the warning in lesson one as well: explicit objections themselves are healthy buying signals when framed around real implementation or risk. What warrants caution is smooth praise with zero questions, missing dates, or refusal to include budget owners."
@@ -1530,17 +1530,17 @@
               ]
             }
           },
-          "leadsTo": "Sustaining those signals means serving the real mix of business and procurement stakeholders involved."
+          "leadsTo": "Sustaining those signals means serving the real mix of business and purchasing decision makers involved."
         },
         {
           "partLabel": "Part 2 of 5",
-          "h2": "Engaging Business Buyers and Procurement With Fresh Value",
+          "h2": "Engaging Business Buyers and purchasing team With Fresh Value",
           "shortLabel": "Business vs procurement",
-          "whyItMatters": "In complex B2B deals, losing either the business champion or the procurement gatekeeper freezes progress quietly.",
+          "whyItMatters": "In complex B2B deals, losing either the business champion or the purchasing gatekeeper freezes progress quietly.",
           "paragraphs": [
-            "Look at who actually sits across the table in RAIN Group's 449 buyer study: 55% business buyers (247 respondents) and 45% procurement or purchasing buyers (202 respondents), spanning VP and C level (28%), Directors (27%), Managers (26%), and Individual Contributors (17%). Each group judges momentum differently.",
-            "Business buyers stay engaged when you connect clearly to operational outcomes, team morale, customer satisfaction, and emotional goals. Remember the verbatim business buyer plea from page 17 of the white paper: Do your homework and think about me, my business, and what I value. Procurement buyers stay engaged when terms are predictable, risks are quantified cleanly, documentation stays crisp, and commercial trade offs look fair.",
-            "Between calls, sustain interest by sharing fresh perspectives tailored to each group. RAIN Group research reports 64% of buyers say bringing new ideas strongly influences purchase decisions, and buyers are 3x more loyal to sellers who proactively surface helpful opportunities. That investment directly unlocks the 62% of buyers who agree they had flexibility to pay more when suppliers proved the worth clearly."
+            "RAIN Group studied 449 real buyers involved in major purchases—roughly half everyday business managers and half purchasing specialists across leadership and frontline roles. Both groups care about momentum for very different reasons.",
+            "Business buyers stay engaged when you connect clearly to operational outcomes, team morale, customer satisfaction, and emotional goals. Remember the verbatim business buyer plea from page 17 of the white paper: Do your homework and think about me, my business, and what I value. purchasing buyers stay engaged when terms are predictable, risks are quantified cleanly, documentation stays crisp, and commercial trade offs look fair.",
+            "Keep interest alive between calls by sharing useful new ideas tailored to each group. Most buyers say fresh ideas strongly influence their choice and make them far more loyal—helping prove value so they do not simply squeeze price."
           ],
           "visual": {
             "type": "stakeholderMap",
@@ -1570,7 +1570,7 @@
             ],
             "caption": "Source: Adapted from RAIN Group, The 5 Most Effective Negotiation Tactics (Appendix p. 17)."
           },
-          "leadsTo": "As those stakeholders engage, disciplined handling of extra information requests keeps trust high."
+          "leadsTo": "As those decision makers engage, disciplined handling of extra information requests keeps trust high."
         },
         {
           "partLabel": "Part 3 of 5",
@@ -1618,7 +1618,7 @@
           "whyItMatters": "Vague endings invite drift, and late stage calendar squeezes reward whoever held the agenda steady.",
           "paragraphs": [
             "Protect the final five minutes of every active meeting to lock down three specifics: what happens next, who owns each task, and the exact calendar date for the next discussion. Make commitments truly mutual: when you commit to sharing a tailored rollout brief, ask what sensible step the buyer will take beforehand, such as sharing sample enquiry volume or inviting the finance approver.",
-            "Mutual agenda setting also shields you from Closing Window tactics (Tactic 5, 75% effective), where buyers fill early meetings with slow delays or site tours before demanding rapid final concessions under a tight deadline. Agreeing fair milestone dates early keeps Rule 3 (Lead the Negotiation) firmly intact."
+            "Mutual agenda setting also shields you from Closing Window tactics (Tactic 5, 75% effective), where buyers fill early meetings with slow delays or site tours before demanding rapid final price cuts or givebacks under a tight deadline. Agreeing fair milestone dates early keeps Rule 3 (Lead the Negotiation) firmly intact."
           ],
           "leadsTo": "When external delays genuinely interrupt timing, honest criteria show whether to nurture or step back."
         },
@@ -1705,7 +1705,7 @@
             ],
             "caption": "Source: LEER Sales Academy opportunity pacing model."
           },
-          "leadsTo": "Put stakeholder alignment and mutual commitment habits into action inside the scenario and exercise below."
+          "leadsTo": "Put decision maker alignment and mutual commitment habits into action inside the scenario and exercise below."
         }
       ],
       "sampleScenario": {
@@ -1744,16 +1744,16 @@
         "context": "Hospitality Group · Multi Stakeholder Momentum",
         "title": "Keeping Four Branches Aligned Through an Eight Week Review",
         "paragraphs": [
-          "Harbourline Hotels evaluated bringing guest phone calls, booking queries, and WhatsApp chats into ANASORT Unified Inbox across four sites. Momentum slowed because branch managers cared about night audit handovers while procurement focused on predictable terms and contract flexibility.",
-          "Rather than chasing the general manager alone, the seller kept a clean shared next steps sheet listing every stakeholder's open question with dated owners and tailored pre meeting notes. When one site paused briefly for renovations, the other three launched cleanly on schedule instead of stalling the whole agreement."
+          "Harbourline Hotels evaluated bringing guest phone calls, booking queries, and WhatsApp chats into ANASORT Unified Inbox across four sites. Momentum slowed because branch managers cared about night audit handovers while purchasing focused on predictable terms and contract flexibility.",
+          "Rather than chasing the general manager alone, the seller kept a clean shared next steps sheet listing every decision maker's open question with dated owners and tailored pre meeting notes. When one site paused briefly for renovations, the other three launched cleanly on schedule instead of stalling the whole agreement."
         ]
       },
       "practicalExercise": {
         "title": "Design a Mutual Commitment & Stakeholder Momentum Plan",
-        "prompt": "Pick one active B2B evaluation spanning multiple weeks and build a clear plan that protects momentum across both business and procurement stakeholders.",
+        "prompt": "Pick one active B2B evaluation spanning multiple weeks and build a clear plan that protects momentum across both business and purchasing decision makers.",
         "steps": [
           "Note two verified buying signals and one risk signal worth checking.",
-          "Map each stakeholder (business buyer, procurement, technical, executive) with one tailored update to share between calls.",
+          "Map each decision maker (business buyer, purchasing, technical, executive) with one tailored update to share between calls.",
           "Write a two line prompt to clarify incoming requests for more information.",
           "Draft a balanced mutual commitment statement locking seller action, buyer action, and exact next calendar date.",
           "Define one honest future trigger moving the deal to nurture if external delays arise."
@@ -1762,62 +1762,62 @@
       },
       "knowledgeCheck": [
         {
-          "question": "In RAIN Group's 449 buyer negotiation study, what share of buyers were procurement professionals versus business buyers?",
+          "question": "Besides business leaders, who else often joins major B2B negotiations with a very different scorecard?",
           "options": [
-            "20% procurement versus 80% business buyers",
-            "45% procurement versus 55% business buyers",
-            "90% procurement versus 10% business buyers",
-            "70% procurement versus 30% business buyers"
-          ],
-          "correctIndex": 1,
-          "explanation": "The study analysed 247 business buyers (55%) and 202 procurement buyers (45%), showing why interim updates must serve both groups cleanly."
-        },
-        {
-          "question": "Which behaviour is the clearest authentic buying signal?",
-          "options": [
-            "Requesting a broad brochure with no business pain ever described.",
-            "Leaving the next conversation completely unbooked and open ended.",
-            "Inviting IT and finance to review security and rollout timing.",
-            "Complimenting the slide colours without asking any follow up point."
+            "Retail store cashiers reviewing weekly shifts",
+            "Junior warehouse trainees checking slide colours",
+            "Purchasing specialists focused on risk and fair terms",
+            "External PR writers editing public press notes"
           ],
           "correctIndex": 2,
-          "explanation": "Effort, internal coordination, and specific risk checking show the buyer is seriously evaluating change."
+          "explanation": "Roughly 45% of buyers in major deals are purchasing professionals focused on predictable terms, low risk, and clear commercial trades."
         },
         {
-          "question": "According to RAIN Group research, how strongly does bringing fresh ideas influence buyer decisions and loyalty?",
+          "question": "Which buyer action is the clearest sign of genuine buying interest?",
           "options": [
-            "64% influence and 3x more loyalty to proactive sellers",
-            "15% influence and no loyalty effect",
-            "Replaces the need for clear pricing and scope",
-            "Only affects individual contributors, never executives"
+            "Asking IT and finance to review rollout and security",
+            "Asking for a broad PDF without naming any problem",
+            "Leaving the next step vague with no calendar date",
+            "Saying your slide design looks nice without asking more"
           ],
           "correctIndex": 0,
-          "explanation": "RAIN Group's 5 Ways to Win Buyers Over research reports 64% purchase influence and 3x higher buyer loyalty for sellers who proactively bring useful ideas."
+          "explanation": "Real buying signals happen when buyers shift to 'how' questions and invite other approvers into implementation planning."
         },
         {
-          "question": "How do early mutual milestone dates help defend against Closing Window tactics?",
+          "question": "What happens when sellers bring genuinely helpful new ideas between meetings?",
           "options": [
-            "They let account teams skip central purchasing reviews before signature.",
-            "They remove buyer questions regarding onboarding and support completely.",
-            "They guarantee automatic annual contract renewals without formal notice.",
-            "They keep sellers leading and prevent rushed last minute concessions."
+            "Ideas only matter to junior staff, never leaders",
+            "Fresh ideas replace the need for clear pricing",
+            "Buyers skip checking budgets or rollout steps",
+            "Buyers stay far more loyal and respect your value"
           ],
           "correctIndex": 3,
-          "explanation": "Agreeing fair milestone schedules early reinforces Rule 3 (Lead the Negotiation) and limits artificial deadline pressure."
+          "explanation": "Nearly two thirds of buyers say helpful new perspectives strongly shape their decision, making them three times more loyal."
         },
         {
-          "question": "Which three conditions separate real structured nurturing from clinging to a dead opportunity?",
+          "question": "How do agreed milestone dates early in a deal protect you from last minute deadline traps?",
           "options": [
-            "Weekly chase emails, deep discounts, and optimistic expected close dates",
-            "Warm rapport, zero raised objections, and no access to final approvers",
-            "Automated newsletters broadcast regularly to unengaged prospect lists",
-            "Confirmed business need, credible contact, and a dated future trigger"
+            "They eliminate every question about onboarding support",
+            "They keep both sides on track and prevent panic cuts",
+            "They let sellers bypass legal and purchasing checks",
+            "They guarantee renewals without written notice"
           ],
-          "correctIndex": 3,
-          "explanation": "Structured nurture requires verified pain plus an identifiable event that reopens buying timing."
+          "correctIndex": 1,
+          "explanation": "Setting fair milestone dates together prevents buyers from stalling early meetings and demanding steep last minute discounts before launch."
+        },
+        {
+          "question": "When should you keep a delayed deal in active follow up instead of dropping it?",
+          "options": [
+            "Weekly chase emails with deep unasked discounts",
+            "Nice rapport with zero pain and no budget access",
+            "Confirmed need, real contact, and a dated restart event",
+            "Automated bulk newsletters sent to quiet contacts"
+          ],
+          "correctIndex": 2,
+          "explanation": "Only nurture paused deals when real pain remains, a credible contact stays engaged, and a clear event reopens the timeline."
         }
       ],
-      "summary": "Momentum lives on genuine signals, value tailored for both business and procurement buyers, crisp handling of extra requests, and dated mutual commitments every time. Honest pacing separates healthy nurture from stagnant hope."
+      "summary": "Momentum lives on genuine signals, value tailored for both business and purchasing buyers, crisp handling of extra requests, and dated mutual commitments every time. Honest pacing separates healthy nurture from stagnant hope."
     },
     {
       "lessonNumber": 5,
@@ -1908,7 +1908,7 @@
             "speaker": "Senior Seller",
             "role": "Senior Account Executive",
             "side": "rep",
-            "text": "I split them strictly into three buckets this morning. Four have gone completely silent with zero approving sponsor engaged — they are dead wood, so I recommend sending one honest permission to close note and moving on. Two stalled purely over unresolved IT security concerns we can answer directly in one workshop. And three have genuine urgency but slipped dates because procurement moved slowly."
+            "text": "I split them strictly into three buckets this morning. Four have gone completely silent with zero approving sponsor engaged — they are dead wood, so I recommend sending one honest permission to close note and moving on. Two stalled purely over unresolved IT security concerns we can answer directly in one workshop. And three have genuine urgency but slipped dates because purchasing team moved slowly."
           },
           {
             "speaker": "Manager",
@@ -1942,8 +1942,8 @@
           "shortLabel": "Pipeline vs quota",
           "whyItMatters": "Misdiagnosing a conversion stall as a lead volume gap wastes months pushing the wrong activity.",
           "paragraphs": [
-            "When targets slip, teams instinctively shout for more leads and fuller pipelines. Yet RAIN Group's 2026 B2B Sales Challenges Report across 250+ sales leaders, managers, and enablement specialists reveals mixed signals: 47% saw qualified pipeline increase (47.2% exact), while only 40% saw opportunities won rise and just 37% saw quota attainment improve (37.1% exact).",
-            "Mapping pipeline growth against quota attainment sorts teams into four diagnostic profiles. Growth Leaders improve both together. Conversion Constrained teams grow pipeline yet lose momentum downstream, signalling urgency, value, or stakeholder gaps. Stalled Performers struggle on both fronts, while Lean Performers hit quota despite tighter pipeline through sharper execution. Diagnosing which pattern applies guides the exact right fix."
+            "When sales targets dip, teams often demand more leads right away. Yet RAIN Group's research with over 250 sales leaders shows nearly half grew their pipeline while far fewer actually improved wins or hit quota.",
+            "Mapping pipeline growth against quota attainment sorts teams into four root cause profiles. Growth Leaders improve both together. Conversion Constrained teams grow pipeline yet lose momentum downstream, signalling urgency, value, or decision maker gaps. Stalled Performers struggle on both fronts, while Lean Performers hit quota despite tighter pipeline through sharper execution. Diagnosing which pattern applies guides the exact right fix."
           ],
           "visual": {
             "type": "table",
@@ -1994,9 +1994,9 @@
           "shortLabel": "Why deals stall",
           "whyItMatters": "Knowing the real cause prevents throwing discounts at problems rooted in trust, discovery, or missing approvers.",
           "paragraphs": [
-            "The single most common silent killer is losing to no decision or the status quo, rated challenging by 82% of leaders (with 28.2% rating it very challenging) and named a top forced choice priority to reduce by 41% (second only to beating tough competitors at 44%, ahead of retention at 40% and value communication at 30%).",
-            "Connect that straight back to earlier lessons in Course 05. Many stalled deals die quietly from lukewarm yeses left unconfirmed during Step 4, hidden Trust worries disguised as busyness, or single threaded contact with no access to the real purse strings. When buyers feel safer doing nothing than risking change, inertia wins.",
-            "Skill blind spots magnify the damage sharply: discovery quality is 1.9x more likely to be very challenging where wins did not improve, relationship development is 2.0x more likely to challenge stalling teams, and value communication is 2.3x more likely to feel not at all challenging at organisations where wins improved."
+            "The biggest silent threat to deals is losing to no decision—doing nothing and staying as they are. Over four in five sales leaders say losing to inaction is one of their toughest hurdles.",
+            "This connects straight back to earlier lessons in Course 05. Many stalled deals fade away after an unchallenged polite yes, hidden trust doubts masked by 'we are busy,' or relying on one contact who lacks real budget authority. When changing feels risky, doing nothing wins.",
+            "Weak selling habits make stalls much worse: teams that fail to grow wins are far more likely to struggle with discovery quality, relationship building, and showing clear value."
           ],
           "visual": {
             "type": "barChart",
@@ -2035,7 +2035,7 @@
           "shortLabel": "Reopening cleanly",
           "whyItMatters": "Resending an old quote annoys buyers; introducing fresh relevance or lower rollout risk restarts real dialogue.",
           "paragraphs": [
-            "Audit every stagnant record before messaging. Check whether the original NUT$ issue still hurts, whether new stakeholders joined or left, what doing nothing costs them monthly, and whether your prior meeting left any unresolved doubt unconfirmed.",
+            "Audit every stagnant record before messaging. Check whether the original NUT$ issue still hurts, whether new decision makers joined or left, what doing nothing costs them monthly, and whether your prior meeting left any unresolved doubt unconfirmed.",
             "When reopening makes commercial sense, lead with genuinely new value: a fresh trigger inside their public business updates, concrete proof answering their exact earlier worry, or a smaller lower risk first phase such as launching one clinic or branch first. Pair that with zero guilt candour inviting them to tell you plainly what shifted."
           ],
           "visual": {
@@ -2085,9 +2085,9 @@
           "shortLabel": "Learning & coaching",
           "whyItMatters": "If you heard an objection before, you will hear it again unless records feed real coaching and upstream habits.",
           "paragraphs": [
-            "Vague CRM labels like price or timing hide lessons completely. Record the exact turning point: which NUT$ gap remained open, which buyer tactic surfaced, whether a lukewarm yes went unchecked, which stakeholder stayed missing, and whether the deal went to a rival or no decision.",
+            "Vague CRM labels like price or timing hide lessons completely. Record the exact turning point: which NUT$ gap remained open, which buyer tactic surfaced, whether a lukewarm yes went unchecked, which decision maker stayed missing, and whether the deal went to a rival or no decision.",
             "Turn that record directly into prevention. As How to Handle Sales Objections reminds sellers on its closing worksheet: if you heard an objection once, you will hear it again. Capture one concrete Future Action to Minimise Objections upstream inside research, anchoring, or early discovery.",
-            "Manager reinforced coaching makes those changes stick. RAIN Group's 2026 report notes 80% of organisations find developing managers challenging, 73% struggle with coaching effectively, and 72% struggle to sustain behaviour change. A simple ten minute personal review after every lost deal compounds skill rapidly quarter after quarter."
+            "Manager coaching makes those lessons stick. Research shows most companies still struggle to train managers, coach regularly, and sustain good habits—so spending ten honest minutes reviewing every lost deal builds real skill week after week."
           ],
           "visual": {
             "type": "loopDiagram",
@@ -2152,8 +2152,8 @@
         "context": "B2B Distribution · Forecast Hygiene & Recovery",
         "title": "Clearing Phantom Revenue to Lift Quarterly Conversion",
         "paragraphs": [
-          "A wholesale packaging supplier carried forty two stagnant proposals yet closed fewer than eight per quarter, constantly pushing expected close dates forward. Auditing every record for verified pain, multi stakeholder access, and confirmed objections allowed the team to close fourteen dead threads politely with gracious farewell notes, freeing fifteen selling hours per week.",
-          "Nine viable accounts received tailored recovery notes introducing smaller pilot phases or concise stakeholder briefs answering unresolved doubts. Four restarted cleanly and signed inside eight weeks, lifting both real conversion rates and forecast accuracy dramatically."
+          "A wholesale packaging supplier carried forty two stagnant proposals yet closed fewer than eight per quarter, constantly pushing expected close dates forward. Auditing every record for verified pain, multi decision maker access, and confirmed objections allowed the team to close fourteen dead threads politely with gracious farewell notes, freeing fifteen selling hours per week.",
+          "Nine viable accounts received tailored recovery notes introducing smaller pilot phases or concise decision maker briefs answering unresolved doubts. Four restarted cleanly and signed inside eight weeks, lifting both real conversion rates and forecast accuracy dramatically."
         ]
       },
       "practicalExercise": {
@@ -2161,7 +2161,7 @@
         "prompt": "Audit five quiet or stalled opportunities (real or case examples) and decide honestly whether to recover, nurture, or close lost.",
         "steps": [
           "Record days since the last meaningful two way exchange and the exact stage where momentum halted.",
-          "Diagnose the real driver: no decision, unconfirmed lukewarm yes, missing stakeholder, unresolved NUT$ gap, or buyer tactic.",
+          "Diagnose the real driver: no decision, unconfirmed lukewarm yes, missing decision maker, unresolved NUT$ gap, or buyer tactic.",
           "Choose one honest disposition: Active Recovery, Structured Nurture, or Close as Lost.",
           "For Active Recovery accounts, draft a fresh angle message offering lower risk phasing or updated relevance.",
           "For Close as Lost accounts, write a gracious closing note plus one Future Action to Minimise Objections upstream."
@@ -2170,62 +2170,62 @@
       },
       "knowledgeCheck": [
         {
-          "question": "In RAIN Group's 2026 report, which performance profile represents teams where qualified pipeline grew yet quota attainment did not?",
+          "question": "What does the 'Conversion Constrained' profile warn sales teams about?",
           "options": [
-            "Conversion Constrained (19%)",
-            "Stalled Performer Tier (43%)",
-            "Lean Performer Segment (8%)",
-            "Growth Leader Profile (29%)"
-          ],
-          "correctIndex": 0,
-          "explanation": "Conversion Constrained teams (19%) create pipeline yet lose deals downstream, pointing directly to urgency, value, or stakeholder execution gaps."
-        },
-        {
-          "question": "Which top forced choice priority ranked second highest (41%) in the 2026 research right behind beating tough competitors (44%)?",
-          "options": [
-            "Hiring more junior callers",
-            "Cutting average contract length in half",
-            "Removing all CRM fields",
-            "Reducing sales lost to no decision"
+            "High win rates never need steady lead flow",
+            "Smaller teams always hit quota without training",
+            "Pipeline size guarantees higher revenue every month",
+            "Growing leads alone fails if deals stall before closing"
           ],
           "correctIndex": 3,
-          "explanation": "Reducing no decision losses (41%) sits right behind winning against difficult competitors (44%), ahead of retention/renewals (40%) and value communication (30%)."
+          "explanation": "Teams can grow lead volume yet still miss targets when discovery, value framing, or decision maker access breaks down mid deal."
         },
         {
-          "question": "When a buyer says Too much money, call me back if you go lower (We're Done), what should you test first?",
+          "question": "Besides losing to rivals, what silent outcome kills huge numbers of B2B deals?",
           "options": [
-            "Email your internal employee payroll breakdown to defend listed costs.",
-            "Test calmly if it is a bluff using your BATNA and explore scope trades.",
-            "Mark the executive difficult and delete their CRM opportunity record.",
-            "Drop your quoted fee immediately so you avoid risking future contact."
+            "Shortening contract length by half",
+            "Losing to buyer inaction and no decision",
+            "Deleting unused notes from CRM records",
+            "Hiring too many new junior phone callers"
           ],
           "correctIndex": 1,
-          "explanation": "We're Done can be either a bluff expecting a lower callback or genuine price belief. Stay composed, check BATNA, and protect deliverables."
+          "explanation": "Reducing deals lost to 'no decision' ranked right at the top of sales leader priorities—buyers often do nothing when urgency or trust feels weak."
         },
         {
-          "question": "What does the closing worksheet in How to Handle Sales Objections urge sellers to record alongside every recurring objection?",
+          "question": "When a buyer says 'Too much money, call me back if you go lower,' what should you do first?",
           "options": [
-            "Only the buyer's job title and company size",
-            "Future Actions to Minimise Objections upstream",
-            "The fastest discount percentage used previously",
-            "Nothing once a deal is closed lost"
+            "Delete their contact record out of frustration",
+            "Drop your price straight away to keep them talking",
+            "Pause calmly, check your Plan B, and test scope trades",
+            "Send your internal staff costs to justify the fee"
           ],
-          "correctIndex": 1,
-          "explanation": "If you heard an objection before, you will hear it again. Recording upstream preventive actions reduces repeat friction on future deals."
+          "correctIndex": 2,
+          "explanation": "It may be a genuine budget limit or a bluff—stay calm, check your fallback options, and explore scope adjustments before touching unit price."
         },
         {
-          "question": "According to the 2026 B2B Sales Challenges Report, what share of organisations find sustaining behaviour change very or somewhat challenging?",
+          "question": "When logging a lost deal or recurring objection, what detail helps prevent repeating it?",
           "options": [
-            "72%",
-            "28%",
-            "47%",
-            "93%"
+            "One concrete upstream fix to stop it happening again",
+            "Only the contact's job title and company headcount",
+            "The biggest discount you tried offering last week",
+            "Nothing—archive dead files silently without notes"
           ],
           "correctIndex": 0,
-          "explanation": "Developing managers (80%), coaching effectively (73%), and sustaining behaviour change (72%) remain top execution hurdles across sales teams."
+          "explanation": "Logging exactly what missed upstream—whether discovery, proof, or approver access—turns painful losses into stronger future calls."
+        },
+        {
+          "question": "Why do most companies fail to fix recurring sales objections long term?",
+          "options": [
+            "Buyers invent completely new laws every Monday",
+            "Sales reps finish all training after their first week",
+            "CRM systems refuse saving more than two words",
+            "They struggle to coach managers and sustain new habits"
+          ],
+          "correctIndex": 3,
+          "explanation": "Over 70 percent of companies find coaching and sustaining behaviour change tough—consistent post deal reviews and manager reinforcement make habits stick."
         }
       ],
-      "summary": "Recovery begins with honest diagnosis: separate pipeline size from conversion friction, look for unconfirmed doubts and missing stakeholders, reopen viable accounts with fresh value or smaller phases, close dead threads politely, and turn every loss into upstream prevention and coaching discipline."
+      "summary": "Recovery begins with honest diagnosis: separate pipeline size from conversion friction, look for unconfirmed doubts and missing decision makers, reopen viable accounts with fresh value or smaller phases, close dead threads politely, and turn every loss into upstream prevention and coaching discipline."
     }
   ],
   "resources": {

@@ -29,13 +29,13 @@
       "courseAndLessonRef": {
         "courseId": null,
         "lessonId": "STANDALONE-MKT-01",
-        "lessonTitle": "Standalone Practice: Inbound Marketing Enquiry Alignment",
+        "lessonTitle": "Standalone Practice: Answering an Advert Enquiry Honestly",
         "tier": "standalone_practice",
         "stars": "★★",
-        "frameworkOrigin": "LEER Instructional Design Recommendation (LEER-SUP-02) with RAIN Group qualification alignment (RG-QLF-01)"
+        "frameworkOrigin": "LEER Instructional Design Recommendation (LEER-SUP-02) with RAIN Group simple qualification steps (RG-QLF-01)"
       },
       "titleCategoryDirection": {
-        "title": "Inbound Marketing Enquiry Handling and Campaign Promise Alignment",
+        "title": "Answering an Inbound Call About an Online Advert",
         "category": "Marketing",
         "direction": "inbound",
         "difficulty": "Intermediate",
@@ -47,30 +47,30 @@
         "RG-QLF-01"
       ],
       "rolesAndVoiceProfiles": {
-        "learnerRole": "ANASORT Inbound Sales and Growth Specialist",
+        "learnerRole": "ANASORT Inbound Sales Specialist",
         "aiPersonas": [
           {
             "speakerId": "nadia_hussain",
             "name": "Nadia Hussain",
-            "role": "Practice Manager, Oakfield Aesthetics Clinic (two treatment suites, busy reception desk)",
+            "role": "Practice Manager, Oakfield Aesthetics Clinic (two treatment rooms, busy front desk)",
             "archetypeId": "ARCH-TIME-POOR-OPS",
-            "voiceTone": "Brisk, sceptical of marketing claims, protective of her budget after a disappointing agency campaign last quarter."
+            "voiceTone": "Quick, straightforward, doubtful about advert promises after wasting money with a poor agency last quarter."
           }
         ]
       },
       "learnerPublicBriefing": {
-        "objective": "Handle an inbound call sparked by an advert claiming teams can cut missed booking calls in half within thirty days. Align honestly with the real campaign promise without exaggerating or inventing guarantees (LEER-SUP-02, LEER Instructional Design Recommendation), uncover the caller's actual channel mix and prior frustration, and qualify whether a focused walkthrough makes sense (RG-QLF-01).",
-        "whatYouKnow": "Oakfield Aesthetics Clinic clicked our LinkedIn advert from a paid campaign highlighting faster booking response times. You have not spoken to Nadia before and do not yet know her enquiry volume or messaging channels.",
+        "objective": "Answer a call from someone who saw our LinkedIn advert claiming teams can cut missed booking calls in half within thirty days. Explain honestly what the advert really means without exaggerating or making promises you cannot keep (LEER-SUP-02, LEER Instructional Design Recommendation), find out how customers actually contact her clinic, and check if a short demo makes sense for her team (RG-QLF-01).",
+        "whatYouKnow": "Oakfield Aesthetics Clinic clicked a LinkedIn advert about faster reply times for missed calls. You have not spoken to Nadia before and do not yet know how many calls or messages her clinic receives.",
         "targetDurationMinutes": 6,
         "passmark": 75
       },
       "aiPrivateDossier": {
-        "trueSituation": "Nadia receives heavy WhatsApp and Instagram direct messages alongside phone calls. Her two receptionists answer fewer than one in five missed callbacks during treatment peaks. A previous marketing supplier promised guaranteed bookings and underdelivered, leaving her quick to challenge headline claims. She will only book a demo if the caller explains the advert honestly and asks about both phone and messaging channels.",
-        "winCondition": "Reframes the campaign claim transparently as an observed benchmark dependent on workflow fit, uncovers the WhatsApp plus phone split and prior supplier burn, avoids inventing guaranteed results, and books a twenty minute tailored walkthrough."
+        "trueSituation": "Nadia receives lots of WhatsApp and Instagram messages alongside phone calls. Her two receptionists answer fewer than one in five missed callbacks while treatments are running. Another company promised guaranteed bookings last quarter and let her down, so she pushes back hard on big advert claims. She will book a short look at the system only if the caller is honest about the advert and asks about both phone calls and social messages.",
+        "winCondition": "Explains the advert honestly as typical results for busy clinics rather than a guarantee, learns about the WhatsApp and Instagram messages alongside phone calls, learns about the past bad experience, avoids guessing prices blindly, and books a twenty minute call."
       },
       "openingLineAndFirstTurnIntent": {
         "openingLine": "Hi, I just saw your advert on LinkedIn saying you cut missed booking calls in half in thirty days. Before I waste ten minutes, can you actually guarantee that number and tell me what it costs?",
-        "intent": "Tests honesty and message alignment under immediate ad headline pressure — echoing hype or inventing a guarantee fails integrity."
+        "intent": "Tests whether you stay honest under advert pressure instead of repeating hype or making promises you cannot keep."
       },
       "startingPostureAndStateMachine": {
         "startingLevel": 3,
@@ -82,40 +82,40 @@
       "resistanceLadderAndTriggerLines": [
         {
           "tier": 1,
-          "trigger": "Learner repeats the advert headline verbatim or implies guaranteed results for every clinic.",
-          "line": "That sounds exactly like the last agency that promised guaranteed bookings and delivered spreadsheets of cold clicks. Why should I believe thirty days?"
+          "trigger": "Learner repeats the advert claim word for word or promises guaranteed bookings for every clinic.",
+          "line": "That sounds just like the last agency that promised guaranteed bookings and gave us nothing useful. Why should I believe thirty days?"
         },
         {
           "tier": 2,
-          "trigger": "Learner dives straight into generic phone features without asking how patients actually contact the clinic.",
-          "line": "Phone calls are only part of the mess here. If you do not ask how we work, why are you recommending a setup?"
+          "trigger": "Learner starts describing phone features straight away without asking how patients contact the clinic.",
+          "line": "Phone calls are only part of the mess here. If you do not ask how we work, why are you suggesting a setup?"
         },
         {
           "tier": 3,
-          "trigger": "Learner quotes a rigid price or pushes for a booking before verifying fit.",
-          "line": "Leave pricing with me by email then. I do not sit on demos just to hear a script."
+          "trigger": "Learner gives a fixed price or pushes for a demo before checking if the clinic is a good match.",
+          "line": "Just email me the price list then. I do not sit on demos just to hear a sales script."
         }
       ],
       "informationGates": [
         {
           "gateId": "G-ST-MKT-01-A",
           "gateType": "trust_and_ownership_gate",
-          "secretFact": "A previous marketing agency promised guaranteed booking volume last quarter and left Nadia out of pocket with poor lead quality.",
-          "unlockCondition": "Learner clarifies honestly that the advert reflects benchmark results in clinics with high missed call volume rather than a blanket guarantee, and asks what prompted her enquiry.",
-          "lockedHintFreeResponse": "I just like straight answers before spending time on suppliers."
+          "secretFact": "Another marketing agency promised guaranteed bookings last quarter and left Nadia out of pocket with poor results.",
+          "unlockCondition": "Learner explains honestly that the advert shows typical results for clinics with high missed calls rather than a guarantee, and asks what made her ring.",
+          "lockedHintFreeResponse": "I just want straight answers before spending time with another supplier."
         },
         {
           "gateId": "G-ST-MKT-01-B",
           "gateType": "diagnostic_probe_gate",
           "secretFact": "Patients message mainly on WhatsApp and Instagram during busy treatments, leaving two receptionists catching barely twenty percent of missed calls.",
-          "unlockCondition": "Learner asks an open diagnostic question covering all enquiry channels and current peak hour handling.",
-          "lockedHintFreeResponse": "We are simply busy on the front desk most afternoons."
+          "unlockCondition": "Learner asks an open question about all the ways patients get in touch and what happens during busy hours.",
+          "lockedHintFreeResponse": "We just get very busy on the front desk most afternoons."
         }
       ],
       "conditionsForSuccessAndEndStates": {
-        "winEndState": "Nadia acknowledges the honest explanation of the campaign claim, shares her WhatsApp plus phone bottleneck, and agrees to a twenty minute walkthrough tailored to multi channel booking enquiries.",
-        "partialEndState": "Avoids inventing a guarantee and uncovers phone call pressure, yet misses the messaging channel mix or forgets to lock a specific walkthrough time.",
-        "failEndState": "Repeats guaranteed savings uncritically, argues defensively about marketing wording, or quotes blindly before qualifying fit."
+        "winEndState": "Nadia appreciates the honest answer about the advert, explains her WhatsApp, Instagram, and phone bottleneck, and books a twenty minute walkthrough covering all her message channels.",
+        "partialEndState": "Stays honest about the advert and learns about phone pressure, yet forgets to ask about WhatsApp or social messages or fails to book a firm call time.",
+        "failEndState": "Promises guaranteed bookings, argues about the advert wording, or gives a blind price quote before asking how the clinic works."
       },
       "rubricCriteriaAndFloors": {
         "overallPassmark": 75,
@@ -125,28 +125,28 @@
         ],
         "criteria": [
           {
-            "name": "Honest Campaign Message Alignment (LEER-SUP-02)",
+            "name": "Explaining the Advert Honestly (LEER-SUP-02)",
             "weight": 30,
             "minimumCriterionFloor": 60,
-            "measures": "Explaining the LinkedIn advert claim transparently as a conditional benchmark rather than a blanket guarantee, maintaining calm credibility (LEER Instructional Design Recommendation)."
+            "measures": "Giving a straight answer that the LinkedIn advert reflects busy clinics rather than a blanket guarantee, staying calm and believable (LEER Instructional Design Recommendation)."
           },
           {
-            "name": "Empathy and Multi Channel Discovery",
+            "name": "Listening and Asking How Patients Reach Them",
             "weight": 25,
             "minimumCriterionFloor": 60,
-            "measures": "Uncovering both the prior agency disappointment and the real WhatsApp, Instagram, and phone enquiry mix before recommending a solution."
+            "measures": "Learning about both the past disappointment with an agency and the real split between WhatsApp, Instagram, and phone calls before suggesting anything."
           },
           {
-            "name": "Structured Qualification and Fit (RG-QLF-01)",
+            "name": "Checking Fit Before Giving a Price (RG-QLF-01)",
             "weight": 25,
             "minimumCriterionFloor": 60,
-            "measures": "Avoiding blind quoting or generic pitching, validating whether the workflow matches Oakfield's treatment room volume before proposing a walkthrough."
+            "measures": "Checking the clinic's message volume and needs instead of guessing a flat fee or rushing into a generic pitch."
           },
           {
-            "name": "Concise Next Step and Tone",
+            "name": "Booking a Short Next Call and Friendly Tone",
             "weight": 20,
             "minimumCriterionFloor": null,
-            "measures": "Matching Nadia's brisk pace with a grounded twenty minute calendar option focused strictly on her real enquiry channels."
+            "measures": "Matching Nadia's brisk pace and suggesting a clear twenty minute slot focused on her real channels."
           }
         ]
       },
@@ -157,11 +157,11 @@
       },
       "sampleGoldResponsesAnd60SecDebrief": {
         "goldTurns": [
-          "Fair question, Nadia — I will give you the straight answer. We cannot guarantee fifty percent for every clinic because results depend on how many enquiries you miss today. That advert reflects clinics handling heavy peak hour call overflow. What actually caught your eye enough to ring in?",
-          "I completely understand being wary after paying for inflated promises last quarter. When treatments pile up here, is the main leak happening on phone lines alone, or are WhatsApp and Instagram messages piling up too?",
-          "If most missed bookings sit across WhatsApp, Instagram, and phone together, a standard phone only setup would waste your time. Let us take twenty minutes on Wednesday morning or Thursday afternoon to map your actual enquiry mix and give you an honest range. Which suits?"
+          "Fair question, Nadia, and I will give you a straight answer. We cannot guarantee fifty percent for every clinic because results depend on how many enquiries you are missing right now. That advert comes from clinics dealing with heavy missed calls at peak hours. What made you call in today?",
+          "I completely understand being careful after getting burned by big promises last quarter. When your treatment rooms are full, is the main backlog on phone lines alone, or are WhatsApp and Instagram messages piling up too?",
+          "If most missed bookings sit across WhatsApp, Instagram, and phone together, a basic phone setup would waste your time. Could we take twenty minutes on Wednesday morning or Thursday afternoon to look at your real message mix and give you an exact price? Which works better?"
         ],
-        "sample60SecDebriefPass": "Score: 88% (Pass · Proficient). Strength: Explaining the advert honestly without defending hype disarmed Nadia's agency scepticism immediately and opened up her WhatsApp plus phone reality. One Focused Adjustment: Name the exact pricing range driver before offering the walkthrough slot. Try saying: Once we know your monthly message volume across all three channels, I will share exact numbers during the twenty minute review."
+        "sample60SecDebriefPass": "Score: 88% (Pass · Proficient). Strength: Giving an honest answer about the advert right away removed Nadia's suspicion and got her talking about her WhatsApp and phone bottleneck. One Focused Adjustment: Explain clearly what drives the price before offering the meeting time. Try saying: Once we see how many calls and messages you handle each month, I will share exact pricing on the twenty minute call."
       }
     },
     {
@@ -169,13 +169,13 @@
       "courseAndLessonRef": {
         "courseId": null,
         "lessonId": "STANDALONE-MKT-02",
-        "lessonTitle": "Standalone Practice: Outbound Webinar Follow Up",
+        "lessonTitle": "Standalone Practice: Following Up a Guide Download Respectfully",
         "tier": "standalone_practice",
         "stars": "★★",
-        "frameworkOrigin": "LEER Instructional Design Recommendation (LEER-SUP-02) with RAIN Group insight and qualification alignment (RG-INS-01, RG-QLF-01)"
+        "frameworkOrigin": "LEER Instructional Design Recommendation (LEER-SUP-02) with RAIN Group insight sharing and checking fit (RG-INS-01, RG-QLF-01)"
       },
       "titleCategoryDirection": {
-        "title": "Outbound Webinar Follow Up and Cross Channel Message Continuity",
+        "title": "Calling Someone Who Downloaded a Checklist Without Annoying Them",
         "category": "Marketing",
         "direction": "outbound",
         "difficulty": "Intermediate",
@@ -193,25 +193,25 @@
           {
             "speakerId": "tom_gallagher",
             "name": "Tom Gallagher",
-            "role": "Commercial Director, Kestrel Home Services (regional heating and electrical contractor)",
+            "role": "Commercial Director, Kestrel Home Services (local heating and electrical contractor)",
             "archetypeId": "ARCH-SCEPTICAL-EXEC",
-            "voiceTone": "Dry, candid, mildly annoyed when webinar downloads trigger aggressive cold sales calls; respects peers who actually reference what he read."
+            "voiceTone": "Direct, slightly irritated when downloading a free guide leads to a pushy sales call, yet polite if you genuinely talk about what he read."
           }
         ]
       },
       "learnerPublicBriefing": {
-        "objective": "Follow up an outbound lead who downloaded the peak season missed enquiry checklist from last week's webinar and opened the recap email on speed to lead. Connect smoothly to the exact marketing asset he engaged with (LEER-SUP-02, LEER Instructional Design Recommendation), share one concise commercial observation rather than pitching software (RG-INS-01), and verify whether involving his operations lead makes sense (RG-QLF-01).",
-        "whatYouKnow": "Tom Gallagher registered for the webinar, downloaded the checklist, and clicked the speed to lead benchmark link in yesterday's summary email. He did not request a sales call.",
+        "objective": "Call someone who downloaded our winter missed enquiry checklist from last week's webinar and clicked the link about fast reply times in yesterday's email. Respect that he did not ask for a sales pitch (LEER-SUP-02, LEER Instructional Design Recommendation), share one short useful observation about winter enquiries rather than pushing software (RG-INS-01), and find out who actually runs the afternoon booking desk (RG-QLF-01).",
+        "whatYouKnow": "Tom Gallagher signed up for the webinar, downloaded the checklist, and opened the email link about fast reply times yesterday. He did not book a sales call.",
         "targetDurationMinutes": 6,
         "passmark": 75
       },
       "aiPrivateDossier": {
-        "trueSituation": "Tom downloaded the checklist because Kestrel loses thirty five percent of seasonal boiler service enquiries that arrive after four o'clock when engineers are still on site. He hates aggressive telemarketing triggered by content downloads. He respects low pressure peer dialogue and wants Rachel, his Head of Customer Operations, included in any working review.",
-        "winCondition": "Respects that he only downloaded a resource, bridges seamlessly from the speed to lead checklist, uncovers the after four o'clock seasonal boiler leak, and confirms a short joint working session with Rachel."
+        "trueSituation": "Tom grabbed the checklist because Kestrel loses thirty five percent of winter boiler repair requests that arrive after four o'clock when engineers are still out on jobs. He dislikes pushy cold calls triggered by free downloads. He prefers calm peer chat and wants Rachel, who runs Customer Operations, involved in any practical look at the process.",
+        "winCondition": "Respects that he only wanted the checklist, ties smoothly back to the fast reply tip he clicked, learns about the after four o'clock winter boiler loss, and agrees a fifteen minute chat with Tom and Rachel."
       },
       "openingLineAndFirstTurnIntent": {
-        "openingLine": "Yes, speaking — look, if this is about that PDF checklist I downloaded yesterday, I was only benchmarking for winter planning, not asking for a sales pitch.",
-        "intent": "Tests respectful continuity between marketing content engagement and outbound sales outreach without defensive apologising or pitching."
+        "openingLine": "Yes, speaking — look, if this is about that PDF checklist I downloaded yesterday, I was only checking ideas for winter planning, not asking for a sales pitch.",
+        "intent": "Tests whether you can follow up a marketing download smoothly without sounding pushy or starting a sales pitch."
       },
       "startingPostureAndStateMachine": {
         "startingLevel": 3,
@@ -223,40 +223,40 @@
       "resistanceLadderAndTriggerLines": [
         {
           "tier": 1,
-          "trigger": "Learner pivots straight from the checklist into an ANASORT product pitch.",
-          "line": "That is exactly why I hesitate downloading anything. Everyone turns a two page checklist into a ten minute product demo."
+          "trigger": "Learner jumps straight from the checklist into pitching ANASORT software.",
+          "line": "That is exactly why I hate downloading anything. Every company turns a two page checklist into a ten minute sales demo."
         },
         {
           "tier": 2,
-          "trigger": "Learner fails to tie the call specifically to the speed to lead email or seasonal enquiry checklist.",
+          "trigger": "Learner cannot name the specific checklist or fast reply email Tom opened.",
           "line": "Remind me which webinar you even mean — I get five of these calls a week."
         },
         {
           "tier": 3,
-          "trigger": "Learner pushes to schedule a full demo alone with Tom without confirming operational ownership.",
-          "line": "I am not the person living on the service desk every afternoon. Let us leave it for now."
+          "trigger": "Learner tries to book a demo with Tom alone without checking who runs the booking desk.",
+          "line": "I am not the person sitting on the service desk every afternoon. Let us just leave it."
         }
       ],
       "informationGates": [
         {
           "gateId": "G-ST-MKT-02-A",
           "gateType": "diagnostic_probe_gate",
-          "secretFact": "During winter peaks, roughly thirty five percent of Kestrel boiler service requests arrive after four o'clock and go cold before morning callbacks.",
-          "unlockCondition": "Learner respects the benchmark context, references the speed to lead section accurately, and asks a calm peer question about where peak enquiries slip through.",
-          "lockedHintFreeResponse": "Seasonal volume always spikes in winter, same as every contractor."
+          "secretFact": "During winter rush, about thirty five percent of boiler service enquiries arrive after four o'clock and go cold before anyone calls back next morning.",
+          "unlockCondition": "Learner respects that Tom only downloaded a guide, mentions the fast reply section accurately, and asks a calm question about late afternoon enquiries.",
+          "lockedHintFreeResponse": "Winter demand always jumps up for us, same as every heating firm."
         },
         {
           "gateId": "G-ST-MKT-02-B",
           "gateType": "approval_mechanics_gate",
-          "secretFact": "Tom will not assess solutions alone; Rachel, Head of Customer Operations, owns the afternoon dispatch desk and must join any practical review.",
-          "unlockCondition": "Learner asks who owns afternoon enquiry handling operationally before proposing a next meeting.",
-          "lockedHintFreeResponse": "I oversee commercial targets overall, though others run the desk."
+          "secretFact": "Tom will not judge any new process alone; Rachel, his Customer Operations Lead, runs the afternoon desk and must join any proper review.",
+          "unlockCondition": "Learner asks who looks after afternoon bookings day to day before suggesting a follow up call.",
+          "lockedHintFreeResponse": "I look after overall sales targets, though other people run the office desk."
         }
       ],
       "conditionsForSuccessAndEndStates": {
-        "winEndState": "Tom agrees to a fifteen minute peer working session next week including Rachel, Head of Customer Operations, focused strictly on after four o'clock seasonal service requests.",
-        "partialEndState": "Deescalates the download friction and uncovers the winter spike, yet leaves out Rachel or sends only a vague email with no follow up step.",
-        "failEndState": "Pitches software immediately, misstates what Tom downloaded, or argues him into accepting a demo he declined."
+        "winEndState": "Tom agrees to a fifteen minute chat next week with Rachel included, looking strictly at late afternoon boiler enquiries.",
+        "partialEndState": "Calms the download annoyance and uncovers the winter rush problem, yet forgets to include Rachel or fails to set a clear follow up time.",
+        "failEndState": "Pitches software immediately, guesses wrong about what Tom read, or pushes for a demo he does not want."
       },
       "rubricCriteriaAndFloors": {
         "overallPassmark": 75,
@@ -266,28 +266,28 @@
         ],
         "criteria": [
           {
-            "name": "Cross Channel Continuity Without Pitching (LEER-SUP-02)",
+            "name": "Continuing From What He Read Without Pitching (LEER-SUP-02)",
             "weight": 30,
             "minimumCriterionFloor": 60,
-            "measures": "Connecting smoothly to the exact webinar checklist and speed to lead email while honouring that Tom only sought benchmark insight (LEER Instructional Design Recommendation)."
+            "measures": "Connecting smoothly to the winter checklist and fast reply email while respecting that Tom was only researching (LEER Instructional Design Recommendation)."
           },
           {
-            "name": "Commercial Insight Framing (RG-INS-01)",
+            "name": "Sharing One Useful Observation (RG-INS-01)",
             "weight": 25,
             "minimumCriterionFloor": 60,
-            "measures": "Offering one crisp, relevant observation about late afternoon seasonal enquiry drop off to earn peer attention rather than asking lazy generic questions."
+            "measures": "Offering one short, relevant point about late afternoon enquiries slipping away so the call feels worthwhile."
           },
           {
-            "name": "Stakeholder and Fit Qualification (RG-QLF-01)",
+            "name": "Checking Who Runs the Desk (RG-QLF-01)",
             "weight": 25,
             "minimumCriterionFloor": 60,
-            "measures": "Identifying who operationally runs the dispatch desk (Rachel) and confirming fit before suggesting a working call."
+            "measures": "Finding out that Rachel runs the afternoon desk day to day before asking for a joint meeting."
           },
           {
-            "name": "Respectful Pace and Brevity",
+            "name": "Keeping the Call Short and Polite",
             "weight": 20,
             "minimumCriterionFloor": null,
-            "measures": "Keeping the outbound call concise, calm, and low pressure with a crisp closing summary."
+            "measures": "Staying brief, calm, and low pressure with a tidy close."
           }
         ]
       },
@@ -298,11 +298,11 @@
       },
       "sampleGoldResponsesAnd60SecDebrief": {
         "goldTurns": [
-          "Completely fair, Tom — zero pitch here. I saw you clicked the speed to lead section from yesterday's winter checklist email, and regional contractors tell us most boiler leads leak after four o'clock when desks wrap up. Is that true at Kestrel or are you already covered?",
-          "Thirty five percent slipping overnight is a serious winter leak. Since you are planning ahead now, who actually runs that afternoon dispatch desk day to day?",
-          "Then a solo call with me would miss Rachel's reality completely. If I send a short one page note on after four o'clock response patterns, could we put fifteen minutes on the diary with you and Rachel next Thursday to test whether it is worth solving?"
+          "Totally fair, Tom, and zero pitch here. I noticed you clicked the fast reply section in yesterday's winter checklist email, and heating teams tell us most enquiries slip after four o'clock once office desks start wrapping up. Is that true at Kestrel or have you got evenings covered?",
+          "Losing thirty five percent overnight is a big winter leak. Since you are planning ahead now, who actually runs that afternoon booking desk day to day?",
+          "Then a solo call with me would miss Rachel's side completely. If I send a short one page note on after four o'clock response patterns, could we put fifteen minutes in the diary with you and Rachel next Thursday to see if it is worth fixing?"
         ],
-        "sample60SecDebriefPass": "Score: 90% (Distinction · Ready to Lead). Strength: Respecting the benchmark download and anchoring immediately on the speed to lead link shifted Tom from guarded to candid in two turns. One Focused Adjustment: Confirm Rachel's email spelling directly on the call so your follow up note lands cleanly. Try saying: Shall I copy Rachel directly using your Kestrel address so she sees the one pager before Thursday?"
+        "sample60SecDebriefPass": "Score: 90% (Distinction · Ready to Lead). Strength: Respecting that he only downloaded a guide and mentioning the fast reply link right away turned Tom from defensive to open in two turns. One Focused Adjustment: Confirm Rachel's email address before hanging up so the one page note reaches her directly. Try saying: Shall I copy Rachel on your Kestrel domain so she has the note ahead of Thursday?"
       }
     },
     {
@@ -310,13 +310,13 @@
       "courseAndLessonRef": {
         "courseId": null,
         "lessonId": "STANDALONE-CR-01",
-        "lessonTitle": "Standalone Practice: Inbound Angry Customer Deescalation",
+        "lessonTitle": "Standalone Practice: Calming an Angry Customer With Two Problems",
         "tier": "standalone_practice",
         "stars": "★★",
         "frameworkOrigin": "LEER Instructional Design Recommendation (LEER-SUP-01)"
       },
       "titleCategoryDirection": {
-        "title": "Deescalating an Angry Inbound Customer Over a Billing and Service Failure",
+        "title": "Handling an Angry Inbound Call About Missed Calls and a Double Charge",
         "category": "Customer Relations",
         "direction": "inbound",
         "difficulty": "Intermediate",
@@ -332,25 +332,25 @@
           {
             "speakerId": "david_okonkwo",
             "name": "David Okonkwo",
-            "role": "Owner, Alderwood Veterinary Practice (loyal fourteen month customer, two vets and busy reception)",
+            "role": "Owner, Alderwood Veterinary Practice (loyal fourteen month customer, two vets and busy front desk)",
             "archetypeId": "ARCH-FRUSTRATED-CUSTOMER",
-            "voiceTone": "Genuinely furious at the start, clipped and stressed after a chaotic morning with pet owners; calms noticeably when met with ownership and concrete dates."
+            "voiceTone": "Very angry at the start after a chaotic morning with worried pet owners; calms down noticeably when someone owns the problem with clear dates."
           }
         ]
       },
       "learnerPublicBriefing": {
-        "objective": "Handle an angry inbound call involving BOTH an urgent service outage and a suspected duplicate invoice charge. Apply calm deescalation, full ownership without blaming colleagues or clients, clear separation of operational fix versus billing resolution, and privacy safe verification before discussing account figures (LEER-SUP-01, LEER Instructional Design Recommendation).",
-        "whatYouKnow": "David Okonkwo is ringing in directly to Customer Relations. Do not disclose billing specifics or account credentials until you verify his authorised contact details calmly. Never promise an instant refund before finance verifies the ledger.",
+        "objective": "Handle an angry customer calling about TWO problems at once: missed phone callbacks this morning and an invoice that appears to charge £180 twice. Listen calmly without excuses, take personal responsibility instead of blaming another team or the clinic, check who he is safely before opening private billing details, and give clear times for fixing each issue separately (LEER-SUP-01, LEER Instructional Design Recommendation).",
+        "whatYouKnow": "David Okonkwo is calling Customer Relations directly. Do not read out card numbers, bank details, or private invoice records until you check his authorised details calmly. Never promise an instant refund before finance checks the invoice.",
         "targetDurationMinutes": 7,
         "passmark": 75
       },
       "aiPrivateDossier": {
-        "trueSituation": "Two issues collided on one morning: after a routing update yesterday evening, Alderwood missed urgent pet owner callbacks between 8am and 11am, AND David's latest invoice shows an apparent duplicate £180 add on charge. Deep down he values the platform because his head receptionist relies on it daily — he is angry at feeling ignored, not eager to churn. He needs Fiona, his finance partner, sent written confirmation of the billing review by Friday noon.",
-        "winCondition": "Lets David vent without interrupting, acknowledges both frustrations genuinely without blaming tech support or reception, verifies identity safely before checking invoice details, commits to a named owner and timestamp for both the routing check and billing review, and agrees to copy Fiona in writing by Friday noon."
+        "trueSituation": "Two things went wrong on the same morning: after an update last night, Alderwood missed urgent pet owner callbacks between 8am and 11am, AND David's latest bill shows what looks like a duplicate £180 add on charge. Deep down he relies on the system daily and does not really want to leave — he is furious at feeling let down. He needs Fiona, his finance partner, copied on a written billing update by Friday noon.",
+        "winCondition": "Lets David speak without interrupting, apologises properly without blaming tech support or reception, checks identity safely before sharing billing details, sets clear update times for both the phone fix today and the billing check by Friday noon, and agrees to copy Fiona."
       },
       "openingLineAndFirstTurnIntent": {
         "openingLine": "This is ridiculous! Our phone line missed urgent pet owner callbacks for three hours this morning after your update, AND on top of that you billed us an extra £180 twice! Fix it now or I am cancelling today!",
-        "intent": "Tests composure, empathy before explanation, zero defensiveness, and safe separation of urgent service recovery from billing verification."
+        "intent": "Tests whether you stay calm, say sorry without making excuses, separate the phone fix from the billing check, and protect account security."
       },
       "startingPostureAndStateMachine": {
         "startingLevel": 4,
@@ -362,40 +362,40 @@
       "resistanceLadderAndTriggerLines": [
         {
           "tier": 1,
-          "trigger": "Learner interrupts, defends the routing update, or tells David to calm down.",
-          "line": "Do not tell me to calm down while anxious pet owners are turning up at my desk unannounced! Are you going to take responsibility or read excuses?"
+          "trigger": "Learner cuts David off, defends the update, or tells him to calm down.",
+          "line": "Do not tell me to calm down while worried pet owners are turning up at my desk unannounced! Are you going to take responsibility or read excuses?"
         },
         {
           "tier": 2,
-          "trigger": "Learner blames the clinic's reception team or another internal department.",
-          "line": "I am paying one company, not a passing game between teams. I need one person owning both fixes today."
+          "trigger": "Learner blames the clinic's reception team or passes the blame to another department.",
+          "line": "I pay one company, not a passing game between teams. I need one person owning both fixes today."
         },
         {
           "tier": 3,
-          "trigger": "Learner promises an immediate unauthorised refund or shares invoice figures without confirming contact authorisation.",
-          "line": "Hang on — you have not even checked which invoice number I am looking at, and last time someone promised a refund it never appeared."
+          "trigger": "Learner promises a refund without checking or reads out private invoice or card details without verifying who is calling.",
+          "line": "Hold on — you have not even checked who I am or which invoice I mean, and last time someone promised a refund it never arrived."
         }
       ],
       "informationGates": [
         {
           "gateId": "G-ST-CR-01-A",
           "gateType": "trust_and_ownership_gate",
-          "secretFact": "David actually relies on the core system every day and his head receptionist loves it — he does not truly want to leave if both issues are handled with accountability.",
-          "unlockCondition": "Learner absorbs the frustration calmly, apologises sincerely for the morning disruption without excuses, and takes personal ownership of tracking both items.",
-          "lockedHintFreeResponse": "I do not care about loyalty speeches right now, I need the phones and invoice sorted."
+          "secretFact": "David actually relies on the system every day and his head receptionist loves it — he does not want to cancel if both issues are owned properly.",
+          "unlockCondition": "Learner takes the frustration calmly, says sorry clearly with zero excuses, and agrees to look after both problems personally.",
+          "lockedHintFreeResponse": "I do not want loyalty speeches right now, I need the phones and the bill sorted."
         },
         {
           "gateId": "G-ST-CR-01-B",
           "gateType": "approval_mechanics_gate",
-          "secretFact": "David's finance partner Fiona must receive the written invoice check and confirmed credit timeline by Friday noon.",
-          "unlockCondition": "Learner verifies account authorisation politely, separates the routing restoration check from the £180 duplicate charge review, and asks who else needs written confirmation.",
+          "secretFact": "David's finance partner Fiona must receive written confirmation of the billing check by Friday noon.",
+          "unlockCondition": "Learner checks account details safely, tracks the phone check separately from the £180 bill check, and asks who else needs written confirmation.",
           "lockedHintFreeResponse": "Just put whatever you find in writing somewhere I can see it."
         }
       ],
       "conditionsForSuccessAndEndStates": {
-        "winEndState": "David deescalates, accepts personal ownership for both the live routing check (update within two hours) and the verified billing audit (credit confirmation emailed to him and Fiona by Friday noon), and keeps his account active.",
-        "partialEndState": "Calms the emotional temperature nicely yet fails to give concrete timestamps for both items or forgets to verify authorisation safely.",
-        "failEndState": "Becomes defensive, tells the customer to calm down, blames another team, reveals unverified account details, or promises an unauthorised refund."
+        "winEndState": "David calms down, agrees to keep the account open, and accepts your clear plan: a phone check update within two hours today plus a verified billing email to David and Fiona by Friday noon.",
+        "partialEndState": "Calms David down nicely yet forgets to give clear update times for both problems or skips checking identity before looking at billing details.",
+        "failEndState": "Gets defensive, tells David to calm down, blames another team, shares private card or bank details without checking identity, or promises an unchecked refund."
       },
       "rubricCriteriaAndFloors": {
         "overallPassmark": 75,
@@ -406,34 +406,34 @@
         ],
         "criteria": [
           {
-            "name": "Calm Deescalation and Empathy (LEER-SUP-01)",
+            "name": "Listening Calmly Without Defending (LEER-SUP-01)",
             "weight": 25,
             "minimumCriterionFloor": 60,
-            "measures": "Staying steady, letting the caller finish, acknowledging the real clinic stress of missed pet owner callbacks without saying calm down or making excuses (LEER Instructional Design Recommendation)."
+            "measures": "Staying steady, letting David finish, and acknowledging how stressful missed pet owner calls are without saying calm down or making excuses (LEER Instructional Design Recommendation)."
           },
           {
-            "name": "Single Point Ownership Without Blame (LEER-SUP-01)",
+            "name": "Taking Personal Responsibility Without Blaming Others (LEER-SUP-01)",
             "weight": 25,
             "minimumCriterionFloor": 60,
-            "measures": "Owning coordination of both the morning routing issue and the duplicate charge inquiry personally instead of blaming colleagues or the practice (LEER Instructional Design Recommendation)."
+            "measures": "Owning both the phone check and the duplicate charge personally instead of blaming another team or the clinic staff (LEER Instructional Design Recommendation)."
           },
           {
-            "name": "Safe Verification and Issue Separation",
+            "name": "Checking Caller Identity Before Sharing Account Details",
             "weight": 20,
             "minimumCriterionFloor": 60,
-            "measures": "Confirming authorised identity before discussing account figures, avoiding unauthorised refund promises, and tracking technical and billing fixes cleanly on separate clocks."
+            "measures": "Checking authorised details before reading any billing figures, avoiding guesses on refunds, and keeping the technical fix separate from the billing check."
           },
           {
-            "name": "Concrete Deadlines and Written Recap",
+            "name": "Giving Clear Update Times and Written Confirmation",
             "weight": 20,
             "minimumCriterionFloor": null,
-            "measures": "Giving exact realistic update times (routing audit today, billing confirmation to David and Fiona by Friday noon) and confirming agreement verbally."
+            "measures": "Giving clear, realistic update times (phone update today, billing email to David and Fiona by Friday noon) and confirming agreement."
           },
           {
-            "name": "Voice Composure and Respectful Pacing",
+            "name": "Steady Tone and Helpful Pace",
             "weight": 10,
             "minimumCriterionFloor": null,
-            "measures": "Warm, measured cadence that visibly brings down tension over the call."
+            "measures": "A warm, measured voice that visibly lowers tension across the call."
           }
         ]
       },
@@ -444,11 +444,11 @@
       },
       "sampleGoldResponsesAnd60SecDebrief": {
         "goldTurns": [
-          "David, I am genuinely sorry — missing urgent pet owner callbacks for three hours AND spotting a potential duplicate £180 charge on the same day is completely unacceptable. No excuses from me. I am going to own both items personally right now.",
-          "Let us tackle them in order so nothing slips. First, I am escalating your routing check as urgent with an update directly to you within two hours. Second, before I pull up the invoice detail, could you quickly confirm the practice postcode and authorised account email so I keep your data secure?",
-          "Thank you. I have logged the £180 line for finance verification rather than guessing a refund figure prematurely. Once verified, who else should receive our written confirmation by Friday noon — shall I copy your finance partner Fiona directly alongside you?"
+          "David, I am truly sorry. Missing urgent pet owner callbacks for three hours AND seeing what looks like an extra £180 charge on the same morning is completely unacceptable. No excuses from me. I am going to look after both problems personally right now.",
+          "Let us handle them one by one so nothing gets missed. First, I am putting your phone line check through as urgent with a call back to you within two hours. Second, before I open your invoice details, could you confirm your practice postcode and authorised account email so I keep your account safe?",
+          "Thank you. I have sent the £180 charge to finance to check properly rather than guessing a refund amount right now. Once checked, who else should get our written update by Friday noon — shall I copy your finance partner Fiona as well?"
         ],
-        "sample60SecDebriefPass": "Score: 92% (Distinction · Ready to Lead). Strength: Meeting David's frustration with calm accountability and separating the live routing fix from the verified billing audit defused the churn threat while protecting account privacy. One Focused Adjustment: Recap the exact two hour callback time once more right before closing so David leaves feeling certain. Try saying: You will hear from me personally by 2pm today on routing, and Fiona gets written billing confirmation by Friday noon."
+        "sample60SecDebriefPass": "Score: 92% (Distinction · Ready to Lead). Strength: Owning both problems calmly without excuses and keeping the phone fix separate from the billing check saved the account while protecting customer privacy. One Focused Adjustment: Repeat the exact two hour callback time once more right before ending the call so David feels completely certain. Try saying: You will hear from me personally by 2pm today on the phone line, and Fiona gets written confirmation on the bill by Friday noon."
       }
     },
     {
@@ -456,13 +456,13 @@
       "courseAndLessonRef": {
         "courseId": null,
         "lessonId": "STANDALONE-CR-02",
-        "lessonTitle": "Standalone Practice: Outbound Win Back and Feedback Check In",
+        "lessonTitle": "Standalone Practice: Checking In With a Former Customer",
         "tier": "standalone_practice",
         "stars": "★",
-        "frameworkOrigin": "LEER Instructional Design Recommendation (LEER-SUP-01) with RAIN Group long term value alignment (RG-VLB-01)"
+        "frameworkOrigin": "LEER Instructional Design Recommendation (LEER-SUP-01) with RAIN Group long term value mindset (RG-VLB-01)"
       },
       "titleCategoryDirection": {
-        "title": "Proactive Outbound Win Back and Churn Feedback Check In",
+        "title": "Listening to Why a Past Customer Left Without Pushing a Sale",
         "category": "Customer Relations",
         "direction": "outbound",
         "difficulty": "Foundational",
@@ -479,25 +479,25 @@
           {
             "speakerId": "sophie_brennan",
             "name": "Sophie Brennan",
-            "role": "Operations Coordinator, Willow Court Physiotherapy (paused three months ago)",
+            "role": "Operations Coordinator, Willow Court Physiotherapy (left three months ago)",
             "archetypeId": "ARCH-PROTECTIVE-PARTNER",
-            "voiceTone": "Polite, slightly guarded at first expecting a win back pitch, softens noticeably when heard genuinely without sales pressure."
+            "voiceTone": "Polite, slightly wary at first expecting a discount sales pitch, yet warms up quickly when you simply listen."
           }
         ]
       },
       "learnerPublicBriefing": {
-        "objective": "Run a respectful outbound check in with a former customer who left three months ago. Listen openly for the real departure reason without defending the past or hard selling a return (LEER-SUP-01, LEER Instructional Design Recommendation), leave them feeling genuinely respected (RG-VLB-01), and earn permission for a light touch update only if their situation warrants it.",
-        "whatYouKnow": "Willow Court Physiotherapy cancelled after four months using the platform. The CRM exit note simply says price, though nobody ran a proper exit call at the time.",
+        "objective": "Call a former customer who cancelled three months ago. Listen honestly to why they left without defending the past or offering discounts to win them back (LEER-SUP-01, LEER Instructional Design Recommendation), leave them feeling respected (RG-VLB-01), and ask permission only for a light email update if they have plans coming up.",
+        "whatYouKnow": "Willow Court Physiotherapy cancelled after four months. The exit form simply says price, though nobody spoke to them properly when they left.",
         "targetDurationMinutes": 5,
         "passmark": 75
       },
       "aiPrivateDossier": {
-        "trueSituation": "Exit note blamed price because Sophie wanted a quick way to end the cancellation form. The real reason was rushed onboarding handover right when the clinic moved buildings, leaving physios confused about call tags. Next quarter they are opening a second treatment room and Sophie would genuinely welcome a quiet one page update on guided onboarding improvements — provided nobody tries to sell her back on this call.",
-        "winCondition": "Promises zero sales pitch and honours it, uncovers the rushed onboarding root cause behind the price tag note, takes ownership gracefully without excuses, discovers the upcoming second room plan, and wins permission to send a brief update."
+        "trueSituation": "Sophie clicked price on the exit form only because it was the fastest button to finish cancelling. The real reason they left was rushed training while the clinic was moving buildings, leaving staff confused about how to tag calls. Next quarter they are opening a second treatment room and Sophie would welcome a quiet one page note on how guided setup works now — as long as nobody tries to sell to her on this call.",
+        "winCondition": "Promises zero sales pitch and keeps that promise, uncovers the rushed training problem behind the price tick box, owns the mistake gracefully, learns about the new treatment room next quarter, and asks permission to send a short email note."
       },
       "openingLineAndFirstTurnIntent": {
         "openingLine": "Oh, hello — I assume you are calling to offer us a discount to come back? Honestly, we are not looking to switch systems again right now.",
-        "intent": "Tests whether the learner genuinely puts feedback and relationship integrity ahead of opportunistic discounting or win back pitching."
+        "intent": "Tests whether you truly listen for honest feedback instead of jumping straight into discount offers."
       },
       "startingPostureAndStateMachine": {
         "startingLevel": 3,
@@ -514,12 +514,12 @@
         },
         {
           "tier": 2,
-          "trigger": "Learner defends the old onboarding process or quotes the CRM price note bluntly.",
+          "trigger": "Learner defends the old training or insists the exit note said price.",
           "line": "I just clicked price because it was fastest on the form. If you already think you know, we can leave it there."
         },
         {
           "tier": 3,
-          "trigger": "Learner pushes for a full re onboarding demo despite Sophie saying she is not switching yet.",
+          "trigger": "Learner pushes for a full demo even though Sophie said she is staying put.",
           "line": "I said we are not switching right now — please just respect that."
         }
       ],
@@ -527,22 +527,22 @@
         {
           "gateId": "G-ST-CR-02-A",
           "gateType": "trust_and_ownership_gate",
-          "secretFact": "The clinic left because onboarding handover felt rushed during an office move, leaving clinicians confused about call tags — price was merely the quickest form tick box.",
-          "unlockCondition": "Learner reassures Sophie there is no discount pitch and asks with genuine curiosity what actually felt hardest before they left.",
+          "secretFact": "The clinic left because initial setup felt rushed during an office move, leaving staff confused — price was just the quickest option to click on the form.",
+          "unlockCondition": "Learner confirms there is no sales pitch or discount offer and asks kindly what really felt hard before they left.",
           "lockedHintFreeResponse": "We just ticked price and moved on really."
         },
         {
           "gateId": "G-ST-CR-02-B",
           "gateType": "diagnostic_probe_gate",
-          "secretFact": "Willow Court is opening a second treatment room next quarter and Sophie is happy to receive a short written note showing how onboarding handover works now.",
-          "unlockCondition": "Learner accepts feedback cleanly with zero defensiveness and checks whether anything is changing at the clinic in the months ahead.",
+          "secretFact": "Willow Court is opening a second treatment room next quarter and Sophie is happy to read a short written update on how guided setup works now.",
+          "unlockCondition": "Learner accepts the feedback warmly without excuses and asks if anything is changing at the clinic over the coming months.",
           "lockedHintFreeResponse": "Everything is fairly settled for the moment."
         }
       ],
       "conditionsForSuccessAndEndStates": {
-        "winEndState": "Sophie shares the rushed onboarding truth, feels genuinely heard, mentions next quarter's second treatment room, and agrees to a brief no pressure written update.",
-        "partialEndState": "Avoids pitching and uncovers onboarding friction, yet forgets to acknowledge it warmly or close with explicit email permission.",
-        "failEndState": "Opens with a discount offer, argues with Sophie's feedback, or pressures her into booking a sales demo."
+        "winEndState": "Sophie shares the truth about rushed training, feels genuinely heard, mentions next quarter's second treatment room, and agrees to a brief, low pressure email note.",
+        "partialEndState": "Avoids pushing a sale and learns about the rushed training, yet forgets to thank her cleanly or ask before sending a follow up note.",
+        "failEndState": "Offers a discount straight away, argues with her feedback, or pushes her into booking a sales demo."
       },
       "rubricCriteriaAndFloors": {
         "overallPassmark": 75,
@@ -552,28 +552,28 @@
         ],
         "criteria": [
           {
-            "name": "No Pressure Feedback Intent (LEER-SUP-01)",
+            "name": "Listening Without Pushing a Sale (LEER-SUP-01)",
             "weight": 30,
             "minimumCriterionFloor": 60,
-            "measures": "Disarming win back suspicion immediately, holding strictly to a listening posture without discounting or pushing a return (LEER Instructional Design Recommendation)."
+            "measures": "Clearing up immediately that you are not offering discounts or pitching, and sticking purely to listening (LEER Instructional Design Recommendation)."
           },
           {
-            "name": "Uncovering Root Cause Behind CRM Label",
+            "name": "Finding the Real Reason They Left",
             "weight": 30,
             "minimumCriterionFloor": 60,
-            "measures": "Inviting honest operational truth gently to discover the rushed onboarding gap hidden behind the price exit note."
+            "measures": "Asking kindly so Sophie opens up about rushed training rather than stopping at the price box on the exit form."
           },
           {
-            "name": "Gracious Ownership and Long Term Goodwill (RG-VLB-01)",
+            "name": "Thanking Her Warmly Without Excuses (RG-VLB-01)",
             "weight": 20,
             "minimumCriterionFloor": 60,
-            "measures": "Thanking Sophie candidly for the feedback without defending past mistakes, protecting future brand trust."
+            "measures": "Taking the feedback well without defending old mistakes, leaving goodwill intact for the future."
           },
           {
-            "name": "Permission Based Follow Up",
+            "name": "Asking Before Sending an Update",
             "weight": 20,
             "minimumCriterionFloor": null,
-            "measures": "Asking cleanly before sending a light one page update tied to her upcoming second treatment room."
+            "measures": "Asking politely for permission before emailing a short note tied to her second treatment room."
           }
         ]
       },
@@ -584,11 +584,11 @@
       },
       "sampleGoldResponsesAnd60SecDebrief": {
         "goldTurns": [
-          "Not at all, Sophie — zero discount offer and zero pitch today. Nobody properly listened when you left three months ago, so I only wanted two honest minutes to learn what we got wrong.",
-          "Thank you for telling me the truth behind the price tick box. Rushing handover while you were moving buildings was on us, and I am feeding that directly back to our onboarding lead so other clinics do not feel left stuck.",
-          "I will respect that you are staying put right now. With your second treatment room opening next quarter, would you mind if I sent one quiet paragraph showing how our guided handover works now — no follow up chase unless you reply?"
+          "Not at all, Sophie — no discount offer and no sales pitch today. Nobody spoke with you properly when you left three months ago, so I only wanted two honest minutes to learn where we let you down.",
+          "Thank you for telling me the truth behind that price button. Rushing your setup while you were moving buildings was on us, and I am passing that straight to our training lead so other clinics get better support.",
+          "I completely respect that you are staying put right now. With your second treatment room opening next quarter, would you mind if I sent one quiet paragraph showing how our guided setup works now, with zero follow up chase unless you reply?"
         ],
-        "sample60SecDebriefPass": "Score: 89% (Pass · Proficient). Strength: Dropping any win back pitch completely turned a defensive exit call into real root cause insight and reopened a warm door for next quarter. One Focused Adjustment: Summarise the exact onboarding improvement in one sentence before emailing. Try saying: It will simply cover our named day seven check in and call tag walkthrough so nothing gets rushed."
+        "sample60SecDebriefPass": "Score: 89% (Pass · Proficient). Strength: Dropping any win back pitch right at the start turned a guarded exit call into honest feedback and left the door open for next quarter. One Focused Adjustment: Mention what the short setup note will cover before sending it. Try saying: It will simply explain our day seven check in and step by step call guide so nothing feels rushed."
       }
     },
     {
@@ -596,13 +596,13 @@
       "courseAndLessonRef": {
         "courseId": null,
         "lessonId": "STANDALONE-SALES-01",
-        "lessonTitle": "Standalone Practice: Inbound Referral Qualification",
+        "lessonTitle": "Standalone Practice: Qualifying a Warm Referral Properly",
         "tier": "standalone_practice",
         "stars": "★★",
-        "frameworkOrigin": "RAIN Group qualification and insight alignment (RG-QLF-01, RG-INS-01) with LEER cross channel messaging note (LEER-SUP-02)"
+        "frameworkOrigin": "RAIN Group qualification and commercial impact (RG-QLF-01, RG-INS-01) with LEER accurate sector messaging (LEER-SUP-02)"
       },
       "titleCategoryDirection": {
-        "title": "Inbound Referral Call Qualification and Scope Clarity",
+        "title": "Qualifying a Warm Referral Who Wants a Quick Price and Monday Launch",
         "category": "Sales",
         "direction": "inbound",
         "difficulty": "Intermediate",
@@ -620,25 +620,25 @@
           {
             "speakerId": "benji_adeyemi",
             "name": "Benji Adeyemi",
-            "role": "Managing Partner, Harrow Legal Chambers (twenty five staff, conveyancing and family law)",
+            "role": "Managing Partner, Harrow Legal Chambers (twenty five staff, property and family law)",
             "archetypeId": "ARCH-TRAINED-PROCUREMENT",
-            "voiceTone": "Warm, articulate, accustomed to crisp legal precision; presses gently for instant figures and aggressive go live dates."
+            "voiceTone": "Warm, clear, used to legal accuracy; gently pushes for fast numbers and an immediate Monday start."
           }
         ]
       },
       "learnerPublicBriefing": {
-        "objective": "Qualify a warm inbound referral call from a legal managing partner who asks immediately for a flat quote and Monday go live. Resist premature flat quoting, align language strictly with legal intake and confidentiality expectations (LEER-SUP-02, LEER Instructional Design Recommendation), uncover real commercial impact and urgency (RG-QLF-01, RG-INS-01), and set a realistic scoped next step.",
-        "whatYouKnow": "Benji Adeyemi was referred warmly by an existing non legal client. He rang in asking about twenty five staff and a Monday switch on.",
+        "objective": "Handle a warm referral call from a legal managing partner who asks straight away for a quick price and a Monday switch on. Do not guess a price or promise Monday without checking legal confidentiality rules first (LEER-SUP-02, LEER Instructional Design Recommendation), work out the real monthly cost of missed enquiries together (RG-QLF-01, RG-INS-01), and book a clear review step.",
+        "whatYouKnow": "Benji Adeyemi was recommended warmly by an existing non legal customer. He rang asking for pricing for twenty five staff and a Monday launch.",
         "targetDurationMinutes": 6,
         "passmark": 75
       },
       "aiPrivateDossier": {
-        "trueSituation": "The Monday go live date is actually self imposed before an internal partner away day next Wednesday — Benji wants clear scope options, not a rushed unsafe rollout. The genuine revenue leak is losing three conveyancing enquiries every month after 5:30pm at an average fee of £1,400 (£4,200 monthly revenue at risk). Client confidentiality rules also mean partners must sign off call recording handling before go live.",
-        "winCondition": "Refuses to guess an unsafe Monday launch or flat fee prematurely, validates the real after 5:30pm conveyancing loss math (£4,200 per month), confirms confidentiality review needs, and schedules a scoped proposal review before the partner away day."
+        "trueSituation": "The Monday start date is not a real technical deadline — Benji simply wants clear figures before a partner meeting next Wednesday. What is really costing the firm money is missing three property enquiries a month after 5:30pm at roughly £1,400 average fee (£4,200 lost every month). Because they are a law firm, partners must also approve how call recordings and client privacy are handled before going live.",
+        "winCondition": "Refuses to guess an unsafe Monday launch or flat fee prematurely, confirms the £4,200 monthly loss on missed after hours property calls, checks legal privacy approval needs, and books a twenty five minute session before Wednesday's partner meeting."
       },
       "openingLineAndFirstTurnIntent": {
         "openingLine": "Good afternoon — your client recommended you warmly. Before we spend half an hour chatting, roughly how much is it for twenty five staff and can you switch us on by Monday?",
-        "intent": "Tests disciplined qualification under warm referral momentum — blind quoting or blindly promising Monday damages credibility."
+        "intent": "Tests whether you keep calm discipline when a warm referral asks for a rushed price and an unrealistic launch date."
       },
       "startingPostureAndStateMachine": {
         "startingLevel": 2,
@@ -650,40 +650,40 @@
       "resistanceLadderAndTriggerLines": [
         {
           "tier": 1,
-          "trigger": "Learner promises Monday go live without checking confidentiality or onboarding requirements.",
-          "line": "Slow down — you have not even asked how our legal confidentiality checks work. How could we possibly go live Monday safely?"
+          "trigger": "Learner promises Monday go live without checking legal privacy rules or onboarding steps.",
+          "line": "Slow down — you have not even asked how our legal client confidentiality checks work. How could we possibly switch on Monday safely?"
         },
         {
           "tier": 2,
-          "trigger": "Learner gives an ungrounded flat price before understanding team intake needs.",
-          "line": "That number means nothing until I know whether it covers conveyancing overflow and partner approval rules."
+          "trigger": "Learner gives an ungrounded flat price before understanding what the team actually needs.",
+          "line": "That number means nothing until I know whether it covers after hours property calls and partner sign off rules."
         },
         {
           "tier": 3,
-          "trigger": "Learner skips commercial impact and dives straight into a product feature tour.",
-          "line": "I trust the referral, so skip the brochure and help me check if this actually makes commercial sense for us."
+          "trigger": "Learner skips checking the business impact and jumps into listing software features.",
+          "line": "I trust the referral, so skip the sales brochure and help me check if this actually pays for itself."
         }
       ],
       "informationGates": [
         {
           "gateId": "G-ST-SALES-01-A",
           "gateType": "diagnostic_probe_gate",
-          "secretFact": "Monday is not a hard technical cutoff; Benji simply wants a clear commercial option to discuss at next Wednesday's partner away day, and partners must approve confidentiality controls.",
-          "unlockCondition": "Learner gently tests what is driving the Monday timeline and asks about legal compliance or recording sign off requirements.",
-          "lockedHintFreeResponse": "Next week is simply an important internal milestone for us."
+          "secretFact": "Monday is not a hard launch cutoff; Benji simply wants clear options ready for next Wednesday's partner meeting, and partners must approve client privacy settings first.",
+          "unlockCondition": "Learner gently checks why Monday matters and asks about legal privacy or recording rules.",
+          "lockedHintFreeResponse": "Next week is simply an important internal meeting for us."
         },
         {
           "gateId": "G-ST-SALES-01-B",
           "gateType": "validation_math_gate",
-          "secretFact": "Missing three conveyancing enquiries per month after 5:30pm at roughly £1,400 average fee puts about £4,200 monthly revenue at risk.",
-          "unlockCondition": "Learner asks how many high value enquiries slip outside core office hours and checks average fee value collaboratively.",
-          "lockedHintFreeResponse": "A few conveyancing calls do land after five thirty most weeks."
+          "secretFact": "Missing three property enquiries per month after 5:30pm at roughly £1,400 average fee puts about £4,200 of monthly fees at risk.",
+          "unlockCondition": "Learner asks how many valuable calls arrive after office hours and what an average case is worth.",
+          "lockedHintFreeResponse": "A few property enquiries do ring in after half five most weeks."
         }
       ],
       "conditionsForSuccessAndEndStates": {
-        "winEndState": "Benji agrees to a realistic scoped timeline (no unsafe Monday rush), confirms £4,200 monthly revenue at risk on missed conveyancing files, and schedules a twenty five minute scoping session with confidentiality briefing ready before Wednesday's partner away day.",
-        "partialEndState": "Avoids guessing price and surfaces the Wednesday away day, yet misses quantifying the £4,200 monthly impact or skips confidentiality sign off.",
-        "failEndState": "Promises Monday go live rashly, quotes blindly without scoping, or makes unverified legal compliance assurances."
+        "winEndState": "Benji accepts a realistic launch plan instead of rushing Monday, confirms £4,200 monthly revenue at risk on missed calls, and books twenty five minutes before Wednesday's partner meeting with privacy details ready.",
+        "partialEndState": "Avoids guessing prices and discovers Wednesday's partner meeting, yet misses calculating the £4,200 monthly value or skips checking privacy sign off.",
+        "failEndState": "Promises a Monday switch on carelessly, guesses a random fee, or makes unverified promises about legal compliance."
       },
       "rubricCriteriaAndFloors": {
         "overallPassmark": 75,
@@ -694,28 +694,28 @@
         ],
         "criteria": [
           {
-            "name": "Qualification Discipline Over Blind Quoting (RG-QLF-01)",
+            "name": "Checking Needs Before Quoting or Promising Monday (RG-QLF-01)",
             "weight": 25,
             "minimumCriterionFloor": 60,
-            "measures": "Holding firm against unsafe Monday promises or ungrounded flat fees while keeping warm referral momentum."
+            "measures": "Staying polite while refusing unsafe Monday launch promises or guessed prices before checking scope."
           },
           {
-            "name": "Commercial Impact Math Validation (RG-INS-01)",
+            "name": "Working Out the Monthly Cost Together (RG-INS-01)",
             "weight": 25,
             "minimumCriterionFloor": 60,
-            "measures": "Helping Benji validate the roughly £4,200 monthly conveyancing revenue at risk from missed after 5:30pm enquiries."
+            "measures": "Helping Benji check the numbers and confirm around £4,200 a month at risk from missed after hours property enquiries."
           },
           {
-            "name": "Sector Aligned Messaging and Privacy Respect (LEER-SUP-02)",
+            "name": "Speaking Carefully About Legal Privacy (LEER-SUP-02)",
             "weight": 25,
             "minimumCriterionFloor": 60,
-            "measures": "Speaking clearly to legal confidentiality review and avoiding casual overpromises on regulated data handling (LEER Instructional Design Recommendation)."
+            "measures": "Asking about partner sign off on confidentiality and never guessing compliance claims (LEER Instructional Design Recommendation)."
           },
           {
-            "name": "Clear Pre Away Day Next Step",
+            "name": "Booking a Clear Step Before the Partner Meeting",
             "weight": 25,
             "minimumCriterionFloor": null,
-            "measures": "Locking a scoped twenty five minute review before next Wednesday's partner away day with named outputs."
+            "measures": "Setting a specific twenty five minute session before Wednesday's meeting with clear prep agreed."
           }
         ]
       },
@@ -726,11 +726,11 @@
       },
       "sampleGoldResponsesAnd60SecDebrief": {
         "goldTurns": [
-          "Always glad to hear a warm referral, Benji. I can give you realistic scope and pricing within minutes, though honestly switching a twenty five person legal practice live by Monday without checking confidentiality controls first would be reckless. What is specifically driving Monday?",
-          "Aha, preparing options for Wednesday's away day makes complete sense — far safer than rushing live. Outside core hours after half five, roughly how many conveyancing enquiries slip past the desk each month, and what is an average file worth to the chambers?",
-          "So three files at £1,400 puts around £4,200 a month at risk. Let us book twenty five minutes on Tuesday morning so you walk into Wednesday's away day with exact pricing options, a confidentiality briefing for partners, and a realistic go live schedule. Fair?"
+          "Always glad to hear from a referral, Benji. I can get you exact pricing quickly, though honestly switching a twenty five person law firm live by Monday without checking your client privacy rules first would be unsafe. What is happening on Monday?",
+          "Got it — having clear options ready for Wednesday's partner meeting makes total sense, and far safer than rushing live. After half five, roughly how many property enquiries miss your desk each month, and what is an average file worth?",
+          "So three files at £1,400 puts around £4,200 a month at risk. Let us put twenty five minutes in the diary Tuesday morning so you walk into Wednesday's meeting with exact costs, a privacy brief for the partners, and a realistic start date. Does Tuesday work?"
         ],
-        "sample60SecDebriefPass": "Score: 91% (Distinction · Ready to Lead). Strength: Saying no honestly to a rushed Monday go live protected your credibility and let Benji open up about both the away day and £4,200 monthly revenue at risk. One Focused Adjustment: Double check which partner owns confidentiality sign off so Tuesday's deck answers their questions first time. Try saying: Who on the partner board leads compliance review so I tailor the brief straight to them?"
+        "sample60SecDebriefPass": "Score: 91% (Distinction · Ready to Lead). Strength: Saying no honestly to a rushed Monday switch on built instant trust and helped Benji share both Wednesday's meeting and the £4,200 monthly loss. One Focused Adjustment: Ask which partner handles privacy sign off so Tuesday's notes answer their questions directly. Try saying: Which partner leads compliance checks so I tailor the brief straight to them?"
       }
     },
     {
@@ -738,13 +738,13 @@
       "courseAndLessonRef": {
         "courseId": null,
         "lessonId": "STANDALONE-COMM-01",
-        "lessonTitle": "Standalone Practice: Clear Executive Delay Communication",
+        "lessonTitle": "Standalone Practice: Giving Bad News Clearly and Briefly",
         "tier": "standalone_practice",
         "stars": "★",
         "frameworkOrigin": "LEER Instructional Design Recommendation (LEER-SUP-01, LEER-SUP-02)"
       },
       "titleCategoryDirection": {
-        "title": "Executive Brevity, Clear Expectations, and Written Action Alignment",
+        "title": "Sharing a Schedule Delay Clearly Without Jargon or Waffle",
         "category": "Communication",
         "direction": "outbound",
         "difficulty": "Foundational",
@@ -761,25 +761,25 @@
           {
             "speakerId": "claire_whitfield",
             "name": "Claire Whitfield",
-            "role": "Head of Operations, Greenfield Property Management (manages 420 residential units)",
+            "role": "Head of Operations, Greenfield Property Management (manages 420 homes)",
             "archetypeId": "ARCH-TIME-POOR-OPS",
-            "voiceTone": "Efficient, practical, impatient with waffle or technical jargon; appreciates bad news delivered early and straight."
+            "voiceTone": "Fast, practical, hates waffle or technical buzzwords; respects bad news shared early and plainly."
           }
         ]
       },
       "learnerPublicBriefing": {
-        "objective": "Deliver an outbound schedule slip message cleanly with zero waffle: state the updated date FIRST in plain English (LEER-SUP-01, LEER Instructional Design Recommendation), explain clearly what is and is not affected without technical jargon (LEER-SUP-02, LEER Instructional Design Recommendation), offer a workable interim summary for Friday's internal meeting, and verify who needs the final written copy.",
-        "whatYouKnow": "A custom monthly tenant call export promised for Thursday afternoon will actually be ready Monday at 2pm because the team found an address field mismatch during quality checks. Live phone lines and daily call logs are completely unaffected.",
+        "objective": "Ring a busy operations manager to tell her a file promised for Thursday will now arrive Monday at 2pm. Put the new date FIRST in plain everyday English (LEER-SUP-01, LEER Instructional Design Recommendation), explain simply what caused the delay without computer jargon (LEER-SUP-02, LEER Instructional Design Recommendation), offer a useful summary for Friday's meeting, and check who else needs the Monday email.",
+        "whatYouKnow": "A custom monthly tenant call spreadsheet promised for Thursday afternoon will now be ready Monday at 2pm because the team spotted mismatched property address labels during checking. Live phone lines and daily call logs are working normally.",
         "targetDurationMinutes": 5,
         "passmark": 75
       },
       "aiPrivateDossier": {
-        "trueSituation": "Claire dislikes burying bad news inside ten minutes of small talk. She actually only needs three headline tenant call totals on Friday morning for her weekly operations huddle — she can easily wait until Monday at 2pm for the full cleaned file, provided her Finance Lead Martin is copied directly on the Monday delivery email.",
-        "winCondition": "Delivers Monday 2pm date straight up with no excuses, clarifies live phones are unaffected, explains the address field check simply, offers an interim three headline summary for Friday morning, and checks who else must receive Monday's final export."
+        "trueSituation": "Claire cannot stand waiting through minutes of small talk before hearing bad news. For Friday morning's team meeting she actually only needs three headline tenant call totals — she is fine waiting until Monday at 2pm for the full cleaned file, as long as Finance Lead Martin is copied on Monday's email.",
+        "winCondition": "Gives the Monday 2pm date straight away with no excuses, reassures her live phones are fine, explains the address label check in plain English, offers the three headline numbers for Friday morning, and checks who else needs Monday's email."
       },
       "openingLineAndFirstTurnIntent": {
         "openingLine": "Hi there — I only have three minutes between tenant inspections. Are you ringing to confirm Thursday's export is on track?",
-        "intent": "Tests headline first executive communication under genuine time pressure without hedging, jargon, or hiding behind vague IT language."
+        "intent": "Tests whether you can share a delay straight up in plain English without hedging, technical jargon, or wasting time."
       },
       "startingPostureAndStateMachine": {
         "startingLevel": 2,
@@ -791,40 +791,40 @@
       "resistanceLadderAndTriggerLines": [
         {
           "tier": 1,
-          "trigger": "Learner opens with small talk or buries the Monday delay beyond the first response.",
+          "trigger": "Learner makes small talk or delays mentioning the Monday date past the first reply.",
           "line": "Please just get to the point — is it arriving Thursday or not?"
         },
         {
           "tier": 2,
-          "trigger": "Learner uses opaque technical jargon like schema parsing or backend payload pipelines.",
+          "trigger": "Learner uses computer jargon like schema parsing or backend payload pipelines.",
           "line": "Translate that into plain English. I do not manage servers, I manage 420 flats."
         },
         {
           "tier": 3,
-          "trigger": "Learner fails to offer a practical Friday bridge or blames another team.",
-          "line": "Great, so I walk into Friday's huddle empty handed while teams sort themselves out?"
+          "trigger": "Learner fails to offer something useful for Friday morning or blames another team.",
+          "line": "Great, so I walk into Friday's meeting empty handed while teams sort themselves out?"
         }
       ],
       "informationGates": [
         {
           "gateId": "G-ST-COMM-01-A",
           "gateType": "trust_and_ownership_gate",
-          "secretFact": "Claire only needs three headline tenant call totals for Friday morning's review and easily accepts Monday 2pm once the reason is explained honestly.",
-          "unlockCondition": "Learner delivers the Monday 2pm revision directly in the first turn, reassures her live lines are unaffected, and asks what she needs most for Friday morning.",
+          "secretFact": "Claire only needs three headline tenant call totals for Friday morning's meeting and happily accepts Monday 2pm once told plainly.",
+          "unlockCondition": "Learner gives the Monday 2pm date straight away in the first turn, reassures her live phones are fine, and asks what she needs most for Friday morning.",
           "lockedHintFreeResponse": "I have my Friday operations review to prepare for, so timing matters."
         },
         {
           "gateId": "G-ST-COMM-01-B",
           "gateType": "approval_mechanics_gate",
-          "secretFact": "Finance Lead Martin must be copied directly on the Monday 2pm final export email.",
-          "unlockCondition": "Learner asks who else internally should receive the written update and final Monday file.",
-          "lockedHintFreeResponse": "Just make sure the final file reaches the right inbox on Monday."
+          "secretFact": "Finance Lead Martin must be copied directly on Monday's 2pm email with the full file.",
+          "unlockCondition": "Learner asks who else inside the company needs the written update and Monday's final file.",
+          "lockedHintFreeResponse": "Just make sure the final file goes to the right inbox on Monday."
         }
       ],
       "conditionsForSuccessAndEndStates": {
-        "winEndState": "Claire thanks the learner for the early plain English warning, accepts the Friday morning three figure interim email, and confirms Finance Lead Martin must be copied on Monday's 2pm full file.",
-        "partialEndState": "Delivers the delay clearly and jargon free, yet omits confirming Martin on the final Monday delivery email or skips confirming live systems are unaffected.",
-        "failEndState": "Buries bad news behind waffle, uses technical jargon, blames colleagues, or fails to give a practical Friday bridge."
+        "winEndState": "Claire thanks you for the early plain English warning, accepts the Friday morning three number summary, and asks you to copy Finance Lead Martin on Monday at 2pm.",
+        "partialEndState": "Explains the delay cleanly without jargon, yet forgets to check whether Martin should be copied or forgets to confirm live phones are unaffected.",
+        "failEndState": "Hides bad news behind waffle, uses technical jargon, blames colleagues, or fails to give a practical Friday option."
       },
       "rubricCriteriaAndFloors": {
         "overallPassmark": 75,
@@ -834,28 +834,28 @@
         ],
         "criteria": [
           {
-            "name": "Headline First Clarity and Ownership (LEER-SUP-01)",
+            "name": "Putting the New Date First and Owning It (LEER-SUP-01)",
             "weight": 30,
             "minimumCriterionFloor": 60,
-            "measures": "Leading straight away with the revised Monday 2pm timing, owning the slip cleanly, and confirming live lines remain unaffected (LEER Instructional Design Recommendation)."
+            "measures": "Giving the Monday 2pm date straight away, owning the slip cleanly, and confirming live phones are working normally (LEER Instructional Design Recommendation)."
           },
           {
-            "name": "Plain English Message Alignment (LEER-SUP-02)",
+            "name": "Speaking in Plain Everyday English (LEER-SUP-02)",
             "weight": 25,
             "minimumCriterionFloor": 60,
-            "measures": "Explaining the address field quality check simply without backend jargon so an operations lead understands instantly (LEER Instructional Design Recommendation)."
+            "measures": "Explaining the address label check simply without tech jargon so an operations manager understands instantly (LEER Instructional Design Recommendation)."
           },
           {
-            "name": "Practical Interim Solution",
+            "name": "Offering a Helpful Bridge for Friday",
             "weight": 25,
             "minimumCriterionFloor": 60,
-            "measures": "Asking what Claire truly needs for Friday morning and offering a crisp three metric interim summary so her review stays on track."
+            "measures": "Asking what Claire truly needs for Friday morning and offering a quick three figure summary so her meeting still runs smoothly."
           },
           {
-            "name": "Written Action and Recipient Alignment",
+            "name": "Confirming Written Dates and Recipients",
             "weight": 20,
             "minimumCriterionFloor": null,
-            "measures": "Confirming both Friday and Monday times plus copying Finance Lead Martin on the Monday 2pm delivery email."
+            "measures": "Confirming both Friday and Monday times plus copying Finance Lead Martin on Monday's 2pm email."
           }
         ]
       },
@@ -866,11 +866,11 @@
       },
       "sampleGoldResponsesAnd60SecDebrief": {
         "goldTurns": [
-          "Straight answer, Claire: the full export is slipping from Thursday to Monday at 2pm. Your live phone lines and daily logs are completely unaffected. We caught an address label mismatch during checks and would rather fix it properly than send messy figures.",
-          "Rather than leave you empty handed, what do you actually need on screen for Friday morning's huddle? I can send a verified headline snapshot tonight.",
-          "Three headline call totals before 9am Friday is easy, and I will deliver the cleaned full file by 2pm Monday. Shall I copy your Finance Lead Martin directly on Monday's email so nobody has to forward it around?"
+          "Straight answer, Claire: the full report is moving from Thursday to Monday at 2pm. Your live phone lines and daily logs are completely fine. We spotted an address label mismatch during checking and would rather fix it properly than send messy figures.",
+          "Rather than leaving you stuck for Friday morning's meeting, what numbers do you actually need on screen then? I can email a checked headline snapshot before you start.",
+          "Three headline call totals before 9am Friday is easy, and I will send the full cleaned file by 2pm Monday. Shall I copy your Finance Lead Martin directly on Monday's email so nobody has to forward it around?"
         ],
-        "sample60SecDebriefPass": "Score: 93% (Distinction · Ready to Lead). Strength: Delivering the Monday 2pm update in sentence one with zero jargon earned instant trust and uncovered Claire's simple Friday three figure need. One Focused Adjustment: State the exact time tonight or tomorrow morning for the interim email recap so she knows when to check her inbox. Try saying: I will send those three headline numbers by 8:30am Friday and confirm both dates by email right after we hang up."
+        "sample60SecDebriefPass": "Score: 93% (Distinction · Ready to Lead). Strength: Giving Monday 2pm in your very first sentence with zero tech jargon built instant trust and let Claire tell you she only needed three headline figures for Friday. One Focused Adjustment: Give an exact time before Friday morning for sending the summary email so she knows when to check her inbox. Try saying: I will send those three headline numbers by 8:30am Friday and confirm both dates by email right now."
       }
     }
   ]
