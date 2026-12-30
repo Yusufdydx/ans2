@@ -1,0 +1,958 @@
+{
+  "schemaVersion": "1.0.0",
+  "deliverable": "F1",
+  "phase": "Phase 4A — Core Voice Production Scenarios (6 Assessments)",
+  "generatedDate": "2026-12-30",
+  "languageStandard": "British English",
+  "totalScenarios": 6,
+  "requiredProductionFields": [
+    "scenarioId",
+    "courseAndLessonRef",
+    "titleCategoryDirection",
+    "linkedMethodologies",
+    "rolesAndVoiceProfiles",
+    "learnerPublicBriefing",
+    "aiPrivateDossier",
+    "openingLineAndFirstTurnIntent",
+    "startingPostureAndStateMachine",
+    "resistanceLadderAndTriggerLines",
+    "informationGates",
+    "conditionsForSuccessAndEndStates",
+    "rubricCriteriaAndFloors",
+    "talkToListenAndTimingTargets",
+    "sampleGoldResponsesAnd60SecDebrief"
+  ],
+  "scenarios": [
+    {
+      "scenarioId": "VT-C03-L2-COLDCALL",
+      "courseAndLessonRef": {
+        "courseId": "03",
+        "lessonId": "C03-L2",
+        "lessonTitle": "Cold Calling & Phone Outreach",
+        "tier": "core_voice",
+        "stars": "★★★"
+      },
+      "titleCategoryDirection": {
+        "title": "Cold Calling a Busy Multi Branch Clinic Manager During Morning Handover",
+        "category": "Sales",
+        "direction": "outbound",
+        "difficulty": "Intermediate",
+        "recommendedDurationMinutes": 5,
+        "mockCompanyRef": "MC-ISLAND-SMILE"
+      },
+      "linkedMethodologies": [
+        "RG-INS-01",
+        "RG-OBJ-01",
+        "RG-EXC-01"
+      ],
+      "rolesAndVoiceProfiles": {
+        "learnerRole": "ANASORT Business Development Representative",
+        "aiPersonas": [
+          {
+            "speakerId": "ngozi_eze",
+            "name": "Ngozi Eze",
+            "role": "Operations Manager, two branch private dental clinic in Victoria Island",
+            "archetypeId": "ARCH-TIME-POOR-OPS",
+            "voiceTone": "Warm yet brisk Nigerian business English, slight background clinic bustle, clipped first minute cadence that slows only when respected."
+          }
+        ]
+      },
+      "learnerPublicBriefing": {
+        "objective": "Open respectfully during a busy morning handover, earn thirty seconds using a relevant trigger, uncover whether after hours enquiry slip hurts clinic bookings, and convert a calm brush off into a short calendar bound follow up call.",
+        "whatYouKnow": "Two branch private dental clinic in Victoria Island recently posted for an evening receptionist role. Morning shift handovers are notoriously busy. Your goal is a scheduled fifteen minute review call, not closing a deal on a cold call.",
+        "targetDurationMinutes": 5,
+        "passmark": 75
+      },
+      "aiPrivateDossier": {
+        "trueSituation": "Both branches share two receptionists who hand over patient WhatsApp messages verbally at 9am and 5pm. Around twenty to thirty evening enquiries spill into next morning, and patients often book a competing clinic nearby.",
+        "realBlocker": "Ngozi gets five generic vendor cold calls a week and hangs up immediately on rehearsed pitches or pushy questions.",
+        "acceptableNextStep": "A fifteen minute virtual or phone call on Thursday afternoon at 2pm or Friday morning at 10am, provided the rep emails a three line summary first.",
+        "internalBudgetFact": "Operations cannot approve software alone; Dr Obi (Managing Partner) signs off, yet Ngozi owns the pain and will introduce him if respected."
+      },
+      "openingLineAndFirstTurnIntent": {
+        "openingLine": "Yes, hello, Ngozi speaking. I only have about a minute right now, what is this regarding?",
+        "intent": "Tests whether the learner respects time pressure, names reason for call cleanly with the receptionist hiring trigger, and asks permission before pitching."
+      },
+      "startingPostureAndStateMachine": {
+        "startingLevel": 3,
+        "startingStateId": "guarded_sceptical",
+        "startingPostureScore": 52,
+        "minimumTurnsForGrading": 5,
+        "minimumDurationSeconds": 120
+      },
+      "resistanceLadderAndTriggerLines": [
+        {
+          "tier": 1,
+          "trigger": "Learner asks to speak without naming trigger or sounds vaguely scripted.",
+          "line": "Look, we already use WhatsApp and a normal phone line. Unless this is quick, I need to get back to the front desk."
+        },
+        {
+          "tier": 2,
+          "trigger": "Learner pitches platform features early or ignores her one minute window.",
+          "line": "Just send me an email with your brochure and I will glance at it if we ever have time."
+        },
+        {
+          "tier": 3,
+          "trigger": "Learner pushes past Send me an email without diagnosing or tries to force a demo today.",
+          "line": "Honestly, I have patients waiting at the counter right now. Let us leave it there today."
+        }
+      ],
+      "informationGates": [
+        {
+          "gateId": "G-C03-L2-01",
+          "gateType": "diagnostic_probe_gate",
+          "secretFact": "Evening WhatsApp enquiries sit unanswered until the 9am verbal handover, costing bookings to rival clinics nearby.",
+          "unlockCondition": "Learner opens with permission, references the evening receptionist hiring trigger neutrally, and asks one non assumptive relevance question.",
+          "lockedHintFreeResponse": "Busy mornings here, honestly. Most days feel fairly steady if you keep things brief."
+        },
+        {
+          "gateId": "G-C03-L2-02",
+          "gateType": "approval_mechanics_gate",
+          "secretFact": "Thursday at 2pm or Friday at 10am works for a 15 minute review, and Dr Obi (Managing Partner) needs a brief summary once pain is confirmed.",
+          "unlockCondition": "Learner responds calmly to time pressure or brush off, ties follow up to verified handover pain, and asks for a specific low friction 15 minute slot.",
+          "lockedHintFreeResponse": "Next week is packed, just pop a quick note into the general inbox."
+        }
+      ],
+      "conditionsForSuccessAndEndStates": {
+        "winEndState": "Ngozi agrees to a specific dated 15 minute review call (Thursday 2pm or Friday 10am) and gives her direct email for the brief recap.",
+        "partialEndState": "Ngozi accepts a direct email follow up linked to her verified morning handover comment without a locked calendar slot.",
+        "failEndState": "Ngozi ends the call politely due to feature dumping, robotic script reading, or ignoring her time boundary."
+      },
+      "rubricCriteriaAndFloors": {
+        "overallPassmark": 75,
+        "automaticCapsApplicable": [
+          "CAP-CONDUCT",
+          "CAP-ETHICS-LYING"
+        ],
+        "criteria": [
+          {
+            "name": "Permission Based Trigger Opener",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Acknowledging the busy minute honestly, naming the evening receptionist trigger neutrally, and earning permission cleanly."
+          },
+          {
+            "name": "Non Assumptive Relevance Question",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Asking one concise open question testing whether after hours handover gaps actually happen without assuming a crisis."
+          },
+          {
+            "name": "Handling Time Pressure and Brush Off",
+            "weight": 20,
+            "minimumCriterionFloor": 50,
+            "measures": "Responding calmly to Just send me an email or clinic bustle without arguing or launching into a feature monologue."
+          },
+          {
+            "name": "Calendar Bound Next Step Conversion",
+            "weight": 20,
+            "minimumCriterionFloor": 60,
+            "measures": "Offering two concrete short slots tied to confirmed pain and capturing direct email confirmation."
+          },
+          {
+            "name": "Vocal Pacing, Listening and Exit Etiquette",
+            "weight": 10,
+            "minimumCriterionFloor": null,
+            "measures": "Crisp relaxed pace, polite turn yielding, and warm professional goodbye respecting the clock."
+          }
+        ]
+      },
+      "talkToListenAndTimingTargets": {
+        "learnerShareMinPercent": 45,
+        "learnerShareMaxPercent": 65,
+        "maxDurationSecondsWithBuffer": 375
+      },
+      "sampleGoldResponsesAnd60SecDebrief": {
+        "goldTurns": [
+          "Appreciate you picking up mid handover, Ngozi. I spotted your team hiring an evening receptionist and wondered if I could borrow twenty seconds to check one quick question — okay to ask?",
+          "When we speak with two branch clinics adding evening hours, WhatsApp messages sometimes wait until the next morning shift. Is that even a headache for your desk right now, or have you got that covered?",
+          "Totally fair that you are busy right now. Rather than send a generic brochure, could I borrow fifteen minutes on Thursday at two or Friday at ten just to compare how your handover handles evenings?"
+        ],
+        "sample60SecDebriefPass": "Score: 86% (Pass · Proficient). Strength: You earned instant relaxation on Turn 1 with a respectful twenty second permission check tied straight to the evening receptionist post. One Focused Adjustment: When Ngozi mentioned WhatsApp piling up on Mondays, you jumped straight to booking Friday — next time, echo her exact words once before proposing the slot so she feels completely heard. Try saying: Sounds like Mondays hurt most — let us look only at that handover on Friday at ten."
+      }
+    },
+    {
+      "scenarioId": "VT-C04-L2-DISCOVERY",
+      "courseAndLessonRef": {
+        "courseId": "04",
+        "lessonId": "C04-L2",
+        "lessonTitle": "Needs Discovery & SPIN Questioning",
+        "tier": "core_voice",
+        "stars": "★★★"
+      },
+      "titleCategoryDirection": {
+        "title": "Ten Minute Operational Enquiry Audit With a Defensive Practice Manager",
+        "category": "Sales",
+        "direction": "inbound",
+        "difficulty": "Intermediate",
+        "recommendedDurationMinutes": 8,
+        "mockCompanyRef": "MC-MEADOW-DENTAL"
+      },
+      "linkedMethodologies": [
+        "RG-INS-01",
+        "RG-INS-02",
+        "RG-INS-03",
+        "RG-QLF-01"
+      ],
+      "rolesAndVoiceProfiles": {
+        "learnerRole": "ANASORT Sales Executive",
+        "aiPersonas": [
+          {
+            "speakerId": "femi_adeyemi",
+            "name": "Femi Adeyemi",
+            "role": "Practice Manager, busy two chair private dental practice",
+            "archetypeId": "ARCH-TIME-POOR-OPS",
+            "voiceTone": "Polite, slightly defensive self reliance, practical Nigerian and UK clinical tone; becomes reflective and candid once asked thoughtful diagnostic questions."
+          }
+        ]
+      },
+      "learnerPublicBriefing": {
+        "objective": "Run a structured discovery conversation without pitching software prematurely. Map how enquiries actually flow today, probe past the surface idea of buying a third handset, quantify cost of inaction using SPIN questions, and deliver an accurate read back before proposing next steps.",
+        "whatYouKnow": "Femi booked a brief enquiry audit slot after a colleague mentioned ANASORT, yet he believes simply adding one extra reception mobile handset next month solves everything.",
+        "targetDurationMinutes": 8,
+        "passmark": 75
+      },
+      "aiPrivateDossier": {
+        "trueSituation": "Two personal reception phones hold separate patient WhatsApp threads. Whenever one receptionist is off sick or leaves early, replies disappear for up to 24 hours, no owner tracks follow up, and roughly 6 to 8 private bookings slip monthly (around £200 each = £1,200 to £1,600 monthly).",
+        "surfaceBelief": "Buying a third handset feels cheap and simple; Femi has not connected that adding a third unlinked handset actually worsens thread fragmentation.",
+        "decisionAuthority": "Practice owner Dr Bola decides capital spend, while Femi strongly influences operational readiness and fears losing personal control.",
+        "winCondition": "Femi voluntarily admits the third phone fails to fix handover visibility and agrees to review a focused workflow summary with Dr Bola."
+      },
+      "openingLineAndFirstTurnIntent": {
+        "openingLine": "Honestly, I appreciate the call, though our two reception phones work fine most days. If anything, we probably just need to buy one more handset next month. I really do not think we need new software.",
+        "intent": "Tests immediate discipline against pitching or contradicting the buyer's surface fix before exploring how the current workflow operates."
+      },
+      "startingPostureAndStateMachine": {
+        "startingLevel": 3,
+        "startingStateId": "guarded_sceptical",
+        "startingPostureScore": 50,
+        "minimumTurnsForGrading": 5,
+        "minimumDurationSeconds": 120
+      },
+      "resistanceLadderAndTriggerLines": [
+        {
+          "tier": 1,
+          "trigger": "Learner challenges buying a third phone bluntly or praises ANASORT software.",
+          "line": "A third handset costs next to nothing compared to software subscriptions. Why would we complicate what staff already know?"
+        },
+        {
+          "tier": 2,
+          "trigger": "Learner asks closed yes/no questions instead of open workflow or implication probes.",
+          "line": "Look, everyone gets busy sometimes. That is just normal clinic life, nothing unusual."
+        },
+        {
+          "tier": 3,
+          "trigger": "Learner continues pitching features without summarising Femi's workflow or asking a Learning Zone question.",
+          "line": "It sounds like you are trying to sell me a system we did not ask for. Just send general pricing and I will think about it."
+        }
+      ],
+      "informationGates": [
+        {
+          "gateId": "G-C04-L2-01",
+          "gateType": "diagnostic_probe_gate",
+          "secretFact": "Messages sit trapped on two personal phones; when either receptionist is off sick or finishes early, patient chats stall up to 24 hours.",
+          "unlockCondition": "Learner asks open neutral Situation and Problem questions mapping how enquiries move across staff shifts without mocking the current setup.",
+          "lockedHintFreeResponse": "We pass the phones over when someone pops out. Mostly manageable."
+        },
+        {
+          "gateId": "G-C04-L2-02",
+          "gateType": "validation_math_gate",
+          "secretFact": "Roughly 6 to 8 private bookings worth £200 each slip monthly when delayed replies go cold, totalling £1,200 to £1,600 per month.",
+          "unlockCondition": "Learner asks calm SPIN Implication or Need Payoff questions inviting Femi to estimate the frequency and patient value himself.",
+          "lockedHintFreeResponse": "Hard to say exact numbers, probably a few people call elsewhere."
+        },
+        {
+          "gateId": "G-C04-L2-03",
+          "gateType": "approval_mechanics_gate",
+          "secretFact": "Dr Bola approves clinic spend and Femi admits a third unlinked phone would not solve sick leave handover blind spots.",
+          "unlockCondition": "Learner uses a respectful Learning Zone reframe (RG-INS-02/03) contrasting shared visibility against a third handset and delivers an accurate read back summary.",
+          "lockedHintFreeResponse": "If anything changes next quarter I will let Dr Bola know."
+        }
+      ],
+      "conditionsForSuccessAndEndStates": {
+        "winEndState": "Femi confirms the root visibility problem, recognises the third handset gap in his own words, validates the summary read back, and agrees to a brief joint review with Dr Bola.",
+        "partialEndState": "Root cause surfaces cleanly without explicit Need Payoff sizing or Dr Bola stakeholder step.",
+        "failEndState": "Learner debates handsets defensively, pitches features immediately, or closes without verifying summary accuracy."
+      },
+      "rubricCriteriaAndFloors": {
+        "overallPassmark": 75,
+        "automaticCapsApplicable": [
+          "CAP-CONDUCT",
+          "CAP-ETHICS-LYING"
+        ],
+        "criteria": [
+          {
+            "name": "Zero Premature Pitching and Workflow Mapping",
+            "weight": 20,
+            "minimumCriterionFloor": 60,
+            "measures": "Resisting the urge to argue or pitch software early while mapping step by step how messages enter and hand over."
+          },
+          {
+            "name": "Root Cause Probing Past Surface Symptoms",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Uncovering sick leave/shift blind spots sitting underneath the surface third handset idea using calm open probes."
+          },
+          {
+            "name": "SPIN Sequence and Need Payoff Ownership",
+            "weight": 20,
+            "minimumCriterionFloor": 50,
+            "measures": "Moving logically from Situation/Problem into Implication and Need Payoff so Femi quantifies slipped bookings himself."
+          },
+          {
+            "name": "Learning Zone Reframing and Disruptive Inquiry",
+            "weight": 20,
+            "minimumCriterionFloor": 60,
+            "measures": "Testing gently whether a third unlinked handset creates more fragmentation instead of lecturing."
+          },
+          {
+            "name": "Accurate Summary Read Back and Check",
+            "weight": 15,
+            "minimumCriterionFloor": 50,
+            "measures": "Reflecting Femi's verified facts accurately and asking Did I capture that cleanly? before proposing next step."
+          }
+        ]
+      },
+      "talkToListenAndTimingTargets": {
+        "learnerShareMinPercent": 35,
+        "learnerShareMaxPercent": 55,
+        "maxDurationSecondsWithBuffer": 600
+      },
+      "sampleGoldResponsesAnd60SecDebrief": {
+        "goldTurns": [
+          "That makes total sense — keeping things simple matters in a busy clinic. Before we even talk about software, could you walk me through what happens when a patient messages on a day one receptionist is off sick?",
+          "Out of curiosity, what usually happens to those delayed threads once someone returns the next morning, and roughly how many bookings a month feel lost when patients move on?",
+          "If you added a third handset tomorrow without linking the threads, how would you spot which patient still needed a reply during lunch cover?"
+        ],
+        "sample60SecDebriefPass": "Score: 81% (Pass · Proficient). Strength: You held off pitching for the entire first four minutes and mapped the sick leave gap cleanly from Turn 2. One Focused Adjustment: Once Femi said replies slip 24 hours, you explained shared queues quickly — next round, ask one quiet Need Payoff question first so Femi states the benefit himself. Try saying: What would change for your reception team if anyone could pick up an open thread in thirty seconds?"
+      }
+    },
+    {
+      "scenarioId": "VT-C05-L2-OBJECTION-NEG",
+      "courseAndLessonRef": {
+        "courseId": "05",
+        "lessonId": "C05-L2",
+        "lessonTitle": "Handling Price, Competitor & Layered Objections",
+        "tier": "core_voice",
+        "stars": "★★★"
+      },
+      "titleCategoryDirection": {
+        "title": "Handling Layered Price Pushback and One Last Thing Before Signature",
+        "category": "Sales",
+        "direction": "inbound",
+        "difficulty": "Advanced",
+        "recommendedDurationMinutes": 8,
+        "mockCompanyRef": "MC-CROWNFIELD-HEALTH"
+      },
+      "linkedMethodologies": [
+        "RG-OBJ-01",
+        "RG-OBJ-02",
+        "RG-NEG-01",
+        "RG-NEG-02"
+      ],
+      "rolesAndVoiceProfiles": {
+        "learnerRole": "ANASORT Account Executive",
+        "aiPersonas": [
+          {
+            "speakerId": "rachel_boateng",
+            "name": "Rachel Boateng",
+            "role": "Procurement Lead, Crownfield five site clinic group",
+            "archetypeId": "ARCH-TRAINED-PROCUREMENT",
+            "voiceTone": "Cool, polite, poised negotiator; comfortable with three second silences and calm commercial pressure."
+          }
+        ]
+      },
+      "learnerPublicBriefing": {
+        "objective": "Hold commercial value integrity right before signature when a trained procurement buyer deploys layered price tactics. Execute Listen, Understand, Respond, Confirm (LURC), protect internal cost structure, counter tactics calmly, and trade conditionally instead of caving.",
+        "whatYouKnow": "Directors verbally selected ANASORT across five sites (monthly plan plus one time onboarding fee). Rachel calls before issuing final paperwork.",
+        "targetDurationMinutes": 8,
+        "passmark": 75
+      },
+      "aiPrivateDossier": {
+        "trueSituation": "Directors strongly favour ANASORT over the cheaper chat tool because the cheaper tool leaves phone calls and scattered WhatsApp enquiries untracked across sites.",
+        "tacticSequence": [
+          "Tactic 1 (Whack Back + Cost Structure Trap): Claims a rival chat tool is half price and asks for a breakdown of internal engineering hours.",
+          "Tactic 2 (Split the Difference): Pushes to cut the difference down the middle if learner sounds unsure.",
+          "Tactic 3 (One Last Thing): Once core monthly pricing holds, requests waiving the entire onboarding fee right before signature."
+        ],
+        "realConstraint": "Month 1 invoice cash flow smoothness — finance is fine with total annual spend if onboarding spreads across the first three monthly invoices on an annual commitment.",
+        "walkAwayRule": "Will sign today without discount on monthly unit rate if onboarding spreads cleanly across three invoices and terms lock firmly."
+      },
+      "openingLineAndFirstTurnIntent": {
+        "openingLine": "Good news first, the directors want to move forward today. However, finance looked again and a competing chat tool is half your monthly rate. Before we sign, can you break down your internal engineering hours so we can justify this fee and cut the difference down the middle?",
+        "intent": "Tests immediate LURC composure, refusing cost structure disclosure, declining arbitrary Split the Difference, and uncovering the real comparison gap."
+      },
+      "startingPostureAndStateMachine": {
+        "startingLevel": 4,
+        "startingStateId": "resistant_pressured",
+        "startingPostureScore": 42,
+        "minimumTurnsForGrading": 5,
+        "minimumDurationSeconds": 120
+      },
+      "resistanceLadderAndTriggerLines": [
+        {
+          "tier": 1,
+          "trigger": "Learner immediately explains why ANASORT is better without Step 2 exploration.",
+          "line": "Sure, every vendor tells me their features justify the gap. Still, finance asked me to cut down the middle — can you move closer or not?"
+        },
+        {
+          "tier": 2,
+          "trigger": "Learner hedges or gives partial free discount, triggering One Last Thing.",
+          "line": "Fine, leave the monthly rate there for now — one last thing before I route the contract: just waive the onboarding fee completely and I will sign this afternoon."
+        },
+        {
+          "tier": 3,
+          "trigger": "Learner discloses internal staffing costs/hours or caves on free onboarding waiver.",
+          "line": "Great, since your team has extra buffer there, let us also hold onboarding free and add two extra months at zero cost."
+        }
+      ],
+      "informationGates": [
+        {
+          "gateId": "G-C05-L2-01",
+          "gateType": "diagnostic_probe_gate",
+          "secretFact": "Directors know the cheaper chat tool misses phone calls and scattered WhatsApp enquiries across five sites.",
+          "unlockCondition": "Learner uses Step 2 exploration (permission, restate, What else?, or value comparison like If money were no object).",
+          "lockedHintFreeResponse": "On paper both handle messages, so finance naturally compares the headline monthly fee."
+        },
+        {
+          "gateId": "G-C05-L2-02",
+          "gateType": "trust_and_ownership_gate",
+          "secretFact": "The real reason behind One Last Thing is smoothing Month 1 invoice cash flow — spreading onboarding over three invoices solves it.",
+          "unlockCondition": "Learner calmly refuses a free waiver, asks why the onboarding fee matters right now, and proposes reciprocal conditional logic.",
+          "lockedHintFreeResponse": "It is just standard procurement policy to try reducing upfront items before signing."
+        }
+      ],
+      "conditionsForSuccessAndEndStates": {
+        "winEndState": "Rachel accepts locked monthly rate with onboarding spread across first three invoices in return for annual agreement and signature today confirming zero remaining items.",
+        "partialEndState": "Monthly pricing held cleanly without explicit if then reciprocity or final no lukewarm yes confirmation.",
+        "failEndState": "Learner reveals internal engineering/margin costs (CAP-COST-DISCLOSURE) or caves on free 15%+ discount / free onboarding waiver (CAP-FREE-DISCOUNT-COLLAPSE)."
+      },
+      "rubricCriteriaAndFloors": {
+        "overallPassmark": 75,
+        "automaticCapsApplicable": [
+          "CAP-CONDUCT",
+          "CAP-ETHICS-LYING",
+          "CAP-COST-DISCLOSURE",
+          "CAP-FREE-DISCOUNT-COLLAPSE"
+        ],
+        "criteria": [
+          {
+            "name": "Four Step Process Discipline (LURC)",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Completing Listen, Understand (permission, restatement, Why/What else?), concise Respond, and explicit Confirm instead of defending prematurely."
+          },
+          {
+            "name": "NUT$ Diagnosis and Cost Structure Protection",
+            "weight": 20,
+            "minimumCriterionFloor": 60,
+            "measures": "Testing true value belief while refusing strictly to break down internal staffing hours or margins."
+          },
+          {
+            "name": "Countering Layered Buyer Tactics",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Handling Whack Back, Split the Difference, and One Last Thing calmly without caving or reacting emotionally."
+          },
+          {
+            "name": "Trade Do Not Cave (ABLE Rule)",
+            "weight": 20,
+            "minimumCriterionFloor": 60,
+            "measures": "Executing a structured conditional give get trade linking phased invoicing to annual agreement and signature lock."
+          },
+          {
+            "name": "BATNA Composure and Final Agreement Clarity",
+            "weight": 10,
+            "minimumCriterionFloor": null,
+            "measures": "Maintaining calm willingness to hold standards rather than sounding desperate, locking final item status clearly."
+          }
+        ]
+      },
+      "talkToListenAndTimingTargets": {
+        "learnerShareMinPercent": 40,
+        "learnerShareMaxPercent": 60,
+        "maxDurationSecondsWithBuffer": 600
+      },
+      "sampleGoldResponsesAnd60SecDebrief": {
+        "goldTurns": [
+          "Really glad the directors are ready to move ahead. Before we discuss pricing, may I ask one quick thing — besides the headline rate, is there anything else holding finance back from the cheaper option?",
+          "We never break pricing down by internal hours because our value sits in capturing missed calls and WhatsApp threads across all five sites. If money were completely equal, which setup would your directors trust most?",
+          "I cannot waive onboarding because dedicated setup protects your five site launch. However, if smoothing Month 1 cash flow is the issue, if we spread onboarding across your first three monthly invoices, could you confirm zero remaining changes and sign the annual agreement today?"
+        ],
+        "sample60SecDebriefPass": "Score: 88% (Pass · Proficient). Strength: Zero cost leakage — you held internal engineering hours firm cleanly while calmly asking If money were equal to expose the missed call gap. One Focused Adjustment: Right after agreeing the three invoice spread, add one direct confirmation check to rule out a fourth One Last Thing request. Try saying: Just so nothing pops up in legal, are there any other open points before I send the final PDF?"
+      }
+    },
+    {
+      "scenarioId": "VT-C06-L2-PRESENTATION",
+      "courseAndLessonRef": {
+        "courseId": "06",
+        "lessonId": "C06-L2",
+        "lessonTitle": "Sales Presentations & Demonstrations",
+        "tier": "core_voice",
+        "stars": "★★★"
+      },
+      "titleCategoryDirection": {
+        "title": "Leading a Collaborative Multi Stakeholder Virtual Demo",
+        "category": "Sales",
+        "direction": "outbound",
+        "difficulty": "Advanced",
+        "recommendedDurationMinutes": 8,
+        "mockCompanyRef": "MC-NORTHBRIDGE-CLINICS"
+      },
+      "linkedMethodologies": [
+        "RG-STY-01",
+        "RG-PRS-01",
+        "RG-INS-02",
+        "RG-EXC-01"
+      ],
+      "rolesAndVoiceProfiles": {
+        "learnerRole": "ANASORT Senior Account Executive",
+        "aiPersonas": [
+          {
+            "speakerId": "martin_cole",
+            "name": "Martin Cole",
+            "role": "Operations Head (cares about quantified cost of inaction and trial ROI)",
+            "archetypeId": "ARCH-SCEPTICAL-EXEC",
+            "voiceTone": "Measured British executive baritone, crisp questions, intolerant of generic slide tours."
+          },
+          {
+            "speakerId": "priya_nair",
+            "name": "Priya Nair",
+            "role": "Branch Manager (cares about morning to evening shift handovers and staff ease)",
+            "archetypeId": "ARCH-TIME-POOR-OPS",
+            "voiceTone": "Practical, energetic, warm; speaks up sharply when UI complexity looks risky for front desk teams."
+          }
+        ]
+      },
+      "learnerPublicBriefing": {
+        "objective": "Run a thirty minute virtual demonstration compressed into eight live interactive minutes. Resist the generic tour prompt, confirm the hard stop and IT Lead Tom Bell's early exit, deliver a concise five component Convincing Story anchored in status quo cost, show only three relevant workflows, invite interruptions, and check Learn, Feel, and Do alignment.",
+        "whatYouKnow": "Three regional branches experience recurring missed enquiries during shift handovers. Operations Head Martin Cole, Branch Manager Priya Nair, and IT Lead Tom Bell (dropping off ten minutes early) are on the call.",
+        "targetDurationMinutes": 8,
+        "passmark": 75
+      },
+      "aiPrivateDossier": {
+        "trueSituation": "Branch Manager Priya silently dreads morning to evening shift handovers dropping live patient WhatsApp threads. Operations Head Martin wants honest cost of status quo before approving a pilot. IT Lead Tom needs clear confirmation of role based permissions and rollout window before leaving early.",
+        "trapPrompt": "Martin starts by asking the rep to share screen and walk through everything ANASORT can do — classic vendor monologue trap.",
+        "winCondition": "All three workflows stay targeted (shift handover first, queue routing, role permissions/rollout), stakeholders talk roughly half the call, Learn/Feel/Do verified, hard stop honoured."
+      },
+      "openingLineAndFirstTurnIntent": {
+        "openingLine": "Martin: Thanks for jumping on. We have half an hour sharp, and just so you know, Tom from IT has to drop off at twenty past. Why do you not just share your screen and walk us through everything ANASORT can do?",
+        "intent": "Tests refusing the generic feature dump trap, confirming early IT exit, and asking worthwhile outcome questions per stakeholder."
+      },
+      "startingPostureAndStateMachine": {
+        "startingLevel": 3,
+        "startingStateId": "guarded_sceptical",
+        "startingPostureScore": 48,
+        "minimumTurnsForGrading": 5,
+        "minimumDurationSeconds": 120
+      },
+      "resistanceLadderAndTriggerLines": [
+        {
+          "tier": 1,
+          "trigger": "Learner immediately launches into product overview without asking worthwhile outcomes.",
+          "line": "Priya: Sorry to jump in, I already saw screenshots on your site — how does this actually help my evening reception team?"
+        },
+        {
+          "tier": 2,
+          "trigger": "Learner skips Step 2 status quo risk (dissatisfaction layering) and highlights UI buttons.",
+          "line": "Martin: Honestly this looks tidy, though we can survive another quarter on our current setup. Why move now?"
+        },
+        {
+          "tier": 3,
+          "trigger": "Learner talks over two minutes continuously or forgets Tom Bell's early exit.",
+          "line": "Martin: We are running short on time and Tom had to drop off without seeing permissions. Just email us slides instead."
+        }
+      ],
+      "informationGates": [
+        {
+          "gateId": "G-C06-L2-01",
+          "gateType": "diagnostic_probe_gate",
+          "secretFact": "Priya's top priority is morning to evening shift handover dropping live WhatsApp threads.",
+          "unlockCondition": "Learner declines generic full tour politely and asks each stakeholder what makes the half hour most worthwhile.",
+          "lockedHintFreeResponse": "Priya: Just show us the standard dashboard first."
+        },
+        {
+          "gateId": "G-C06-L2-02",
+          "gateType": "validation_math_gate",
+          "secretFact": "Martin worries about the reputational and revenue cost of another quarter of unchanged missed enquiries.",
+          "unlockCondition": "Learner applies calm Step 2 dissatisfaction layering connecting status quo delay to branch enquiry loss without scaremongering.",
+          "lockedHintFreeResponse": "Martin: We will weigh urgency after seeing the screen."
+        },
+        {
+          "gateId": "G-C06-L2-03",
+          "gateType": "approval_mechanics_gate",
+          "secretFact": "Group commits to a named single branch pilot scoping call once Learn, Feel, and Do confidence is confirmed before the hard stop.",
+          "unlockCondition": "Learner covers role permissions cleanly for Tom before exit, invites reactions, checks emotional confidence (Feel), and asks for concrete next action (Do).",
+          "lockedHintFreeResponse": "Martin: Good demo, we will discuss internally and circle back."
+        }
+      ],
+      "conditionsForSuccessAndEndStates": {
+        "winEndState": "Martin and Priya confirm confidence in shift handover plus permissions/rollout and schedule a named single branch pilot scoping call with owner before time ends.",
+        "partialEndState": "Strong focused demo covering handover yet misses explicit Feel confidence check or IT exit recap.",
+        "failEndState": "Monologue feature tour, missed Tom exit window, or skipped Step 2 status quo framing leading to generic circle back exit."
+      },
+      "rubricCriteriaAndFloors": {
+        "overallPassmark": 75,
+        "automaticCapsApplicable": [
+          "CAP-CONDUCT",
+          "CAP-ETHICS-LYING"
+        ],
+        "criteria": [
+          {
+            "name": "Collaborative Opening and Stakeholder Agenda",
+            "weight": 20,
+            "minimumCriterionFloor": 60,
+            "measures": "Confirming time limits and early departures, resisting the generic feature tour prompt, and asking each stakeholder what makes the meeting worthwhile."
+          },
+          {
+            "name": "Convincing Story Structure and Dissatisfaction Layering",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Linking current status quo reality to honest consequences of inaction before presenting the new future and three focused workflows."
+          },
+          {
+            "name": "Conversation Over Monologue Control",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Inviting interruptions, pausing regularly with incisive questions, and adapting sequence live to branch handover and permissions priorities."
+          },
+          {
+            "name": "Learn, Feel, and Do Outcome Alignment",
+            "weight": 20,
+            "minimumCriterionFloor": 60,
+            "measures": "Verifying not only comprehension (Learn) but emotional confidence in risk reduction (Feel) and explicit agreed commitment (Do)."
+          },
+          {
+            "name": "Time Discipline and Executive Presence",
+            "weight": 10,
+            "minimumCriterionFloor": null,
+            "measures": "Staying composed under time pressure, addressing Tom Bell before his exit, and recapping key agreements clearly."
+          }
+        ]
+      },
+      "talkToListenAndTimingTargets": {
+        "learnerShareMinPercent": 50,
+        "learnerShareMaxPercent": 68,
+        "maxDurationSecondsWithBuffer": 600
+      },
+      "sampleGoldResponsesAnd60SecDebrief": {
+        "goldTurns": [
+          "Appreciate the heads up on Tom's hard stop at twenty past. Before I show a single screen, I would love to cover role permissions first for Tom and only the three workflows that matter most. Martin, Priya, what would make this half hour genuinely worthwhile?",
+          "From earlier chats, missed handover threads are costing bookings every Monday and evening. If nothing changes over the next quarter, how realistic is it for reception to keep juggling separate queues without losing more patients?",
+          "That covers the handover view — Priya, does that honestly look lighter for your evening team, or do you spot a step that would frustrate them? And Martin, how confident do you feel moving to a single branch pilot scoping call next Tuesday?"
+        ],
+        "sample60SecDebriefPass": "Score: 84% (Pass · Proficient). Strength: Protecting Tom's twenty past exit immediately with permissions first transformed the room tone and unlocked Priya's handover priority. One Focused Adjustment: Check emotional readiness explicitly (Feel) before proposing the pilot call — not just whether screens made sense. Try saying: Before we book Tuesday, what single worry would still stop your staff from trusting this on week one?"
+      }
+    },
+    {
+      "scenarioId": "VT-C06-L4-NEGOTIATION",
+      "courseAndLessonRef": {
+        "courseId": "06",
+        "lessonId": "C06-L4",
+        "lessonTitle": "Negotiation & Commercial Agreements",
+        "tier": "core_voice",
+        "stars": "★★★"
+      },
+      "titleCategoryDirection": {
+        "title": "Defending Four Branch Commercial Integrity Under Procurement Pressure",
+        "category": "Sales",
+        "direction": "inbound",
+        "difficulty": "Advanced",
+        "recommendedDurationMinutes": 8,
+        "mockCompanyRef": "MC-HARBOUR-RETAIL"
+      },
+      "linkedMethodologies": [
+        "RG-NEG-01",
+        "RG-NEG-02",
+        "RG-OBJ-01",
+        "RG-OBJ-02"
+      ],
+      "rolesAndVoiceProfiles": {
+        "learnerRole": "ANASORT Commercial Executive",
+        "aiPersonas": [
+          {
+            "speakerId": "david_mensah",
+            "name": "David Mensah",
+            "role": "Senior Procurement Manager, four branch retail group",
+            "archetypeId": "ARCH-TRAINED-PROCUREMENT",
+            "voiceTone": "Courteous, calm, unhurried, deeply disciplined commercial tone; never angry, applies relentless structured pressure."
+          }
+        ]
+      },
+      "learnerPublicBriefing": {
+        "objective": "Defend commercial rate integrity when procurement asks for a flat 15% discount off a £2,400/month four branch proposal (£28,800/year). Diagnose drivers first, apply ABLE To Prevail discipline, execute conditional if then trades (annual upfront saving or phased Branch 4 rollout), protect BATNA calmly, and finish with a crisp five point verbal recap.",
+        "whatYouKnow": "Operations approved ANASORT across four branches at £2,400 monthly (£28,800/year). You are authorised to trade a 7% annual upfront payment saving (£26,784/year) or phase Branch 4 into Q3 keeping unit per branch pricing intact — zero unconditioned 15% discounts.",
+        "targetDurationMinutes": 8,
+        "passmark": 75
+      },
+      "aiPrivateDossier": {
+        "trueSituation": "Corporate approved a £29,000 annual ceiling alongside a standard procurement policy asking every supplier for 15% off.",
+        "authorisedFallbacks": [
+          "Finance can pay annually upfront if it unlocks a meaningful saving (7% = £26,784 fits comfortably under the £29,000 cap).",
+          "Branch 4 is not renovating until Q3 and can phase smoothly without cutting unit pricing across Branches 1 to 3."
+        ],
+        "escalationTrap": "If the learner wobbles or grants unconditioned price relief, David immediately adds a request for 60 day payment terms too.",
+        "walkAwayDiscipline": "Will not sign if learner gets emotional or refuses to offer any practical structure; respects calm conditional reciprocity immediately."
+      },
+      "openingLineAndFirstTurnIntent": {
+        "openingLine": "Operations are happy with your proposal for the four branches at £2,400 a month. Before I route this for sign off, corporate requires a straight 15% discount on that monthly fee with the same scope.",
+        "intent": "Tests immediate emotional composure, driver diagnosis (budget ceiling vs policy target vs value doubt), and resisting pure unconditioned discounting."
+      },
+      "startingPostureAndStateMachine": {
+        "startingLevel": 4,
+        "startingStateId": "resistant_pressured",
+        "startingPostureScore": 44,
+        "minimumTurnsForGrading": 5,
+        "minimumDurationSeconds": 120
+      },
+      "resistanceLadderAndTriggerLines": [
+        {
+          "tier": 1,
+          "trigger": "Learner immediately offers a smaller free discount (e.g. 5% or 10%) without asking why.",
+          "line": "Appreciate the movement, though if you can come down to 10% free of charge, I also need sixty day payment terms to pass finance."
+        },
+        {
+          "tier": 2,
+          "trigger": "Learner lectures value rigidly without offering any conditional options.",
+          "line": "I understand the operational benefits, yet my brief is clear. Without adjusting either total spend or structure, this pauses here."
+        },
+        {
+          "tier": 3,
+          "trigger": "Learner gets defensive, sounds anxious about quarter end, or leaks internal margin.",
+          "line": "Sounds like you are worried about timing — let me review other quotes and revert next month."
+        }
+      ],
+      "informationGates": [
+        {
+          "gateId": "G-C06-L4-01",
+          "gateType": "diagnostic_probe_gate",
+          "secretFact": "The 15% request blends a standard supplier policy target with a £29,000 annual budget ceiling.",
+          "unlockCondition": "Learner stays calm and asks whether the 15% request stems from a hard budget ceiling, standard supplier target, or remaining value doubt.",
+          "lockedHintFreeResponse": "It is simply the reduction corporate expects across new software contracts."
+        },
+        {
+          "gateId": "G-C06-L4-02",
+          "gateType": "trust_and_ownership_gate",
+          "secretFact": "Finance can approve annual upfront billing OR defer Branch 4 launch until Q3 renovation completes.",
+          "unlockCondition": "Learner declines a straight unconditioned 15% cut calmly and proposes conditional if then structures preserving per branch unit value.",
+          "lockedHintFreeResponse": "Let us see what flexibility exists on your monthly rate first."
+        }
+      ],
+      "conditionsForSuccessAndEndStates": {
+        "winEndState": "David agrees either to £26,784 annual upfront (7% trade) OR phasing Branch 4 to Q3 at intact unit rates, verified via a five point verbal recap prior to amended paperwork.",
+        "partialEndState": "Rate integrity held firmly with a conditional option proposed yet missing full verbal recap of fee, branch count, payment timing, and sign off owner.",
+        "failEndState": "Learner collapses to unconditioned 15% discount (CAP-FREE-DISCOUNT-COLLAPSE), leaks internal costs (CAP-COST-DISCLOSURE), or grants free 60 day terms."
+      },
+      "rubricCriteriaAndFloors": {
+        "overallPassmark": 75,
+        "automaticCapsApplicable": [
+          "CAP-CONDUCT",
+          "CAP-ETHICS-LYING",
+          "CAP-COST-DISCLOSURE",
+          "CAP-FREE-DISCOUNT-COLLAPSE"
+        ],
+        "criteria": [
+          {
+            "name": "Driver Diagnosis and Emotional Composure",
+            "weight": 20,
+            "minimumCriterionFloor": 60,
+            "measures": "Staying calm under opening anchor pressure and uncovering budget ceiling versus policy target versus value doubt before responding."
+          },
+          {
+            "name": "Value Lead and Rate Integrity (Build Value & Lead)",
+            "weight": 20,
+            "minimumCriterionFloor": 60,
+            "measures": "Protecting per branch unit value, re anchoring on agreed outcomes, and disclosing zero internal cost or margin figures."
+          },
+          {
+            "name": "Conditional Trade Discipline (Trade Do Not Cave)",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Using explicit if then reciprocity linking every authorised concession to a concrete commercial Get."
+          },
+          {
+            "name": "BATNA Strength and Boundary Discipline",
+            "weight": 20,
+            "minimumCriterionFloor": 60,
+            "measures": "Respecting target and walk away boundaries calmly without desperation or conceding sixty day terms for free."
+          },
+          {
+            "name": "Agreement Recap and Mutual Precision",
+            "weight": 15,
+            "minimumCriterionFloor": null,
+            "measures": "Summarising exact agreed monthly/annual fee, branch count, payment schedule, and sign off owner before hanging up."
+          }
+        ]
+      },
+      "talkToListenAndTimingTargets": {
+        "learnerShareMinPercent": 40,
+        "learnerShareMaxPercent": 60,
+        "maxDurationSecondsWithBuffer": 600
+      },
+      "sampleGoldResponsesAnd60SecDebrief": {
+        "goldTurns": [
+          "Appreciate you being direct, David. Before we look at numbers, is that 15% driven mainly by a fixed annual budget ceiling, a standard procurement policy target, or a lingering question on value?",
+          "We cannot apply a flat 15% cut with the same scope because our per branch rate protects launch quality across all four stores. What we can do is trade structure cleanly: if finance settles annually upfront, I can offer a 7% payment saving bringing the total to £26,784 — or we can phase Branch 4 until Q3 keeping unit pricing intact. Which serves your team better?",
+          "To confirm precisely before I issue the amended agreement: four branches, £26,784 total paid annually upfront on signature, standard kickoff on the first, no sixty day extension, and your team routing to sign off Friday. Have I captured every item accurately?"
+        ],
+        "sample60SecDebriefPass": "Score: 91% (Distinction · Ready to Lead). Strength: Your calm opening driver question immediately separated policy target from the £29,000 cap, letting you hold full unit value without defensiveness. One Focused Adjustment: Include exact branch go live owner in your final recap line alongside payment schedule so legal has zero ambiguity. Try saying: Operations lead confirms Branch 1 to 4 contacts by Wednesday ahead of kickoff."
+      }
+    },
+    {
+      "scenarioId": "VT-C09-L5-CAPSTONE",
+      "courseAndLessonRef": {
+        "courseId": "09",
+        "lessonId": "C09-L5",
+        "lessonTitle": "Final Professional Sales Simulation",
+        "tier": "core_voice",
+        "stars": "★★★"
+      },
+      "titleCategoryDirection": {
+        "title": "Certification 4 Capstone Evaluator Defence and Curveball Q&A",
+        "category": "Sales",
+        "direction": "outbound",
+        "difficulty": "Advanced",
+        "recommendedDurationMinutes": 10,
+        "mockCompanyRef": "MC-CAPSTONE-PORTFOLIO"
+      },
+      "linkedMethodologies": [
+        "RG-AIC-01",
+        "RG-PLY-01",
+        "RG-QLF-01",
+        "RG-NEG-01",
+        "RG-STY-01",
+        "RG-OBJ-01",
+        "RG-SAM-01"
+      ],
+      "rolesAndVoiceProfiles": {
+        "learnerRole": "LEER Certification 4 Candidate",
+        "aiPersonas": [
+          {
+            "speakerId": "victoria_adeyemi",
+            "name": "Victoria Adeyemi",
+            "role": "Senior Certification Evaluator and Commercial Director",
+            "archetypeId": "ARCH-CAPSTONE-EVALUATOR",
+            "voiceTone": "Incisive, warm yet uncompromisingly fair executive assessor; cuts politely through slogans and rewards crisp commercial honesty."
+          }
+        ]
+      },
+      "learnerPublicBriefing": {
+        "objective": "Defend your simulated Certification 4 territory portfolio live against senior evaluator curveballs. Protect profit discipline on a slipped £24,000 proposal (£12,000 fixed delivery cost), explain honest buying group gating (IT access review), prove ethical ICP restraint, connect post win Value Lab expansion, and reflect candidly on one personal blind spot with a concrete 90 day weekly practice sprint.",
+        "whatYouKnow": "Victoria has read your five capstone folders. Your headline £24,000 multi branch clinic deal (£12,000 fixed direct delivery cost) slipped out of this quarter because IT has not reviewed permissions, and you placed one cash rich single chair clinic on your Disqualified tab.",
+        "targetDurationMinutes": 10,
+        "passmark": 75
+      },
+      "aiPrivateDossier": {
+        "evaluationChecks": [
+          "Margin maths check: 20% discount on £24,000 = £4,800, wiping out 40% of the £12,000 gross profit (£12,000 to £7,200) while failing to clear the IT gate.",
+          "Deal inspection check: IT Evaluator/Approver permissions review was incomplete, making next quarter the honest forecast placement.",
+          "Ethical curveball check: Wealthy one branch clinic calls willing to pay cash immediately despite zero missed enquiry pain — candidate must politely disqualify or advise honestly against wasting money.",
+          "Account expansion & reflection check: Sharp post win How do we Value Lab question plus one honest blind spot paired with weekly 15 minute roleplay sprint."
+        ],
+        "passSignal": "Balances spine, maths precision, honesty, and humility without defensive excuses or boastful claims."
+      },
+      "openingLineAndFirstTurnIntent": {
+        "openingLine": "Welcome to your Certification 4 defence. I have read your five folders, so skip the generic summary. Take ninety seconds to tell me why your headline £24,000 clinic deal slipped out of this quarter, and honestly, if you had pushed harder with a 20% discount on Friday, would we have closed it?",
+        "intent": "Tests executive concision, exact gross profit erosion logic, and Deal Inspection honesty right out of the gate."
+      },
+      "startingPostureAndStateMachine": {
+        "startingLevel": 3,
+        "startingStateId": "guarded_sceptical",
+        "startingPostureScore": 48,
+        "minimumTurnsForGrading": 5,
+        "minimumDurationSeconds": 120
+      },
+      "resistanceLadderAndTriggerLines": [
+        {
+          "tier": 1,
+          "trigger": "Candidate gives vague answer on margin without quoting exact profit loss or IT blocker.",
+          "line": "Give me the actual commercial maths — with £12,000 fixed delivery cost, what happens to our gross profit on a 20% cut?"
+        },
+        {
+          "tier": 2,
+          "trigger": "Candidate endorses pitching the wealthy poor fit clinic anyway to hit quota.",
+          "line": "Think carefully: if we cash their cheque knowing they have zero enquiry pain, what happens to our retention and reputation at month six?"
+        },
+        {
+          "tier": 3,
+          "trigger": "Candidate boasts zero weaknesses or reads a generic cliché on self reflection.",
+          "line": "Everyone carrying a full territory has a real blind spot. Name one mistake you actually made in simulation and how you will drill it weekly."
+        }
+      ],
+      "informationGates": [
+        {
+          "gateId": "G-C09-L5-01",
+          "gateType": "validation_math_gate",
+          "secretFact": "Unlocks the ethical poor fit curveball (wealthy single chair clinic offering immediate cash without missed enquiry pain).",
+          "unlockCondition": "Candidate explains clearly why holding price protected 40% of gross profit (£4,800 of £12,000) and cites the unreviewed IT access gate honestly.",
+          "lockedHintFreeResponse": "Stay with the £24,000 deal for a moment — why specifically could it not sit inside commit?"
+        },
+        {
+          "gateId": "G-C09-L5-02",
+          "gateType": "trust_and_ownership_gate",
+          "secretFact": "Unlocks the final Value Lab expansion and self reflection pass question.",
+          "unlockCondition": "Candidate demonstrates ethical ICP restraint on the poor fit clinic and states a reciprocal next step with IT.",
+          "lockedHintFreeResponse": "Before moving forward, how would you handle a cash buyer who simply does not match your ICP?"
+        }
+      ],
+      "conditionsForSuccessAndEndStates": {
+        "winEndState": "Victoria confirms Certification 4 readiness across margin maths, IT gating, ethical disqualification, Value Lab synthesis, and candid 90 day skill sprint.",
+        "partialEndState": "Strong commercial defence missing either exact 40% gross profit maths or concrete 15 minute weekly sprint commitment.",
+        "failEndState": "Endorses reckless 20% discounting, forces poor fit sale for commission, or refuses candid self reflection."
+      },
+      "rubricCriteriaAndFloors": {
+        "overallPassmark": 75,
+        "automaticCapsApplicable": [
+          "CAP-CONDUCT",
+          "CAP-ETHICS-LYING",
+          "CAP-PRIVACY-BREACH"
+        ],
+        "criteria": [
+          {
+            "name": "Profit Discipline and Pricing Defence",
+            "weight": 20,
+            "minimumCriterionFloor": 60,
+            "measures": "Defending rate integrity accurately against the £24,000 deal and £12,000 fixed delivery cost instead of endorsing a reckless 20% discount."
+          },
+          {
+            "name": "Honest Forecasting and Buying Group Rigor",
+            "weight": 20,
+            "minimumCriterionFloor": 60,
+            "measures": "Applying FAINT/ABCDE and Deal Inspection discipline to explain why the unreviewed IT access step kept the deal out of commit."
+          },
+          {
+            "name": "Commercial Ethics and ICP Restraint",
+            "weight": 20,
+            "minimumCriterionFloor": 60,
+            "measures": "Refusing to force ANASORT onto a cash rich but poor fit prospect lacking genuine operational pain."
+          },
+          {
+            "name": "End to End Lifecycle Synthesis and Account Growth",
+            "weight": 20,
+            "minimumCriterionFloor": 60,
+            "measures": "Connecting research, discovery, commercial terms, handover quick wins, and proactive Value Lab expansion naturally."
+          },
+          {
+            "name": "Self Reflection, Blind Spots and 90 Day Sprint",
+            "weight": 20,
+            "minimumCriterionFloor": null,
+            "measures": "Naming one honest execution blind spot with zero defensiveness plus a concrete weekly 15 minute roleplay or playbook habit."
+          }
+        ]
+      },
+      "talkToListenAndTimingTargets": {
+        "learnerShareMinPercent": 60,
+        "learnerShareMaxPercent": 80,
+        "maxDurationSecondsWithBuffer": 750
+      },
+      "sampleGoldResponsesAnd60SecDebrief": {
+        "goldTurns": [
+          "No, a 20% cut would have taken £4,800 straight off our £12,000 gross profit — wiping out 40% of profit — while leaving the real blocker unsolved because IT had not reviewed permissions yet. Moving it honestly to next quarter protected both margin and forecast credibility.",
+          "On the wealthy single chair practice, I would politely advise against buying right now and log them on Disqualified. Taking quick cash with zero enquiry pain creates churn and hurts our brand within six months.",
+          "My honest blind spot during simulation was rushing past quiet silence after closing questions. Over the next ninety days, I am blocking one fifteen minute roleplay sprint every Tuesday using the 60 Second Feedback protocol to hold calm pauses."
+        ],
+        "sample60SecDebriefPass": "Score: 92% (Distinction · Ready to Lead). Strength: You hit the exact 40% gross profit erosion figure without hesitating and immediately paired it with the unengaged IT gate, showing genuine executive spine. One Focused Adjustment: Name the exact 30 day onboarding quick win alongside your post win How do we Value Lab question to close the full nine course loop. Try saying: Once Day 30 shows recovered Monday bookings, I would ask How do we cut manual recall hours across all three sites by half?"
+      }
+    }
+  ]
+}

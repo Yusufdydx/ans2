@@ -14,6 +14,82 @@
 
   let catalogueCache = null;
   const courseCache = new Map();
+  const voiceAuditCache = new Map();
+  const VOICE_SCENARIO_BY_LESSON = {
+    "C03-L2": "VT-C03-L2-COLDCALL",
+    "C04-L2": "VT-C04-L2-DISCOVERY",
+    "C05-L2": "VT-C05-L2-OBJECTION-NEG",
+    "C06-L2": "VT-C06-L2-PRESENTATION",
+    "C06-L4": "VT-C06-L4-NEGOTIATION",
+    "C09-L5": "VT-C09-L5-CAPSTONE",
+    "C01-L2": "VT-C01-L2-VALUE",
+    "C01-L3": "VT-C01-L3-COMMITTEE",
+    "C02-L4": "VT-C02-L4-EXEC",
+    "C03-L1": "VT-C03-L1-PLAN",
+    "C04-L1": "VT-C04-L1-STRUCTURE",
+    "C04-L4": "VT-C04-L4-QUALIFY",
+    "C05-L1": "VT-C05-L1-UNSPOKEN",
+    "C05-L3": "VT-C05-L3-FOLLOWUP",
+    "C05-L4": "VT-C05-L4-MOMENTUM",
+    "C05-L5": "VT-C05-L5-RECOVERY",
+    "C06-L1": "VT-C06-L1-VALUE",
+    "C06-L5": "VT-C06-L5-CLOSE",
+    "C07-L5": "VT-C07-L5-ACCOUNT",
+    "C08-L2": "VT-C08-L2-PARTNER"
+  };
+
+  async function hydrateLessonVoicePanel(courseId, lessonNumber, targetEl) {
+    if (!targetEl) return;
+    const cid = String(courseId).padStart(2, "0");
+    try {
+      let audit = voiceAuditCache.get(cid);
+      if (!audit) {
+        const res = await fetch(resolveAsset("voice-training/course-" + cid + "-audit.json"));
+        if (!res.ok) return;
+        audit = await res.json();
+        voiceAuditCache.set(cid, audit);
+      }
+      const entry = (audit.lessons || []).find((l) => Number(l.lessonNumber) === Number(lessonNumber));
+      if (!entry || !entry.voicePlacement) return;
+      const vp = entry.voicePlacement;
+      const tier = vp.tier || "written_only";
+      const tierLabel = tier === "core_voice" ? "Core Voice · Mandatory" : tier === "supporting_voice" ? "Supporting Voice · Practice" : "Written Only · No Live Call Required";
+      const tierCls = tier === "core_voice" ? "vt-tier-core" : tier === "supporting_voice" ? "vt-tier-supporting" : "vt-tier-written";
+      const scenarioId = VOICE_SCENARIO_BY_LESSON[entry.lessonId] || null;
+      const studioBase = resolveAsset("voice-training/index.html");
+      const simHref = scenarioId ? studioBase + "?scenario=" + encodeURIComponent(scenarioId) + "#simulator" : null;
+      const auditHref = studioBase + "?audit=" + encodeURIComponent(cid) + "#audits";
+      const methods = (entry.linkedMethodologyIds || []).join(" · ");
+      const rationale = vp.hybridPlacementRationale || vp.keepWrittenReason || "";
+      const btnLabel = tier === "core_voice" ? "Start Core Voice Roleplay" : "Open Practice Roleplay";
+      const passNote = entry.assessmentFramework && entry.assessmentFramework.overallPassmark
+        ? " · Passmark " + escapeHtml(entry.assessmentFramework.overallPassmark) + "%"
+        : "";
+      const scenarioTitle = entry.proposedVoiceScenario && entry.proposedVoiceScenario.title
+        ? '<p class="vt-lesson-scenario"><strong>Scenario:</strong> ' + escapeHtml(entry.proposedVoiceScenario.title) + "</p>"
+        : "";
+
+      targetEl.innerHTML =
+        '<div class="vt-lesson-card">' +
+        '<div class="vt-lesson-meta">' +
+        '<span class="mono">' + escapeHtml(entry.lessonId) + "</span>" +
+        '<span class="sep" aria-hidden="true">·</span>' +
+        '<span class="' + tierCls + '">' + escapeHtml(tierLabel) + (vp.stars ? " " + escapeHtml(vp.stars) : "") + "</span>" +
+        passNote +
+        "</div>" +
+        '<h3 class="vt-lesson-title">Voice Training Practice</h3>' +
+        scenarioTitle +
+        '<p class="vt-lesson-desc">' + escapeHtml(rationale) + "</p>" +
+        (methods ? '<p class="vt-lesson-methods">Linked methodologies: ' + escapeHtml(methods) + "</p>" : "") +
+        '<div class="vt-lesson-actions">' +
+        (simHref ? '<a class="btn-primary" href="' + escapeHtml(simHref) + '">' + escapeHtml(btnLabel) + "</a>" : "") +
+        '<a class="btn-secondary" href="' + escapeHtml(auditHref) + '">View Course ' + escapeHtml(cid) + " Audit</a>" +
+        "</div></div>";
+      targetEl.hidden = false;
+    } catch (_err) {
+      targetEl.hidden = true;
+    }
+  }
 
   function loadProgress() {
     try {
@@ -1705,6 +1781,7 @@
     if (lesson.caseStudy) tocEntries.push({ id: "sec-case", label: "Case study" });
     if (lesson.practicalExercise) tocEntries.push({ id: "sec-exercise", label: "Practical exercise" });
     if (lesson.knowledgeCheck && lesson.knowledgeCheck.length) tocEntries.push({ id: "sec-check", label: "Knowledge check (" + lesson.knowledgeCheck.length + " questions)" });
+    tocEntries.push({ id: "sec-voice", label: "Voice training" });
 
     const tocHtml = tocEntries
       .map((entry) => '<li><a href="javascript:void(0)" data-scroll-to="' + escapeHtml(entry.id) + '">' + escapeHtml(entry.label) + "</a></li>")
@@ -1985,6 +2062,7 @@
       exerciseHtml +
       quizHtml +
       summaryHtml +
+      '<section id="sec-voice" class="voice-lesson-panel" hidden aria-label="Voice Training practice"></section>' +
       '<div class="lesson-nav-bar">' +
       '<button type="button" id="btn-toggle-complete" class="btn-secondary ' + (isLessonDone ? "btn-done" : "") + '">' + (isLessonDone ? "Completed · mark unread" : "Mark lesson complete") + "</button>" +
       '<div class="lesson-nav-group">' +
@@ -1998,6 +2076,7 @@
       "</aside></div>";
 
     wireCourseTabs();
+    hydrateLessonVoicePanel(course.courseId, lesson.lessonNumber, document.getElementById("sec-voice"));
     document.querySelectorAll("[data-scroll-to]").forEach((el) => {
       el.addEventListener("click", () => {
         const target = document.getElementById(el.getAttribute("data-scroll-to"));

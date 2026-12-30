@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>LEER Voice Training Studio</title>
+    <meta
+      name="description"
+      content="Unified mobile-first Voice Training Studio parsing all 21 ANASORT LEER Sales Academy JSON deliverables (A through I) into interactive HTML views and a live 26-scenario simulator."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,600&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./hub.css" />
+  </head>
+  <body>
+    <header class="topbar" role="banner">
+      <a class="brand" href="#simulator">LEER Voice Studio</a>
+      <nav class="topnav" aria-label="Voice Studio navigation">
+        <a href="#simulator" data-tab="simulator" class="is-active">Simulator</a>
+        <a href="#library" data-tab="library">Library</a>
+        <a href="#audits" data-tab="audits">Audits</a>
+        <a href="#frameworks" data-tab="frameworks">Frameworks</a>
+        <a href="#hub" data-tab="hub">Hub</a>
+      </nav>
+      <div class="top-action">
+        <a class="btn-primary" href="../index.html">Back to Courses</a>
+      </div>
+    </header>
+
+    <main id="studio-app" class="studio-shell" aria-live="polite">
+      <div class="loading-box">
+        <p class="muted">Loading Voice Training Studio and all 21 JSON deliverables…</p>
+      </div>
+    </main>
+
+    <!-- Mobile Fixed Bottom Tab Bar (visible <= 768px) -->
+    <nav class="mobile-tabbar" aria-label="Mobile navigation">
+      <a href="#simulator" data-tab="simulator" class="mobile-tab is-active">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z" />
+          <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+          <line x1="12" y1="19" x2="12" y2="22" />
+        </svg>
+        <span>Simulate</span>
+      </a>
+      <a href="#library" data-tab="library" class="mobile-tab">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="4" width="18" height="16" rx="2" />
+          <line x1="7" y1="9" x2="17" y2="9" />
+          <line x1="7" y1="13" x2="13" y2="13" />
+        </svg>
+        <span>Library</span>
+      </a>
+      <a href="#audits" data-tab="audits" class="mobile-tab">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M9 11l3 3L22 4" />
+          <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+        </svg>
+        <span>Audits</span>
+      </a>
+      <a href="#frameworks" data-tab="frameworks" class="mobile-tab">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="3" width="7" height="7" rx="1" />
+          <rect x="14" y="3" width="7" height="7" rx="1" />
+          <rect x="14" y="14" width="7" height="7" rx="1" />
+          <rect x="3" y="14" width="7" height="7" rx="1" />
+        </svg>
+        <span>Rules</span>
+      </a>
+      <a href="#hub" data-tab="hub" class="mobile-tab">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+          <polyline points="7 10 12 15 17 10" />
+          <line x1="12" y1="15" x2="12" y2="3" />
+        </svg>
+        <span>Hub</span>
+      </a>
+    </nav>
+
+    <!-- Slide-up Live Signals Bottom Sheet for Mobile Simulator -->
+    <div id="signals-sheet" class="sheet-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="signals-sheet-title">
+      <div class="sheet-panel">
+        <div class="sheet-handle" aria-hidden="true"></div>
+        <div class="modal-header">
+          <h2 id="signals-sheet-title" class="modal-title">Live Call Signals</h2>
+          <button type="button" class="btn-secondary" id="signals-close-btn">Done</button>
+        </div>
+        <div id="signals-sheet-body" class="sheet-body"></div>
+      </div>
+    </div>
+
+    <!-- JSON Preview Modal (becomes bottom sheet on mobile) -->
+    <div id="json-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="json-modal-title">
+      <div class="modal-panel">
+        <div class="sheet-handle mobile-only" aria-hidden="true"></div>
+        <div class="modal-header">
+          <div class="modal-title-wrap">
+            <h2 id="json-modal-title" class="modal-title">File Preview</h2>
+            <p id="json-modal-meta" class="modal-meta"></p>
+          </div>
+          <div class="modal-actions">
+            <button type="button" class="btn-secondary" id="modal-copy-btn">Copy</button>
+            <a class="btn-primary" id="modal-download-btn" download>Download</a>
+            <button type="button" class="btn-secondary" id="modal-close-btn">Close</button>
+          </div>
+        </div>
+        <pre id="json-modal-pre" class="json-pre"></pre>
+      </div>
+    </div>
+
+    <footer class="studio-footer">
+      <div class="footer-inner">
+        <span>ANASORT LEER Sales Academy</span>
+        <span class="sep" aria-hidden="true">·</span>
+        <span>Deliverables A through I</span>
+        <span class="sep" aria-hidden="true">·</span>
+        <span>26 Scenarios · 45 Lesson Audits · 21 JSON Files</span>
+      </div>
+    </footer>
+
+    <script src="./hub.js" defer></script>
+  </body>
+</html>

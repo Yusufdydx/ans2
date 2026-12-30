@@ -2642,3 +2642,98 @@ select {
     border-color: #cccccc;
   }
 }
+
+/* Lesson-end Voice Training Practice panel (parsed dynamically from Course Audits 01-09) */
+.voice-lesson-panel {
+  margin: 28px 0;
+}
+
+.vt-lesson-card {
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: 12px;
+  padding: 22px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.vt-lesson-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-ui);
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+.vt-lesson-meta .mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.vt-tier-core {
+  color: var(--done);
+  font-weight: 600;
+}
+
+.vt-tier-supporting {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.vt-tier-written {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.vt-lesson-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.vt-lesson-scenario,
+.vt-lesson-desc,
+.vt-lesson-methods {
+  margin: 0;
+  font-size: 0.96rem;
+  color: var(--ink-soft);
+}
+
+.vt-lesson-methods {
+  font-family: var(--font-ui);
+  font-size: 0.84rem;
+  color: var(--muted);
+}
+
+.vt-lesson-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.vt-lesson-actions .btn-primary,
+.vt-lesson-actions .btn-secondary {
+  min-height: 44px;
+}
+
+@media (max-width: 640px) {
+  .vt-lesson-card {
+    padding: 18px 16px;
+  }
+  .vt-lesson-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .vt-lesson-actions .btn-primary,
+  .vt-lesson-actions .btn-secondary {
+    width: 100%;
+    min-height: 48px;
+  }
+}
+

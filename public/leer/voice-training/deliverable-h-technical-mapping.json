@@ -1,0 +1,163 @@
+{
+  "schemaVersion": "1.0.0",
+  "deliverable": "H: Technical Integration Mapping to leer.anasort.com",
+  "phase": "5",
+  "generatedDate": "2026-12-30",
+  "languageStandard": "British English",
+  "scopeNote": "Production engineering blueprint connecting the ANASORT LEER Voice Training JSON pack (Deliverables A through I) into leer.anasort.com and AnaCall voice infrastructure. Contains zero secrets, zero credentials, and zero live modifications to existing course databases.",
+  "targetDatabaseSchema": {
+    "tables": [
+      {
+        "tableName": "vt_scenarios",
+        "purpose": "Canonical registry of all 26 Voice Training scenarios ingested from Deliverables F1 to F4.",
+        "primaryKey": "scenario_id",
+        "columns": [
+          { "name": "scenario_id", "type": "VARCHAR(64)", "nullable": false, "notes": "Matches scenarioId across F1 to F4 (for example VT-C03-L2-COLDCALL)." },
+          { "name": "course_id", "type": "VARCHAR(8)", "nullable": true, "notes": "Null for standalone scenarios (F4); 01 to 09 for course mapped scenarios." },
+          { "name": "lesson_id", "type": "VARCHAR(32)", "nullable": false, "notes": "Matches course lesson ID (for example C03-L2) or STANDALONE-*." },
+          { "name": "tier", "type": "VARCHAR(32)", "nullable": false, "notes": "core_voice | supporting_voice | standalone_practice" },
+          { "name": "category", "type": "VARCHAR(32)", "nullable": false, "notes": "Sales | Marketing | Communication | Customer Relations" },
+          { "name": "direction", "type": "VARCHAR(16)", "nullable": false, "notes": "inbound | outbound" },
+          { "name": "difficulty", "type": "VARCHAR(24)", "nullable": false, "notes": "Foundational | Intermediate | Advanced" },
+          { "name": "mock_company_ref", "type": "VARCHAR(64)", "nullable": false, "notes": "Foreign key to vt_mock_companies.mock_company_ref" },
+          { "name": "methodology_ids_json", "type": "JSONB", "nullable": false, "notes": "Array of RG-* and LEER-SUP-* IDs validated against methodology-matrix.json." },
+          { "name": "scenario_payload_json", "type": "JSONB", "nullable": false, "notes": "Full 15 field scenario specification." },
+          { "name": "rubric_version", "type": "VARCHAR(16)", "nullable": false, "notes": "Semantic version locked per session for fair auditability." },
+          { "name": "is_active", "type": "BOOLEAN", "nullable": false, "notes": "Soft toggle for staged cohort rollouts." },
+          { "name": "updated_at", "type": "TIMESTAMPTZ", "nullable": false, "notes": "UTC timestamp of last ingest." }
+        ],
+        "indexes": ["idx_vt_scenarios_course_lesson", "idx_vt_scenarios_tier_category", "idx_vt_scenarios_mock_company"]
+      },
+      {
+        "tableName": "vt_mock_companies",
+        "purpose": "AnaCall ready company dossiers ingested from Deliverable F5 (26 entries).",
+        "primaryKey": "mock_company_ref",
+        "columns": [
+          { "name": "mock_company_ref", "type": "VARCHAR(64)", "nullable": false, "notes": "Matches MC-* key in F5." },
+          { "name": "company_name", "type": "VARCHAR(128)", "nullable": false, "notes": "Display name." },
+          { "name": "sector", "type": "VARCHAR(96)", "nullable": false, "notes": "Industry label." },
+          { "name": "recommended_archetype_id", "type": "VARCHAR(48)", "nullable": false, "notes": "Validated ARCH-* ID from Deliverable D." },
+          { "name": "dossier_json", "type": "JSONB", "nullable": false, "notes": "Complete private and public company dossier." },
+          { "name": "voice_profile_id", "type": "VARCHAR(64)", "nullable": true, "notes": "Optional foreign key to vt_voice_clones.voice_profile_id." },
+          { "name": "updated_at", "type": "TIMESTAMPTZ", "nullable": false, "notes": "UTC timestamp." }
+        ],
+        "indexes": ["idx_vt_mock_companies_sector"]
+      },
+      {
+        "tableName": "vt_voice_clones",
+        "purpose": "Registry of consented TTS voice profiles mapped to persona archetypes and regional English accents.",
+        "primaryKey": "voice_profile_id",
+        "columns": [
+          { "name": "voice_profile_id", "type": "VARCHAR(64)", "nullable": false, "notes": "Internal voice identifier." },
+          { "name": "provider", "type": "VARCHAR(32)", "nullable": false, "notes": "AnaCall TTS provider label." },
+          { "name": "provider_voice_ref", "type": "VARCHAR(128)", "nullable": false, "notes": "External provider voice ID." },
+          { "name": "accent_region", "type": "VARCHAR(48)", "nullable": false, "notes": "For example en_GB, en_NG, en_GB_regional." },
+          { "name": "archetype_fit", "type": "VARCHAR(48)", "nullable": false, "notes": "Primary ARCH-* suitability." },
+          { "name": "consent_record_url", "type": "TEXT", "nullable": true, "notes": "Written voice licensing or consent proof required before activation." },
+          { "name": "is_approved", "type": "BOOLEAN", "nullable": false, "notes": "Blocks unconsented voices in production calls." }
+        ],
+        "indexes": ["idx_vt_voice_clones_archetype"]
+      },
+      {
+        "tableName": "vt_sessions",
+        "purpose": "Tracks every learner roleplay attempt (voice or accessible text fallback) from creation through terminal completion.",
+        "primaryKey": "session_id",
+        "columns": [
+          { "name": "session_id", "type": "UUID", "nullable": false, "notes": "Generated server side." },
+          { "name": "learner_user_id", "type": "VARCHAR(64)", "nullable": false, "notes": "Foreign key to LEER learner account." },
+          { "name": "scenario_id", "type": "VARCHAR(64)", "nullable": false, "notes": "Foreign key to vt_scenarios." },
+          { "name": "modality", "type": "VARCHAR(16)", "nullable": false, "notes": "voice | text_fallback" },
+          { "name": "attempt_number", "type": "INTEGER", "nullable": false, "notes": "Tracks Core 3 attempt limit and cooldown window (Deliverable G)." },
+          { "name": "lifecycle_state", "type": "VARCHAR(32)", "nullable": false, "notes": "Matches Deliverable C state machine." },
+          { "name": "incomplete_code", "type": "VARCHAR(32)", "nullable": true, "notes": "Nullable; one of INC-EARLY-HANGUP, INC-AUDIO-DROP, INC-NO-SPEECH, INC-BUYER-EXIT-VALID, INC-MAX-TIME-REACHED, INC-DISENGAGED-INPUT." },
+          { "name": "starting_posture_score", "type": "INTEGER", "nullable": false, "notes": "Initial 0 to 100 value from scenario spec." },
+          { "name": "final_posture_score", "type": "INTEGER", "nullable": true, "notes": "Ending 0 to 100 value." },
+          { "name": "duration_seconds", "type": "INTEGER", "nullable": false, "notes": "Active conversation length excluding hold/loading." },
+          { "name": "turn_count_learner", "type": "INTEGER", "nullable": false, "notes": "Substantive learner turns." },
+          { "name": "talk_ratio_learner_pct", "type": "INTEGER", "nullable": true, "notes": "Server computed share of total active words or speaking duration." },
+          { "name": "gates_unlocked_json", "type": "JSONB", "nullable": false, "notes": "Unlocked gateId strings with turn index timestamp." },
+          { "name": "transcript_json", "type": "JSONB", "nullable": false, "notes": "Structured array of speaker, text, startMs, endMs, postureAfterTurn." },
+          { "name": "recording_storage_key", "type": "TEXT", "nullable": true, "notes": "Private encrypted object storage key; retention configurable per privacy policy." },
+          { "name": "started_at", "type": "TIMESTAMPTZ", "nullable": false, "notes": "UTC start." },
+          { "name": "completed_at", "type": "TIMESTAMPTZ", "nullable": true, "notes": "UTC finish." }
+        ],
+        "indexes": ["idx_vt_sessions_learner_scenario", "idx_vt_sessions_completed_at"]
+      },
+      {
+        "tableName": "vt_session_scores",
+        "purpose": "Immutable audit record of AI rubric evaluations, floor checks, automatic caps, and human QA overrides.",
+        "primaryKey": "score_id",
+        "columns": [
+          { "name": "score_id", "type": "UUID", "nullable": false, "notes": "Primary identifier." },
+          { "name": "session_id", "type": "UUID", "nullable": false, "notes": "Unique foreign key to vt_sessions." },
+          { "name": "rubric_version", "type": "VARCHAR(16)", "nullable": false, "notes": "Locked version used for evaluation." },
+          { "name": "evaluator_model", "type": "VARCHAR(64)", "nullable": false, "notes": "Model name and date tag for drift monitoring." },
+          { "name": "raw_weighted_score", "type": "NUMERIC(5,2)", "nullable": false, "notes": "Sum of weight times rawScore divided by 100." },
+          { "name": "final_overall_score", "type": "NUMERIC(5,2)", "nullable": false, "notes": "Score after automatic cap ceiling applied (if triggered)." },
+          { "name": "band_id", "type": "VARCHAR(32)", "nullable": false, "notes": "Matches Deliverable E bandId." },
+          { "name": "passed", "type": "BOOLEAN", "nullable": false, "notes": "True ONLY if final_overall_score >= 75 AND zero floorFailures AND zero triggeredCaps." },
+          { "name": "floor_failures_json", "type": "JSONB", "nullable": false, "notes": "Array of failed minimum criterion floors." },
+          { "name": "triggered_caps_json", "type": "JSONB", "nullable": false, "notes": "Array of CAP-* disqualifiers." },
+          { "name": "criteria_results_json", "type": "JSONB", "nullable": false, "notes": "Per criterion rawScore, weightedContribution, verbatimQuote, evidenceRationale." },
+          { "name": "feedback_60sec_text", "type": "TEXT", "nullable": false, "notes": "Layer 1 debrief strictly <= 140 words." },
+          { "name": "feedback_diagnostic_json", "type": "JSONB", "nullable": false, "notes": "Layer 2 expandable coaching breakdown." },
+          { "name": "human_override_score", "type": "NUMERIC(5,2)", "nullable": true, "notes": "Optional QA trainer override." },
+          { "name": "human_override_by", "type": "VARCHAR(64)", "nullable": true, "notes": "Trainer user ID." },
+          { "name": "human_override_reason", "type": "TEXT", "nullable": true, "notes": "Required rationale for drift monitoring." },
+          { "name": "scored_at", "type": "TIMESTAMPTZ", "nullable": false, "notes": "UTC timestamp." }
+        ],
+        "indexes": ["idx_vt_scores_session", "idx_vt_scores_band_passed"]
+      }
+    ]
+  },
+  "leerPracticalsBridge": {
+    "purpose": "Non destructive link connecting existing leer_practicals certification records to vt_session_scores without changing existing course JSONs or quiz pass logic.",
+    "bridgeRules": [
+      "Existing written quizzes and certificates remain completely intact and unaffected by optional supporting or standalone voice drills.",
+      "Core Voice scenarios (6 total in F1) attach as practical_type = ai_voice_core records inside leer_practicals when Voice Training cohort gating is enabled.",
+      "Supporting Voice scenarios (14 total in F2 and F3) record formative practice completions without blocking quiz progress.",
+      "Standalone scenarios (6 total in F4) record cross functional readiness badges under Sales, Marketing, Communication, or Customer Relations.",
+      "Passing a Core Voice scenario writes best_score, passed_at, session_id, and rubric_version to leer_practicals via idempotent upsert."
+    ]
+  },
+  "apiEndpoints": [
+    { "method": "GET", "path": "/api/vt/scenarios", "auth": "Learner or Admin Bearer JWT", "purpose": "List active scenarios filtered by courseId, tier, category, direction, or difficulty. Strips aiPrivateDossier before returning to learner clients." },
+    { "method": "GET", "path": "/api/vt/scenarios/:scenarioId/briefing", "auth": "Learner Bearer JWT", "purpose": "Returns ONLY learner safe public briefing, timing targets, methodology tags, and previous attempt count." },
+    { "method": "POST", "path": "/api/vt/sessions", "auth": "Learner Bearer JWT", "purpose": "Enforces Core retry cooldown rules, creates vt_sessions row, resolves mock company dossier server side, and returns AnaCall join token or text turn endpoint." },
+    { "method": "POST", "path": "/api/vt/sessions/:sessionId/turn", "auth": "Learner Bearer JWT", "purpose": "Processes text fallback turns (or transcribed voice turns), updates posture score, unlocks information gates server side, checks resistance triggers, and returns AI persona reply." },
+    { "method": "POST", "path": "/api/vt/sessions/:sessionId/complete", "auth": "Learner Bearer JWT or AnaCall signed webhook", "purpose": "Closes session lifecycle, validates minimum turn/duration eligibility (INC-* handling), runs rubric evaluator server side, stores vt_session_scores, and updates leer_practicals bridge." },
+    { "method": "GET", "path": "/api/vt/sessions/:sessionId/debrief", "auth": "Owning Learner or Trainer Bearer JWT", "purpose": "Returns Layer 1 60 Second Feedback (<= 140 words), Layer 2 criterion diagnostic with verbatim quotes, and targeted 2 minute micro retry prompt." },
+    { "method": "POST", "path": "/api/vt/scores/:scoreId/override", "auth": "Trainer or Admin Bearer JWT", "purpose": "Records human QA score override with mandatory rationale and triggers drift telemetry alert if overturn rate exceeds 10% over 30 days." },
+    { "method": "GET", "path": "/api/vt/admin/calibration", "auth": "Admin Bearer JWT", "purpose": "Runs Deliverable I gold transcripts against candidate evaluator prompt versions and reports MAE overall and per criterion." }
+  ],
+  "voiceAndTextFallbackFlow": {
+    "primaryVoiceFlow": [
+      "1. Learner reviews learnerPublicBriefing and clicks Start Roleplay.",
+      "2. Server issues short lived AnaCall session token bound to session_id with private dossier held strictly server side.",
+      "3. Live bidirectional audio streams with low latency turn detection; persona opens with openingLineAndFirstTurnIntent.",
+      "4. Real time turn observer tracks posture deltas, unlocks gates silently only when criteria match (anti leakage rule), and applies resistance ladder lines if triggered.",
+      "5. Session closes cleanly on win, valid exit, hangup, or maxDurationSecondsWithBuffer."
+    ],
+    "accessibleTextFallbackFlow": [
+      "Triggered automatically when learner selects Text Mode, lacks microphone permissions, encounters two consecutive audio drops (INC-AUDIO-DROP), or requests accessibility accommodation.",
+      "Uses identical scenario dossier, posture state machine, information gates, resistance ladder, rubric criteria, and 75% passmark (full voice and text parity per Deliverable C INT-08).",
+      "Adjusts talkRatio weighting note to compare word share rather than spoken seconds."
+    ],
+    "securitySafeguards": [
+      "Never send aiPrivateDossier, secretFact values, or rubric anchor cheat sheets to the browser before session completion.",
+      "Verify AnaCall webhook HMAC signature using server side environment variable before accepting completion payloads.",
+      "Encrypt call audio recordings at rest with explicit learner consent banner and configurable 90 day deletion retention.",
+      "Enforce rate limiting on session creation and turn endpoints to control voice/LLM spend."
+    ]
+  },
+  "webhookPayloads": {
+    "anaCallCompletedEvent": {
+      "event": "anacall.session.completed",
+      "requiredFields": ["eventId", "sessionId", "endedReason", "durationSeconds", "talkRatioLearnerPct", "transcript", "recordingStorageKey", "occurredAtUtc"]
+    },
+    "leerScoreReadyEvent": {
+      "event": "leer.vt.score.ready",
+      "requiredFields": ["eventId", "sessionId", "learnerUserId", "scenarioId", "overallScore", "bandId", "passed", "floorFailures", "triggeredCaps", "feedback60SecText", "completedAtUtc"]
+    }
+  }
+}

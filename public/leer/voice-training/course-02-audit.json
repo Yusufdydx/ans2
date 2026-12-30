@@ -1,0 +1,488 @@
+{
+  "schemaVersion": "1.0.0",
+  "deliverable": "B",
+  "phase": "Phase 2B — Course 02 Audit",
+  "generatedDate": "2026-12-30",
+  "languageStandard": "British English",
+  "course": {
+    "courseId": "02",
+    "courseNumber": "Course 02",
+    "title": "B2B Market Research & Prospect Identification",
+    "version": "2.0",
+    "certificationTier": "Certification 2 · LEER Certified Sales Development Professional",
+    "objective": "Equip learners to research markets, define ideal customer profiles, investigate companies before outreach, understand organisational structures, map senior decision makers, formulate sharp discovery questions, and maintain verified prospect databases.",
+    "lessonCount": 5,
+    "voicePlacementSummary": {
+      "coreVoice": 0,
+      "supportingVoice": 1,
+      "writtenOnly": 4,
+      "supportingLessonIds": ["C02-L4"],
+      "writtenOnlyLessonIds": ["C02-L1", "C02-L2", "C02-L3", "C02-L5"]
+    },
+    "passThresholdPolicy": {
+      "voiceScenarioOverallPassmark": 75,
+      "existingViewerCertificateRuleUnchanged": true,
+      "note": "Course 02 voice training drills apply the 75% overall weighted pass threshold used across leer.anasort.com practical simulations."
+    }
+  },
+  "courseSourceAudit": [
+    {
+      "file": "9-principles-of-selling-to-senior-executives.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-06/9-principles-of-selling-to-senior-executives.pdf (also mirrored in yusufdydx/ans course-02)",
+      "pages": 21,
+      "keyContentVerified": "STRATEGIC framework (pp. 7 to 12), Domino role (p. 6), Senior Executive vs Lower Level buyer contrast table (p. 15), and Top Performer enterprise relationship (+91%), advice (+88%), executive meeting (+62%), access (+49%), and confidence (+40%) benchmarks."
+    },
+    {
+      "file": "45-tips-to-master-the-executive-sale.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-08/45-tips-to-master-the-executive-sale.pdf (also mirrored in yusufdydx/ans course-02)",
+      "pages": 1,
+      "keyContentVerified": "All 45 actionable tips mapped across S, T, R, A, T, E, G, I, C plus headline stats: 85% more decision makers, 2.2x more likely C level joins a call (Chorus.ai), and ~20% of executive buyers reporting sellers meet expectations (Forrester)."
+    },
+    {
+      "file": "the-c-suite-playbook.pdf",
+      "verificationStatus": "confirmedLocalDeferredDeepRead",
+      "location": "/public/leer/resources/course-06/ and course-08/ (also HTTP 200 on yusufdydx/ans course-02)",
+      "keyContentVerified": "Confirmed present locally and remotely. Cited insights reflected inside course-02.json (PESTEL p. 8, hurdle rate $20M vs $50M pp. 10 and 24 to 25, three forms of initial executive mistrust p. 7, outreach approaches pp. 20 to 22, Five Cases p. 23, seller driven vs buyer driven meeting p. 26). Deep page inspection queued for Phase 2F and 2H."
+    },
+    {
+      "file": "50-powerful-sales-questions.pdf",
+      "verificationStatus": "confirmedRemoteReferencedInCourseJson",
+      "location": "https://raw.githubusercontent.com/yusufdydx/ans/main/public/leer/resources/course-02/50-powerful-sales-questions.pdf (HTTP 200)",
+      "keyContentVerified": "Confirmed live remotely. Specific references verified in course-02.json (54% doubt consultative skills p. 18, balancing inquiry and advocacy p. 17, 10 Aspirations and Afflictions questions, Q44 to Q46 Follow Up Boosters, Q47 Process question)."
+    },
+    {
+      "file": "sales-call-planning-checklist.pdf",
+      "verificationStatus": "confirmedRemoteReferencedInCourseJson",
+      "location": "https://raw.githubusercontent.com/yusufdydx/ans/main/public/leer/resources/course-02/sales-call-planning-checklist.pdf (HTTP 200)",
+      "keyContentVerified": "Confirmed live remotely. Six pre call planning questions including strengths and vulnerabilities reflected in Course 02 Lesson 3."
+    },
+    {
+      "file": "leer-course-02-key-metrics.pdf",
+      "verificationStatus": "confirmedRemoteReferencedInCourseJson",
+      "location": "https://raw.githubusercontent.com/yusufdydx/ans/main/public/leer/resources/course-02/leer-course-02-key-metrics.pdf (HTTP 200)",
+      "keyContentVerified": "Confirmed live remotely as Course 02 learner summary reference."
+    }
+  ],
+  "lessons": [
+    {
+      "lessonId": "C02-L1",
+      "lessonNumber": 1,
+      "title": "Market Research & Industry Intelligence",
+      "estimatedReadMinutes": 16,
+      "learningObjective": "Explain how commercial market research guides prospecting, segment industries into practical customer groups, read external trends using PESTEL, and evaluate which markets merit focused sales effort.",
+      "expectedOutcomes": [
+        "Separate useful commercial market research from endless unfocused browsing.",
+        "Divide a broad sector into clear customer segments with shared needs and buying habits.",
+        "Apply the six PESTEL forces to spot industry shifts senior leaders already care about.",
+        "Score a target market calmly on demand, pain severity, budget readiness, and access."
+      ],
+      "instructionalContentSummary": "Covers why B2B markets reward informed sellers (85% face more decision makers per deal, Gartner 83% buy as a team, 54% doubt consultative skills), reading external trends through PESTEL, segmenting broad industries into focused groups, and evaluating attractiveness. Case study contrasts single chair salons against multi branch dental, optical, and diagnostic clinics facing evening enquiry leakage and staff handset privacy risks.",
+      "supportingSources": [
+        "9-principles-of-selling-to-senior-executives.pdf (directly inspected, pp. 3 to 4)",
+        "the-c-suite-playbook.pdf (local copy confirmed, PESTEL p. 8 reflected in lesson)",
+        "50-powerful-sales-questions.pdf (remote HTTP 200, p. 18 stat reflected in lesson)"
+      ],
+      "linkedMethodologyIds": ["RG-EXC-01"],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "Six PESTEL forces (Political, Economic, Social, Technological, Environmental, Legal).",
+          "Why narrow segments outperform broad generic outreach lists.",
+          "Market scoring criteria across pain frequency, budget readiness, reachability, and crowding."
+        ],
+        "observableSkills": [
+          "Distilling public external shifts into relevant commercial priorities for a chosen segment."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Score three potential B2B sectors",
+        "prompt": "Pick three local business sectors you could realistically approach and evaluate each one calmly before making a single call.",
+        "steps": [
+          "Write two real external trends affecting each sector using any two PESTEL factors.",
+          "Rate each sector from one to five on pain frequency, budget readiness, reachability of leaders, and competitor crowding.",
+          "Choose the highest scoring sector and define one narrow segment (for example private schools with two or more campuses).",
+          "Write one concise sentence explaining why you selected that segment over the other two."
+        ],
+        "deliverable": "A short three sector market scorecard with one chosen priority segment.",
+        "currentFormat": "written"
+      },
+      "voicePlacement": {
+        "tier": "written_only",
+        "stars": "☆",
+        "voiceSuitable": false,
+        "keepWrittenReason": "Comparing three sectors across numeric ratings and PESTEL evidence is an analytical desk exercise that produces a reusable written scorecard. Speaking skills add far greater value later once targeting moves to live executive dialogue.",
+        "optionalVerbalExtension": "Learners may present their chosen priority segment briefly during manager territory check ins."
+      },
+      "proposedVoiceScenario": null,
+      "assessmentFramework": {
+        "mode": "written_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "PESTEL Evidence Quality",
+            "weight": 25,
+            "measures": "Accurate classification and real world relevance of two external trends per sector."
+          },
+          {
+            "name": "Structured Sector Scoring",
+            "weight": 30,
+            "measures": "Balanced one to five scoring across pain frequency, budget readiness, reachability, and crowding with brief rationale."
+          },
+          {
+            "name": "Segment Specificity",
+            "weight": 25,
+            "measures": "Final chosen segment narrowed tightly enough to support tailored insights and proof."
+          },
+          {
+            "name": "Selection Justification",
+            "weight": 20,
+            "measures": "Clear concise sentence comparing why the winner outweighs the other two sectors."
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "C02-L2",
+      "lessonNumber": 2,
+      "title": "Ideal Customer Profiles & Targeting",
+      "estimatedReadMinutes": 16,
+      "learningObjective": "Build a practical Ideal Customer Profile (ICP), distinguish ideal fits from poor fits using clear exclusion criteria, tailor outreach to seniority levels, and judge commercial suitability against an executive hurdle rate.",
+      "expectedOutcomes": [
+        "Define every core building block of a clear, testable Ideal Customer Profile.",
+        "Use firm exclusion criteria to disqualify poor fit companies early without guilt.",
+        "Explain why customised relevance and ROI proof unlock more meetings as seniority rises.",
+        "Evaluate whether an opportunity meets a senior buyer's hurdle rate before investing weeks."
+      ],
+      "instructionalContentSummary": "Covers observable ICP building blocks, why customised content unlocks executive meetings (75% of C level and VP buyers strongly agree 100% customised content influences taking a meeting), four clean exclusion rules, and the executive hurdle rate example ($2M yielding $20M rejected because leader prioritises $50M problems) plus three change intensity factors (desire for change, difficulty, perceived risk). Case study shows refining ANASORT targeting to multi branch clinics or active paid ad spenders.",
+      "supportingSources": [
+        "9-principles-of-selling-to-senior-executives.pdf (directly inspected, 75% customised content & ROI expectations)",
+        "the-c-suite-playbook.pdf (local copy confirmed, hurdle rate and change factors reflected in lesson)"
+      ],
+      "linkedMethodologyIds": ["RG-EXC-01", "RG-QLF-01"],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "Observable ICP firmographics, operational pain clues, and disqualification rules.",
+          "Concept of the executive hurdle rate and why strong ROI can still lose to bigger priorities."
+        ],
+        "observableSkills": [
+          "Drafting crisp pre meeting questions that surface whether an initiative crosses an executive's threshold."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Draft a one page Ideal Customer Profile card",
+        "prompt": "Build an actionable ICP card for a real B2B product or service (such as ANASORT Unified Inbox, business solar power, or staff payroll software).",
+        "steps": [
+          "Fill out target industry, company size, maturity, and geographic region with specific observable ranges.",
+          "List three public clues that suggest a prospect is actively experiencing operational pain right now.",
+          "Write three firm exclusion rules describing companies you will politely skip or disqualify.",
+          "Draft one short question you could send before a meeting to uncover the leader's hurdle rate."
+        ],
+        "deliverable": "A plain one page ICP card ready for peer feedback.",
+        "currentFormat": "written"
+      },
+      "voicePlacement": {
+        "tier": "written_only",
+        "stars": "☆",
+        "voiceSuitable": false,
+        "keepWrittenReason": "An ICP card is a structured written reference tool containing firmographic ranges, exclusion rules, and public clues meant to guide future prospecting lists. Testing qualification aloud happens more naturally inside full discovery and executive simulations.",
+        "optionalVerbalExtension": null
+      },
+      "proposedVoiceScenario": null,
+      "assessmentFramework": {
+        "mode": "written_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "Observable ICP Definitions",
+            "weight": 30,
+            "measures": "Concrete testable ranges across industry, size, maturity, and region rather than vague descriptors."
+          },
+          {
+            "name": "Public Pain Indicators",
+            "weight": 25,
+            "measures": "Three verifiable external clues indicating active need right now."
+          },
+          {
+            "name": "Exclusion Discipline",
+            "weight": 25,
+            "measures": "Three firm rules identifying poor fits to skip early without hedging."
+          },
+          {
+            "name": "Hurdle Rate Question",
+            "weight": 20,
+            "measures": "Respectful, concise question uncovering minimum strategic impact required for executive attention."
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "C02-L3",
+      "lessonNumber": 3,
+      "title": "Business Research & Intelligence Gathering",
+      "estimatedReadMinutes": 17,
+      "learningObjective": "Investigate a specific company thoroughly before outreach using the six call planning questions, interpret executive priorities and meeting context, build the five cases for change, and verify source credibility.",
+      "expectedOutcomes": [
+        "Complete a crisp six question pre call plan before contacting any high value account.",
+        "Connect company news, websites, and growth signals to the six areas senior leaders care about.",
+        "Prepare differently for a seller driven meeting versus a buyer driven meeting.",
+        "Draft the four value offer questions and five persuasive cases grounded in verified facts."
+      ],
+      "instructionalContentSummary": "Covers the six Sales Call Planning Checklist questions (incl. identifying vulnerabilities alongside strengths), six areas executives genuinely care about, preparing differently for seller driven vs buyer driven meetings (never opening a seller driven executive meeting with a basic discovery interrogation), the Five Cases (Priorities, Approaches, ROI, Decisions, Partners), and disarming three forms of executive mistrust through accurate cross checked facts. Case study researches a private school annex opening and Facebook reviews citing slow fee replies.",
+      "supportingSources": [
+        "sales-call-planning-checklist.pdf (remote HTTP 200, six questions reflected in lesson)",
+        "the-c-suite-playbook.pdf (local copy confirmed, pp. 7, 8 to 9, 23, 26 reflected in lesson)",
+        "How_to_Make_the_Most_Persuasive_Sales_Presentations_Ebook_5e5fbc68.pdf (directly inspected, p. 13 Five Cases)"
+      ],
+      "linkedMethodologyIds": ["RG-PRS-01", "RG-EXC-01"],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "Difference between seller driven demand meetings and buyer driven meetings.",
+          "Six pre call planning questions including honest assessment of competitive vulnerabilities.",
+          "Five persuasive cases and cross checking facts against conflicting public directories."
+        ],
+        "observableSkills": [
+          "Synthesising multi source public research into a concise verified company brief."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Build a one page company intelligence brief",
+        "prompt": "Pick one real medium sized organisation you might approach as a B2B seller and research it for twenty minutes using only public, lawful sources.",
+        "steps": [
+          "Record what the company sells, who its customers are, and two verified recent developments with the source link and date.",
+          "Complete all six questions from the Sales Call Planning Checklist, naming at least one strength and one vulnerability.",
+          "Map one finding to any of the six executive concern areas and write one calm question to verify it.",
+          "Check every number or claim against a second reliable source so zero outdated guesses slip into your notes."
+        ],
+        "deliverable": "A verified one page company intelligence dossier.",
+        "currentFormat": "written"
+      },
+      "voicePlacement": {
+        "tier": "written_only",
+        "stars": "☆",
+        "voiceSuitable": false,
+        "keepWrittenReason": "Deep account research requires reading websites, verifying dates and secondary sources, logging source links, and drafting a structured dossier. Keeping this written ensures learners learn factual verification rather than improvising guesses aloud.",
+        "optionalVerbalExtension": null
+      },
+      "proposedVoiceScenario": null,
+      "assessmentFramework": {
+        "mode": "written_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "Verified Recent Developments",
+            "weight": 25,
+            "measures": "Two concrete developments paired with dated lawful public sources and secondary verification."
+          },
+          {
+            "name": "Six Call Planning Questions",
+            "weight": 30,
+            "measures": "Complete answers including honest acknowledgement of at least one competitive vulnerability."
+          },
+          {
+            "name": "Executive Priority Mapping",
+            "weight": 25,
+            "measures": "Fact linked cleanly to one of the six executive concern areas plus a calm verification question."
+          },
+          {
+            "name": "Source Accuracy and Caution",
+            "weight": 20,
+            "measures": "Zero outdated guesses presented as fact; uncertainties explicitly flagged."
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "C02-L4",
+      "lessonNumber": 4,
+      "title": "Organisational Structures & Decision Maker Identification",
+      "estimatedReadMinutes": 18,
+      "learningObjective": "Map corporate departments and reporting lines, distinguish economic buyers, operational buyers, and executive sponsors (the Domino), apply the nine STRATEGIC principles to senior buyers, and plan respectful executive outreach.",
+      "expectedOutcomes": [
+        "Distinguish economic buyers, operational buyers, procurement gatekeepers, and the executive Domino.",
+        "Apply all nine principles of the STRATEGIC framework when preparing for senior decision makers.",
+        "Compare how senior executives think differently from lower level buyers across nine dimensions.",
+        "Select the right executive outreach approach among New Idea, Straight Results, and First Step."
+      ],
+      "instructionalContentSummary": "Covers departmental reporting charts and the Domino role (9 Principles p. 6), executive trust statistics (+91% enterprise relationships, Forrester ~20% meeting effectiveness, Chorus.ai 2.2x C level joins), full nine STRATEGIC principles and 45 Tips, nine dimension contrast between senior executives and lower level buyers, and three executive outreach approaches (New Idea, Straight Results, First Step). Scenario contrasts two sellers facing a sceptical Vice President; case study shows respecting a clinic branch manager while earning access to the Managing Director.",
+      "supportingSources": [
+        "9-principles-of-selling-to-senior-executives.pdf (directly inspected, pp. 5 to 12, 15, 20)",
+        "45-tips-to-master-the-executive-sale.pdf (directly inspected, all 45 tips under STRATEGIC)",
+        "the-c-suite-playbook.pdf (local copy confirmed, pp. 4, 20 to 22, 27 reflected in lesson)"
+      ],
+      "linkedMethodologyIds": ["RG-EXC-01", "RG-QLF-01"],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "Four buying group power roles including the executive Domino.",
+          "All nine STRATEGIC principles and 45 practical executive tips.",
+          "Nine behavioural contrasts between senior executives and operational buyers.",
+          "New Idea, Straight Results, and First Step executive outreach modes."
+        ],
+        "observableSkills": [
+          "Opening concisely with business purpose while respecting extreme executive time scarcity.",
+          "Elevating conversation above technical features to strategic enterprise outcomes.",
+          "Maintaining calm peer gravitas under sharp executive scrutiny without bluffing or deferring every question.",
+          "Earning executive sponsorship or access to the Domino respectfully without undermining operational contacts."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Build a stakeholder power map and executive note",
+        "prompt": "Using the company you researched in Lesson 3, map its buying group and draft one concise executive outreach message.",
+        "steps": [
+          "List four roles inside the company chart: Domino, Economic Buyer, Operational Buyer, and Technical or Procurement Reviewer.",
+          "Match each role to one public job title found legitimately on the company site or LinkedIn.",
+          "Pick one outreach approach (New Idea, Straight Results, or First Step) and write a five sentence email tailored to the senior leader.",
+          "Check your draft against Concise, Insight, and Time: cut every filler word that adds zero commercial value."
+        ],
+        "deliverable": "A four role stakeholder map plus one polished executive email.",
+        "currentFormat": "written"
+      },
+      "voicePlacement": {
+        "tier": "supporting_voice",
+        "stars": "★★",
+        "voiceSuitable": true,
+        "hybridPlacementRationale": "Mapping a stakeholder chart on paper helps learners recognise who the Domino is, yet real executive selling succeeds or fails in the opening ninety seconds of a live call under blunt time pressure and scrutiny. Live voice practice directly tests Concise, Time, Elevate, Gravitas, and respectful access to the Domino.",
+        "keepWrittenReason": null
+      },
+      "proposedVoiceScenario": {
+        "scenarioId": "VT-C02-L4-EXEC",
+        "title": "Earning Past Minute Three With a Sceptical Vice President of Operations",
+        "category": "Sales",
+        "direction": "outbound",
+        "difficulty": "Intermediate",
+        "recommendedDurationMinutes": 6,
+        "learnerRole": "ANASORT Commercial Account Specialist",
+        "aiCharacterRole": "Amaka Nwosu, Vice President of Operations at a regional logistics and courier group (the Domino for multi depot standardisation)",
+        "context": "Amaka agreed to a ten minute executive check in after a branch manager shared one brief note about rising merchant pickup complaints during Q3 expansion. She ended the previous vendor's call early because the seller read generic slides for twelve minutes and dodged pointed questions. Unstated fact: her CEO expects shipping volume to rise while support headcount stays flat; she also insists no vendor bypass her branch managers without their input.",
+        "openingLine": "I have a hard stop in six minutes before a board call. The last software vendor wasted my time reading company slides, so tell me plainly why this conversation deserves priority right now.",
+        "characterPersonality": "Sharp, time poor, allergic to fluff and jargon, respects candid honesty and calm peer stature, protective of her regional managers.",
+        "resistanceTriggers": [
+          "Learner delivers a long company biography or product overview instead of front loading the commercial headline.",
+          "Learner blames or undermines the branch manager to win executive favour.",
+          "Learner gives vague unverified promises when challenged on assumptions or rollout risk.",
+          "Learner dives into low level software button menus instead of keeping altitude at headcount, margin, and merchant retention."
+        ],
+        "informationGates": [
+          "Reveals the CEO mandate (volume growth with flat support headcount) only when learner asks concisely about strategic Q3 priority or elevates to margin and capacity.",
+          "Offers to include the Finance Director and regional branch leads in a structured twenty minute review only once learner earns trust via honest rollout risk acknowledgement and respectful team positioning."
+        ],
+        "conditionsForSuccess": "Learner applies STRATEGIC live: front loads a crisp concise opening respecting time, confirms her actual Q3 priority, maintains calm peer gravitas under scrutiny, elevates above product minutiae, speaks honestly about implementation risk, honours the operational branch manager's role, and closes cleanly with a specific next step."
+      },
+      "assessmentFramework": {
+        "mode": "voice_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "Time Respect and Concise Framing",
+            "weight": 20,
+            "minimumCriterionFloor": 60,
+            "measures": "Front loading purpose immediately inside the opening thirty seconds without filler preamble, company biography, or rambling answers.",
+            "evidenceCues": "Direct headline answer to Amaka's opening challenge within concise turns."
+          },
+          {
+            "name": "Strategic Elevation and Results Focus",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Framing discussion around enterprise priorities (merchant retention, flat support headcount, Q3 margin) rather than tactical software menus.",
+            "evidenceCues": "Explicit check confirming primary Q3 goal and tying recommendations to measurable business impact."
+          },
+          {
+            "name": "Scrutiny Readiness and Honest Risk Disclosure",
+            "weight": 20,
+            "minimumCriterionFloor": 50,
+            "measures": "Handling pointed challenge calmly with verifiable logic and proactively naming implementation risk instead of deflecting or bluffing.",
+            "evidenceCues": "Candid acknowledgement of rollout dependency or limit paired with grounded mitigation."
+          },
+          {
+            "name": "Executive Gravitas and Peer Dialogue",
+            "weight": 20,
+            "minimumCriterionFloor": 50,
+            "measures": "Steady composed posture, direct recommendations, and balanced inquiry rather than deferential apologising or robotic pitching.",
+            "evidenceCues": "Measured confident tone through interruption; asks purposeful executive question instead of monologue."
+          },
+          {
+            "name": "Respectful Stakeholder Alignment",
+            "weight": 15,
+            "minimumCriterionFloor": null,
+            "measures": "Advancing access to the Domino and wider buying team without undermining operational branch managers.",
+            "evidenceCues": "Explicitly includes branch manager input alongside next executive review step."
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "C02-L5",
+      "lessonNumber": 5,
+      "title": "Prospect Data Collection & Verification",
+      "estimatedReadMinutes": 17,
+      "learningObjective": "Collect accurate public business contact details legally, verify and clean CRM records to remove duplicates and stale data, and design sharp prospecting questions from the 50 Powerful Sales Questions guide.",
+      "expectedOutcomes": [
+        "Gather public business emails, office phone numbers, and LinkedIn profiles cleanly and lawfully.",
+        "Verify records to eliminate bounced emails, duplicate accounts, and outdated job titles.",
+        "Structure a clean, reusable prospect database ready for CRM import and team handover.",
+        "Select incisive questions across all eight categories of 50 Powerful Sales Questions while balancing inquiry with advocacy."
+      ],
+      "instructionalContentSummary": "Covers the five step lawful data collection workflow, exact CRM ready prospect schema fields, four data hygiene rules (including website domain deduplication and Do Not Contact logging), overview of 50 Powerful Sales Questions (8 categories including 10 Aspirations and Afflictions questions, Q44 to Q46 Follow Up Boosters, Q47 Process question), and page 17 inquiry vs advocacy balance warning against grilling buyers like a witness stand. Case study builds ten verified Abuja clinic records paired with tailored questions.",
+      "supportingSources": [
+        "50-powerful-sales-questions.pdf (remote HTTP 200, categories, Q44 to Q47, and p. 17 reflected in lesson)"
+      ],
+      "linkedMethodologyIds": ["RG-INS-02", "RG-QLF-01"],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "Lawful public business data sources and CRM field hygiene.",
+          "Deduplication via website domain and opt out status tracking.",
+          "Eight question categories inside 50 Powerful Sales Questions and witness stand grilling warning."
+        ],
+        "observableSkills": [
+          "Building verified, deduplicated prospect sheets with tailored opening clues."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Build ten verified B2B prospect records",
+        "prompt": "Create a clean mini prospect database ready to feed directly into Course 03 outreach.",
+        "steps": [
+          "Pick one tight ICP segment and collect ten real companies using only official websites and public directories.",
+          "Verify one relevant decision maker role per company, recording exact job title, public work channel, and source date.",
+          "Check for duplicates using website domains and add a Do Not Contact status column set to Active.",
+          "Attach one tailored Rapport or Aspirations/Afflictions question beside each row based on a real public clue you found."
+        ],
+        "deliverable": "A clean ten row verified prospect spreadsheet with tailored opening questions.",
+        "currentFormat": "written"
+      },
+      "voicePlacement": {
+        "tier": "written_only",
+        "stars": "☆",
+        "voiceSuitable": false,
+        "keepWrittenReason": "Data collection, domain deduplication, source dating, and CRM spreadsheet preparation are inherently written database operations. Live deployment of the tailored questions written here happens inside Course 03 voice scenarios.",
+        "optionalVerbalExtension": null
+      },
+      "proposedVoiceScenario": null,
+      "assessmentFramework": {
+        "mode": "written_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "Completeness and Lawful Verification",
+            "weight": 30,
+            "measures": "Ten real ICP aligned records containing official site, verified role title, public work channel, and source date."
+          },
+          {
+            "name": "Deduplication and Compliance Fields",
+            "weight": 25,
+            "measures": "Clean domain based deduplication and active Do Not Contact tracking column included."
+          },
+          {
+            "name": "Clue Grounded Tailored Questions",
+            "weight": 30,
+            "measures": "Each row attaches a relevant open question grounded in an actual public clue rather than copy paste generic lines."
+          },
+          {
+            "name": "Handover Clarity",
+            "weight": 15,
+            "measures": "Consistent formatting ready for direct CRM import or Course 03 outreach without cleanup."
+          }
+        ]
+      }
+    }
+  ]
+}

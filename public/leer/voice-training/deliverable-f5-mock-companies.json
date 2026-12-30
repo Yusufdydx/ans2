@@ -1,0 +1,498 @@
+{
+  "schemaVersion": "1.0.0",
+  "deliverable": "F5: AnaCall Ready Mock Company Dossiers (All 26 F1 to F4 Companies)",
+  "phase": "4E",
+  "generatedDate": "2026-12-30",
+  "languageStandard": "British English",
+  "anaCallCompatibilityNote": "All 26 mock company dossiers are structured for direct ingestion into vt_mock_companies and AnaCall persona voice configuration in leer.anasort.com. Fictional names, locations, metrics, and contact details are provided solely for sales, marketing, communication, and customer relations training.",
+  "totalMockCompanies": 26,
+  "requiredDossierFields": [
+    "mockCompanyRef",
+    "linkedScenarioIds",
+    "companyName",
+    "sector",
+    "locationsAndBranches",
+    "headcountAndKeyRoles",
+    "existingToolsAndChannels",
+    "enquiryVolumeAndHours",
+    "commercialBaseline",
+    "publicTriggers",
+    "hiddenOperationalPains",
+    "voiceAndAccentProfile",
+    "anaCallIntegrationHints"
+  ],
+  "mockCompanies": [
+    {
+      "mockCompanyRef": "MC-ISLAND-SMILE",
+      "linkedScenarioIds": ["VT-C03-L2-COLDCALL"],
+      "companyName": "Island Smile Dental Clinic",
+      "sector": "Private Dental Healthcare",
+      "locationsAndBranches": "Two private dental branches in Victoria Island, Lagos",
+      "headcountAndKeyRoles": [
+        { "name": "Ngozi Eze", "role": "Operations Manager", "authority": "Operational champion and call contact" },
+        { "name": "Dr Obi", "role": "Managing Partner", "authority": "Final commercial approver" },
+        { "name": "Two shared receptionists", "role": "Front desk rota across both branches", "authority": "Daily end users" }
+      ],
+      "existingToolsAndChannels": "Clinic phone desk, shared manual WhatsApp threads, verbal shift handover logbook",
+      "enquiryVolumeAndHours": "Around twenty to thirty evening WhatsApp enquiries spill over daily until 9am verbal handover; peaks at 9am and 5pm",
+      "commercialBaseline": "Private cosmetic and routine dental treatments; missed evening bookings frequently defect to nearby rival clinics before morning callbacks",
+      "publicTriggers": "Recently posted a job advert for an evening receptionist role",
+      "hiddenOperationalPains": "Two receptionists juggle verbal handovers at 9am and 5pm across both sites, losing evening patient chats overnight",
+      "voiceAndAccentProfile": "Warm yet brisk Nigerian business English; subtle clinic reception ambiance; measured cadence once caller shows respect",
+      "anaCallIntegrationHints": { "recommendedVoiceArchetype": "ARCH-TIME-POOR-OPS", "callDirection": "outbound", "backgroundAmbientHint": "quiet_clinic_desk", "preferredSlotCurrency": "GBP_or_NGN_context" }
+    },
+    {
+      "mockCompanyRef": "MC-MEADOW-DENTAL",
+      "linkedScenarioIds": ["VT-C04-L2-DISCOVERY"],
+      "companyName": "Meadow Dental Practice",
+      "sector": "Private Dental Healthcare",
+      "locationsAndBranches": "One busy two chair private dental practice, United Kingdom",
+      "headcountAndKeyRoles": [
+        { "name": "Femi Adeyemi", "role": "Practice Manager", "authority": "Operational evaluator and discovery call contact" },
+        { "name": "Dr Bola", "role": "Principal Dentist", "authority": "Budget and spend approver" },
+        { "name": "Two receptionists", "role": "Front desk handling separate personal handsets", "authority": "Daily end users" }
+      ],
+      "existingToolsAndChannels": "Two separate personal mobile phones running isolated WhatsApp chats, standard desk telephone",
+      "enquiryVolumeAndHours": "Six to eight private bookings worth around £200 each slip monthly when delayed replies stall up to twenty four hours",
+      "commercialBaseline": "Monthly leaked booking value estimated at £1,200 to £1,600 (£14,400 to £19,200 annualised); considers adding a third unlinked handset next month",
+      "publicTriggers": "Referred indirectly by a colleague; booked an enquiry audit slot to sense check front desk load",
+      "hiddenOperationalPains": "Sick leave or early shifts lock active patient threads on personal devices with zero owner tracking follow up",
+      "voiceAndAccentProfile": "Polite, slightly defensive self reliance; practical Nigerian and British clinical cadence that softens with diagnostic questions",
+      "anaCallIntegrationHints": { "recommendedVoiceArchetype": "ARCH-TIME-POOR-OPS", "callDirection": "outbound", "backgroundAmbientHint": "calm_office", "preferredSlotCurrency": "GBP" }
+    },
+    {
+      "mockCompanyRef": "MC-CROWNFIELD-HEALTH",
+      "linkedScenarioIds": ["VT-C05-L2-OBJECTION-NEG"],
+      "companyName": "Crownfield Health Group",
+      "sector": "Multi Site Private Clinics",
+      "locationsAndBranches": "Five regional outpatient clinic sites across the United Kingdom",
+      "headcountAndKeyRoles": [
+        { "name": "Rachel Boateng", "role": "Procurement Lead", "authority": "Commercial terms negotiator" },
+        { "name": "Clinic Directors", "role": "Executive board", "authority": "Already verbally selected ANASORT over cheaper chat tool" }
+      ],
+      "existingToolsAndChannels": "Fragmented telephone lines and unlinked site WhatsApp chats; evaluated a cheaper chat only alternative",
+      "enquiryVolumeAndHours": "Multi site inbound phone and WhatsApp demand running six days weekly across five clinics",
+      "commercialBaseline": "Monthly recurring subscription plus separate one time onboarding fee; cash flow preference favours spreading onboarding across three invoices",
+      "publicTriggers": "Directors verbally selected ANASORT; procurement requested final commercial sign off call prior to issuing paperwork",
+      "hiddenOperationalPains": "Cheaper chat only competitor leaves phone calls and scattered WhatsApp threads untracked; true blocker is smoothing Month 1 cash flow",
+      "voiceAndAccentProfile": "Cool, polite, poised procurement voice comfortable holding three second silences without filling dead air",
+      "anaCallIntegrationHints": { "recommendedVoiceArchetype": "ARCH-TRAINED-PROCUREMENT", "callDirection": "inbound", "backgroundAmbientHint": "quiet_boardroom", "preferredSlotCurrency": "GBP" }
+    },
+    {
+      "mockCompanyRef": "MC-NORTHBRIDGE-CLINICS",
+      "linkedScenarioIds": ["VT-C06-L2-PRESENTATION"],
+      "companyName": "Northbridge Regional Clinics",
+      "sector": "Multi Site Private Clinics",
+      "locationsAndBranches": "Three regional healthcare branches across northern England",
+      "headcountAndKeyRoles": [
+        { "name": "Martin Cole", "role": "Operations Head", "authority": "Executive sponsor caring about cost of inaction and trial ROI" },
+        { "name": "Priya Nair", "role": "Branch Manager", "authority": "Operational stakeholder owning shift handover adoption" },
+        { "name": "Tom Bell", "role": "IT Lead", "authority": "Technical reviewer dropping off ten minutes early; needs role permissions clarity" }
+      ],
+      "existingToolsAndChannels": "Shared branch desk phones, informal WhatsApp groups between shift teams, basic clinic scheduling software",
+      "enquiryVolumeAndHours": "Recurring missed enquiries during morning to evening shift handovers across all three branches",
+      "commercialBaseline": "Considering a single branch pilot before committing three site rollout; expects realistic return on investment framing",
+      "publicTriggers": "Scheduled joint executive, branch, and IT presentation following recurring shift handover leaks",
+      "hiddenOperationalPains": "Priya dreads complex tools burdening reception teams; Martin fears another quarter of lost revenue and brand reputation",
+      "voiceAndAccentProfile": "Multi voice conference blend: Martin crisp British executive baritone; Priya warm energetic practical tone; Tom concise technical voice",
+      "anaCallIntegrationHints": { "recommendedVoiceArchetype": "ARCH-SCEPTICAL-EXEC", "callDirection": "outbound", "backgroundAmbientHint": "clean_video_call", "multiSpeakerEnabled": true, "preferredSlotCurrency": "GBP" }
+    },
+    {
+      "mockCompanyRef": "MC-HARBOUR-RETAIL",
+      "linkedScenarioIds": ["VT-C06-L4-NEGOTIATION"],
+      "companyName": "Harbour Retail Group",
+      "sector": "Multi Branch Specialty Retail",
+      "locationsAndBranches": "Four retail branches across southern England (Branch 4 undergoing Q3 renovation)",
+      "headcountAndKeyRoles": [
+        { "name": "David Mensah", "role": "Senior Procurement Manager", "authority": "Structured commercial negotiator" },
+        { "name": "Operations Team", "role": "Store operations leadership", "authority": "Approved ANASORT functionally across four sites" },
+        { "name": "Finance Director", "role": "Corporate finance", "authority": "Holds £29,000 annual ceiling; can approve annual upfront payment" }
+      ],
+      "existingToolsAndChannels": "Store desk telephones, local customer enquiry emails, fragmented branch WhatsApp stock queries",
+      "enquiryVolumeAndHours": "Consistent seven day store enquiry traffic across four locations",
+      "commercialBaseline": "List deal £2,400 monthly (£28,800 yearly) against £29,000 approved ceiling; authorised trades: 7% annual upfront (£26,784 yearly) or Q3 Branch 4 phase in",
+      "publicTriggers": "Standard corporate procurement policy opens negotiation requesting an across the board 15% discount",
+      "hiddenOperationalPains": "Branch 4 renovation means phased Q3 launch or annual upfront payment resolves budget comfortably without eroding unit price",
+      "voiceAndAccentProfile": "Courteous, calm, unhurried British commercial voice applying steady structured negotiation pressure with zero hostility",
+      "anaCallIntegrationHints": { "recommendedVoiceArchetype": "ARCH-TRAINED-PROCUREMENT", "callDirection": "inbound", "backgroundAmbientHint": "quiet_corporate_office", "preferredSlotCurrency": "GBP" }
+    },
+    {
+      "mockCompanyRef": "MC-CAPSTONE-PORTFOLIO",
+      "linkedScenarioIds": ["VT-C09-L5-CAPSTONE"],
+      "companyName": "ANASORT Capstone Assessment Portfolio",
+      "sector": "Internal Certification Evaluation",
+      "locationsAndBranches": "Composite five folder sales portfolio including multi branch clinic deal and disqualified single chair clinic",
+      "headcountAndKeyRoles": [
+        { "name": "Victoria Adeyemi", "role": "Senior Certification Evaluator and Commercial Director", "authority": "Capstone certification assessor" }
+      ],
+      "existingToolsAndChannels": "Five capstone review folders, pipeline forecast ledger, margin calculator, Disqualified accounts tab",
+      "enquiryVolumeAndHours": "Executive panel review format assessing end to end pipeline integrity and margin defence",
+      "commercialBaseline": "Headline multi branch deal £24,000 revenue with £12,000 fixed direct delivery cost; a 20% discount (£4,800) wipes out 40% of gross profit (£12,000 down to £7,200)",
+      "publicTriggers": "Slipped quarter end deal awaiting IT permissions review plus cash rich poor fit single chair clinic parked on Disqualified tab",
+      "hiddenOperationalPains": "Tests integrity against selling poor fit cash deals, exact gross profit erosion maths, and honest self reflection",
+      "voiceAndAccentProfile": "Incisive, warm yet uncompromisingly fair executive assessor voice; cuts smoothly past slogans",
+      "anaCallIntegrationHints": { "recommendedVoiceArchetype": "ARCH-CAPSTONE-EVALUATOR", "callDirection": "inbound", "backgroundAmbientHint": "quiet_boardroom", "preferredSlotCurrency": "GBP" }
+    },
+    {
+      "mockCompanyRef": "MC-APEX-PHYSIO",
+      "linkedScenarioIds": ["VT-C01-L2-VALUE"],
+      "companyName": "Apex Physiotherapy Clinic",
+      "sector": "Private Allied Healthcare",
+      "locationsAndBranches": "One private sports and musculoskeletal physiotherapy clinic, United Kingdom",
+      "headcountAndKeyRoles": [
+        { "name": "Dr Tunde Bello", "role": "Managing Director", "authority": "Clinical owner and sole budget holder" }
+      ],
+      "existingToolsAndChannels": "Basic website chat widget, paid social media adverts (Instagram and Facebook), clinic phone desk",
+      "enquiryVolumeAndHours": "Roughly twenty percent of evening direct messages and overflow after hours calls wait until the following afternoon",
+      "commercialBaseline": "Monthly social ad spend roughly £1,800; initial assessments £95; treatment plans around £340",
+      "publicTriggers": "Asked briefly by reply email how ANASORT differs from his inexpensive chat widget before his next consultation",
+      "hiddenOperationalPains": "Paying £1,800 monthly for social ads while evening leads go cold overnight quietly eroding ad return",
+      "voiceAndAccentProfile": "Plainspoken, brisk, pragmatic British Nigerian business cadence; intolerant of jargon, respects sharp maths",
+      "anaCallIntegrationHints": { "recommendedVoiceArchetype": "ARCH-SCEPTICAL-EXEC", "callDirection": "outbound", "backgroundAmbientHint": "quiet_clinic_office", "preferredSlotCurrency": "GBP" }
+    },
+    {
+      "mockCompanyRef": "MC-CRESTVIEW-ACADEMY",
+      "linkedScenarioIds": ["VT-C01-L3-COMMITTEE"],
+      "companyName": "Crestview Private Academy",
+      "sector": "Private Education",
+      "locationsAndBranches": "One independent fee paying academy campus",
+      "headcountAndKeyRoles": [
+        { "name": "Mrs Adebayo", "role": "Proprietor", "authority": "Final executive approver protecting enrolment and staff morale" },
+        { "name": "Chidi", "role": "Admissions Officer", "authority": "Operational gatekeeper running parent intake week" },
+        { "name": "Mr Yusuf", "role": "Bursar", "authority": "Financial approver demanding flat fee transparency" }
+      ],
+      "existingToolsAndChannels": "Admissions telephone desk, parent enquiry email inbox, spreadsheet tracking termly applications",
+      "enquiryVolumeAndHours": "Intense parent call surges before September intake deadline and open morning events",
+      "commercialBaseline": "Termly and annual fee transparency required with zero hidden onboarding charges before bursar release",
+      "publicTriggers": "Requested twenty minute committee review ahead of September student intake cycle",
+      "hiddenOperationalPains": "Mrs Adebayo refuses to overrule Chidi if switching feels chaotic during intake week; Mr Yusuf blocks opaque quotes",
+      "voiceAndAccentProfile": "Three distinct voices: Mrs Adebayo warm decisive educator; Chidi conscientious stressed officer; Mr Yusuf measured cautious bursar",
+      "anaCallIntegrationHints": { "recommendedVoiceArchetype": "ARCH-SCEPTICAL-EXEC", "callDirection": "inbound", "backgroundAmbientHint": "quiet_school_office", "multiSpeakerEnabled": true, "preferredSlotCurrency": "GBP" }
+    },
+    {
+      "mockCompanyRef": "MC-SWIFTROUTE-LOGISTICS",
+      "linkedScenarioIds": ["VT-C02-L4-EXEC"],
+      "companyName": "SwiftRoute Regional Logistics",
+      "sector": "Logistics and Courier Services",
+      "locationsAndBranches": "Multiple regional parcel depots operated by local branch managers",
+      "headcountAndKeyRoles": [
+        { "name": "Amaka Nwosu", "role": "Vice President of Operations", "authority": "Executive Domino deciding multi depot standardisation" },
+        { "name": "Branch Managers", "role": "Regional depot leads", "authority": "Local operational stakeholders required in any evaluation" },
+        { "name": "Chief Executive Officer", "role": "Executive sponsor", "authority": "Mandating Q3 parcel growth with flat support headcount" }
+      ],
+      "existingToolsAndChannels": "Depot phone lines, merchant email queues, disparate local messaging channels",
+      "enquiryVolumeAndHours": "Rising merchant pickup complaints during rapid Q3 shipping expansion",
+      "commercialBaseline": "Flat support headcount mandate makes multi depot enquiry efficiency a strategic board priority",
+      "publicTriggers": "Previous vendor lost Amaka's room by reading twelve minutes of generic slides; branch manager escalated pickup friction",
+      "hiddenOperationalPains": "Amaka refuses any supplier who tries to bypass her regional branch managers during evaluation",
+      "voiceAndAccentProfile": "Incisive, direct executive voice; appreciates sharp risk honesty and respect for operational leaders",
+      "anaCallIntegrationHints": { "recommendedVoiceArchetype": "ARCH-SCEPTICAL-EXEC", "callDirection": "outbound", "backgroundAmbientHint": "clean_executive_office", "preferredSlotCurrency": "GBP" }
+    },
+    {
+      "mockCompanyRef": "MC-INTERNAL-TEAM",
+      "linkedScenarioIds": ["VT-C03-L1-PLAN"],
+      "companyName": "ANASORT Internal Sales Coaching Standup",
+      "sector": "Internal Sales Enablement",
+      "locationsAndBranches": "Internal remote sales team workspace",
+      "headcountAndKeyRoles": [
+        { "name": "David Okafor", "role": "Sales Team Lead", "authority": "Weekly prospecting standup coach" }
+      ],
+      "existingToolsAndChannels": "Monday prospecting list (ten mixed accounts: four dental clinics running ads, two hiring logistics hubs, three solo lawyers, one quiet bakery), CRM tracker, inbox alerts",
+      "enquiryVolumeAndHours": "Protected ninety minute outbound call blocks; sprint measured on qualified conversations rather than raw dials",
+      "commercialBaseline": "Internal prioritisation drill balancing high propensity accounts against poor fit low trigger prospects",
+      "publicTriggers": "Weekly Monday morning prospecting readiness check in",
+      "hiddenOperationalPains": "Rejects spray and pray messaging to all ten accounts without explicit Why Now triggers on top six targets",
+      "voiceAndAccentProfile": "Encouraging yet sharp coaching manager tone; crisp cadence that probes sloppy planning calmly",
+      "anaCallIntegrationHints": { "recommendedVoiceArchetype": "ARCH-SCEPTICAL-EXEC", "callDirection": "inbound", "backgroundAmbientHint": "quiet_team_standup", "preferredSlotCurrency": "GBP" }
+    },
+    {
+      "mockCompanyRef": "MC-HARBOUR-DENTAL",
+      "linkedScenarioIds": ["VT-C04-L1-STRUCTURE"],
+      "companyName": "Harbour View Dental Clinic",
+      "sector": "Private Dental Healthcare",
+      "locationsAndBranches": "Single clinic recently expanded with a new third hygiene chair",
+      "headcountAndKeyRoles": [
+        { "name": "Nadia Osei", "role": "Practice Manager", "authority": "Collaborative peer running clinic operations" },
+        { "name": "Clinic Director", "role": "Principal owner", "authority": "Sponsor planning cosmetic expansion next quarter" }
+      ],
+      "existingToolsAndChannels": "Clinic phone desk, Instagram direct messages, clinic WhatsApp account",
+      "enquiryVolumeAndHours": "Heavy late night WhatsApp and Instagram backlogs greet morning reception staff daily",
+      "commercialBaseline": "Strategic aspiration to expand higher margin cosmetic consultations next quarter without increasing reception headcount",
+      "publicTriggers": "Added third hygiene chair; replied to outbound email on missed patient chats",
+      "hiddenOperationalPains": "Immediate affliction is morning reception burnout; bigger aspiration is scaling cosmetic growth safely on existing staff",
+      "voiceAndAccentProfile": "Warm, articulate, collaborative British peer tone; disengages from robotic slide scripts",
+      "anaCallIntegrationHints": { "recommendedVoiceArchetype": "ARCH-TIME-POOR-OPS", "callDirection": "outbound", "backgroundAmbientHint": "quiet_clinic_desk", "preferredSlotCurrency": "GBP" }
+    },
+    {
+      "mockCompanyRef": "MC-MERIDIAN-CLINICS",
+      "linkedScenarioIds": ["VT-C04-L4-QUALIFY"],
+      "companyName": "Meridian Clinic Group",
+      "sector": "Multi Site Healthcare",
+      "locationsAndBranches": "Six regional private clinics",
+      "headcountAndKeyRoles": [
+        { "name": "Leo Mensah", "role": "Marketing Coordinator", "authority": "Friendly enthusiastic contact with zero budget authority" },
+        { "name": "Clinical Director", "role": "Executive decision maker", "authority": "Never briefed on project; holds budget authority" }
+      ],
+      "existingToolsAndChannels": "Clinic marketing inbox, regional ad campaigns, uncoordinated front desk enquiry routing",
+      "enquiryVolumeAndHours": "Multi clinic inbound marketing leads flowing across six locations",
+      "commercialBaseline": "No allocated budget confirmed; full six clinic proposal risks wasting engineering time if sent blind",
+      "publicTriggers": "Two upbeat discovery chats completed; Leo asks for a full six clinic proposal to forward next quarter",
+      "hiddenOperationalPains": "Leo has never raised this project internally and worries about appearing pushy to the Clinical Director",
+      "voiceAndAccentProfile": "Upbeat, eager to please, slightly evasive when asked direct questions about director access or budget",
+      "anaCallIntegrationHints": { "recommendedVoiceArchetype": "ARCH-TIME-POOR-OPS", "callDirection": "outbound", "backgroundAmbientHint": "open_plan_marketing_office", "preferredSlotCurrency": "GBP" }
+    },
+    {
+      "mockCompanyRef": "MC-SWIFTROUTE-FREIGHT",
+      "linkedScenarioIds": ["VT-C05-L1-UNSPOKEN"],
+      "companyName": "SwiftRoute Freight Services",
+      "sector": "Freight and Dispatch Logistics",
+      "locationsAndBranches": "Central dispatch hub serving named corporate freight accounts",
+      "headcountAndKeyRoles": [
+        { "name": "Ibrahim Musa", "role": "Dispatch Manager", "authority": "Operational owner protecting night shift and key clients" },
+        { "name": "Night shift floor supervisors", "role": "Shift operations staff", "authority": "Anxious about learning new digital inbox software" }
+      ],
+      "existingToolsAndChannels": "Dispatch telephones, email order desk, personal contact lines for corporate clients",
+      "enquiryVolumeAndHours": "Twenty four hour freight dispatch traffic peaking during overnight changeovers",
+      "commercialBaseline": "Evaluating shared inbox proposal; corporate account retention carries high contract value",
+      "publicTriggers": "Ibrahim smiled politely throughout proposal walkthrough and raised zero explicit objections",
+      "hiddenOperationalPains": "Two unspoken blockers: night shift staff fear software disruption, and named corporate accounts dislike robotic hold replies",
+      "voiceAndAccentProfile": "Courteous, calm, polite avoidance initially; warm and candid once invited safely to share concerns",
+      "anaCallIntegrationHints": { "recommendedVoiceArchetype": "ARCH-TIME-POOR-OPS", "callDirection": "outbound", "backgroundAmbientHint": "muted_dispatch_office", "preferredSlotCurrency": "GBP" }
+    },
+    {
+      "mockCompanyRef": "MC-FRESHBASKET-CATERING",
+      "linkedScenarioIds": ["VT-C05-L3-FOLLOWUP"],
+      "companyName": "FreshBasket Catering Ltd",
+      "sector": "Corporate Catering and Hospitality",
+      "locationsAndBranches": "Central commercial kitchen and ten seat supervisory desk",
+      "headcountAndKeyRoles": [
+        { "name": "Samuel Osei", "role": "Operations Lead", "authority": "Commercial and rollout decision contact" },
+        { "name": "Catering supervisors", "role": "Evening kitchen shift leads", "authority": "Concerned about evening training disruption" }
+      ],
+      "existingToolsAndChannels": "Telephone order line, email catering requests, existing ERP system requiring optional integration",
+      "enquiryVolumeAndHours": "Heavy weekday corporate event and kitchen prep traffic stretching into evening shifts",
+      "commercialBaseline": "Ten seat rollout scoped; custom ERP integration explicitly quoted on Day 0 as a separate optional fee",
+      "publicTriggers": "Two weeks of radio silence following written Day 0 recap email",
+      "hiddenOperationalPains": "Samuel skimmed past ERP detail and tests whether silence unlocks a waiver; true hesitation is evening supervisor training time",
+      "voiceAndAccentProfile": "Friendly, breezy, mildly probing cadence testing commercial boundaries without aggression",
+      "anaCallIntegrationHints": { "recommendedVoiceArchetype": "ARCH-TRAINED-PROCUREMENT", "callDirection": "outbound", "backgroundAmbientHint": "quiet_office", "preferredSlotCurrency": "GBP" }
+    },
+    {
+      "mockCompanyRef": "MC-CRESTVIEW-LOGISTICS",
+      "linkedScenarioIds": ["VT-C05-L4-MOMENTUM"],
+      "companyName": "Crestview Logistics Ltd",
+      "sector": "Regional Supply Chain and Transport",
+      "locationsAndBranches": "Regional warehouse and transport operations headquarters",
+      "headcountAndKeyRoles": [
+        { "name": "Kemi Adesina", "role": "Operations Manager", "authority": "Champion preparing Wednesday's board pack" },
+        { "name": "Executive Board", "role": "Company directors", "authority": "Final approval committee leaning toward incumbent if packs feel heavy" }
+      ],
+      "existingToolsAndChannels": "Warehouse phones, personal staff handsets used during shift handovers, incumbent legacy supplier",
+      "enquiryVolumeAndHours": "Multi shift transport desk enquiries creating data handoff exposure",
+      "commercialBaseline": "Board decision pending Wednesday pack review; Tuesday 10 minute sanity check achievable with concise two page brief",
+      "publicTriggers": "Inbound request demanding full security docs, specs, and spreadsheets before Friday deadline",
+      "hiddenOperationalPains": "Single decisive board fear is customer data leaking across personal staff phones during shift handovers",
+      "voiceAndAccentProfile": "Helpful, brisk, mildly rushed executive tone; values concise summaries over dense attachments",
+      "anaCallIntegrationHints": { "recommendedVoiceArchetype": "ARCH-TIME-POOR-OPS", "callDirection": "inbound", "backgroundAmbientHint": "quiet_office", "preferredSlotCurrency": "GBP" }
+    },
+    {
+      "mockCompanyRef": "MC-SUMMIT-EYE",
+      "linkedScenarioIds": ["VT-C05-L5-RECOVERY"],
+      "companyName": "Summit Eye Clinic",
+      "sector": "Private Ophthalmic Healthcare",
+      "locationsAndBranches": "Single specialist eye clinic expanding to two optometrist diaries",
+      "headcountAndKeyRoles": [
+        { "name": "Dr Helen Duru", "role": "Owner and Lead Optometrist", "authority": "Sole decision maker" },
+        { "name": "Second Optometrist", "role": "New hire joining in March", "authority": "Diary ramping up" }
+      ],
+      "existingToolsAndChannels": "Front desk telephone line, appointment booking inbox, manual diary callbacks",
+      "enquiryVolumeAndHours": "Appointment enquiries spanning two clinician schedules with rising booking demand",
+      "commercialBaseline": "Full suite quote delivered in January; hesitates paying full dual clinic cost before second optometrist diary fills",
+      "publicTriggers": "Silent seven weeks since January pricing; publicly hired second optometrist in March",
+      "hiddenOperationalPains": "Still wants fewer missed bookings across both schedules; needs phased ramp up pricing logic rather than discounting",
+      "voiceAndAccentProfile": "Decisive, candid, slightly guarded British clinic owner tone; respects calm backbone and hates grovelling",
+      "anaCallIntegrationHints": { "recommendedVoiceArchetype": "ARCH-SCEPTICAL-EXEC", "callDirection": "outbound", "backgroundAmbientHint": "quiet_clinic_office", "preferredSlotCurrency": "GBP" }
+    },
+    {
+      "mockCompanyRef": "MC-HARBOURSIDE-DENTAL",
+      "linkedScenarioIds": ["VT-C06-L1-VALUE"],
+      "companyName": "Harbourside Dental Group",
+      "sector": "Multi Branch Dental Healthcare",
+      "locationsAndBranches": "Three coastal private dental branches, United Kingdom",
+      "headcountAndKeyRoles": [
+        { "name": "Dr Hannah Osei", "role": "Regional Director", "authority": "Commercially sharp clinical sponsor" },
+        { "name": "Front desk managers", "role": "Branch reception leads", "authority": "Previously verified weekly missed enquiry volumes" }
+      ],
+      "existingToolsAndChannels": "Branch telephones, scattered WhatsApp replies, practice management diary",
+      "enquiryVolumeAndHours": "Thirty to forty missed calls and late WhatsApp replies weekly, spiking Mondays and late afternoons",
+      "commercialBaseline": "Routine dental treatments average £180; hygiene and restorative plans sit substantially higher",
+      "publicTriggers": "Ten minute executive follow up after front desk discovery verified missed enquiry baseline",
+      "hiddenOperationalPains": "Fears receptionists across all three branches will push back against learning a disruptive tool simultaneously",
+      "voiceAndAccentProfile": "Direct, commercially sharp clinical director cadence; intolerant of buzzwords and unvalidated ROI spreadsheets",
+      "anaCallIntegrationHints": { "recommendedVoiceArchetype": "ARCH-SCEPTICAL-EXEC", "callDirection": "outbound", "backgroundAmbientHint": "quiet_clinic_office", "preferredSlotCurrency": "GBP" }
+    },
+    {
+      "mockCompanyRef": "MC-NORTHBRIDGE-DENTAL",
+      "linkedScenarioIds": ["VT-C06-L5-CLOSE"],
+      "companyName": "Northbridge Dental Care Ltd",
+      "sector": "Private Dental Healthcare",
+      "locationsAndBranches": "Two private dental branches under legal entity Northbridge Dental Care Ltd",
+      "headcountAndKeyRoles": [
+        { "name": "Dr Claire Bennett", "role": "Managing Partner", "authority": "Primary signatory and commercial buyer" },
+        { "name": "Simon Hall", "role": "Co Signatory Partner", "authority": "Required second signature before invoice release" }
+      ],
+      "existingToolsAndChannels": "Agreed Recommended tier rollout across both branches; quarterly invoicing requiring PO number",
+      "enquiryVolumeAndHours": "Daytime clinic phone and messaging traffic preparing for next month launch",
+      "commercialBaseline": "Commercial terms agreed for virtual kickoff first of next month, billed quarterly under PO control",
+      "publicTriggers": "Paperwork ready to route; quiet pre signature hesitation emerged before release",
+      "hiddenOperationalPains": "Fears overwhelming front desk staff on opening Monday; resolved cleanly by a single team rehearsal the prior week",
+      "voiceAndAccentProfile": "Warm, cooperative, mildly risk averse British owner voice seeking calm reassurance rather than pressure",
+      "anaCallIntegrationHints": { "recommendedVoiceArchetype": "ARCH-FRUSTRATED-CUSTOMER", "callDirection": "outbound", "backgroundAmbientHint": "quiet_clinic_office", "preferredSlotCurrency": "GBP" }
+    },
+    {
+      "mockCompanyRef": "MC-CLEARVIEW-HEALTH",
+      "linkedScenarioIds": ["VT-C07-L5-ACCOUNT"],
+      "companyName": "Clearview Healthcare Group",
+      "sector": "Multi Site Private Healthcare",
+      "locationsAndBranches": "Three outpatient clinic branches, six months post ANASORT launch",
+      "headcountAndKeyRoles": [
+        { "name": "Dr Priya Patel", "role": "Clinic Director", "authority": "Primary account executive sponsor" },
+        { "name": "Head Nurse", "role": "Clinical workflow lead", "authority": "Needed stakeholder for automated voice recall critique" },
+        { "name": "Senior Receptionist", "role": "Admin team lead", "authority": "Spends two mornings weekly dialling Tuesday recall reminders" }
+      ],
+      "existingToolsAndChannels": "Live ANASORT unified inbox across three sites; manual Tuesday telephone recall queue",
+      "enquiryVolumeAndHours": "Strong core response times overall; weekly Tuesday recall burst consumes two receptionist mornings",
+      "commercialBaseline": "Existing six month customer; expansion potential in automated voice recalls only after trust recovery",
+      "publicTriggers": "Routine six month quarterly business review check in",
+      "hiddenOperationalPains": "Branch 2 logged slower ticket escalation on missed audio messages last week with no visible owner",
+      "voiceAndAccentProfile": "Reasonable, normally warm British clinic director carrying quiet frustration about accountability until owned",
+      "anaCallIntegrationHints": { "recommendedVoiceArchetype": "ARCH-FRUSTRATED-CUSTOMER", "callDirection": "outbound", "backgroundAmbientHint": "quiet_clinic_office", "preferredSlotCurrency": "GBP" }
+    },
+    {
+      "mockCompanyRef": "MC-MERIDIAN-ADVISORY",
+      "linkedScenarioIds": ["VT-C08-L2-PARTNER"],
+      "companyName": "Meridian Dental Advisory",
+      "sector": "Healthcare Business Advisory and Referral Partner",
+      "locationsAndBranches": "Boutique advisory partnership serving private clinics including four year client Cedar Clinic",
+      "headcountAndKeyRoles": [
+        { "name": "Graham Reid", "role": "Managing Director", "authority": "Referral partner lead protecting advisory team trust" },
+        { "name": "Advisory Team", "role": "Clinic consultants", "authority": "Ongoing client stewards worried about channel conflict" }
+      ],
+      "existingToolsAndChannels": "Partner referral register, inbound website form desk (Tuesday Cedar Clinic form, zero quote sent), LinkedIn outreach",
+      "enquiryVolumeAndHours": "Selective high trust referral introductions across multi year advisory portfolio",
+      "commercialBaseline": "High value ongoing partnership channel; requires transparent deal registration and joint discovery",
+      "publicTriggers": "Graham spotted ANASORT rep engaging Cedar Clinic on LinkedIn and rang inbound to challenge overlap",
+      "hiddenOperationalPains": "Core worry is looking careless to advisers and losing referral protection; relaxes swiftly under honesty and outreach pause",
+      "voiceAndAccentProfile": "Candid, firm, initially sharp British peer tone that warms rapidly once transparency and partnership respect land",
+      "anaCallIntegrationHints": { "recommendedVoiceArchetype": "ARCH-PROTECTIVE-PARTNER", "callDirection": "inbound", "backgroundAmbientHint": "quiet_advisory_office", "preferredSlotCurrency": "GBP" }
+    },
+    {
+      "mockCompanyRef": "MC-OAKFIELD-AESTHETICS",
+      "linkedScenarioIds": ["VT-ST-MKT-INBOUND"],
+      "companyName": "Oakfield Aesthetics Clinic",
+      "sector": "Private Aesthetics and Dermatology",
+      "locationsAndBranches": "One boutique clinic with two treatment suites and busy reception desk",
+      "headcountAndKeyRoles": [
+        { "name": "Nadia Hussain", "role": "Practice Manager", "authority": "Budget protector and operational buyer" },
+        { "name": "Two receptionists", "role": "Front desk coordinators", "authority": "Catch under twenty percent of missed calls during treatment peaks" }
+      ],
+      "existingToolsAndChannels": "WhatsApp Business, Instagram direct messages, reception telephone line",
+      "enquiryVolumeAndHours": "Heavy afternoon treatment peaks with simultaneous messaging and phone demand",
+      "commercialBaseline": "Burned by prior marketing agency promising guaranteed bookings last quarter; sensitive to hype claims",
+      "publicTriggers": "Clicked LinkedIn paid advert claiming teams cut missed booking calls in half in thirty days",
+      "hiddenOperationalPains": "Phone calls represent only part of the leak; multi channel WhatsApp and Instagram routing matters far more than phone stats alone",
+      "voiceAndAccentProfile": "Brisk, sceptical British practice manager tone; loosens quickly under honest conditional benchmarks",
+      "anaCallIntegrationHints": { "recommendedVoiceArchetype": "ARCH-TIME-POOR-OPS", "callDirection": "inbound", "backgroundAmbientHint": "soft_clinic_desk", "preferredSlotCurrency": "GBP" }
+    },
+    {
+      "mockCompanyRef": "MC-KESTREL-SERVICES",
+      "linkedScenarioIds": ["VT-ST-MKT-OUTBOUND"],
+      "companyName": "Kestrel Home Services",
+      "sector": "Regional Heating and Electrical Contracting",
+      "locationsAndBranches": "Regional dispatch depot covering residential boiler and electrical jobs",
+      "headcountAndKeyRoles": [
+        { "name": "Tom Gallagher", "role": "Commercial Director", "authority": "Senior commercial reviewer planning winter demand" },
+        { "name": "Rachel", "role": "Head of Customer Operations", "authority": "Runs afternoon dispatch desk; mandatory participant in any review" }
+      ],
+      "existingToolsAndChannels": "Dispatch phone line, website quote forms, webinar and email content downloads",
+      "enquiryVolumeAndHours": "Winter peak surges lose roughly thirty five percent of boiler service enquiries arriving after 4pm",
+      "commercialBaseline": "Seasonal winter revenue protection prior to engineer capacity ramping up",
+      "publicTriggers": "Downloaded peak season missed enquiry checklist after webinar and clicked speed to lead email link",
+      "hiddenOperationalPains": "Dislikes aggressive cold calls triggered by content downloads; refuses assessing operational tools without Rachel",
+      "voiceAndAccentProfile": "Dry, candid, grounded British commercial director tone; respects peer insight without sales fluff",
+      "anaCallIntegrationHints": { "recommendedVoiceArchetype": "ARCH-SCEPTICAL-EXEC", "callDirection": "outbound", "backgroundAmbientHint": "quiet_depot_office", "preferredSlotCurrency": "GBP" }
+    },
+    {
+      "mockCompanyRef": "MC-ALDERWOOD-VETS",
+      "linkedScenarioIds": ["VT-ST-CR-INBOUND"],
+      "companyName": "Alderwood Veterinary Practice",
+      "sector": "Private Veterinary Healthcare",
+      "locationsAndBranches": "One busy companion animal practice, loyal fourteen month ANASORT customer",
+      "headcountAndKeyRoles": [
+        { "name": "David Okonkwo", "role": "Practice Owner", "authority": "Account owner calling urgently about disruption and invoice" },
+        { "name": "Fiona", "role": "Finance Partner", "authority": "Needs written invoice check and credit timeline by Friday noon" },
+        { "name": "Head Receptionist", "role": "Daily front desk lead", "authority": "Relies strongly on core ANASORT platform" }
+      ],
+      "existingToolsAndChannels": "ANASORT live phone routing, customer billing ledger, veterinary reception desk",
+      "enquiryVolumeAndHours": "Urgent pet owner callbacks between 8am and 11am dropped following yesterday evening's routing update",
+      "commercialBaseline": "Existing recurring customer; suspected duplicate £180 add on invoice charge awaiting safe verification and finance audit",
+      "publicTriggers": "Urgent angry inbound call reporting both three hour morning outage and £180 duplicate charge",
+      "hiddenOperationalPains": "Values the core product deeply and does not truly want to leave; furious at feeling unowned until someone takes personal accountability",
+      "voiceAndAccentProfile": "Furious, clipped, stressed British voice at open; calms visibly when met with genuine apology, privacy safe verification, and fixed dates",
+      "anaCallIntegrationHints": { "recommendedVoiceArchetype": "ARCH-FRUSTRATED-CUSTOMER", "callDirection": "inbound", "backgroundAmbientHint": "busy_vet_reception", "preferredSlotCurrency": "GBP" }
+    },
+    {
+      "mockCompanyRef": "MC-WILLOW-PHYSIO",
+      "linkedScenarioIds": ["VT-ST-CR-OUTBOUND"],
+      "companyName": "Willow Court Physiotherapy",
+      "sector": "Private Allied Healthcare",
+      "locationsAndBranches": "One physiotherapy clinic preparing to open a second treatment room next quarter",
+      "headcountAndKeyRoles": [
+        { "name": "Sophie Brennan", "role": "Operations Coordinator", "authority": "Former customer contact and feedback source" }
+      ],
+      "existingToolsAndChannels": "Current interim telephone system, cancellation form CRM tag erroneously noting price",
+      "enquiryVolumeAndHours": "Moderate daytime clinic appointments expanding next quarter with second room launch",
+      "commercialBaseline": "Cancelled after four months; no pressure relationship check in protecting future win back goodwill",
+      "publicTriggers": "Three months post churn; CRM exit form shows price as only recorded note",
+      "hiddenOperationalPains": "Real reason for departure was rushed onboarding handover during a building move causing call tag confusion; price was merely quickest form checkbox",
+      "voiceAndAccentProfile": "Polite, slightly guarded expecting a discount pitch; warms gently when met with pure listening",
+      "anaCallIntegrationHints": { "recommendedVoiceArchetype": "ARCH-PROTECTIVE-PARTNER", "callDirection": "outbound", "backgroundAmbientHint": "calm_clinic_desk", "preferredSlotCurrency": "GBP" }
+    },
+    {
+      "mockCompanyRef": "MC-HARROW-LEGAL",
+      "linkedScenarioIds": ["VT-ST-SALES-INBOUND"],
+      "companyName": "Harrow Legal Chambers",
+      "sector": "Legal Services",
+      "locationsAndBranches": "One legal chambers office with twenty five staff practising conveyancing and family law",
+      "headcountAndKeyRoles": [
+        { "name": "Benji Adeyemi", "role": "Managing Partner", "authority": "Executive sponsor preparing Wednesday partner away day" },
+        { "name": "Partner Board", "role": "Governance stakeholders", "authority": "Must approve call recording confidentiality controls before launch" }
+      ],
+      "existingToolsAndChannels": "Reception telephone switchboard, legal intake emails, client confidentiality compliance policy",
+      "enquiryVolumeAndHours": "Three conveyancing enquiries lost monthly after 5:30pm at roughly £1,400 average fee (£4,200 monthly revenue at risk)",
+      "commercialBaseline": "Warm referral from non legal existing customer; partner away day next Wednesday driving option request, not hard Monday launch",
+      "publicTriggers": "Inbound referral call asking immediately for twenty five staff pricing and Monday go live",
+      "hiddenOperationalPains": "Confidentiality compliance must be reviewed before recording goes live; Monday urgency is purely self imposed preparation",
+      "voiceAndAccentProfile": "Warm, articulate, crisp legal partner cadence; gently tests commercial precision and compliance care",
+      "anaCallIntegrationHints": { "recommendedVoiceArchetype": "ARCH-TRAINED-PROCUREMENT", "callDirection": "inbound", "backgroundAmbientHint": "quiet_chambers_office", "preferredSlotCurrency": "GBP" }
+    },
+    {
+      "mockCompanyRef": "MC-GREENFIELD-PROPERTY",
+      "linkedScenarioIds": ["VT-ST-COMM-CLARITY"],
+      "companyName": "Greenfield Property Management",
+      "sector": "Residential Property Management",
+      "locationsAndBranches": "Regional property management office overseeing 420 residential units",
+      "headcountAndKeyRoles": [
+        { "name": "Claire Whitfield", "role": "Head of Operations", "authority": "Client operations lead running weekly Friday huddle" },
+        { "name": "Martin", "role": "Finance Lead", "authority": "Must be copied directly on final Monday 2pm CSV export" }
+      ],
+      "existingToolsAndChannels": "Live ANASORT tenant phone lines (unaffected), daily call logs (unaffected), monthly custom CSV export",
+      "enquiryVolumeAndHours": "Continuous residential tenant call volume across 420 flats",
+      "commercialBaseline": "Active managed account; trust hinges on plain English proactive communication when reporting schedules slip",
+      "publicTriggers": "Address field mismatch discovered during quality check delays Thursday export until Monday 2pm",
+      "hiddenOperationalPains": "Zero patience for waffle or IT jargon; only requires three headline tenant call figures before Friday morning's operations huddle",
+      "voiceAndAccentProfile": "Efficient, practical British operations manager tone; values headline first honesty and clear timestamps",
+      "anaCallIntegrationHints": { "recommendedVoiceArchetype": "ARCH-TIME-POOR-OPS", "callDirection": "outbound", "backgroundAmbientHint": "quiet_property_office", "preferredSlotCurrency": "GBP" }
+    }
+  ]
+}

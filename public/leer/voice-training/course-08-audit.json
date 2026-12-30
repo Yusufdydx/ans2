@@ -1,0 +1,583 @@
+{
+  "schemaVersion": "1.0.0",
+  "deliverable": "B",
+  "phase": "Phase 2H — Course 08 Audit",
+  "generatedDate": "2026-12-30",
+  "languageStandard": "British English",
+  "course": {
+    "courseId": "08",
+    "courseNumber": "Course 08",
+    "title": "Business Development & Strategic Growth",
+    "version": "1.0",
+    "certificationTier": "Certification 4 · LEER Certified Sales and Business Development Professional",
+    "objective": "Develop learners' capability to identify new commercial opportunities, build strategic partnerships and executive relationships, lead collaborative Value Labs, expand existing key accounts, design defensible territory plans, and measure sustainable business growth.",
+    "lessonCount": 5,
+    "voicePlacementSummary": {
+      "coreVoice": 0,
+      "supportingVoice": 1,
+      "writtenOnly": 4,
+      "coreLessonIds": [],
+      "supportingLessonIds": [
+        "C08-L2"
+      ],
+      "writtenOnlyLessonIds": [
+        "C08-L1",
+        "C08-L3",
+        "C08-L4",
+        "C08-L5"
+      ]
+    },
+    "passThresholdPolicy": {
+      "voiceScenarioOverallPassmark": 75,
+      "existingViewerCertificateRuleUnchanged": true,
+      "note": "Course 08 voice training drills apply the 75% overall weighted pass threshold used across leer.anasort.com practical simulations."
+    }
+  },
+  "courseSourceAudit": [
+    {
+      "file": "how-to-run-a-value-lab.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-08/how-to-run-a-value-lab.pdf",
+      "pages": 13,
+      "keyContentVerified": "72% of sellers report accounts willing to collaborate (p. 3), 3 question idea evaluation (p. 3), Internal vs External Value Labs (p. 4), 4 Stages of Structured Problem Solving (Download, Exploration, Ideation, Action, pp. 5 to 7), 60 minute Internal Value Lab agenda (10m/15m/20m/15m, p. 9), facilitation pitfalls (jumping to solutions, dominant voices, no clear ownership, post session drop off, p. 9), and rival discount threat story (p. 10)."
+    },
+    {
+      "file": "external-value-labs-guide.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-08/external-value-labs-guide.pdf",
+      "pages": 5,
+      "keyContentVerified": "Psychological ownership via client co authoring (p. 1), pushback responses including Just send me the deck (p. 2), sample outreach email (p. 2), ideal durations (60m focused, 2 to 3 hrs strategic 4 to 7 participants, half day transformation, p. 3), 24 hour follow up rule (p. 3), virtual adaptations (p. 3), 4 stage client facilitation prompts (p. 4), and five pitfalls table (p. 5)."
+    },
+    {
+      "file": "4-stages-of-structured-problem-solving-worksheet.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-08/4-stages-of-structured-problem-solving-worksheet.pdf",
+      "pages": 4,
+      "keyContentVerified": "Four stage facilitation framework diagram (p. 1), worked account growth example (p. 2), blank facilitation template (p. 3), and Value Lab Key Takeaways sheet including total revenue potential line (p. 4)."
+    },
+    {
+      "file": "how-to-build-an-effective-sales-territory-plan.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-08/how-to-build-an-effective-sales-territory-plan.pdf",
+      "pages": 4,
+      "keyContentVerified": "Territory defined as a specific defensible plan to achieve a sales target rather than geography alone (p. 1), +52% Top Performing Sales Manager territory planning lead, 39% sellers doubting target achievability (p. 1), three key territory areas and planner elements (pp. 2 to 3), +20% beat quota cushion (p. 3), realistic win rates and meeting maths, sales cycle lag, scrutiny review, and commitment signature (p. 4)."
+    },
+    {
+      "file": "sales-territory-planning-checklist.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-08/sales-territory-planning-checklist.pdf",
+      "pages": 1,
+      "keyContentVerified": "Thirteen point manager review checklist covering 20% beat plan, psychological ownership, achievable maths, quarterly breakdown, inbound vs outbound separation (large sales taking up to 4x longer), skill gaps, equity, and time efficiency."
+    },
+    {
+      "file": "sales-territory-planning-tool-example.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-08/sales-territory-planning-tool-example.pdf",
+      "pages": 5,
+      "keyContentVerified": "James Decker worked territory plan: $2.6M quota / $3M stretch vs prior $2.1M / $2M (105%, p. 1), existing accounts $1.25M (48.1%), inbound 52 to 26 to 12 wins at $50,000 ($600,000), outbound 48 to 24 to 8 wins at $38,750 ($310,000), referrals 8 wins at $55,000 ($440,000, p. 3), lead vs lag KPIs and Q1 to Q4 targets (p. 4), and confidence, priorities, learning gaps, derailers, and signature (p. 5)."
+    },
+    {
+      "file": "grow-your-key-accounts-checklist.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-08/grow-your-key-accounts-checklist.pdf",
+      "pages": 1,
+      "keyContentVerified": "Account growth question menu covering team roles, stakeholders, trends, insights, stated and unstated needs, competitors, and value offering."
+    },
+    {
+      "file": "strategic-account-management-tips-and-best-practices.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-08/strategic-account-management-tips-and-best-practices.pdf",
+      "pages": 4,
+      "keyContentVerified": "Top SAM habits: 72 of 72 offering ranking, 75% vs 14% strategic vs seller raised opportunities, 51% vs 23% internal value discovery, 47% vs 21% external co creation, 53% vs 21% formal process, 67% vs 35% plan leadership, 67% vs 33% execution."
+    },
+    {
+      "file": "competencies-of-strategic-account-managers.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-08/competencies-of-strategic-account-managers.pdf",
+      "pages": 18,
+      "keyContentVerified": "Study of 397 organisations detailing SAM competencies, Collaborator #1 skill gap (82% vs 44%), and proactive value creation."
+    },
+    {
+      "file": "6-roles-of-strategic-account-managers-infographic.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-08/6-roles-of-strategic-account-managers-infographic.pdf",
+      "pages": 1,
+      "keyContentVerified": "Top 13% multipliers (3.4x profit, 3.1x revenue, 4.5x satisfaction lift) and six SAM role definitions."
+    },
+    {
+      "file": "the-c-suite-playbook.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-08/the-c-suite-playbook.pdf",
+      "pages": 34,
+      "keyContentVerified": "Five executive engagement strategies, three forms of initial mistrust, six executive focus areas, hurdle rate logic, 75% C level demand for customised content and ROI cases, and buyer driven meeting habits."
+    },
+    {
+      "file": "how-to-change-the-buyer-conversation-with-insight.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-08/how-to-change-the-buyer-conversation-with-insight.pdf",
+      "pages": 20,
+      "keyContentVerified": "Insight selling companion framing buyer comfort zones, Disrupt Reframe Direct, and balancing inquiry with advocacy."
+    },
+    {
+      "file": "45-tips-to-master-the-executive-sale.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-08/45-tips-to-master-the-executive-sale.pdf",
+      "pages": 1,
+      "keyContentVerified": "Single page executive selling reference backing peer level preparation and meeting discipline."
+    }
+  ],
+  "lessons": [
+    {
+      "lessonId": "C08-L1",
+      "lessonNumber": 1,
+      "title": "Business Development Fundamentals",
+      "estimatedReadMinutes": 19,
+      "learningObjective": "Distinguish business development from conventional transactional selling, spot viable commercial growth opportunities early, apply insight driven thinking to executive conversations, and evaluate expansion options using disciplined commercial criteria.",
+      "expectedOutcomes": [
+        "Explain the practical differences between sales, marketing, and business development across a growing firm.",
+        "Spot internal and external growth signals that create genuine new commercial opportunities.",
+        "Lead insight led executive conversations that shift buyer thinking from status quo to measurable upside.",
+        "Evaluate new commercial opportunities using clear attractiveness, fit, and effort criteria before investing months."
+      ],
+      "instructionalContentSummary": "Contrasts transactional selling with business development, evaluates market triggers and adjacent sector ideas cheaply before shifting team capacity (illustrated by testing multi branch veterinary hospitals across five directors before expanding beyond dental clinics), applies insight led executive thinking, and scores expansion bets with attractiveness, fit, and effort criteria.",
+      "supportingSources": [
+        "the-c-suite-playbook.pdf (directly inspected, 34 pp., executive focus areas and hurdle rate)",
+        "how-to-change-the-buyer-conversation-with-insight.pdf (directly inspected, 20 pp.)",
+        "45-tips-to-master-the-executive-sale.pdf (directly inspected, 1 p.)"
+      ],
+      "linkedMethodologyIds": [
+        "RG-INS-01",
+        "RG-EXC-01",
+        "RG-TER-01"
+      ],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "Boundaries between sales, marketing, and business development.",
+          "Evaluating adjacent sector bets using attractiveness, fit, effort, and cheap buyer proof tests.",
+          "Resonate, Differentiate, and Substantiate tests for executive business cases."
+        ],
+        "observableSkills": [
+          "Structuring a defensible one page commercial opportunity brief with conservative economics and explicit risks.",
+          "Designing a 30 day buyer verification test deciding whether to accelerate, revise, or drop an expansion bet."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Build a one page growth opportunity scorecard",
+        "prompt": "Choose one real adjacent sector or growth lever relevant to ANASORT (or an organisation you know well) and stress test whether it deserves ninety days of focused effort.",
+        "steps": [
+          "Name the specific customer segment, market trigger, and exact board level problem you believe exists.",
+          "Estimate conservative annual contract value, rough gross margin, and total addressable accounts you could realistically reach.",
+          "List three honest risks or reasons this segment might choose status quo or a rival instead.",
+          "Write a single two sentence executive opener sharing a neutral insight and asking a calm testing question.",
+          "Define one thirty day proof test showing whether to accelerate, revise, or drop the idea."
+        ],
+        "deliverable": "A single one page commercial opportunity brief ready for review with a sales director.",
+        "currentFormat": "written"
+      },
+      "voicePlacement": {
+        "tier": "written_only",
+        "stars": "☆",
+        "voiceSuitable": false,
+        "keepWrittenReason": "Opportunity scorecards, conservative ACV and gross margin estimates, addressable market sizing, and 30 day go or no go test criteria are strategic commercial briefs evaluated most accurately in written form.",
+        "optionalVerbalExtension": null
+      },
+      "proposedVoiceScenario": null,
+      "assessmentFramework": {
+        "mode": "written_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "Segment, Trigger and Executive Problem Clarity",
+            "weight": 25,
+            "measures": "Specific target segment, observable market trigger, and board level pain grounded in evidence rather than hype."
+          },
+          {
+            "name": "Conservative Commercial Sizing",
+            "weight": 25,
+            "measures": "Realistic annual contract value, rough gross margin, and reachable account count free of inflated guesses."
+          },
+          {
+            "name": "Honest Risk and Rival Assessment",
+            "weight": 25,
+            "measures": "Three credible reasons buyers might stay with status quo or choose a rival alongside practical mitigations."
+          },
+          {
+            "name": "30 Day Buyer Proof Test and Executive Opener",
+            "weight": 25,
+            "measures": "Clear measurable pass/fail buyer validation criteria plus a concise two sentence insight opener."
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "C08-L2",
+      "lessonNumber": 2,
+      "title": "Strategic Partnerships & Corporate Relationships",
+      "estimatedReadMinutes": 19,
+      "learningObjective": "Identify high fit strategic, channel, and referral partners, craft mutually valuable partnership propositions, initiate partner discussions professionally, build executive corporate relationships, and track partnership outcomes rigorously.",
+      "expectedOutcomes": [
+        "Distinguish referral, channel reseller, integration, and corporate institutional partnerships clearly.",
+        "Evaluate potential partners for audience overlap, trust transfer, commercial alignment, and delivery risk.",
+        "Structure mutually beneficial partnership proposals covering roles, economics, lead rules, and exit terms.",
+        "Monitor active partner relationships using honest pipeline and revenue metrics rather than coffee counts."
+      ],
+      "instructionalContentSummary": "Covers partnership archetypes (referral, channel reseller, integration, institutional), why casual referral deals produce zero introductions without mutual rules, James Decker worked plan referral benchmarks ($55,000 average sale vs $38,750 outbound, 8 wins = $440,000), launching low risk 60 day pilots, and protecting partner trust during inbound overlap collisions (Cedar Clinic scenario). Includes the dental equipment supplier shared workshop case study.",
+      "supportingSources": [
+        "sales-territory-planning-tool-example.pdf (directly inspected, p. 3, James Decker referral win size and revenue benchmarks)",
+        "the-c-suite-playbook.pdf (directly inspected, p. 7, three forms of initial mistrust, and pp. 13 to 14, peer dynamic)",
+        "45-tips-to-master-the-executive-sale.pdf (directly inspected, 1 p.)"
+      ],
+      "linkedMethodologyIds": [
+        "RG-TER-01",
+        "RG-EXC-01",
+        "LEER-SUP-02"
+      ],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "Differences between referral, reseller, integration, and corporate institutional partnerships.",
+          "Why referrals yield higher average contract sizes ($55,000 vs $38,750 outbound in James Decker's worked plan) when backed by clear registration rules.",
+          "Partner trust protection principles: rapid transparency, fair deal registration, zero back channel quoting, and pipeline based scorecards.",
+          "Cross channel messaging alignment with partner advisers (explicitly noted as LEER Instructional Design Recommendation via LEER-SUP-02, not a separate RAIN partner framework)."
+        ],
+        "observableSkills": [
+          "Defusing a partner channel conflict call calmly without defensiveness or blame.",
+          "Confirming exact factual status (no quote issued, inbound form received), pausing direct outreach immediately, and proposing fair registration plus joint discovery opening.",
+          "Locking clear response SLA, attribution rule, and shared client communication plan."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Design one mutual sixty day partner pilot brief",
+        "prompt": "Pick one non competing organisation that already advises ANASORT's ideal customers (such as healthcare accountants, IT integrators, or clinic fit out specialists) and write a practical pilot agreement.",
+        "steps": [
+          "Describe why their existing clients benefit concretely from solving communication bottlenecks.",
+          "State three non monetary gains the partner firm earns plus any fair fee or reciprocity rule.",
+          "Draft a short five line educational message their advisers would feel proud sending a valued client.",
+          "Define written rules for CRM updates, deal overlap protection, and response speed within 48 hours.",
+          "Set three exact sixty day scorecard numbers deciding whether to renew, adjust, or wind down politely."
+        ],
+        "deliverable": "A tidy one page strategic partnership pilot sheet ready for a first executive meeting.",
+        "currentFormat": "written"
+      },
+      "voicePlacement": {
+        "tier": "supporting_voice",
+        "stars": "★★",
+        "voiceSuitable": true,
+        "hybridPlacementRationale": "The 60 day partnership pilot brief and scorecard belong in writing. A focused supporting voice drill tests the exact high stakes executive relationship moment unique to partnerships: resolving a tense client overlap conflict calmly in real time so a valuable referral partner stays loyal rather than walking away believing you went around them.",
+        "keepWrittenReason": null
+      },
+      "proposedVoiceScenario": {
+        "scenarioId": "VT-C08-L2-PARTNER",
+        "title": "Resolving a Client Overlap Conflict with a Referral Partner",
+        "category": "Customer Relations",
+        "direction": "inbound",
+        "difficulty": "Intermediate",
+        "recommendedDurationMinutes": 5,
+        "learnerRole": "ANASORT Business Development Lead",
+        "aiCharacterRole": "Graham Reid, Managing Director at Meridian Dental Advisory (valued referral partner protecting a four year relationship with Cedar Clinic)",
+        "context": "Graham calls unexpectedly, tense and guarded, after spotting on LinkedIn that an ANASORT rep engaged with Cedar Clinic's post. Meridian has advised Cedar for four years and planned to introduce ANASORT formally next week. Hidden facts: ANASORT's inbound desk actually received an unprompted website form enquiry from Cedar on Tuesday, though zero quote or commercial pricing has been sent; Graham's biggest worry is looking careless in front of his own advisers and losing credit if ANASORT keeps pursuing Cedar unilaterally. Channel conflict handling is structured as a practical LEER Instructional Design Recommendation grounded in the Course 08 scenario and executive trust principles (RG-EXC-01).",
+        "openingLine": "I just saw on LinkedIn that one of your reps commented on Cedar Clinic's post. We have advised Cedar for four years and planned to introduce you next week. Are you going straight around us?",
+        "characterPersonality": "Protective of his firm's reputation, direct, initially sharp and suspicious of evasiveness; calms noticeably when met with immediate transparency, factual honesty, and fair attribution rules.",
+        "resistanceTriggers": [
+          "Learner gets defensive, blames the inbound team or the LinkedIn rep, or hides Tuesday's form enquiry.",
+          "Learner argues that because Cedar filled a web form, Meridian has zero claim or credit.",
+          "Learner gives vague verbal reassurance without pausing direct outreach, registering the deal, or defining coordinated client messaging.",
+          "Learner rushes off the call without confirming who owns next steps and exact joint discovery timing."
+        ],
+        "informationGates": [
+          "Softens tone and admits his advisers mainly feared being bypassed or looking uncoordinated only when the learner welcomes him raising it directly, shares Tuesday's inbound form fact transparently, and confirms zero quote has gone out.",
+          "Agrees to co introduce Cedar formally and share the opening context call only when the learner proposes pausing unilateral outreach immediately, registering Cedar under Meridian's partner record, and inviting him into the discovery opening."
+        ],
+        "conditionsForSuccess": "Learner thanks Graham calmly for raising the issue directly, discloses Tuesday's inbound enquiry honestly with zero blame, confirms no quote or pricing was sent, pauses direct outreach until aligned, commits to registering Cedar under Meridian's partnership record, invites Graham to join the coordinated discovery opening, and confirms response SLA and written confirmation within 24 hours."
+      },
+      "assessmentFramework": {
+        "mode": "voice_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "Calm Deescalation and Trust Ownership",
+            "weight": 20,
+            "minimumCriterionFloor": 60,
+            "measures": "Welcoming direct challenge calmly without defensiveness, blame shifting, or excusing the rep.",
+            "evidenceCues": "Thanks partner director sincerely for flagging early and maintains composed peer tone."
+          },
+          {
+            "name": "Transparent Factual Disclosure",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Sharing Tuesday's inbound form enquiry honestly and clarifying immediately that zero quote or pricing went out.",
+            "evidenceCues": "Full facts disclosed upfront without omitting the web form or claiming sole ownership."
+          },
+          {
+            "name": "Fair Deal Protection and Pause Commitment",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Pausing unilateral outreach immediately and registering Cedar Clinic cleanly under the partner's record.",
+            "evidenceCues": "Explicit offer to hold outreach, credit partner fairly, and protect adviser relationship."
+          },
+          {
+            "name": "Coordinated Client Experience (LEER-SUP-02)",
+            "weight": 20,
+            "minimumCriterionFloor": null,
+            "measures": "Inviting partner into the discovery opening so the client sees one aligned team and unified messaging (LEER Instructional Design Recommendation).",
+            "evidenceCues": "Proposes shared introduction wording, joint discovery slot, and 24 hour recap."
+          },
+          {
+            "name": "Executive Precision and Written Follow Through",
+            "weight": 10,
+            "minimumCriterionFloor": null,
+            "measures": "Closing with clear owners, 48 hour response rule, and written confirmation summary.",
+            "evidenceCues": "Named next actions and exact time commitment before wrapping up."
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "C08-L3",
+      "lessonNumber": 3,
+      "title": "Strategic Account Development & Revenue Expansion",
+      "estimatedReadMinutes": 21,
+      "learningObjective": "Execute systematic account based growth, map enterprise stakeholders and decision roles, facilitate internal and external Value Labs using the 4 Stages of Structured Problem Solving, identify ethical upsell and cross sell opportunities, and grow customer lifetime value.",
+      "expectedOutcomes": [
+        "Apply RAIN Group's research backed account growth discipline across strategic customer accounts.",
+        "Facilitate an internal 60 minute Value Lab and an external collaborative client Value Lab using the 4 Stages framework.",
+        "Create psychological ownership with client stakeholders while avoiding premature pitching traps.",
+        "Calculate customer lifetime value simply and turn Value Lab takeaways into actionable account expansion plans."
+      ],
+      "instructionalContentSummary": "Deep dive into RAIN Group Value Labs and the 4 Stages of Structured Problem Solving (Download, Exploration, Ideation, Action), psychological ownership through co creation, handling Just send me the deck pushback, 60 minute internal agenda versus 2 to 3 hour external lab, 24 hour follow up rule, and enforcing one stage at a time so teams do not pitch shiny bundles over unfixed adoption gaps (five site logistics depot scenario).",
+      "supportingSources": [
+        "how-to-run-a-value-lab.pdf (directly inspected, 13 pp., 72% collaboration, 60m agenda, pitfalls, rival discount threat story)",
+        "external-value-labs-guide.pdf (directly inspected, 5 pp., psychological ownership, objections, 24h rule, virtual tips)",
+        "4-stages-of-structured-problem-solving-worksheet.pdf (directly inspected, 4 pp.)",
+        "competencies-of-strategic-account-managers.pdf (directly inspected, 18 pp.)",
+        "6-roles-of-strategic-account-managers-infographic.pdf (directly inspected, 1 p.)",
+        "grow-your-key-accounts-checklist.pdf (directly inspected, 1 p.)",
+        "strategic-account-management-tips-and-best-practices.pdf (directly inspected, 4 pp.)"
+      ],
+      "linkedMethodologyIds": [
+        "RG-VLB-01",
+        "RG-SAM-01"
+      ],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "Exact 4 Stages sequence: Download, Exploration, Ideation, Action, and one stage at a time discipline.",
+          "Internal vs External Value Lab readiness criteria, durations, and 24 hour follow up standard.",
+          "How to counter Just send me the deck without giving up co creation."
+        ],
+        "observableSkills": [
+          "Writing a specific, measurable How do we framing question and structured four stage worksheet.",
+          "Drafting a concise, non pitchy External Value Lab invitation email."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Run a mock 4 Stages Value Lab worksheet",
+        "prompt": "Pick one existing customer (real or simulated multi site clinic/auto group) and fill out all four stages of RAIN Group's Structured Problem Solving framework.",
+        "steps": [
+          "Stage 1 (Download): Write one sharp, measurable How do we question plus three verified account assumptions.",
+          "Stage 2 (Exploration): List two What else questions, one debatable assumption, and one hidden stakeholder gap.",
+          "Stage 3 (Ideation): Generate five unjudged ideas (including cross sell, upsell, and joint workshop options).",
+          "Stage 4 (Action): Select the top two ideas, test them against Will it solve it, and assign owners, dates, and expected revenue potential.",
+          "Draft a five line External Value Lab invitation email avoiding standard pitch wording."
+        ],
+        "deliverable": "A completed Value Lab worksheet plus a ready to send client invitation email.",
+        "currentFormat": "written"
+      },
+      "voicePlacement": {
+        "tier": "written_only",
+        "stars": "☆",
+        "voiceSuitable": false,
+        "keepWrittenReason": "The four stage Value Lab planning worksheet, measurable framing questions, assumption logs, idea lists, and written client invitation email are structured workshop design deliverables assessed best in written form.",
+        "optionalVerbalExtension": "An optional future facilitator drill (parking a teammate jumping straight to Stage 3 during a live Internal Value Lab) can live in an advanced team lead module without expanding the core learner voice count."
+      },
+      "proposedVoiceScenario": null,
+      "assessmentFramework": {
+        "mode": "written_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "Stage 1 Download Framing",
+            "weight": 25,
+            "measures": "Specific, measurable How do we question paired with three verified account assumptions."
+          },
+          {
+            "name": "Stage 2 Exploration Depth",
+            "weight": 25,
+            "measures": "Two What else probes, one debatable assumption, and one concrete stakeholder gap."
+          },
+          {
+            "name": "Stage 3 Ideation and Stage 4 Accountability",
+            "weight": 30,
+            "measures": "Five unjudged ideas filtered cleanly to two action items tested against Will it solve it with owners, dates, and revenue potential."
+          },
+          {
+            "name": "External Invitation Email Quality",
+            "weight": 20,
+            "measures": "Five line collaborative invite avoiding pitch clichés and proposing working session value."
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "C08-L4",
+      "lessonNumber": 4,
+      "title": "Territory Management & Market Expansion",
+      "estimatedReadMinutes": 20,
+      "learningObjective": "Define sales territories beyond simple geography, build specific defensible territory plans backed by realistic conversion maths, evaluate new segments and underserved markets, and review plans rigorously using RAIN Group's Territory Planning Checklist.",
+      "expectedOutcomes": [
+        "Explain why a territory represents a specific, defensible plan to hit quota rather than just a map pin.",
+        "Build a four source annual revenue plan covering existing accounts, inbound, outbound, and referrals.",
+        "Reality test win rates, weekly meeting counts, and sales cycle lag across large and small deals.",
+        "Evaluate new geographical markets or customer segments carefully before allocating limited coverage."
+      ],
+      "instructionalContentSummary": "Anchors territory planning in RAIN Group's definition (a specific defensible plan to achieve a sales target), countering the 39% of sellers who doubt target achievability through written maths, +20% beat quota cushions, separating inbound from outbound conversion rates and cycle lags (up to 4x longer for large deals), the James Decker $2.6M/$3M worked example, and the 13 point Territory Planning Checklist.",
+      "supportingSources": [
+        "how-to-build-an-effective-sales-territory-plan.pdf (directly inspected, 4 pp., +52%, 39%, +20% cushion, 7 tips)",
+        "sales-territory-planning-checklist.pdf (directly inspected, 1 p., 13 point manager checklist)",
+        "sales-territory-planning-tool-example.pdf (directly inspected, 5 pp., James Decker worked example)"
+      ],
+      "linkedMethodologyIds": [
+        "RG-TER-01",
+        "RG-QLF-01"
+      ],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "Territory plan definition beyond geography and 3 key areas (development, target setting, tracking/adjusting).",
+          "Four revenue sources: existing accounts, inbound, outbound, and referrals, kept strictly unblended.",
+          "+20% beat quota buffer, sales cycle lag (up to 4x longer for larger deals), and 13 checklist scrutiny items."
+        ],
+        "observableSkills": [
+          "Calculating defensible weekly meeting volumes, channel specific win rates, and quarterly phase splits.",
+          "Auditing assumptions honestly against historical benchmarks and documenting derailers with mitigations."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Draft your mini defensible territory plan",
+        "prompt": "Build a clean one year territory plan for an illustrative £200,000 quota (or your real target) using realistic assumptions.",
+        "steps": [
+          "Set base quota and a 20% stretch target, documenting why that buffer protects you.",
+          "Divide expected revenue across four sources: existing accounts, inbound, outbound, and referrals.",
+          "Assign separate realistic win rates, average deal sizes, and lead counts to inbound versus outbound (never blend them blindly).",
+          "Calculate required weekly initial meetings and divide your target cleanly across Q1 to Q4 accounting for sales cycle lag.",
+          "Write three top priorities, two skill areas to improve, and three specific derailers with mitigation steps."
+        ],
+        "deliverable": "A signed one page defensible territory plan audited against RAIN Group's checklist.",
+        "currentFormat": "written"
+      },
+      "voicePlacement": {
+        "tier": "written_only",
+        "stars": "☆",
+        "voiceSuitable": false,
+        "keepWrittenReason": "Annual territory plans, +20% stretch maths, unblended inbound/outbound conversion funnels, weekly meeting calculators, Q1 to Q4 sales cycle lag splits, and checklist audits are quantitative written planning documents.",
+        "optionalVerbalExtension": null
+      },
+      "proposedVoiceScenario": null,
+      "assessmentFramework": {
+        "mode": "written_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "Quota, Stretch Cushion and Four Sources",
+            "weight": 25,
+            "measures": "Clear base quota plus 20% stretch cushion split realistically across accounts, inbound, outbound, and referrals."
+          },
+          {
+            "name": "Unblended Funnel Maths Integrity",
+            "weight": 30,
+            "measures": "Distinct realistic win rates, deal sizes, lead counts, and weekly meetings for inbound versus outbound."
+          },
+          {
+            "name": "Quarterly Phasing and Cycle Lag",
+            "weight": 20,
+            "measures": "Q1 to Q4 targets realistically reflecting longer sales cycles rather than naive flat division."
+          },
+          {
+            "name": "Priorities, Skill Gaps and Derailer Mitigations",
+            "weight": 25,
+            "measures": "Three top priorities, two skill development actions, and three specific derailers paired with mitigation plans."
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "C08-L5",
+      "lessonNumber": 5,
+      "title": "Business Development Planning & Performance",
+      "estimatedReadMinutes": 19,
+      "learningObjective": "Synthesise opportunity discovery, partnerships, strategic accounts, and territory maths into an integrated 90 day and annual business development plan, balance lead and lag KPIs, report commercial progress concisely, and review performance continuously.",
+      "expectedOutcomes": [
+        "Assemble an integrated business development plan tying commercial targets straight to weekly actions.",
+        "Balance leading activity indicators against lagging revenue results during monthly reviews.",
+        "Write crisp executive progress reports highlighting wins, gaps, root causes, and next adjustments.",
+        "Build sustainable commercial relationships and review cycles that compound across consecutive years."
+      ],
+      "instructionalContentSummary": "Integrates all Course 08 threads into a single 90 day commercial plan, balancing leading activity KPIs against lagging revenue results, specifying what initiatives to STOP pursuing (e.g. reallocating £3,000 association sponsorship into accounting partner Value Lab breakfasts), and presenting concise five line executive reviews (score, root cause, adjustment, leadership ask).",
+      "supportingSources": [
+        "how-to-build-an-effective-sales-territory-plan.pdf (directly inspected, p. 3, lead and lag metrics plus review rhythm)",
+        "sales-territory-planning-tool-example.pdf (directly inspected, pp. 4 to 5, monthly review rhythm and commitment)",
+        "how-to-run-a-value-lab.pdf (directly inspected, p. 8, success metrics)"
+      ],
+      "linkedMethodologyIds": [
+        "RG-TER-01",
+        "RG-VLB-01",
+        "RG-PLY-01"
+      ],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "Why strong BD plans explicitly state what to stop pursuing.",
+          "Balancing leading activity indicators (weekly/monthly) against lagging revenue outcomes.",
+          "Structure of honest five line executive shortfall/progress reports."
+        ],
+        "observableSkills": [
+          "Connecting 90 day targets directly to Value Lab questions, partner pilot milestones, and KPI cadences.",
+          "Reallocating budget calmly from vanity initiatives toward verified commercial return."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Create your integrated 90 day business development plan",
+        "prompt": "Combine everything from Course 08 into one executive ready action blueprint covering your next ninety days.",
+        "steps": [
+          "State one 90 day revenue and pipeline goal (including a 20% beat target) across accounts, inbound, outbound, and referrals.",
+          "Name two priority existing accounts for Internal Value Labs and write one How do we question for each.",
+          "Select one target referral or channel partner and list your first sixty day pilot milestone.",
+          "Choose three leading KPIs and three lagging KPIs with exact review cadence (weekly, monthly, quarterly).",
+          "Draft a concise five line executive review template reporting score, root cause, adjustment, and one leadership ask."
+        ],
+        "deliverable": "A single two page integrated 90 day BD plan ready to present to a commercial director.",
+        "currentFormat": "written"
+      },
+      "voicePlacement": {
+        "tier": "written_only",
+        "stars": "☆",
+        "voiceSuitable": false,
+        "keepWrittenReason": "An integrated two page 90 day BD plan combining revenue/beat targets, Value Lab framing questions, partner pilot milestones, balanced lead/lag KPI tables, and executive reporting templates is fundamentally a written strategic capstone document.",
+        "optionalVerbalExtension": null
+      },
+      "proposedVoiceScenario": null,
+      "assessmentFramework": {
+        "mode": "written_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "Integrated 90 Day Goal and 20% Cushion",
+            "weight": 25,
+            "measures": "Coherent revenue and pipeline targets split realistically across all four commercial sources."
+          },
+          {
+            "name": "Priority Accounts and Partner Milestones",
+            "weight": 25,
+            "measures": "Two measurable Value Lab How do we questions plus one concrete 60 day partner pilot milestone."
+          },
+          {
+            "name": "Balanced Lead and Lag KPI Cadence",
+            "weight": 25,
+            "measures": "Three leading and three lagging metrics accurately classified with weekly, monthly, or quarterly review rhythm."
+          },
+          {
+            "name": "Executive Review Template Clarity",
+            "weight": 25,
+            "measures": "Concise five line template covering score, root cause, next adjustment, stop list awareness, and leadership ask."
+          }
+        ]
+      }
+    }
+  ]
+}

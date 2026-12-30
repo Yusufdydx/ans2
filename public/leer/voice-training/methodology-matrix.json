@@ -1,0 +1,1048 @@
+{
+  "schemaVersion": "1.0.0",
+  "deliverable": "A",
+  "title": "LEER AI Voice Training Methodology Intelligence Matrix",
+  "phase": "Phase 1 — Rain Group Methodology Extraction",
+  "generatedDate": "2026-12-30",
+  "languageStandard": "British English",
+  "attributionPolicy": "Only techniques, dialogues, frameworks, and statistics verified directly inside inspected RAIN Group PDFs or infographics carry the attribution RAIN Group. Frameworks added to cover inbound customer support, service recovery, or marketing conversations not directly addressed in inspected RAIN Group materials carry the attribution LEER Instructional Design Recommendation and are never attributed to RAIN Group.",
+  "sourceAuditSummary": {
+    "directlyInspectedCount": 23,
+    "directlyInspectedPdfCount": 22,
+    "directlyInspectedInfographicCount": 1,
+    "deferredLocalFileCount": 11,
+    "deferredTotalEntryCount": 12,
+    "deferredRemoteRepoNotice": "Courses 01 to 04 source PDFs are hosted on GitHub (yusufdydx/ans) rather than local disk and are queued for verification during Phase 2A to Phase 2D course audits. Existing repository mirrors (yusufdydx/ans and yusufdydx/ans2) contain static curriculum files only, not the live leer.anasort.com Express server source.",
+    "passThresholdPolicy": "Voice Training scenarios retain the 75% overall weighted passmark specified for leer.anasort.com practical simulations. Existing static course viewer certificates continue displaying their own published standards without modification."
+  },
+  "sourcesDirectlyInspected": [
+    {
+      "file": "how-to-handle-sales-objections.pdf",
+      "localPath": "/public/leer/resources/course-05/how-to-handle-sales-objections.pdf",
+      "pages": 13,
+      "title": "How to Handle Sales Objections",
+      "authors": "Mike Schultz and John E. Doerr",
+      "publisher": "RAIN Group"
+    },
+    {
+      "file": "16-negotiation-tactics-buyers-use.pdf",
+      "localPath": "/public/leer/resources/course-05/16-negotiation-tactics-buyers-use.pdf",
+      "pages": 1,
+      "title": "16 Negotiation Tactics Buyers Use",
+      "publisher": "RAIN Group"
+    },
+    {
+      "file": "the-5-most-effective-negotiation-tactics-buyers-use-on-sellers.pdf",
+      "localPath": "/public/leer/resources/course-05/the-5-most-effective-negotiation-tactics-buyers-use-on-sellers.pdf",
+      "pages": 19,
+      "title": "The 5 Most Effective Negotiation Tactics Buyers Use on Sellers",
+      "publisher": "RAIN Group"
+    },
+    {
+      "file": "5-ways-to-win-buyers-over-infographic.png",
+      "localPath": "/public/leer/resources/course-05/5-ways-to-win-buyers-over-infographic.png",
+      "pages": 1,
+      "title": "5 Ways to Win Buyers Over Infographic",
+      "publisher": "RAIN Group"
+    },
+    {
+      "file": "convincing-story-framework-and-checklists.pdf",
+      "localPath": "/public/leer/resources/course-06/convincing-story-framework-and-checklists.pdf",
+      "pages": 3,
+      "title": "Convincing Story Framework and Checklists",
+      "publisher": "RAIN Group"
+    },
+    {
+      "file": "How_to_Make_the_Most_Persuasive_Sales_Presentations_Ebook_5e5fbc68.pdf",
+      "localPath": "/public/assets/aistudio/How_to_Make_the_Most_Persuasive_Sales_Presentations_Ebook_5e5fbc68.pdf",
+      "pages": 23,
+      "title": "How to Make the Most Persuasive Sales Presentations",
+      "publisher": "RAIN Group"
+    },
+    {
+      "file": "13-tips-to-master-your-next-proposal-presentation.pdf",
+      "localPath": "/public/leer/resources/course-06/13-tips-to-master-your-next-proposal-presentation.pdf",
+      "pages": 18,
+      "title": "13 Tips to Master Your Next Proposal Presentation",
+      "publisher": "RAIN Group"
+    },
+    {
+      "file": "how-to-change-the-buyer-conversation-with-insight.pdf",
+      "localPath": "/public/leer/resources/course-06/how-to-change-the-buyer-conversation-with-insight.pdf",
+      "pages": 20,
+      "title": "How to Change the Buyer Conversation with Insight",
+      "publisher": "RAIN Group"
+    },
+    {
+      "file": "9-principles-of-selling-to-senior-executives.pdf",
+      "localPath": "/public/leer/resources/course-06/9-principles-of-selling-to-senior-executives.pdf",
+      "pages": 21,
+      "title": "9 Principles of Selling to Senior Executives",
+      "authors": "Mike Schultz and Dave Murray",
+      "publisher": "RAIN Group"
+    },
+    {
+      "file": "deal-inspection-guide.pdf",
+      "localPath": "/public/leer/resources/course-07/deal-inspection-guide.pdf",
+      "pages": 3,
+      "title": "Deal Inspection Guide",
+      "publisher": "RAIN Group"
+    },
+    {
+      "file": "competencies-of-strategic-account-managers.pdf",
+      "localPath": "/public/leer/resources/course-07/competencies-of-strategic-account-managers.pdf",
+      "pages": 18,
+      "title": "Competencies of Strategic Account Managers",
+      "publisher": "RAIN Group"
+    },
+    {
+      "file": "Strategic_Account_Management_Tips_and_Best_Practices_1e7bd7b1.pdf",
+      "localPath": "/public/assets/aistudio/Strategic_Account_Management_Tips_and_Best_Practices_1e7bd7b1.pdf",
+      "pages": 4,
+      "title": "Strategic Account Management Tips and Best Practices",
+      "publisher": "RAIN Group"
+    },
+    {
+      "file": "RAIN_Group_Key_Account_Checklist__1__f3d34843.pdf",
+      "localPath": "/public/assets/aistudio/RAIN_Group_Key_Account_Checklist__1__f3d34843.pdf",
+      "pages": 1,
+      "title": "Key Account Checklist",
+      "publisher": "RAIN Group"
+    },
+    {
+      "file": "4_Stages_of_Structured_Problem_Solving_Fillable_84347dc0.pdf",
+      "localPath": "/public/assets/aistudio/4_Stages_of_Structured_Problem_Solving_Fillable_84347dc0.pdf",
+      "pages": 4,
+      "title": "4 Stages of Structured Problem Solving",
+      "publisher": "RAIN Group"
+    },
+    {
+      "file": "External_Value_Labs_Turn_Collaboration_Into_Client_Commitment_a2f6c03b.pdf",
+      "localPath": "/public/assets/aistudio/External_Value_Labs_Turn_Collaboration_Into_Client_Commitment_a2f6c03b.pdf",
+      "pages": 5,
+      "title": "External Value Labs: Turn Collaboration Into Client Commitment",
+      "publisher": "RAIN Group"
+    },
+    {
+      "file": "How_to_Run_a_Value_Lab_-_Collaborate_to_Grow_Your_Key_Accounts_3c0af99e.pdf",
+      "localPath": "/public/assets/aistudio/How_to_Run_a_Value_Lab_-_Collaborate_to_Grow_Your_Key_Accounts_3c0af99e.pdf",
+      "pages": 13,
+      "title": "How to Run a Value Lab: Collaborate to Grow Your Key Accounts",
+      "publisher": "RAIN Group"
+    },
+    {
+      "file": "How_to_Build_an_Effective_Sales_Territory_Plan_7400b92b.pdf",
+      "localPath": "/public/assets/aistudio/How_to_Build_an_Effective_Sales_Territory_Plan_7400b92b.pdf",
+      "pages": 4,
+      "title": "How to Build an Effective Sales Territory Plan",
+      "publisher": "RAIN Group"
+    },
+    {
+      "file": "RAIN_Sales_Territory_Planning_Tool_Example_2568bfba.pdf",
+      "localPath": "/public/assets/aistudio/RAIN_Sales_Territory_Planning_Tool_Example_2568bfba.pdf",
+      "pages": 5,
+      "title": "Sales Territory Planning Tool Example",
+      "publisher": "RAIN Group"
+    },
+    {
+      "file": "The_Sales_Playbook_Template_23a83c23.pdf",
+      "localPath": "/public/assets/aistudio/The_Sales_Playbook_Template_23a83c23.pdf",
+      "pages": 4,
+      "title": "The Sales Playbook Template",
+      "publisher": "RAIN Group"
+    },
+    {
+      "file": "Your_Guide_to_Creating_a_Sales_Playbook_705428aa.pdf",
+      "localPath": "/public/assets/aistudio/Your_Guide_to_Creating_a_Sales_Playbook_705428aa.pdf",
+      "pages": 25,
+      "title": "Your Guide to Creating a Sales Playbook",
+      "publisher": "RAIN Group"
+    },
+    {
+      "file": "How_to_Create_a_Sales_Playbook_Checklist_4a301973.pdf",
+      "localPath": "/public/assets/aistudio/How_to_Create_a_Sales_Playbook_Checklist_4a301973.pdf",
+      "pages": 3,
+      "title": "How to Create a Sales Playbook Checklist",
+      "publisher": "RAIN Group"
+    },
+    {
+      "file": "AI_Sales_Coaching_and_Roleplay_Checklist_b7eb9d94.pdf",
+      "localPath": "/public/assets/aistudio/AI_Sales_Coaching_and_Roleplay_Checklist_b7eb9d94.pdf",
+      "pages": 1,
+      "title": "AI Sales Coaching and Roleplay Checklist",
+      "publisher": "RAIN Group"
+    },
+    {
+      "file": "The_AI_Sales_Coaching_Revolution_74d1cb8b.pdf",
+      "localPath": "/public/assets/aistudio/The_AI_Sales_Coaching_Revolution_74d1cb8b.pdf",
+      "pages": 22,
+      "title": "The AI Sales Coaching Revolution",
+      "publisher": "RAIN Group"
+    }
+  ],
+  "sourcesDeferredToCourseAudits": [
+    {
+      "file": "opportunity-management-handbook-for-sellers.pdf",
+      "location": "/public/leer/resources/course-07/ and course-09/",
+      "queuedPhase": "Phase 2G and 2I"
+    },
+    {
+      "file": "sales-managers-guide-to-opportunity-management.pdf",
+      "location": "/public/leer/resources/course-07/ and course-09/",
+      "queuedPhase": "Phase 2G and 2I"
+    },
+    {
+      "file": "pipeline-is-growing-why-results-lag.pdf",
+      "location": "/public/leer/resources/course-05/ and course-07/",
+      "queuedPhase": "Phase 2E and 2G"
+    },
+    {
+      "file": "complete-guide-to-sales-forecasting-and-pipeline-management.pdf",
+      "location": "/public/leer/resources/course-07/",
+      "queuedPhase": "Phase 2G"
+    },
+    {
+      "file": "10-steps-for-growing-your-key-accounts.pdf",
+      "location": "/public/leer/resources/course-07/",
+      "queuedPhase": "Phase 2G"
+    },
+    {
+      "file": "the-c-suite-playbook.pdf",
+      "location": "/public/leer/resources/course-06/ and course-08/",
+      "queuedPhase": "Phase 2F and 2H"
+    },
+    {
+      "file": "45-tips-to-master-the-executive-sale.pdf",
+      "location": "/public/leer/resources/course-08/",
+      "queuedPhase": "Phase 2H"
+    },
+    {
+      "file": "getting-started-with-sales-skills-assessments.pdf",
+      "location": "/public/leer/resources/course-09/",
+      "queuedPhase": "Phase 2I"
+    },
+    {
+      "file": "unlocking-the-productivity-code.pdf",
+      "location": "/public/leer/resources/course-07/",
+      "queuedPhase": "Phase 2G"
+    },
+    {
+      "file": "essential-list-of-sales-metrics.pdf",
+      "location": "/public/leer/resources/course-07/",
+      "queuedPhase": "Phase 2G"
+    },
+    {
+      "file": "RAIN_Sales_Territory_Planning_Checklist_cead6a9d.pdf",
+      "location": "/public/assets/aistudio/ and /public/leer/resources/course-08/sales-territory-planning-checklist.pdf",
+      "queuedPhase": "Phase 2H"
+    },
+    {
+      "file": "Courses 01 to 04 PDFs on GitHub",
+      "location": "https://github.com/yusufdydx/ans (for example 50-powerful-sales-questions.pdf, keys-to-leading-masterful-sales-conversations.pdf, the-5-ws-of-connecting-with-b2b-buyers.pdf, linkedin-for-sales-guide.pdf, 4-steps-to-build-a-pipeline-that-converts.pdf, 5-sales-prospecting-myths-debunked.pdf, how-to-sell-across-the-sales-cycle.pdf)",
+      "queuedPhase": "Phase 2A to 2D"
+    }
+  ],
+  "perceptionGapBenchmarks": {
+    "source": "5-ways-to-win-buyers-over-infographic.png (RAIN Group Center for Sales Research, nearly 400 sellers and sales leaders juxtaposed with buyer survey data)",
+    "gaps": [
+      {
+        "area": "Communicating Value",
+        "sellersFindVeryChallenging": "22%",
+        "buyersSayNotVeryEffective": "64%",
+        "additionalInsight": "44% of sales and enablement leaders report increased opportunities lost to no decision; 22% report losing more to competitors."
+      },
+      {
+        "area": "Bringing Ideas to Buyers",
+        "sellersFindVeryChallenging": "25%",
+        "buyersSayNotVeryEffective": "56%",
+        "additionalInsight": "Educating buyers with new ideas and perspectives is the top differentiator between sales winners and second place finishers; 64% influence on purchase decisions; buyers are more than 3x more loyal to sellers who proactively bring opportunities."
+      },
+      {
+        "area": "Leading Thorough Needs Discoveries",
+        "sellersFindVeryChallenging": "16%",
+        "buyersSayNotVeryEffective": "74%",
+        "additionalInsight": "71% highly influences buyer purchase decisions. Infographic illustrates the 5 Whys root cause method."
+      },
+      {
+        "area": "Negotiating Deals",
+        "sellersFindVeryChallenging": "13%",
+        "buyersSayNotVeryEffective": "73%",
+        "additionalInsight": "31% highly influences purchase decisions; buyers say they receive discounts 88% of the time; buyers are 1.5x more likely than sellers to receive extremely effective negotiation training."
+      },
+      {
+        "area": "Making the ROI Case",
+        "sellersFindVeryChallenging": "19%",
+        "buyersSayNotVeryEffective": "84%",
+        "additionalInsight": "66% highly influences purchase decisions; top performers are 63% more likely to excel at making and communicating strong ROI and financial cases."
+      }
+    ]
+  },
+  "methodologies": [
+    {
+      "id": "RG-OBJ-01",
+      "name": "Four Step Objection Handling Process",
+      "attribution": "RAIN Group",
+      "sourceReferences": [
+        {
+          "file": "how-to-handle-sales-objections.pdf",
+          "pages": "2–13",
+          "note": "Listen, Understand, Respond, Confirm framework plus sample dialogue on page 5."
+        }
+      ],
+      "categories": ["Sales", "Communication", "Customer Relations"],
+      "linkedCourses": ["Course 05", "Course 09"],
+      "priorityLessons": ["C05-L2", "C05-L1", "C09-L5"],
+      "keyComponents": [
+        "1. Listen: let the buyer finish without interrupting, defending, or formulating a rebuttal prematurely.",
+        "2. Understand: ask permission to explore, restate what was heard in the buyer's words, probe with What else? and Why? to surface hidden objections behind the stated concern.",
+        "3. Respond: give a focused, prepared answer using the fewest necessary words; avoid winging it or lecturing.",
+        "4. Confirm: check explicitly whether the objection is resolved and never accept a lukewarm yes as agreement."
+      ],
+      "expectedUnderstanding": "An objection is rarely a final refusal and often hides a deeper concern or second objection. Responding immediately to the first objection heard almost always fails because the learner has not diagnosed whether it is real, complete, or masking another issue.",
+      "observableSpokenBehaviour": "Learner pauses after hearing resistance, acknowledges the concern neutrally, asks permission to explore it, paraphrases accurately, asks at least one clarifying question such as What else is holding you back? or What makes that a concern right now?, delivers a concise targeted response tied to verified value, and explicitly confirms resolution before advancing.",
+      "competentApplication": "Maintains calm composed tone, uncovers the real objection before replying, checks whether additional concerns exist, responds concisely with relevant evidence rather than canned slogans, and validates genuine buyer agreement with a clear confirmation question and next step.",
+      "weakOrIncorrectApplication": "Interrupts the buyer, jumps straight to defending price or features, ignores the invitation to explore hidden concerns, speaks in long rambling monologues, accepts vague statements like Okay, maybe or We will think about it as resolved, or argues aggressively.",
+      "assessorEvidenceCues": [
+        "Explicit acknowledgement and restatement using the buyer's own phrasing.",
+        "Diagnostic question exploring scope or root cause (for example What else? or Why is that critical now?).",
+        "Concise, evidence backed reply addressing the confirmed root issue rather than the surface decoy.",
+        "Direct confirmation question checking whether the concern is fully resolved or needs further action."
+      ],
+      "aiCharacterReactions": {
+        "whenApplied": "Softens guarded posture, reveals the underlying concern or secondary objection previously withheld, evaluates the concise answer seriously, and confirms readiness to proceed or identifies one concrete remaining verification step.",
+        "whenMissedOrWeak": "Keeps the true objection hidden, repeats the surface objection more firmly, pushes back against defensiveness, becomes sceptical of long explanations, or offers a deliberately lukewarm yes that stalls the conversation."
+      },
+      "verifiedResearchStats": [
+        "Buyers typically hide additional objections unless explicitly asked What else? after the initial concern (how-to-handle-sales-objections.pdf, pp. 4–5)."
+      ]
+    },
+    {
+      "id": "RG-OBJ-02",
+      "name": "NUT$ Objection Classification and Six Forms of Money Objections",
+      "attribution": "RAIN Group",
+      "sourceReferences": [
+        {
+          "file": "how-to-handle-sales-objections.pdf",
+          "pages": "6–12",
+          "note": "NUT$ categories (Need, Urgency, Trust, Money) and 6 distinct forms of money objections."
+        }
+      ],
+      "categories": ["Sales"],
+      "linkedCourses": ["Course 05", "Course 09"],
+      "priorityLessons": ["C05-L2", "C05-L3", "C09-L5"],
+      "keyComponents": [
+        "Need: buyer questions whether a problem or aspiration merits change.",
+        "Urgency: buyer acknowledges need but sees no reason to act now; requires both rational ROI impact and emotional cost of inaction.",
+        "Trust: buyer doubts the seller, company, or proposed solution can deliver results here.",
+        "Money ($): confirm whether budget objection is real, verify decision maker access, never discuss internal cost structure, adjust scope and deliverables rather than blindly discounting, and test value priority using If money were no object would this still be worth doing?",
+        "Six Forms of Money Objections: Whack Back, Value Challenge, Competitor Pressure, Budget Pushback, Bluffing, and We Are Done."
+      ],
+      "expectedUnderstanding": "Every commercial objection maps to Need, Urgency, Trust, or Money. Most stated money objections actually disguise unresolved Need, Urgency, or Trust gaps, and reacting to price without classifying which of the six money forms is active causes unnecessary margin erosion.",
+      "observableSpokenBehaviour": "Learner diagnoses whether the objection stems from Need, Urgency, Trust, or genuine budget limits; isolates the specific money objection type; tests priority with hypothetical value questions rather than cutting price; never discloses internal margins or cost structure; and proposes deliverable scope adjustments only when real budget constraints are verified.",
+      "competentApplication": "Correctly distinguishes true affordability limits from bluffing, competitor anchoring, or weak value perception; builds both rational ROI and emotional urgency for acting now; introduces relevant proof to address Trust; and trades scope changes instead of giving unilateral discounts.",
+      "weakOrIncorrectApplication": "Treats every price comment as a budget ceiling, offers an immediate discount before checking Need, Urgency, or Trust, reveals seller cost structure or margin pressure, or fails to ask whether the buyer actually wants the solution independent of price.",
+      "assessorEvidenceCues": [
+        "Question separating value belief from budget constraint (for example testing whether the buyer would proceed if funding were available).",
+        "Verification that the speaker holds authority over budget or reallocation.",
+        "Proof of rational and emotional urgency when addressing delay.",
+        "Absence of unprompted discounting or internal cost structure disclosures."
+      ],
+      "aiCharacterReactions": {
+        "whenApplied": "When tested accurately on a bluff or value challenge, reveals actual priority drivers or names the competing benchmark fairly; when true budget limits are probed respectfully, collaborates on phased scope or deliverable options.",
+        "whenMissedOrWeak": "If learner discounts immediately on a bluff or whack back, pushes harder for an even deeper concession; if internal cost structure is disclosed, exploits it to compress price further."
+      },
+      "verifiedResearchStats": [
+        "Categorising objections under Need, Urgency, Trust, and Money enables sellers to resolve root causes rather than surface price pushback (how-to-handle-sales-objections.pdf, pp. 6–12)."
+      ]
+    },
+    {
+      "id": "RG-NEG-01",
+      "name": "Six Essential Rules of Sales Negotiation (ABLE To Prevail)",
+      "attribution": "RAIN Group",
+      "sourceReferences": [
+        {
+          "file": "the-5-most-effective-negotiation-tactics-buyers-use-on-sellers.pdf",
+          "pages": "13–18",
+          "note": "ABLE To Prevail rules plus research on 449 buyers representing USD 2.59B in purchasing spend."
+        }
+      ],
+      "categories": ["Sales", "Customer Relations"],
+      "linkedCourses": ["Course 05", "Course 06"],
+      "priorityLessons": ["C05-L4", "C05-L5", "C06-L4"],
+      "keyComponents": [
+        "A: Always Be Willing to Walk (maintain genuine alternatives and clear walk away boundaries).",
+        "B: Build Value (expand perceived impact before discussing price terms).",
+        "L: Lead the Negotiation (guide process, agenda, and anchoring rather than reacting passively).",
+        "E: Effect Emotions (manage buyer anxiety, confidence, and desire constructively).",
+        "T: Trade, Do Not Cave (require reciprocal value for every concession using clear if then logic).",
+        "P: Plan to Win (prepare objectives, target terms, concession limits, and trades before entering)."
+      ],
+      "expectedUnderstanding": "Negotiation discipline protects commercial margin and credibility. Conceding unilaterally trains buyers to ask for more, whereas structured trades tied to business outcomes create durable mutual agreement.",
+      "observableSpokenBehaviour": "Learner anchors value before discussing concessions, frames any movement as a conditional trade (If we adjust X, can you commit to Y?), stays composed under silence or pressure, signals credible boundaries rather than desperation, and confirms mutual commitments before finishing.",
+      "competentApplication": "Executes explicit give get trades, refuses to cave solely on price pressure, demonstrates willingness to walk or pause when minimum terms are violated, and leads the negotiation agenda calmly while respecting buyer priorities.",
+      "weakOrIncorrectApplication": "Gives free concessions without asking for anything in return, begs for the deal or reveals end of quarter quota desperation, splits the difference immediately, or turns adversarial and loses rapport.",
+      "assessorEvidenceCues": [
+        "At least one explicit conditional trade linking concession to buyer commitment.",
+        "Restatement of delivered value before mentioning price or terms.",
+        "Composed boundary statement maintaining professional respect when pressured below threshold.",
+        "Clear documentation of agreed terms and next step owners."
+      ],
+      "aiCharacterReactions": {
+        "whenApplied": "Respects the seller's firmness, slows aggressive price pushing, evaluates reciprocal trades pragmatically, and moves toward realistic balanced terms.",
+        "whenMissedOrWeak": "Demands additional free concessions whenever one is granted freely, senses desperation if seller signals quota pressure, and drives terms downward aggressively."
+      },
+      "verifiedResearchStats": [
+        "Study covered 449 buyers representing USD 2.59 billion in purchasing power (the-5-most-effective-negotiation-tactics-buyers-use-on-sellers.pdf, p. 3).",
+        "88% of buyers report receiving discounts when they negotiate (p. 6; also 5-ways-to-win-buyers-over-infographic.png).",
+        "6 in 10 sellers cave on pure price demands without securing value trades (the-5-most-effective-negotiation-tactics-buyers-use-on-sellers.pdf).",
+        "Only 20% to 30% of buyers are truly highly price sensitive, while 62% of sellers actually had flexibility they failed to protect effectively.",
+        "Buyers are 1.5x more likely than sellers to receive extremely effective negotiation training (5-ways-to-win-buyers-over-infographic.png).",
+        "RAIN Group reports a 9.3x return associated with effective negotiation training (the-5-most-effective-negotiation-tactics-buyers-use-on-sellers.pdf)."
+      ]
+    },
+    {
+      "id": "RG-NEG-02",
+      "name": "Sixteen Buyer Negotiation Tactics and Counter Strategies",
+      "attribution": "RAIN Group",
+      "sourceReferences": [
+        {
+          "file": "16-negotiation-tactics-buyers-use.pdf",
+          "pages": "1",
+          "note": "Complete table of 16 tactics with Buyer Says prompts, descriptions, and response strategies."
+        },
+        {
+          "file": "the-5-most-effective-negotiation-tactics-buyers-use-on-sellers.pdf",
+          "pages": "4–12",
+          "note": "Effectiveness rankings for the Top 5 tactics and average number of tactics deployed per negotiation."
+        }
+      ],
+      "categories": ["Sales"],
+      "linkedCourses": ["Course 05", "Course 06"],
+      "priorityLessons": ["C05-L4", "C05-L5"],
+      "keyComponents": [
+        "Top 5 most effective tactics: 1. One Last Thing (85%), 2. Whack Back (83%), 3. Split the Difference (79%), 4. Anchoring (76%), 5. Going Going Gone / Closing Window (75%).",
+        "Additional 11 tactics from 16-negotiation-tactics-buyers-use.pdf: Red Herring, Pencil Sharpening, Good Cop Bad Cop, Cherry Picking, We Are Done, Temper Tantrum, Outlast, Selective Memory, Theater of the Absurd, Sticker Shock, and Closing Window listed distinctly alongside Going Going Gone."
+      ],
+      "expectedUnderstanding": "Buyers deploy an average of three tactics per negotiation. Recognising the tactic being used in live conversation allows the learner to pause, name or reframe the move calmly, and counter without reacting emotionally or ceding uncompensated margin.",
+      "observableSpokenBehaviour": "Learner recognises the tactical move (for example last minute add on, artificial deadline, extreme anchor, or split the difference), remains steady, avoids immediate acquiescence, reanchors on agreed business value, probes the underlying constraint, or proposes a reciprocal trade or revised scope.",
+      "competentApplication": "Identifies and neutralises the active tactic calmly: reopens full package value on One Last Thing, asks for evidence rather than reacting to Whack Back, explains why middle ground is arbitrary on Split the Difference, counters extreme Anchoring with objective value benchmarks, and tests genuine urgency on Closing Window.",
+      "weakOrIncorrectApplication": "Panics at artificial deadlines, accepts One Last Thing gratis to save signature, gets dragged down toward an extreme low anchor, treats Good Cop Bad Cop literally, matches Temper Tantrum with anger, or caves silently under Outlast pressure.",
+      "assessorEvidenceCues": [
+        "Refusal to grant a late add on without revisiting scope, timeline, or price.",
+        "Calm reanchoring on business outcomes after buyer names an aggressive figure.",
+        "Direct testing of validity when buyer cites a competitor quote or sudden deadline.",
+        "Composed tone during emotional spikes, silence, or dismissive remarks."
+      ],
+      "aiCharacterReactions": {
+        "whenApplied": "Drops the theatrical or bluff element of the tactic, shifts toward candid discussion of real approval constraints, and negotiates transparently when countered firmly and politely.",
+        "whenMissedOrWeak": "Layers a second and third tactic (such as stacking One Last Thing right after Whack Back) to capture further unplanned concessions."
+      },
+      "verifiedResearchStats": [
+        "One Last Thing: 85% effectiveness (the-5-most-effective-negotiation-tactics-buyers-use-on-sellers.pdf).",
+        "Whack Back: 83% effectiveness.",
+        "Split the Difference: 79% effectiveness.",
+        "Anchoring: 76% effectiveness.",
+        "Going Going Gone / Closing Window: 75% effectiveness.",
+        "Buyers use an average of 3 negotiation tactics per deal (the-5-most-effective-negotiation-tactics-buyers-use-on-sellers.pdf)."
+      ]
+    },
+    {
+      "id": "RG-INS-01",
+      "name": "Insight Selling Foundations and Buyer Comfort Zones",
+      "attribution": "RAIN Group",
+      "sourceReferences": [
+        {
+          "file": "how-to-change-the-buyer-conversation-with-insight.pdf",
+          "pages": "2–9",
+          "note": "Opportunity Insight vs Interaction Insight, Cognitive Reframing, and Comfort, Learning, and Paralysis Zones."
+        }
+      ],
+      "categories": ["Sales", "Marketing", "Communication"],
+      "linkedCourses": ["Course 06", "Course 03", "Course 04"],
+      "priorityLessons": ["C06-L2", "C06-L1", "C03-L2", "C04-L2"],
+      "keyComponents": [
+        "Opportunity Insight: brings fresh external ideas, trends, benchmarks, or risks buyers had not considered.",
+        "Interaction Insight: shapes thinking collaboratively inside the live dialogue through questions and cognitive reframing.",
+        "Cognitive Reframing: helps buyers see an existing problem, assumption, or goal from a more valuable angle.",
+        "Three Psychological Zones: Comfort Zone (no urgency to change), Learning Zone (productive curiosity and openness), and Paralysis Zone (overwhelmed, threatened, or defensive)."
+      ],
+      "expectedUnderstanding": "Simply pitching features keeps buyers inside the Comfort Zone where status quo wins, whereas attacking assumptions aggressively shoves buyers into the Paralysis Zone where they shut down. Effective insight selling moves buyers carefully into the Learning Zone.",
+      "observableSpokenBehaviour": "Learner introduces a relevant market, peer, or operational observation tied to the buyer's priorities, checks how it lands, adjusts challenge intensity when defensiveness rises, and keeps the tone curious and respectful rather than lecturing or condescending.",
+      "competentApplication": "Blends credible external perspective with live questioning that nudges the buyer just beyond current assumptions into genuine reflection without triggering defensive resistance.",
+      "weakOrIncorrectApplication": "Reads generic industry statistics disconnected from the buyer's situation, delivers an uninterrupted expert monologue, or tells the buyer bluntly that their current approach is wrong.",
+      "assessorEvidenceCues": [
+        "Specific insight connected explicitly to the buyer's stated context or industry pressure.",
+        "Pause and open check gauging reaction before advancing deeper.",
+        "Measured tone modulation if buyer shows discomfort or scepticism."
+      ],
+      "aiCharacterReactions": {
+        "whenApplied": "Shifts out of routine status quo replies into genuine curiosity, admits an overlooked risk or blind spot, and leans forward to explore implications.",
+        "whenMissedOrWeak": "Either stays polite and disengaged in the Comfort Zone or exhibits one of the three defensive reactions when pushed harshly into the Paralysis Zone."
+      },
+      "verifiedResearchStats": [
+        "Value brought during the sales conversation is rated the number 1 factor in purchase decisions by 96% of buyers (how-to-change-the-buyer-conversation-with-insight.pdf).",
+        "Top Performers outperform The Rest by 81% versus 61% in changing buyer thinking and sparking insight.",
+        "Buyers are 3x more likely to stay loyal or award wins to sellers who proactively bring new ideas and opportunities (how-to-change-the-buyer-conversation-with-insight.pdf and 5-ways-to-win-buyers-over-infographic.png)."
+      ]
+    },
+    {
+      "id": "RG-INS-02",
+      "name": "Disrupt, Reframe, Direct and Balancing Inquiry with Advocacy",
+      "attribution": "RAIN Group",
+      "sourceReferences": [
+        {
+          "file": "how-to-change-the-buyer-conversation-with-insight.pdf",
+          "pages": "10–19",
+          "note": "Disrupt, Reframe, Direct sequence, balancing inquiry and advocacy, 3 defensive reactions, and 10 tips to excel with Interaction Insight."
+        }
+      ],
+      "categories": ["Sales", "Communication"],
+      "linkedCourses": ["Course 06", "Course 03"],
+      "priorityLessons": ["C06-L2", "C03-L2"],
+      "keyComponents": [
+        "Disrupt: respectfully challenge routine assumptions or overlooked blind spots.",
+        "Reframe: connect the disruption to a clearer, higher value definition of the problem or opportunity.",
+        "Direct: guide the buyer toward evaluating new criteria, options, or next steps.",
+        "Inquiry and Advocacy Balance: alternate sharing a concise point of view with asking genuine questions so the conversation never turns into interrogation or lecture.",
+        "Three Common Defensive Reactions: dismissing the premise, defending past choices, or redirecting blame; must be met with calm validation and reframed inquiry rather than combat."
+      ],
+      "expectedUnderstanding": "High impact insight conversations require alternating advocacy (offering perspective) and inquiry (inviting reflection) while sequencing disruption carefully so the buyer arrives at the reframe alongside the learner.",
+      "observableSpokenBehaviour": "Learner follows Disrupt, Reframe, Direct smoothly across turns, pairs every substantive claim with a reflective question, absorbs defensive pushback calmly without arguing, and invites the buyer to evaluate what a shifted priority would mean for their team.",
+      "competentApplication": "Balances speaking and questioning turns naturally, stays calm when the buyer defends legacy practices, and leads the buyer to articulate why the old frame limits results.",
+      "weakOrIncorrectApplication": "Pure advocacy (pitching without asking), pure inquiry (rapid fire interrogation with zero perspective), escalating into debate when buyer pushes back, or trying to direct next steps before reframing is accepted.",
+      "assessorEvidenceCues": [
+        "Evidence of distinct disruption, reframing, and directional turns.",
+        "Healthy alternation between perspective sharing and open inquiry.",
+        "Non defensive response acknowledging buyer's rationale before offering an alternate lens."
+      ],
+      "aiCharacterReactions": {
+        "whenApplied": "Tests the reframe constructively, relaxes initial defensiveness, and begins evaluating options under the new frame.",
+        "whenMissedOrWeak": "Triggers defensive justification of status quo, shuts down dialogue, or dismisses the learner as pushy or uninformed."
+      },
+      "verifiedResearchStats": [
+        "10 practical tips reinforce disciplined balancing of inquiry and advocacy inside Interaction Insight conversations (how-to-change-the-buyer-conversation-with-insight.pdf, pp. 18–19)."
+      ]
+    },
+    {
+      "id": "RG-INS-03",
+      "name": "Nine Questions (Plus Bonus Follow Up) to Disrupt Buyer Thinking",
+      "attribution": "RAIN Group",
+      "sourceReferences": [
+        {
+          "file": "how-to-change-the-buyer-conversation-with-insight.pdf",
+          "pages": "13–16",
+          "note": "Exact set of 9 disruptive insight questions plus 1 bonus follow up question."
+        }
+      ],
+      "categories": ["Sales", "Communication"],
+      "linkedCourses": ["Course 06", "Course 03"],
+      "priorityLessons": ["C06-L2", "C03-L2"],
+      "keyComponents": [
+        "Covers RAIN Group's structured questioning bank designed to uncover hidden flaws, future risks, unexamined assumptions, status quo costs, and alternative paths.",
+        "Bonus follow up invites deeper ownership and personal implication once a buyer pauses on an initial disruptive question.",
+        "Must be deployed conversationally rather than read verbatim like a survey."
+      ],
+      "expectedUnderstanding": "Disruptive questions unlock latent dissatisfaction and new buying criteria far more persuasively than telling buyers what is wrong.",
+      "observableSpokenBehaviour": "Learner adapts disruptive questions into natural phrasing suited to the buyer's context, pauses comfortably after asking, listens actively to the answer, and follows up on the buyer's exact words instead of hopping mechanically to the next scripted question.",
+      "competentApplication": "Chooses 2 to 3 contextually sharp questions that genuinely cause the buyer to pause and rethink priorities, followed by natural probing that deepens insight.",
+      "weakOrIncorrectApplication": "Asks closed leading questions disguised as discovery, fires multiple unrelated questions back to back, ignores the buyer's answer, or sounds rehearsed and robotic.",
+      "assessorEvidenceCues": [
+        "Open disruptive prompt challenging an unexamined assumption or status quo cost.",
+        "Direct reference to buyer's answer in the immediate follow up question.",
+        "Absence of stacked multi part interrogation questions."
+      ],
+      "aiCharacterReactions": {
+        "whenApplied": "Pauses thoughtfully, expresses mild surprise at the angle, and shares candid internal data or hidden frustrations not disclosed to superficial questioning.",
+        "whenMissedOrWeak": "Gives brief, safe, surface level answers that keep sensitive operational weaknesses hidden."
+      },
+      "verifiedResearchStats": [
+        "Source frames 9 core questions plus 1 bonus follow up specifically for disrupting buyer thinking during live dialogue (how-to-change-the-buyer-conversation-with-insight.pdf, pp. 13–16)."
+      ]
+    },
+    {
+      "id": "RG-STY-01",
+      "name": "Convincing Story Framework, Dissatisfaction Layering and Three Outcomes",
+      "attribution": "RAIN Group",
+      "sourceReferences": [
+        {
+          "file": "convincing-story-framework-and-checklists.pdf",
+          "pages": "1–3",
+          "note": "5 stage Convincing Story architecture, Preparation Checklist, and Learn, Feel, Do outcomes."
+        },
+        {
+          "file": "How_to_Make_the_Most_Persuasive_Sales_Presentations_Ebook_5e5fbc68.pdf",
+          "pages": "3–14, 20–21",
+          "note": "Deep dive on Dissatisfaction Layering (p. 9), anchoring effect (p. 12), early vs late cycle tailoring, and named proof (p. 14)."
+        }
+      ],
+      "categories": ["Sales", "Marketing", "Communication"],
+      "linkedCourses": ["Course 06", "Course 04"],
+      "priorityLessons": ["C06-L1", "C06-L2", "C04-L2"],
+      "keyComponents": [
+        "1. Change Is Undeniable: external market shift or internal trigger showing why standing still is risky.",
+        "2. Success or Failure: position status quo as public enemy number one; weave aspirations and afflictions using Dissatisfaction Layering.",
+        "3. The Opportunity Is Tantalizing: share credible, quantified ROI possibilities and anchor what is achievable.",
+        "4. A Breakthrough Approach Is the Answer: explain why this approach succeeds where past attempts failed (this way, not that).",
+        "5. It Will Work: substantiate with named case studies, testimonials, demonstrations, or reference offers, and invite collaboration so it becomes their story.",
+        "Three Planned Outcomes: what buyers should Learn, Feel, and Do.",
+        "Four Implicit Buyer Questions: Why Act? Why Now? Why Us? Why Trust?"
+      ],
+      "expectedUnderstanding": "Persuasive stories are structured around the buyer's emotional and rational journey, never the seller's company history. Naming the status quo as the risk and substantiating credibility turns abstract interest into action.",
+      "observableSpokenBehaviour": "Learner opens with a relevant undeniable change, contrasts status quo risk with desired outcomes, quantifies a plausible opportunity, clarifies how the proposed approach differs from past failed efforts, provides concrete proof, and closes by inviting dialogue and a specific action aligned to Learn, Feel, and Do.",
+      "competentApplication": "Delivers the five beats concisely as a two way narrative tailored to sales cycle stage (introduce and excite early; customised ROI and named proof late), avoiding company boilerplate and product feature dumps.",
+      "weakOrIncorrectApplication": "Opens with company awards and biography, skips risk of inaction, makes unsupported ROI promises, jumps straight to product features without framing undeniable change, or delivers a pitch with zero collaborative pauses.",
+      "assessorEvidenceCues": [
+        "Clear statement of undeniable external or internal change relevant to the buyer.",
+        "Explicit contrast between status quo risk and achievable upside.",
+        "Differentiating mechanism showing why this approach avoids past pitfalls.",
+        "Concrete substantiation proof (named case, aggregate metric, or validation step).",
+        "Clear call to action mapping directly to the intended Do outcome."
+      ],
+      "aiCharacterReactions": {
+        "whenApplied": "Reacts emotionally and analytically to status quo cost, asks practical questions about how the results would translate inside their own team, and engages in co building next steps.",
+        "whenMissedOrWeak": "Interrupts politely to ask So what does this actually mean for us?, challenges unsubstantiated claims, or asks for a deck to review later."
+      },
+      "verifiedResearchStats": [
+        "Failure to substantiate that a solution will work leads to no decision losses even when projected ROI appears strong (How_to_Make_the_Most_Persuasive_Sales_Presentations_Ebook_5e5fbc68.pdf, p. 14)."
+      ]
+    },
+    {
+      "id": "RG-PRS-01",
+      "name": "Collaborative Sales and Proposal Presentations",
+      "attribution": "RAIN Group",
+      "sourceReferences": [
+        {
+          "file": "How_to_Make_the_Most_Persuasive_Sales_Presentations_Ebook_5e5fbc68.pdf",
+          "pages": "13, 15–19",
+          "note": "5 Cases Sellers Must Make (p. 13), Presentation as Conversation (pp. 15–16), Early vs Late Cycle guidance (pp. 17–18), and Preparation Checklist (p. 19)."
+        },
+        {
+          "file": "13-tips-to-master-your-next-proposal-presentation.pdf",
+          "pages": "2–16",
+          "note": "8 pre presentation tips, 5 live delivery tips, primacy vs recency effect, and virtual selling research stats."
+        }
+      ],
+      "categories": ["Sales", "Communication"],
+      "linkedCourses": ["Course 06", "Course 04"],
+      "priorityLessons": ["C06-L1", "C06-L4", "C06-L5"],
+      "keyComponents": [
+        "Five Cases Sellers Must Make to Drive Change: Priorities (Do this, not that), Approaches (This way, not that), Return on Investment (Because), Decisions (Act now, not later), Partners (With us, not them).",
+        "Presentation as Conversation: build rapport, lead transition to agenda, confirm time available, set active participant expectations, put buyer desires on the table, invite interruption explicitly, deliver story within time limit, ask incisive collaboration questions (How would this work here?, Why wouldn't it work here?, What would get in the way?).",
+        "13 Tips for Proposal Presentations: Before (Know the players, Do some sleuthing, Define your roles, Involve everyone, Ask about logistics, Dress the part, Present well, Be strategic incl. primacy on same day vs recency on different days) and During (Build rapport, Start on the right foot, Invite participation, Be persuasive, Share stories)."
+      ],
+      "expectedUnderstanding": "The most persuasive presentations become collaborative conversations, not one way pitches. Buyers judge the proposal experience as an experiential preview of working with the team.",
+      "observableSpokenBehaviour": "Learner confirms allotted time, aligns on agenda, asks what would make the meeting worthwhile for the buyer, explicitly invites interruptions and feedback throughout, treats draft recommendations as preliminary for co shaping, tests objections openly with questions like What would get in the way?, and establishes a firm next step.",
+      "competentApplication": "Turns a presentation into a crisp dialogue covering all five cases, checks stakeholder priorities actively, manages time cleanly, and handles tough questions without retreating into slide reading.",
+      "weakOrIncorrectApplication": "Reads slides verbatim without checking understanding, never confirms time or agenda, skips asking buyer expectations, discourages interruptions, fails to share relevant anonymised or named case studies, or ends without a firm next step.",
+      "assessorEvidenceCues": [
+        "Explicit time confirmation and agenda check in the opening turns.",
+        "Open invitation asking buyer what they want addressed and encouraging interruption.",
+        "At least one incisive testing question (for example asking what could prevent implementation success).",
+        "Explicit firm closing step with owner and timeframe."
+      ],
+      "aiCharacterReactions": {
+        "whenApplied": "Shares hidden committee concerns early, co edits the proposal framing openly, and treats the learner as a credible partner.",
+        "whenMissedOrWeak": "Zones out during monologue, interrupts abruptly near the end with hard timing constraints, or withholds internal evaluator concerns until post meeting rejection."
+      },
+      "verifiedResearchStats": [
+        "80% of buyers say sellers lack presentation skills (13-tips-to-master-your-next-proposal-presentation.pdf, p. 2, citing RAIN Group Virtual Selling Skills and Challenges).",
+        "75% of buyers say sellers make an unprofessional impression (p. 2)."
+      ]
+    },
+    {
+      "id": "RG-EXC-01",
+      "name": "STRATEGIC Framework for Selling to Senior Executives and the Domino Role",
+      "attribution": "RAIN Group",
+      "sourceReferences": [
+        {
+          "file": "9-principles-of-selling-to-senior-executives.pdf",
+          "pages": "1–21",
+          "note": "STRATEGIC acronym, executive buying statistics, Domino role, and Senior Executive vs Lower Level comparison table (p. 15)."
+        }
+      ],
+      "categories": ["Sales", "Communication"],
+      "linkedCourses": ["Course 06", "Course 08"],
+      "priorityLessons": ["C06-L4", "C06-L5", "C08-L2"],
+      "keyComponents": [
+        "S: Scrutiny (be prepared for rigorous challenge on claims, risks, and assumptions).",
+        "T: Time (respect extreme scarcity; lead with purpose and cut preamble).",
+        "R: Results (frame everything in enterprise financial, strategic, and measurable ROI terms).",
+        "A: Approach to Meetings (customise completely; treat every minute as boardroom level).",
+        "T: Transformation (speak to strategic change rather than narrow task features).",
+        "E: Elevate (move dialogue from tactical operations to executive business priorities).",
+        "G: Gravitas (demonstrate executive composure, peer stature, and calm authority).",
+        "I: Insight (bring sharp outside perspective executives cannot easily source internally).",
+        "C: Concise (answer directly, avoid jargon and rambling detours).",
+        "The Domino: senior executive stakeholder whose endorsement unlocks or accelerates alignment across other decision makers."
+      ],
+      "expectedUnderstanding": "Senior executives evaluate partners differently from operational buyers: they demand extreme conciseness, customised ROI credibility, strategic transformation focus, and calm peer stature rather than deferential product demos.",
+      "observableSpokenBehaviour": "Learner opens with an executive headline tied to strategic business outcomes, respects time tightly, answers challenging questions concisely and honestly, stays unshaken under scrutiny, reframes technical details up to enterprise impact, and asks high value strategic questions.",
+      "competentApplication": "Sustains concise peer level executive presence, withstands pointed CFO or CEO scrutiny with honest evidence, differentiates strategic outcomes cleanly, and earns access to the Domino or next executive sponsor.",
+      "weakOrIncorrectApplication": "Talks in product features and operational minutiae, rambles when asked a direct yes or no question, becomes flustered or overly apologetic under blunt challenge, uses uncustomised generic slides, or ignores financial hurdle rates.",
+      "assessorEvidenceCues": [
+        "Concise opening executive summary linking directly to measurable enterprise priority.",
+        "Direct, structured answers under time pressure without defensive filler.",
+        "Quantified strategic ROI framing rather than feature listing.",
+        "Calm composure maintaining peer stature during sharp challenge."
+      ],
+      "aiCharacterReactions": {
+        "whenApplied": "Grants extended attention beyond the initial tight window, shares confidential strategic priorities, and offers introduction to peers or approval team members.",
+        "whenMissedOrWeak": "Cuts the learner off mid sentence, demands Get to the bottom line, delegates the conversation back down to procurement or junior staff, or ends the call early."
+      },
+      "verifiedResearchStats": [
+        "Senior executive sales involve 43% longer sales cycles and 85% more decision makers (9-principles-of-selling-to-senior-executives.pdf).",
+        "83% of executive purchases involve teams; 36% include C level leaders; 30% include the CEO.",
+        "Top Performers outperform The Rest by +91% in enterprise relationships, +88% in serving as valued advisers, +62% in executive meetings, +49% in executive access, and +40% in confidence.",
+        "75% of executives demand clear ROI cases and 75% expect fully customised content."
+      ]
+    },
+    {
+      "id": "RG-QLF-01",
+      "name": "Deal Inspection, Qualification and Value Case",
+      "attribution": "RAIN Group",
+      "sourceReferences": [
+        {
+          "file": "deal-inspection-guide.pdf",
+          "pages": "1–3",
+          "note": "4 Whys, FAINT, CARE, 5 Decision Roles, 5 Relationship Strength tiers, and Resonate, Differentiate, Substantiate."
+        },
+        {
+          "file": "5-ways-to-win-buyers-over-infographic.png",
+          "pages": "1",
+          "note": "3 legs of value proposition stool (Resonate, Differentiate, Substantiate) and 5 Whys discovery example."
+        }
+      ],
+      "categories": ["Sales"],
+      "linkedCourses": ["Course 07", "Course 09"],
+      "priorityLessons": ["C07-L5", "C09-L5"],
+      "keyComponents": [
+        "Four Core Inspection Questions: Why Act and Why Now? Why Us? Why Trust? Have We Earned the Right to Win?",
+        "FAINT Qualification: Funds, Authority, Interest, Needs, Timing.",
+        "CARE Opportunity Assessment: Competitive position, Attractiveness, Relationship strength, Effort to win.",
+        "Five Decision Roles: Approver, Business Driver, Champion, Evaluator, Domino or Influencer.",
+        "Five Relationship Strength Tiers: Essential, Important, Worthwhile, Trivial, Negative.",
+        "Three Legs of the Value Proposition Stool: Resonate, Differentiate, Substantiate.",
+        "Five Whys Discovery: iteratively ask why to move past surface symptoms down to root business cause."
+      ],
+      "expectedUnderstanding": "Pipeline quality collapses when learners rely on optimism instead of verifying funds, authority, true decision roles, competitive position, and relationship strength. Robust discovery diagnoses root cause rather than surface complaints.",
+      "observableSpokenBehaviour": "Learner probes beneath symptoms using progressive why style follow ups, confirms how funding and authority work tactfully, identifies who plays Approver, Business Driver, Champion, Evaluator, or Domino roles, tests real competitive alternatives honestly, and checks whether all three value legs are proven.",
+      "competentApplication": "Conducts structured non robotic qualification covering FAINT gaps and buying committee politics, admits honestly where relationship strength is weak or missing, and proposes concrete actions to close gaps.",
+      "weakOrIncorrectApplication": "Accepts a friendly contact as the sole buyer without checking Approvers, treats vague interest as confirmed timing, ignores Funds or competing internal priorities, or stops discovery at the first symptom mentioned.",
+      "assessorEvidenceCues": [
+        "Questions mapping funding availability, budget ownership, and decision criteria.",
+        "Identification of at least two buying committee roles beyond the immediate contact.",
+        "Iterative root cause probing linking symptom to quantified business cost.",
+        "Honest assessment of competitive position and relationship tier during internal deal review."
+      ],
+      "aiCharacterReactions": {
+        "whenApplied": "Discloses real approval sequence, silent detractors, competing internal budget demands, and root causes behind delayed decisions.",
+        "whenMissedOrWeak": "Leaves critical veto players unmentioned or, in manager inspection simulations, challenges optimistic claims sharply as unverified hope."
+      },
+      "verifiedResearchStats": [
+        "Leading thorough needs discoveries is rated not very effective by 74% of buyers versus only 16% of sellers calling it very challenging (5-ways-to-win-buyers-over-infographic.png)."
+      ]
+    },
+    {
+      "id": "RG-SAM-01",
+      "name": "Strategic Account Management Competencies and Driving Value",
+      "attribution": "RAIN Group",
+      "sourceReferences": [
+        {
+          "file": "competencies-of-strategic-account-managers.pdf",
+          "pages": "1–18",
+          "note": "Study of 397 organisations, 6 SAM competencies, Top Performer gap flip, and service versus growth separation (p. 7)."
+        },
+        {
+          "file": "Strategic_Account_Management_Tips_and_Best_Practices_1e7bd7b1.pdf",
+          "pages": "1–4",
+          "note": "How, Who, What + Plan model, 32 competencies bottom 4, and 3 key account outreach principles (p. 4)."
+        },
+        {
+          "file": "RAIN_Group_Key_Account_Checklist__1__f3d34843.pdf",
+          "pages": "1",
+          "note": "7 question categories covering unstated needs, afflictions, aspirations, and SAM roles."
+        }
+      ],
+      "categories": ["Sales", "Customer Relations"],
+      "linkedCourses": ["Course 07", "Course 08"],
+      "priorityLessons": ["C07-L5", "C08-L2"],
+      "keyComponents": [
+        "Six SAM Roles and Competencies: Results Driver, Project Manager, Relationship Lead, Collaborator, Technical Expert, Innovator.",
+        "How, Who, What + Account Plan Hub: How to drive value, Who is important inside both teams, What actions execute value, anchored by a living Strategic Account Plan.",
+        "Separate Day to Day Service Fires from Strategic Growth Conversations (competencies PDF, p. 7).",
+        "Three Key Account Outreach Principles: 1. Intrigue with worthwhile value, 2. Use a straightforward approach, 3. Invite collaboration without sounding salesy."
+      ],
+      "expectedUnderstanding": "Existing accounts grow when managers proactively bring strategic ideas buyers have not discovered on their own, rather than acting solely as reactive ticket handlers. Day to day operational issues must be owned and resolved cleanly without hijacking strategic value meetings.",
+      "observableSpokenBehaviour": "Learner acknowledges and routes active service issues clearly without ignoring them, transitions intentionally to forward looking strategic value topics, brings at least one proactive idea tailored to unstated needs or aspirations, engages multiple stakeholders across the account, and secures concrete accountability actions.",
+      "competentApplication": "Protects trust by solving current friction honestly while proactively proposing collaborative ideas to expand impact, balancing Project Manager discipline with Innovator thinking and cross functional Collaboration.",
+      "weakOrIncorrectApplication": "Spends the entire review apologising for service tickets with no growth agenda, pitches add ons insensitively before fixing broken basics, stays single threaded with one friendly contact, or brings zero original ideas.",
+      "assessorEvidenceCues": [
+        "Clear separation and owned resolution plan for operational issues versus strategic agenda.",
+        "Proactive value idea tied to client business goals rather than unprompted product catalogue pitch.",
+        "Invitation to collaborate with broader client stakeholders.",
+        "Concrete milestone commitments linking directly to an account plan."
+      ],
+      "aiCharacterReactions": {
+        "whenApplied": "Appreciates the straightforward non pushy approach, agrees to bring peers into a strategic planning meeting, and reveals unstated expansion priorities.",
+        "whenMissedOrWeak": "Reacts defensively to tone deaf upselling while issues remain unresolved, or keeps the relationship boxed into low margin reactive vendor status."
+      },
+      "verifiedResearchStats": [
+        "Study of 397 organisations found 76% of Top Performers achieve at least 25% account growth and 47% achieve at least 50% (competencies-of-strategic-account-managers.pdf).",
+        "Top Performers are 3.1x more likely to grow revenue by 20% or more in existing accounts (Strategic_Account_Management_Tips_and_Best_Practices_1e7bd7b1.pdf, p. 1).",
+        "Top Performers are 2.2x more likely to have effective processes for internal value discovery (51% vs 23%) and external value co creation (47% vs 21%) (p. 2).",
+        "Although 75% of account growth opportunities are strategic, sellers proactively bring ideas only 14% of the time (competencies PDF and SAM Tips p. 2).",
+        "53% of Top Performers vs 21% of The Rest have an effective account planning process; 67% vs 35% lead planning effectively; 67% vs 33% ensure execution (SAM Tips p. 3).",
+        "Client satisfaction stands at 83% for Top Performers versus 37% and 35% for peers; Collaborator role gap is 82% vs 44% (competencies PDF)."
+      ]
+    },
+    {
+      "id": "RG-VLB-01",
+      "name": "Value Labs and Four Stages of Structured Problem Solving",
+      "attribution": "RAIN Group",
+      "sourceReferences": [
+        {
+          "file": "4_Stages_of_Structured_Problem_Solving_Fillable_84347dc0.pdf",
+          "pages": "1–4",
+          "note": "Download, Exploration, Ideation, Action stages plus facilitation guidelines."
+        },
+        {
+          "file": "External_Value_Labs_Turn_Collaboration_Into_Client_Commitment_a2f6c03b.pdf",
+          "pages": "1–5",
+          "note": "Psychological ownership levers, common objection responses, virtual adaptation, and 5 pitfalls."
+        },
+        {
+          "file": "How_to_Run_a_Value_Lab_-_Collaborate_to_Grow_Your_Key_Accounts_3c0af99e.pdf",
+          "pages": "1–13",
+          "note": "Internal vs External Value Labs, Educate/Collaborate/Persuade, 3 Question Idea Evaluation, 60 minute agenda (10/15/20/15), and challenge statement template."
+        }
+      ],
+      "categories": ["Sales", "Customer Relations", "Communication"],
+      "linkedCourses": ["Course 08"],
+      "priorityLessons": ["C08-L2"],
+      "keyComponents": [
+        "Four Stages of Structured Problem Solving: 1. Download (facts and perspectives), 2. Exploration (root causes and insights), 3. Ideation (generate options without premature judgement), 4. Action (prioritise and assign owners).",
+        "Challenge Statement Format: How do we [verb] [result] by [timeframe] for [stakeholder]?",
+        "Psychological Ownership Levers: give control, build expertise, invite investment.",
+        "Three Question Idea Evaluation and 60 Minute Agenda Split: 10 minutes framing, 15 minutes download and exploration, 20 minutes ideation, 15 minutes action.",
+        "Value Lab Invitation Objections: responses for Just send me the deck, What exactly will we cover?, and Who needs to be there?"
+      ],
+      "expectedUnderstanding": "Clients commit more strongly to solutions they help design. Running a Value Lab requires disciplined facilitation one stage at a time so participants build psychological ownership rather than sitting passively through a sales pitch.",
+      "observableSpokenBehaviour": "Learner frames a crisp challenge statement, explicitly guides participants through one stage at a time without jumping early to solutions, balances advocacy and inquiry, invites quiet or diverse perspectives, handles pre session objections like Just send me the deck smoothly, and locks clear owners and dates in the Action stage.",
+      "competentApplication": "Prevents premature solutioning, protects psychological ownership by letting client stakeholders shape options, separates brainstorming from evaluation, and converts ideas into specific committed actions.",
+      "weakOrIncorrectApplication": "Uses the collaborative session as a disguised product demo, jumps straight from Download to pitching a pre baked solution, allows one loud voice to dominate, or ends with inspiring talk and zero assigned owners.",
+      "assessorEvidenceCues": [
+        "Clear transition phrases signalling each problem solving stage.",
+        "Explicit challenge statement specifying verb, result, timeframe, and stakeholder.",
+        "Request inviting client disagreement, additions, or evaluation criteria.",
+        "Handling of Just send me the deck objection by positioning collaborative tailoring over static slides."
+      ],
+      "aiCharacterReactions": {
+        "whenApplied": "Contributes proprietary ideas, volunteers internal stakeholders to attend, defends co created recommendations internally, and commits visibly to pilot actions.",
+        "whenMissedOrWeak": "Calls out disguised pitching, withdraws engagement, asks to wrap up early and receive a deck by email, or declines to commit resources."
+      },
+      "verifiedResearchStats": [
+        "72% of buyers say they are willing to collaborate with sellers on new ideas and solutions (How_to_Run_a_Value_Lab_-_Collaborate_to_Grow_Your_Key_Accounts_3c0af99e.pdf)."
+      ]
+    },
+    {
+      "id": "RG-TER-01",
+      "name": "Territory Planning and Target Commitment",
+      "attribution": "RAIN Group",
+      "sourceReferences": [
+        {
+          "file": "How_to_Build_an_Effective_Sales_Territory_Plan_7400b92b.pdf",
+          "pages": "1–4",
+          "note": "Specific defensible plan, 3 key areas, and 7 tips including 20% buffer and commitment contract."
+        },
+        {
+          "file": "RAIN_Sales_Territory_Planning_Tool_Example_2568bfba.pdf",
+          "pages": "1–5",
+          "note": "Worked James Decker example covering quota, stretch, lead vs lag indicators, quarterly targets, derails, and commitment signature."
+        }
+      ],
+      "categories": ["Sales"],
+      "linkedCourses": ["Course 08", "Course 09"],
+      "priorityLessons": ["C08-L2"],
+      "keyComponents": [
+        "Specific, defensible plan anchored in Quota and Stretch targets.",
+        "Three Key Areas connecting revenue goals, account priorities, and execution rhythm.",
+        "Seven Tips including planning to beat target by 20%, challenging unrealistic assumptions, accounting for sales cycle lag, separating lead from lag indicators, identifying potential derails, and signing a commitment contract."
+      ],
+      "expectedUnderstanding": "High performing sellers treat territory plans as testable operating commitments driven by leading activity math and cycle lag awareness, not hopeful wish lists.",
+      "observableSpokenBehaviour": "Learner explains concrete revenue math from activity inputs through conversion rates and sales cycle lag, defends account prioritisation logically, flags realistic derail risks proactively, and proposes measurable weekly lead actions.",
+      "competentApplication": "Presents a defensible upside plan targeting 20% buffer above quota with explicit lag timing, transparent risk mitigations, and verifiable lead indicators.",
+      "weakOrIncorrectApplication": "Cites headline quota with no math behind how to hit it, ignores sales cycle lag before quarter end, blames external market conditions without backup plans, or confuses lag outcomes with controllable lead actions.",
+      "assessorEvidenceCues": [
+        "Explicit link between lead indicators and expected lag revenue accounting for cycle length.",
+        "Account segmentation rationale prioritising highest return opportunities.",
+        "Named derail risk paired with concrete preventive action."
+      ],
+      "aiCharacterReactions": {
+        "whenApplied": "Approves resource requests constructively and offers strategic coaching rather than sceptical interrogation.",
+        "whenMissedOrWeak": "Challenges math gaps directly (for example questioning how deals will close in time given normal cycle length) and requests a revised defensible plan."
+      },
+      "verifiedResearchStats": [
+        "52% of sales managers and 39% of sellers express doubt about hitting their assigned targets (How_to_Build_an_Effective_Sales_Territory_Plan_7400b92b.pdf)."
+      ]
+    },
+    {
+      "id": "RG-PLY-01",
+      "name": "Sales Playbook Execution and Continuous Coaching",
+      "attribution": "RAIN Group",
+      "sourceReferences": [
+        {
+          "file": "The_Sales_Playbook_Template_23a83c23.pdf",
+          "pages": "1–4",
+          "note": "10 section sales playbook template."
+        },
+        {
+          "file": "Your_Guide_to_Creating_a_Sales_Playbook_705428aa.pdf",
+          "pages": "1–25",
+          "note": "8 step creation process, 7 pitfalls, Application Coaching, 60 Second Feedback, Playbook Skills Matrix, and Weekly Playbook Spotlight."
+        },
+        {
+          "file": "How_to_Create_a_Sales_Playbook_Checklist_4a301973.pdf",
+          "pages": "1–3",
+          "note": "8 step execution checklist."
+        }
+      ],
+      "categories": ["Sales", "Communication"],
+      "linkedCourses": ["Course 09"],
+      "priorityLessons": ["C09-L5"],
+      "keyComponents": [
+        "10 section Playbook structure and 8 step creation roadmap.",
+        "Application Coaching: focus coaching on real active opportunities and skill transfer rather than generic advice.",
+        "60 Second Feedback: deliver brief, focused, specific behavioural coaching immediately after observed practice.",
+        "Playbook Skills Matrix and Weekly Playbook Spotlight to sustain adoption beyond launch."
+      ],
+      "expectedUnderstanding": "Playbooks sit unused unless embedded inside live manager coaching cadence. Brief, behaviour specific feedback immediately following observed dialogue drives real transfer far better than annual reviews.",
+      "observableSpokenBehaviour": "In manager or coaching conversations, learner ties feedback directly to observable playbook behaviours, quotes what actually happened in the call, selects one high leverage improvement for immediate retry, and confirms commitment on an upcoming real deal.",
+      "competentApplication": "Gives sharp, respectful, actionable 60 Second Feedback anchored to specific transcript behaviours and schedules focused live application.",
+      "weakOrIncorrectApplication": "Gives vague praise or harsh general criticism (Be more confident), lists ten corrections at once, or lectures instead of letting the rep practise the improved phrasing.",
+      "assessorEvidenceCues": [
+        "Reference to specific observed behaviour rather than personality trait.",
+        "Single focused adjustment prioritised for immediate retry.",
+        "Action commitment tied to an upcoming live sales interaction."
+      ],
+      "aiCharacterReactions": {
+        "whenApplied": "Receptive to concise coaching, retries the phrasing accurately on the spot, and volunteers how they will apply it with a real client.",
+        "whenMissedOrWeak": "Looks overwhelmed, nods politely without internalising actionable change, or pushes back defensively against generic criticism."
+      },
+      "verifiedResearchStats": [
+        "84% of teams train on sales playbooks; effective execution drives 71% vs 45% effectiveness ratings and +11 percentage points in win rate (Your_Guide_to_Creating_a_Sales_Playbook_705428aa.pdf)."
+      ]
+    },
+    {
+      "id": "RG-AIC-01",
+      "name": "AI Sales Coaching, Multi Persona Objection Practice and Roleplay Governance",
+      "attribution": "RAIN Group",
+      "sourceReferences": [
+        {
+          "file": "AI_Sales_Coaching_and_Roleplay_Checklist_b7eb9d94.pdf",
+          "pages": "1",
+          "note": "7 sections covering Strategic Foundation, Onboarding, 15 minute x 3 per week cadence, Manager Enablement, Safe Practice Zones, Measurement and ROI, and Sustainability."
+        },
+        {
+          "file": "The_AI_Sales_Coaching_Revolution_74d1cb8b.pdf",
+          "pages": "1–22",
+          "note": "6 high impact use cases, 5 phase multi persona objection handling design, and 6 success metrics."
+        }
+      ],
+      "categories": ["Sales", "Communication", "Customer Relations"],
+      "linkedCourses": ["Course 09"],
+      "priorityLessons": ["C09-L5"],
+      "keyComponents": [
+        "15 Minute x 3 Per Week Execution Playbook for realistic habit building.",
+        "Safe Practice Zones: encourage honest trial, error, and retry before high stakes buyer calls.",
+        "Five Phase Multi Persona Objection Practice: configure distinct buyer personas reacting dynamically across stages of resistance.",
+        "Six High Impact Use Cases and Six Success Metrics guiding measurement and ROI."
+      ],
+      "expectedUnderstanding": "This methodology directly governs how LEER itself designs voice training practice sessions, cadence, difficulty escalation, and manager reinforcement.",
+      "observableSpokenBehaviour": "Applies directly to workspace architecture, retry loops, feedback clarity, and scenario difficulty progression across multi stakeholder deals.",
+      "competentApplication": "Short realistic drills practised consistently inside safe zones, pairing structured rubric evidence with clear retry prompts and real deal transfer.",
+      "weakOrIncorrectApplication": "Overlong tiring simulations with vague scores, robotic compliant bots that agree instantly, or gamified praise disconnected from actual competency standards.",
+      "assessorEvidenceCues": [
+        "Consistent 75% weighted rubric threshold tied directly to observable transcript evidence.",
+        "Dynamic multi persona resistance matching realistic B2B buying committees.",
+        "Clear distinction between incomplete attempts and competency failures."
+      ],
+      "aiCharacterReactions": {
+        "whenApplied": "Behaves as a realistic buyer character driven by explicit priorities, information gates, and escalation thresholds rather than an examination bot.",
+        "whenMissedOrWeak": "Never awards unearned agreement or coaches mid call while staying in character."
+      },
+      "verifiedResearchStats": [
+        "51% coaching cadence benchmark and less than 8% manager workload impact reported in The_AI_Sales_Coaching_Revolution_74d1cb8b.pdf.",
+        "82% vs 49% confidence lift; 56% vs 44% simulation effectiveness benchmarks.",
+        "Average B2B buying group cited at 13 stakeholders, 77% rating purchases very complex, and roughly 50% ending in no decision."
+      ]
+    },
+    {
+      "id": "LEER-SUP-01",
+      "name": "Inbound Customer Relations Calming, Service Recovery and Issue Resolution",
+      "attribution": "LEER Instructional Design Recommendation",
+      "sourceTraceability": "No directly inspected RAIN Group PDF addresses inbound customer support, ticket calming, or consumer service recovery protocols. Included explicitly as a LEER instructional design recommendation so Customer Relations voice scenarios maintain realistic service standards without falsely attributing them to RAIN Group.",
+      "sourceReferences": [],
+      "categories": ["Customer Relations", "Communication"],
+      "linkedCourses": ["Course 07", "Course 03"],
+      "priorityLessons": ["C07-L5", "C03-L1"],
+      "keyComponents": [
+        "1. Acknowledge and Empathise: validate frustration sincerely without defensiveness or robotic apologies.",
+        "2. Own and Clarify: take clear ownership of investigating the issue and ask calm factual questions to isolate impact.",
+        "3. Explain Realistically: state clearly what can and cannot be done, avoiding empty promises.",
+        "4. Recover and Confirm: agree on concrete resolution steps, owner, and callback timeline, then check whether the customer feels heard.",
+        "5. Protect Long Term Trust: separate active fire resolution cleanly before mentioning any future upgrade or strategic review (aligned philosophically with SAM service separation principle)."
+      ],
+      "expectedUnderstanding": "Angry or anxious inbound callers need genuine acknowledgement and clear ownership before they will listen to policy explanations or technical troubleshooting.",
+      "observableSpokenBehaviour": "Learner remains calm under raised tone, validates impact sincerely, asks crisp clarifying questions, takes personal ownership of the next action, avoids blaming other departments, states realistic timelines honestly, and confirms satisfaction with the plan before closing.",
+      "competentApplication": "Lowers emotional temperature naturally within the first few turns, diagnoses exact issue details, delivers a fair transparent remedy within policy limits, and closes with confirmed next steps and reference ownership.",
+      "weakOrIncorrectApplication": "Interrupts, quotes policy defensively, blames billing or logistics teams, makes unrealistic delivery promises to calm the call quickly, or attempts an upsell while the customer is still frustrated.",
+      "assessorEvidenceCues": [
+        "Specific empathy referencing the caller's actual stated impact rather than a generic script line.",
+        "Absence of blame shifting toward internal teams.",
+        "Realistic policy compliant resolution with named timeframe and follow up channel.",
+        "Explicit confirmation check verifying customer understanding and residual concerns."
+      ],
+      "aiCharacterReactions": {
+        "whenApplied": "Deescalates tone gradually, cooperates by sharing account or order facts clearly, accepts realistic timelines when communicated honestly, and expresses appreciation for ownership.",
+        "whenMissedOrWeak": "Escalates frustration, demands to speak with a manager, challenges scripted apologies, or threatens cancellation when brushed off or given vague assurances."
+      },
+      "verifiedResearchStats": []
+    },
+    {
+      "id": "LEER-SUP-02",
+      "name": "Marketing and Cross Channel Buyer Messaging Alignment",
+      "attribution": "LEER Instructional Design Recommendation",
+      "sourceTraceability": "Bridges verified RAIN Group Convincing Story and Insight Selling principles into Marketing category voice conversations (such as campaign briefings, brand messaging reviews, and inbound marketing inquiry triage). Not attributed as a standalone RAIN Group marketing framework.",
+      "sourceReferences": [
+        {
+          "file": "convincing-story-framework-and-checklists.pdf",
+          "pages": "1–3",
+          "note": "Referenced only as inspiration for audience framing and Learn, Feel, Do outcomes."
+        }
+      ],
+      "categories": ["Marketing", "Communication"],
+      "linkedCourses": ["Course 04", "Course 03"],
+      "priorityLessons": ["C04-L2", "C04-L1", "C04-L4"],
+      "keyComponents": [
+        "1. Anchor on Audience Change: identify the buyer segment and undeniable pressure shaping demand.",
+        "2. Connect Campaign Promise to Substantiated Value: keep verbal pitch aligned with actual product capability and proof.",
+        "3. Hand Off Cleanly: qualify inbound marketing responses thoughtfully without making premature sales promises or dropping buyer context.",
+        "4. Maintain Clear Plain Language: avoid internal jargon and vanity metrics when briefing stakeholders or prospects."
+      ],
+      "expectedUnderstanding": "Spoken marketing conversations must match real buyer context, credible proof, and plain commercial language rather than slogans or unverified buzzwords.",
+      "observableSpokenBehaviour": "Learner articulates who the message targets, states the specific buyer problem and credible proof clearly, avoids hype phrases, asks clarifying questions about audience priorities, and connects marketing interest cleanly to appropriate commercial next steps.",
+      "competentApplication": "Aligns messaging convincingly around real buyer outcomes, backs claims with evidence, and handles sceptical stakeholder questions without retreating into jargon.",
+      "weakOrIncorrectApplication": "Relies on buzzwords and vague claims, conflates impressions with pipeline outcomes, ignores target audience nuance, or hands off unqualified leads with missing context.",
+      "assessorEvidenceCues": [
+        "Clear definition of target buyer problem and observable proof point.",
+        "Absence of exaggerated or unsupported campaign promises.",
+        "Alignment check ensuring sales and marketing agree on next step criteria."
+      ],
+      "aiCharacterReactions": {
+        "whenApplied": "Engages constructively with audience assumptions, endorses pilot budget or messaging test, and shares sharper customer insights.",
+        "whenMissedOrWeak": "Calls out buzzwords directly, demands tangible proof tying messaging to pipeline results, or rejects vague campaign proposals."
+      },
+      "verifiedResearchStats": []
+    }
+  ]
+}

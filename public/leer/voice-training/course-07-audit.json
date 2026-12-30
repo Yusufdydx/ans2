@@ -1,0 +1,573 @@
+{
+  "schemaVersion": "1.0.0",
+  "deliverable": "B",
+  "phase": "Phase 2G — Course 07 Audit",
+  "generatedDate": "2026-12-30",
+  "languageStandard": "British English",
+  "course": {
+    "courseId": "07",
+    "courseNumber": "Course 07",
+    "title": "CRM, Sales Operations & Account Management",
+    "version": "1.0",
+    "certificationTier": "Certification 4 · LEER Certified Sales and Business Development Professional",
+    "objective": "Equip learners to maintain accurate CRM records, manage active sales pipelines using objective stage gates and buyer verifications, calculate core commercial metrics and forecasts reliably, apply everyday digital productivity and AI assisted workflows responsibly, and onboard, retain, and grow customer accounts.",
+    "lessonCount": 5,
+    "voicePlacementSummary": {
+      "coreVoice": 0,
+      "supportingVoice": 1,
+      "writtenOnly": 4,
+      "coreLessonIds": [],
+      "supportingLessonIds": [
+        "C07-L5"
+      ],
+      "writtenOnlyLessonIds": [
+        "C07-L1",
+        "C07-L2",
+        "C07-L3",
+        "C07-L4"
+      ]
+    },
+    "passThresholdPolicy": {
+      "voiceScenarioOverallPassmark": 75,
+      "existingViewerCertificateRuleUnchanged": true,
+      "note": "Course 07 voice training drills apply the 75% overall weighted pass threshold used across leer.anasort.com practical simulations."
+    }
+  },
+  "courseSourceAudit": [
+    {
+      "file": "opportunity-management-handbook-for-sellers.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-07/opportunity-management-handbook-for-sellers.pdf",
+      "pages": 24,
+      "keyContentVerified": "2026 pipeline gap (47.2% pipeline growth vs 37.1% quota attainment, 39.7% wins, 48.4% longer cycles, p. 3), six elements of a Sales Opportunity Plan (p. 4), FAINT qualification (p. 5), CARE pursuit intensity (p. 6), Win Labs and Big Plays (pp. 8 to 9), 4 Whys mapped to Resonate Differentiate Substantiate (p. 12), five ABCDE decision roles and Champion development (pp. 15 to 16), seller activity versus buyer progress table (p. 18), six buying/selling phases (p. 19), reciprocal next steps (p. 20), and AI governance warnings against treating AI inferences as buyer proof (pp. 7, 10, 14, 17, 21)."
+    },
+    {
+      "file": "deal-inspection-guide.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-07/deal-inspection-guide.pdf",
+      "pages": 3,
+      "keyContentVerified": "Structured checklist for testing opportunity health, confirmed facts versus assumptions, buyer commitments, stakeholder coverage, competitive position, and unresolved risks."
+    },
+    {
+      "file": "sales-managers-guide-to-opportunity-management.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-07/sales-managers-guide-to-opportunity-management.pdf",
+      "pages": 4,
+      "keyContentVerified": "Three related manager activities (deal inspection, deal coaching, forecasting, p. 1), balanced coaching questions and forecasting five tests (p. 2), Top Performing Sales Manager model (Rhythm, Conversations, 10 Roles, p. 3), 79.6% developing managers challenging, 72.7% coaching effectively, 59% vs 39% regular coaching (51% more likely, p. 4), +63% excel at deal coaching, +52% pipeline planning and analysis, and AI prep boundary note."
+    },
+    {
+      "file": "complete-guide-to-sales-forecasting-and-pipeline-management.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-07/complete-guide-to-sales-forecasting-and-pipeline-management.pdf",
+      "pages": 21,
+      "keyContentVerified": "Three primary reasons for forecasting (Planning, Targeting, Agility, p. 4), +52% Top Performing Sales Manager pipeline planning lead, three revenue sources and ten seller $1.812M gap example (p. 6), sandbagging (p. 7), dead wood and happy ears (p. 8), three core numbers for stress testing (p. 9), stage gates versus buyer verifications across four stages (pp. 10 to 13), nine stress test questions (p. 15), and twelve meeting tips including whales (3x average), push to the right, bluebirds, stalled lists, posturing, and real time CRM updates (pp. 17 to 19)."
+    },
+    {
+      "file": "essential-list-of-sales-metrics.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-07/essential-list-of-sales-metrics.pdf",
+      "pages": 1,
+      "keyContentVerified": "Single page KPI reference poster covering Strategy, Talent Management, Training, Structure (Sales Force and Channel), Capabilities, Motivation, Operations, and Enablement (Sales Management & Coaching, Lead Generation, Opportunity Management, Account Management, Process Adoption)."
+    },
+    {
+      "file": "competencies-of-strategic-account-managers.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-07/competencies-of-strategic-account-managers.pdf",
+      "pages": 18,
+      "keyContentVerified": "Study of 397 organisations: 76% should grow strategic accounts by 25% or more (47% by 50% or more, p. 3), strength of current offerings ranked 72 of 72 (p. 3), effective growth/protection process 53% vs 21% (p. 6), lead planning 67% vs 35% and ensure execution 33% (p. 6), Collaborator internal facilitation #1 skill gap 82% vs 44% (p. 11), and strategic opportunities 75% vs 14% seller ideas with 83% satisfaction lift (p. 14)."
+    },
+    {
+      "file": "6-roles-of-strategic-account-managers-infographic.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-07/6-roles-of-strategic-account-managers-infographic.pdf",
+      "pages": 1,
+      "keyContentVerified": "Top Performers (top 13%): 3.4x profit growth 20% or more, 3.1x revenue growth 20% or more, 4.5x major satisfaction lift YoY. Six SAM roles ranked by separating power: Project Manager (2x ensure execution, 59% vs 29% discipline), Innovator (1.7x expansive thinking, 70% vs 43% compelling ideas), Results Driver (1.9x lead account planning, 82% vs 46% major opportunities), Collaborator (#1 single skill gap 82% vs 44%, 80% vs 55% internal relationships), Relationship Lead (76% executive access, 1.4x revenue meetings), and Technical Expert (78% craft solutions, 80% solve roadblocks)."
+    },
+    {
+      "file": "grow-your-key-accounts-checklist.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-07/grow-your-key-accounts-checklist.pdf",
+      "pages": 1,
+      "keyContentVerified": "Account growth question menu covering team roles, stakeholders, trends, additional insights, stated and unstated needs (Afflictions and aspirations), strategic blind spots, competitors, and value offering across resonate, differentiate, and substantiate."
+    },
+    {
+      "file": "10-steps-for-growing-your-key-accounts.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-07/10-steps-for-growing-your-key-accounts.pdf",
+      "pages": 1,
+      "keyContentVerified": "Ten step key account growth visual: 83% leadership buy in, 2% retention lift equals 10% cost cut, 60% say 25% or more revenue should come from strategic accounts, 78% believe team based approach contributes most, 2.8x high performer value communication effectiveness, 60% to 70% selling probability to existing customers versus 5% to 20% new prospects, and 8 role account team."
+    },
+    {
+      "file": "strategic-account-management-tips-and-best-practices.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-07/strategic-account-management-tips-and-best-practices.pdf",
+      "pages": 4,
+      "keyContentVerified": "Standout habits of top SAM organisations, account planning gaps, and practical conversational email outreach pattern for existing customers."
+    },
+    {
+      "file": "pipeline-is-growing-why-results-lag.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-07/pipeline-is-growing-why-results-lag.pdf",
+      "pages": 1,
+      "keyContentVerified": "2026 B2B Sales Challenges summary visual quantifying pipeline expansion versus lagging quota attainment, longer sales cycles, and buyer committee pressure."
+    },
+    {
+      "file": "unlocking-the-productivity-code.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-07/unlocking-the-productivity-code.pdf",
+      "pages": 42,
+      "keyContentVerified": "Companion productivity principles backing calendar blocking, focus protection, low distraction routines, and disciplined digital execution."
+    }
+  ],
+  "lessons": [
+    {
+      "lessonId": "C07-L1",
+      "lessonNumber": 1,
+      "title": "CRM Systems & Customer Data Management",
+      "estimatedReadMinutes": 14,
+      "learningObjective": "Operate a customer relationship management system as a reliable commercial source of truth by organising records cleanly, logging meaningful communication history, protecting data quality in real time, and honouring permissions and confidentiality.",
+      "expectedOutcomes": [
+        "Explain the distinct roles of contacts, companies, opportunities, and activity records inside a CRM.",
+        "Record calls, emails, meetings, and buyer verified next steps accurately immediately after each interaction.",
+        "Spot and fix incomplete, duplicated, outdated, or misleading records before they distort reporting.",
+        "Apply role based access, confidentiality, and data protection principles responsibly."
+      ],
+      "instructionalContentSummary": "Covers why CRM hygiene protects both seller credibility and forecasting, the four linked record types (Company, Contact, Opportunity, Activity), logging buyer verified facts rather than vague optimism (illustrated by Oakfield Clinic moving back from Stage 3 Proposal to Needs Discovery), eliminating duplicate records (28% duplicate turnaround case study), real time update habits, and least privilege access permissions.",
+      "supportingSources": [
+        "complete-guide-to-sales-forecasting-and-pipeline-management.pdf (directly inspected, p. 19, real time CRM updates)",
+        "opportunity-management-handbook-for-sellers.pdf (directly inspected, pp. 18, 20, seller activity versus buyer progress)"
+      ],
+      "linkedMethodologyIds": [
+        "RG-QLF-01",
+        "RG-PLY-01"
+      ],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "Four linked core CRM record types and why early opportunities belong in CRM.",
+          "Difference between vague seller activity notes and buyer verified commercial facts.",
+          "Least privilege access control, consent tracking, and data protection hygiene."
+        ],
+        "observableSkills": [
+          "Creating clean, deduplicated, linked Company, Contact, Opportunity, and Activity records.",
+          "Auditing records for mandatory fields, decision roles, realistic stages, and dated future tasks."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Build and audit a clean CRM record pack",
+        "prompt": "Using a spreadsheet or CRM sandbox, create one spotless set of linked records for a realistic B2B prospect (Company, three Contacts, one Opportunity, and two Activities).",
+        "steps": [
+          "Create the Company record with clean legal name, sector, website, size, owner, and status.",
+          "Add three Contacts assigning realistic buying roles (Approver, Business Driver, Evaluator) plus verified contact consent notes.",
+          "Create one Opportunity using a standard naming format, estimated value, stage, close date, main competitor (or status quo), and next step.",
+          "Write two concise five line activity logs separating seller activity from buyer verified confirmation.",
+          "Audit your pack against a hygiene checklist: no blank mandatory fields, no duplicates, no confidential personal data, and one dated future task."
+        ],
+        "deliverable": "A clean, audit ready CRM record sheet demonstrating complete commercial hygiene.",
+        "currentFormat": "written"
+      },
+      "voicePlacement": {
+        "tier": "written_only",
+        "stars": "☆",
+        "voiceSuitable": false,
+        "keepWrittenReason": "CRM record architecture, field completeness, duplicate cleansing, consent flags, and least privilege permissions are structured data entry and spreadsheet audit skills that must be assessed directly inside a written record pack rather than by voice.",
+        "optionalVerbalExtension": null
+      },
+      "proposedVoiceScenario": null,
+      "assessmentFramework": {
+        "mode": "written_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "Record Structure and Naming Hygiene",
+            "weight": 25,
+            "measures": "All four linked record types completed accurately using clean legal names, owners, and standard opportunity naming."
+          },
+          {
+            "name": "Buying Roles and Consent Tracking",
+            "weight": 25,
+            "measures": "Three contacts mapped to Approver, Business Driver, and Evaluator alongside verified contact consent notes."
+          },
+          {
+            "name": "Buyer Verified Activity Logging",
+            "weight": 30,
+            "measures": "Activity logs distinguish seller actions clearly from confirmed buyer facts with realistic stage and dated future task."
+          },
+          {
+            "name": "Data Quality and Privacy Audit",
+            "weight": 20,
+            "measures": "Zero blank mandatory fields, zero duplicate records, and zero unnecessary confidential personal data."
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "C07-L2",
+      "lessonNumber": 2,
+      "title": "Sales Pipeline, Operations & Workflow Management",
+      "estimatedReadMinutes": 16,
+      "learningObjective": "Manage active sales opportunities systematically using defined pipeline stages, objective buyer verifications, FAINT and CARE prioritisation, the six element Sales Opportunity Plan, and clear SOPs, territories, and internal handovers.",
+      "expectedOutcomes": [
+        "Distinguish seller activity from genuine buyer verified progress across pipeline stages.",
+        "Apply FAINT qualification and CARE pursuit intensity to decide where time and team resources belong.",
+        "Organise complex deals around the six elements of a Sales Opportunity Plan and five decision roles.",
+        "Clear pipeline bottlenecks, maintain a stalled list, and follow reliable SOPs and internal reporting workflows."
+      ],
+      "instructionalContentSummary": "Anchors pipeline management in objective buyer verifications across four stages, FAINT qualification (Funds, Authority, Interest, Need, Timing), CARE pursuit intensity (Competitive position, Attractiveness, Relationship strength, Effort to win), the six element Sales Opportunity Plan, the five ABCDE decision roles (Approver, Business Driver, Champion, Evaluator, Domino), the 4 Whys, Win Labs, stalled lists, and SOP/handover discipline. Uses the £22,000 multi branch deal stuck 42 days in Proposal and the multi site distribution Win Lab case study.",
+      "supportingSources": [
+        "opportunity-management-handbook-for-sellers.pdf (directly inspected, 24 pp., FAINT, CARE, 6 elements, 4 Whys, ABCDE, buyer progress)",
+        "deal-inspection-guide.pdf (directly inspected, 3 pp.)",
+        "sales-managers-guide-to-opportunity-management.pdf (directly inspected, 4 pp., inspection vs coaching vs forecasting)",
+        "pipeline-is-growing-why-results-lag.pdf (directly inspected, 1 p.)"
+      ],
+      "linkedMethodologyIds": [
+        "RG-QLF-01",
+        "RG-EXC-01",
+        "RG-PLY-01"
+      ],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "Difference between seller activity milestones and buyer verified stage gates.",
+          "FAINT qualification, CARE pursuit intensity, and 4 Whys linked to Resonate, Differentiate, and Substantiate.",
+          "Five ABCDE decision roles, Champion testing, Win Labs, and stalled list hygiene."
+        ],
+        "observableSkills": [
+          "Scoring active opportunities honestly as Confirmed, Assumed, or Missing without happy ears.",
+          "Designing one reciprocal next step separating active pipeline deals from dead wood."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Inspect one active opportunity with FAINT, CARE, and the 4 Whys",
+        "prompt": "Choose one real or simulated B2B deal and run a structured Deal Inspection review before proposing next steps.",
+        "steps": [
+          "Score each FAINT factor (Funds, Authority, Interest, Need, Timing) as Confirmed, Assumed, or Missing.",
+          "Map all five decision roles (Approver, Business Driver, Champion, Evaluator, Domino), noting relationship strength.",
+          "Test the buyer's internal case across the 4 Whys (Why Act, Why Now, Why Us, Why Trust) citing concrete buyer words only.",
+          "Assign a CARE pursuit recommendation: Accelerate, Advance with conditions, or Deprioritise.",
+          "Write one reciprocal next step clarifying both your action and the buyer's commitment with an exact deadline."
+        ],
+        "deliverable": "A one page completed Opportunity Inspection & Action Sheet ready for a manager review or Win Lab.",
+        "currentFormat": "written"
+      },
+      "voicePlacement": {
+        "tier": "written_only",
+        "stars": "☆",
+        "voiceSuitable": false,
+        "keepWrittenReason": "Opportunity Inspection & Action Sheets, FAINT/CARE matrices, ABCDE stakeholder mapping, stalled list classifications, and SOP workflow adherence are structured planning artefacts best graded accurately in written form.",
+        "optionalVerbalExtension": "An optional future internal coaching drill (manager inspecting a seller's £22,000 stalled deal without turning into prosecution) could be offered in an advanced sales manager track without inflating the core learner voice load."
+      },
+      "proposedVoiceScenario": null,
+      "assessmentFramework": {
+        "mode": "written_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "FAINT Evidence Discipline",
+            "weight": 25,
+            "measures": "Each FAINT factor accurately labelled Confirmed, Assumed, or Missing without confusing inference for buyer proof."
+          },
+          {
+            "name": "ABCDE Stakeholder Mapping",
+            "weight": 25,
+            "measures": "All five roles mapped with honest relationship strength, distinguishing real Champions from polite contacts."
+          },
+          {
+            "name": "4 Whys and Buyer Words Grounding",
+            "weight": 25,
+            "measures": "Why Act, Why Now, Why Us, and Why Trust supported exclusively by verified buyer expressions."
+          },
+          {
+            "name": "CARE Decision and Reciprocal Next Step",
+            "weight": 25,
+            "measures": "Clear Accelerate, Advance, or Deprioritise call paired with mutual seller/buyer commitment and deadline."
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "C07-L3",
+      "lessonNumber": 3,
+      "title": "Sales Mathematics, KPIs & Forecasting",
+      "estimatedReadMinutes": 16,
+      "learningObjective": "Calculate everyday commercial sales mathematics accurately, interpret core KPIs from the Essential List of Sales Metrics, build weighted forecasts across three revenue sources, and run honest pipeline stress tests free of sandbagging or happy ears.",
+      "expectedOutcomes": [
+        "Compute revenue, gross profit, gross margin, discount impact, commission, conversion ratios, and basic customer acquisition cost accurately.",
+        "Select balanced leading and lagging KPIs across lead generation, opportunity management, operations, and account health.",
+        "Build a weighted sales forecast separating existing pipeline, account renewals/growth, and new pipeline gap fill.",
+        "Stress test opportunities honestly accounting for swing deals, push to the right slippage, and bluebird wins."
+      ],
+      "instructionalContentSummary": "Covers commercial maths (gross profit, gross margin %, discount break even lift, conversion funnel ratios, CAC), balanced leading and lagging KPIs from the Essential List of Sales Metrics, three forecast revenue sources (existing pipeline, account renewals/growth, new pipeline gap fill), and stress testing for whales (3x average deal size), push to the right slippage, bluebirds, sandbagging, and happy ears. Includes the £45,000 tender whale isolation scenario and ten seller team forecast reconciliation case study.",
+      "supportingSources": [
+        "complete-guide-to-sales-forecasting-and-pipeline-management.pdf (directly inspected, 21 pp., three revenue sources, ten seller $1.812M gap, whales, push to the right, bluebirds)",
+        "essential-list-of-sales-metrics.pdf (directly inspected, 1 p., full KPI reference)",
+        "sales-managers-guide-to-opportunity-management.pdf (directly inspected, p. 2, three forecasting estimates)"
+      ],
+      "linkedMethodologyIds": [
+        "RG-QLF-01",
+        "RG-PLY-01"
+      ],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "Margin and discount impact maths, conversion funnel ratios, and basic CAC calculation.",
+          "Leading versus lagging KPIs across pipeline, operations, and account management.",
+          "Forecasting adjustments for whales (3x average), push to the right slippage, bluebirds, sandbagging, and happy ears."
+        ],
+        "observableSkills": [
+          "Building error free spreadsheet formulas separating core weighted pipeline from swing deals.",
+          "Writing a concise executive forecast summary quantifying exact target gap and corrective action."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Solve core sales maths and build a weighted forecast sheet",
+        "prompt": "Using a clean spreadsheet, compute commercial profitability ratios and build a simple weighted quarterly forecast for five fictional deals.",
+        "steps": [
+          "Calculate gross profit, gross margin %, and discount break even lift for a £15,000 sale with £9,000 direct cost if discounted by 12%.",
+          "Compute lead to meeting %, meeting to opportunity %, and basic CAC given 200 leads, 16 meetings, 8 qualified deals, £12,000 spend, and 4 new wins.",
+          "List five active deals (include one 3x whale deal) with value, stage, buyer verified %, and expected close date.",
+          "Calculate unweighted total, core weighted value (whale separated), less 15% push to the right, plus 5% bluebird adjustment.",
+          "Write a three sentence executive summary stating forecast versus £50,000 target and one concrete action to close the gap."
+        ],
+        "deliverable": "A working spreadsheet containing verified formulas and a clear one paragraph forecast commentary.",
+        "currentFormat": "written"
+      },
+      "voicePlacement": {
+        "tier": "written_only",
+        "stars": "☆",
+        "voiceSuitable": false,
+        "keepWrittenReason": "Gross margin formulas, discount break even calculations, funnel conversion ratios, CAC arithmetic, and weighted forecast spreadsheets with whale/slippage adjustments are quantitative spreadsheet deliverables that require exact numeric verification in written format.",
+        "optionalVerbalExtension": null
+      },
+      "proposedVoiceScenario": null,
+      "assessmentFramework": {
+        "mode": "written_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "Profitability and Discount Maths Accuracy",
+            "weight": 25,
+            "measures": "Correct gross profit, gross margin percentage, and break even volume lift for the 12% discount example."
+          },
+          {
+            "name": "Funnel Conversion and CAC Ratios",
+            "weight": 25,
+            "measures": "Exact lead to meeting, meeting to opportunity, and basic CAC figures verified by working formulas."
+          },
+          {
+            "name": "Whale Isolation and Stress Test Forecast",
+            "weight": 30,
+            "measures": "Core weighted total separates 3x whale deal cleanly and applies minus 15% slippage plus 5% bluebird accurately."
+          },
+          {
+            "name": "Executive Commentary and Actionability",
+            "weight": 20,
+            "measures": "Concise three sentence summary naming exact variance against £50,000 target and realistic gap fill action."
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "C07-L4",
+      "lessonNumber": 4,
+      "title": "Sales Technology & Digital Productivity",
+      "estimatedReadMinutes": 13,
+      "learningObjective": "Operate everyday digital workplace tools efficiently — email, calendars, spreadsheets, video conferencing, CRM and research platforms, cloud file organisation, security hygiene, and practical AI assisted preparation — without losing human judgement.",
+      "expectedOutcomes": [
+        "Organise email, calendars, cloud files, and spreadsheets into dependable daily commercial workflows.",
+        "Run crisp virtual calls and select appropriate CRM, engagement, and prospect research tools.",
+        "Apply AI assisted tools safely to summarise notes, spot qualification gaps, and pressure test deal logic while verifying facts directly.",
+        "Follow core cybersecurity and data handling habits across shared business communications."
+      ],
+      "instructionalContentSummary": "Builds practical digital habits covering batched email and calendar time blocking, flat sortable spreadsheets, cloud folder naming conventions, video call hygiene, AI assisted preparation grounded in RAIN Group's rule that AI inferences never count as buyer proof, and essential cybersecurity checks (including verifying urgent bank redirect invoice requests out of band). Illustrated by the anonymised FAINT AI prep scenario and the six selling hours reclaimed weekly case study.",
+      "supportingSources": [
+        "unlocking-the-productivity-code.pdf (directly inspected, 42 pp., focus and calendar protection)",
+        "opportunity-management-handbook-for-sellers.pdf (directly inspected, pp. 7, 10, 14, 17, 21, AI application governance)",
+        "sales-managers-guide-to-opportunity-management.pdf (directly inspected, p. 4, AI prep boundary note)"
+      ],
+      "linkedMethodologyIds": [
+        "RG-AIC-01",
+        "RG-PLY-01"
+      ],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "Flat table spreadsheet design, dated file naming standards, and calendar batching.",
+          "AI safety boundary: using AI to surface blind spots while requiring direct buyer verification for CRM truth.",
+          "Core invoice fraud and cybersecurity verification checks."
+        ],
+        "observableSkills": [
+          "Setting up reproducible folder structures, protected prospecting calendar blocks, and formula driven sheets.",
+          "Drafting anonymised, practical AI prompts without exposing client personal data or banking details."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Build a clean digital workspace kit",
+        "prompt": "Set up a simple, repeatable weekly digital system you can carry straight into any B2B commercial role.",
+        "steps": [
+          "Design a clean folder tree for one client account (01_Research, 02_Discovery_Notes, 03_Proposals, 04_Contracts_Handover) with three example dated filenames.",
+          "Draft a mock weekly calendar blocking daily prospecting, email batch windows, prep buffers, CRM hygiene, and one manager review.",
+          "Create a flat five column prospect spreadsheet using formulas to count total rows and sum expected values cleanly.",
+          "Write one prompt you could feed into an approved AI tool to audit anonymised notes against FAINT without including confidential names or bank details.",
+          "List the four daily cybersecurity checks you will verify on your own work devices."
+        ],
+        "deliverable": "A one page digital workspace standard covering folders, time blocks, sheet layout, safe AI prompt, and security habits.",
+        "currentFormat": "written"
+      },
+      "voicePlacement": {
+        "tier": "written_only",
+        "stars": "☆",
+        "voiceSuitable": false,
+        "keepWrittenReason": "Folder hierarchies, mock calendar blocks, flat sortable spreadsheets, anonymised AI audit prompts, and cybersecurity checklists are operational workspace artefacts best reviewed in written/digital format.",
+        "optionalVerbalExtension": null
+      },
+      "proposedVoiceScenario": null,
+      "assessmentFramework": {
+        "mode": "written_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "File Tree and Naming Consistency",
+            "weight": 20,
+            "measures": "Clean four folder account layout with logical dated filenames enabling rapid team handovers."
+          },
+          {
+            "name": "Calendar Blocking and Productivity Design",
+            "weight": 25,
+            "measures": "Protected daily prospecting, batched email windows, prep buffers, CRM hygiene, and review slot."
+          },
+          {
+            "name": "Spreadsheet Formula Integrity",
+            "weight": 25,
+            "measures": "Flat five column table using working count and sum formulas cleanly without merged header breaks."
+          },
+          {
+            "name": "Safe AI Prompting and Security Hygiene",
+            "weight": 30,
+            "measures": "Effective anonymised FAINT prompt with zero confidential leakage plus four concrete daily security checks."
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "C07-L5",
+      "lessonNumber": 5,
+      "title": "Customer Onboarding, Retention & Account Management",
+      "estimatedReadMinutes": 16,
+      "learningObjective": "Execute disciplined post sale handovers and onboarding, manage customer expectations, complaints, and churn risks calmly, protect renewals, and expand strategic accounts using RAIN Group's six Strategic Account Manager roles.",
+      "expectedOutcomes": [
+        "Coordinate a structured post sale handover and onboarding plan that turns early expectations into quick wins.",
+        "Handle complaints, escalations, and churn signals calmly before renewal risk turns into cancellation.",
+        "Apply RAIN Group's How / Who / What model and six SAM roles — especially Project Manager, Innovator, and Results Driver.",
+        "Initiate proactive value conversations with existing customers using conversational outreach and account planning questions."
+      ],
+      "instructionalContentSummary": "Unites post sale handover/onboarding discipline, calm complaint resolution, early churn detection, and renewal protection with RAIN Group's strategic account growth research (76% expect 25% or more growth, Top Performers 3.4x profit growth, 3.1x revenue growth, 4.5x satisfaction lift; strength of current offerings ranks 72 of 72; Collaborator #1 skill gap 82% vs 44%; 75% strategic opportunities vs 14% seller ideas; 60% to 70% selling probability to existing customers vs 5% to 20% new prospects). Features the proactive automated voice recalls scenario for a three branch healthcare client and the threatened renewal turned four store expansion case study.",
+      "supportingSources": [
+        "competencies-of-strategic-account-managers.pdf (directly inspected, 18 pp., 72/72 ranking, 53% vs 21% process, 82% vs 44% Collaborator gap, 75% vs 14% proactive opps)",
+        "6-roles-of-strategic-account-managers-infographic.pdf (directly inspected, 1 p., 3.4x profit, 3.1x revenue, 4.5x satisfaction, 6 SAM role multipliers)",
+        "10-steps-for-growing-your-key-accounts.pdf (directly inspected, 1 p., 83% leadership buy in, 2% retention equals 10% cost cut, 60% to 70% existing customer probability)",
+        "grow-your-key-accounts-checklist.pdf (directly inspected, 1 p., planning questions menu)",
+        "strategic-account-management-tips-and-best-practices.pdf (directly inspected, 4 pp., conversational email pattern)"
+      ],
+      "linkedMethodologyIds": [
+        "RG-SAM-01",
+        "RG-VLB-01",
+        "LEER-SUP-01"
+      ],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "Onboarding quick wins, early churn warning signs, and proactive renewal timing.",
+          "Six SAM roles (Project Manager, Innovator, Results Driver, Collaborator, Relationship Lead, Technical Expert) and why the first three separate Top Performers most.",
+          "Why strength of current offerings ranks 72 of 72 and why 75% of buyers welcome proactive strategic growth ideas.",
+          "Service recovery and calming principles for customer complaints (clearly labelled LEER Instructional Design Recommendation via LEER-SUP-01)."
+        ],
+        "observableSkills": [
+          "Addressing a subtle service wobble or churn warning sign calmly with accountability and concrete next action before pitching anything new.",
+          "Introducing a grounded, collaborative expansion idea (tied to observed customer friction) without pushy upsell clichés.",
+          "Booking a joint critique meeting involving the right customer stakeholder (for example clinic director plus head nurse)."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Draft a 90 day onboarding and key account plan outline",
+        "prompt": "Select one newly signed ANASORT customer (real or simulated) and produce a concise retention and growth blueprint combining handover discipline with the six SAM roles.",
+        "steps": [
+          "List five onboarding milestones across Days 1 to 90, naming one measurable 30 day quick win and who owns each action.",
+          "Identify three early churn warning signs you will track monthly inside the CRM.",
+          "Assign a real or role played colleague to each of the six SAM roles (Project Manager, Innovator, Results Driver, Collaborator, Relationship Lead, Technical Expert).",
+          "Draft five key planning questions borrowed from the Grow Your Key Accounts themes (team, stakeholders, trends, needs, competitors, value).",
+          "Write one short conversational email proposing a collaborative idea review meeting — no pushy sales clichés."
+        ],
+        "deliverable": "A one page 90 day onboarding and account growth plan ready to guide customer retention and expansion.",
+        "currentFormat": "written"
+      },
+      "voicePlacement": {
+        "tier": "supporting_voice",
+        "stars": "★★",
+        "voiceSuitable": true,
+        "hybridPlacementRationale": "The 90 day onboarding plan and six SAM role assignments belong in writing. A focused supporting voice drill tests the exact high trust spoken balance unique to account management: defusing an operational complaint/churn risk calmly first (LEER-SUP-01 service recovery recommendation), then earning permission to raise a grounded, collaborative expansion idea without sounding pushy (RG-SAM-01 Innovator and Results Driver).",
+        "keepWrittenReason": null
+      },
+      "proposedVoiceScenario": {
+        "scenarioId": "VT-C07-L5-ACCOUNT",
+        "title": "Retention Check In, Service Wobble Recovery, and Collaborative Expansion Idea",
+        "category": "Customer Relations",
+        "direction": "outbound",
+        "difficulty": "Intermediate",
+        "recommendedDurationMinutes": 6,
+        "learnerRole": "ANASORT Account Manager",
+        "aiCharacterRole": "Dr Priya Patel, Clinic Director at Clearview Healthcare Group (three branches, six months post launch, mostly happy yet quietly frustrated by one slipped callback promise)",
+        "context": "Routine six month quarterly business review call. Overall response times on the three clinics are strong, and the account team noticed staff still spend two mornings every week dialling Tuesday recall reminders manually — an ideal automated voice recall expansion idea. However, a hidden retention risk sits right under the surface: Branch 2 logged slower ticket escalation on missed audio messages last week, and Dr Patel feels nobody owned it cleanly yet. If the learner pitches expansion immediately without checking account health first, trust drops immediately.",
+        "openingLine": "Good to speak with you. The unified inbox has mostly been solid across our three sites, though honestly Tuesday mornings are still hectic here and we only have about fifteen minutes today.",
+        "characterPersonality": "Reasonable, appreciative of straight talk, fiercely protective of front desk staff time. Becomes cool and resistant if pitched an upsell before her unspoken frustration is acknowledged; turns warm and enthusiastic when heard honestly and invited to co critique a practical idea.",
+        "resistanceTriggers": [
+          "Learner pitches automated voice recalls or upgrades inside the first two turns before checking satisfaction, recent hiccups, or renewal confidence.",
+          "Learner deflects blame onto Branch 2 staff or technical support instead of owning resolution cleanly (LEER-SUP-01 calming principle).",
+          "Learner frames expansion with pushy vendor clichés rather than asking permission to critique a rough hypothesis together.",
+          "Learner leaves the meeting without a dated follow up owner for both the ticket fix and the recall idea review."
+        ],
+        "informationGates": [
+          "Reveals the unresolved Branch 2 missed audio message escalation (an early churn warning sign) only when the learner opens by asking directly how the clinics are experiencing reliability and where friction remains.",
+          "Confirms manual Tuesday recall calls eat most of two mornings a week for her senior receptionist and welcomes inviting the head nurse to critique an automated recall idea only after the learner owns fixing the Branch 2 issue first with a named deadline."
+        ],
+        "conditionsForSuccess": "Learner checks account health first, uncovers and owns the Branch 2 escalation calmly with a specific dated fix (zero blame, clear accountability), confirms baseline trust is steady, then introduces the automated voice recall idea collaboratively as a rough hypothesis tied to observed Tuesday workload, inviting Dr Patel and her head nurse to a twenty minute critique session."
+      },
+      "assessmentFramework": {
+        "mode": "voice_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "Retention First Health Check and Churn Detection",
+            "weight": 20,
+            "minimumCriterionFloor": 60,
+            "measures": "Opening with genuine operational curiosity to surface silent friction before introducing any growth topic.",
+            "evidenceCues": "Asks specifically about reliability across all three clinics rather than jumping straight into an upsell."
+          },
+          {
+            "name": "Service Recovery and Ownership (LEER-SUP-01)",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Acknowledging the Branch 2 audio escalation calmly without blaming the client or colleagues, and assigning a clear resolution owner and deadline (LEER Instructional Design Recommendation).",
+            "evidenceCues": "Direct apology/ownership, brief confirmation of scope, and dated follow up commitment."
+          },
+          {
+            "name": "Proactive Value Idea Framing (RG-SAM-01 Innovator)",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Transitioning smoothly only after restoring trust, tying automated voice recalls to real internal review observations without pushy clichés.",
+            "evidenceCues": "Shares rough hypothesis grounded in manual Tuesday reminder burden and asks for her view rather than pitching."
+          },
+          {
+            "name": "Multi Stakeholder Collaboration and Next Step",
+            "weight": 20,
+            "minimumCriterionFloor": null,
+            "measures": "Inviting the right clinic stakeholders (Dr Patel plus head nurse) to critique the idea with concrete calendar options.",
+            "evidenceCues": "Proposes twenty minute joint critique session with specific dates and confirms both workstreams."
+          },
+          {
+            "name": "Consultative Pace and Respect for Time",
+            "weight": 10,
+            "minimumCriterionFloor": null,
+            "measures": "Honouring the fifteen minute window with calm executive tone and balanced turns.",
+            "evidenceCues": "Concise recap covering Branch 2 fix owner/date plus recall review slot."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,529 @@
+{
+  "schemaVersion": "1.0.0",
+  "deliverable": "B",
+  "phase": "Phase 2A — Course 01 Audit",
+  "generatedDate": "2026-12-30",
+  "languageStandard": "British English",
+  "course": {
+    "courseId": "01",
+    "courseNumber": "Course 01",
+    "title": "Sales Foundations & Professional Excellence",
+    "version": "2.0",
+    "certificationTier": "Certification 1 · LEER Certified Sales Foundations Professional",
+    "objective": "Introduce ANASORT and the LEER programme (Learn, Equip, Employ, Reward) while establishing strong foundations in professional selling, business operations, buyer behaviour, ethical conduct for messaging and automated calling, sales capability assessment, and personal productivity.",
+    "lessonCount": 5,
+    "voicePlacementSummary": {
+      "coreVoice": 0,
+      "supportingVoice": 2,
+      "writtenOnly": 3,
+      "supportingLessonIds": ["C01-L2", "C01-L3"],
+      "writtenOnlyLessonIds": ["C01-L1", "C01-L4", "C01-L5"]
+    },
+    "passThresholdPolicy": {
+      "voiceScenarioOverallPassmark": 75,
+      "existingViewerCertificateRuleUnchanged": true,
+      "note": "Course 01 voice training drills apply the 75% overall weighted pass threshold used across leer.anasort.com practical simulations."
+    }
+  },
+  "courseSourceAudit": [
+    {
+      "file": "getting-started-with-sales-skills-assessments.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-09/getting-started-with-sales-skills-assessments.pdf (also mirrored in yusufdydx/ans course-01)",
+      "pages": 18,
+      "keyContentVerified": "Six assessment types (p. 4), 80 seller skills across 8 areas and 19 manager skills across 3 areas (pp. 5, 17), Top Performing Seller Model (p. 7), confidentiality guidance (p. 9), lead vs lag metrics (p. 12), and 450 seller 381X financial impact scenario (p. 14)."
+    },
+    {
+      "file": "unlocking-the-productivity-code.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-07/unlocking-the-productivity-code.pdf (also mirrored in yusufdydx/ans course-01)",
+      "pages": 42,
+      "keyContentVerified": "3 Keys, 9 Habits, 27 Hacks, TIME buckets (Treasured, Investment, Mandatory, Empty), GIA, 4 element habit loop including Thought, When I Then I Will I, 3 2 1 Go and Stop, TIME Sprinting (20 to 90 minutes) and Relays, XP Energy Triad, and verified research citations."
+    },
+    {
+      "file": "10-essential-selling-skills-infographic.pdf",
+      "verificationStatus": "confirmedRemoteReferencedInCourseJson",
+      "location": "https://raw.githubusercontent.com/yusufdydx/ans/main/public/leer/resources/course-01/10-essential-selling-skills-infographic.pdf (HTTP 200)",
+      "keyContentVerified": "Confirmed live remotely. Specific baseline traits and win gaps cited in course-01.json (Professional 79.2%, Credible 76.4%, Listeners 75.4%, Experienced 73.9%, Trustworthy 73.3%, 40.3% runners up failed to listen, 2.9x educate buyers)."
+    },
+    {
+      "file": "11-sales-skills-infographic.pdf",
+      "verificationStatus": "confirmedRemoteReferencedInCourseJson",
+      "location": "https://raw.githubusercontent.com/yusufdydx/ans/main/public/leer/resources/course-01/11-sales-skills-infographic.pdf (HTTP 200)",
+      "keyContentVerified": "Confirmed live remotely. Eleven skill gap map across 1,004 sellers and managers reflected in Lesson 5 Part 8 table (80% presentation gap, 39% ROI gap, 62% vs rest conversation balance)."
+    },
+    {
+      "file": "5-sales-skills-infographic.pdf",
+      "verificationStatus": "confirmedRemoteReferencedInCourseJson",
+      "location": "https://raw.githubusercontent.com/yusufdydx/ans/main/public/leer/resources/course-01/5-sales-skills-infographic.pdf (HTTP 200)",
+      "keyContentVerified": "Confirmed live remotely. Benchmarks for 472 sales executives and sellers reflected in course-01.json (collaborative process 51% vs 18%, consultative selling 65% vs 41%, over 4 in 10 expecting 50%+ from strategic existing accounts)."
+    },
+    {
+      "file": "leer-course-01-key-metrics.pdf",
+      "verificationStatus": "confirmedRemoteReferencedInCourseJson",
+      "location": "https://raw.githubusercontent.com/yusufdydx/ans/main/public/leer/resources/course-01/leer-course-01-key-metrics.pdf (HTTP 200)",
+      "keyContentVerified": "Confirmed live remotely as Course 01 learner summary reference."
+    }
+  ],
+  "lessons": [
+    {
+      "lessonId": "C01-L1",
+      "lessonNumber": 1,
+      "title": "Understanding Professional Sales",
+      "estimatedReadMinutes": 18,
+      "learningObjective": "Explain the purpose of ANASORT and the LEER programme (Learn, Equip, Employ, Reward), define professional selling, separate marketing, sales, and business development, match approaches to selling environments, and identify habits that separate sales winners from runners up.",
+      "expectedOutcomes": [
+        "Explain what ANASORT offers and how the Learn, Equip, Employ, Reward pathway turns training into real SaaS revenue.",
+        "Define professional selling in plain commercial language without sounding scripted or pushy.",
+        "Separate the daily work of marketing, sales, and business development inside any growing company.",
+        "Classify a business selling model across B2B or B2C, inbound or outbound, and transactional or consultative.",
+        "Identify the five buyer baseline expectations and the standout habits that win real deals."
+      ],
+      "instructionalContentSummary": "Opens with two contrasting clinic calls to Zainab in Abuja (scripted feature pusher vs calm permission based caller Yusuf). Covers ANASORT Unified Inbox and AI Voice Calling, the LEER pathway, five baseline traits (Professional 79.2%, Credible 76.4%, Listeners 75.4%, Experienced 73.9%, Trustworthy 73.3%), Venn diagram separating marketing, sales, and business development, four sales environment contrasts, winners vs runners up research (2.9x educate buyers, 40.3% failed to listen, 51% vs 18% collaborative process, 65% vs 41% consultative selling), and a four step daily rhythm. Includes pharmacy group case study.",
+      "supportingSources": [
+        "10-essential-selling-skills-infographic.pdf (remote HTTP 200, reflected in lesson visuals)",
+        "5-sales-skills-infographic.pdf (remote HTTP 200, reflected in lesson visuals)"
+      ],
+      "linkedMethodologyIds": ["RG-INS-01", "RG-QLF-01"],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "Purpose of ANASORT Unified Inbox, WhatsApp 24 hour window tracking, AI chat handoff, and automated AI voice calling.",
+          "Distinction between marketing, sales, and business development.",
+          "Classification of B2B vs B2C, inbound vs outbound, transactional vs consultative, and single purchase vs account growth."
+        ],
+        "observableSkills": [
+          "Asking permission and neutral discovery questions rather than reciting feature lists.",
+          "Matching selling posture and pacing to the actual commercial environment."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Map the sales model around a real business",
+        "prompt": "Choose one local business you know well, such as a dental clinic, logistics company, private school, or wholesale supplier, and write a short one page commercial profile.",
+        "steps": [
+          "Identify whether the business sells mostly B2B, B2C, or both, and explain how customers usually find them.",
+          "Describe one activity belonging to marketing, one belonging to sales, and one belonging to business development inside that business.",
+          "Explain whether selling to that business should be transactional or consultative, and write three calm questions you would ask on a first call.",
+          "Review your own note against the five buyer expectations: professional, credible, listening, industry knowledge, and trustworthy."
+        ],
+        "deliverable": "A plain one page profile ready to discuss in peer review.",
+        "currentFormat": "written"
+      },
+      "voicePlacement": {
+        "tier": "written_only",
+        "stars": "☆",
+        "voiceSuitable": false,
+        "keepWrittenReason": "Classifying a business model, separating three commercial functions, and drafting a structured one page profile require analytical mapping and writing clarity rather than live spoken interaction. Spoken opening call skills are already assessed directly in Course 03 and Course 01 supporting drills.",
+        "optionalVerbalExtension": "Peers or coaches may discuss the finished one page profile aloud during review, though the graded practical remains written."
+      },
+      "proposedVoiceScenario": null,
+      "assessmentFramework": {
+        "mode": "written_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "Business Model Classification",
+            "weight": 25,
+            "measures": "Accurate classification of B2B or B2C, inbound or outbound, and transactional or consultative fit with clear justification."
+          },
+          {
+            "name": "Growth Function Separation",
+            "weight": 25,
+            "measures": "Clear concrete examples separating marketing, sales, and business development without conflating daily duties."
+          },
+          {
+            "name": "Consultative First Call Questions",
+            "weight": 25,
+            "measures": "Three calm, open, non assumptive questions aligned with the chosen business environment."
+          },
+          {
+            "name": "Five Baseline Expectations Review",
+            "weight": 25,
+            "measures": "Honest self check linking the written note to professionalism, credibility, listening, industry knowledge, and trustworthiness."
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "C01-L2",
+      "lessonNumber": 2,
+      "title": "Understanding Businesses, Products & Services",
+      "estimatedReadMinutes": 15,
+      "learningObjective": "Explain how businesses earn revenue and create value, distinguish features from business outcomes, differentiate calmly against competitors, and connect small skill gains to believable financial impact.",
+      "expectedOutcomes": [
+        "Explain in plain words how a business turns invested resources into profit and why it buys.",
+        "Rewrite any technical feature into a clear capability, problem solved, and business outcome.",
+        "Defend value calmly instead of cutting price whenever a competitor is mentioned.",
+        "Walk through the 450 seller financial impact scenario showing how small conversion gains multiply revenue."
+      ],
+      "instructionalContentSummary": "Opens with two courier depot quotes to Musa (brochure feature pusher vs observant supplier linking smudged labels to missed Friday highway cutoffs). Covers the four node business loop (Invest, Deliver value, Earn revenue, Reinvest), the four step value translation flow (Feature, Capability, Problem solved, Business outcome), price vs value differentiation (noting only 39% of sellers strongly agree they understand buyer ROI), the exact 450 seller 381X financial impact scenario (p. 14 of assessments guide), and ongoing account value creation (over 4 in 10 expecting 50%+ revenue from existing accounts). Includes physiotherapy clinic missed evening enquiry case study.",
+      "supportingSources": [
+        "getting-started-with-sales-skills-assessments.pdf (directly inspected, p. 14 381X financial impact scenario)",
+        "5-sales-skills-infographic.pdf (remote HTTP 200, existing account revenue benchmark reflected in lesson quiz)",
+        "11-sales-skills-infographic.pdf (remote HTTP 200, 39% ROI gap reflected in Part 3)"
+      ],
+      "linkedMethodologyIds": ["RG-STY-01", "RG-QLF-01", "RG-OBJ-02"],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "Four node commercial exchange loop explaining why businesses fund investments.",
+          "Four step translation from Feature to Capability to Problem solved to Business outcome.",
+          "Why discounting shrinks margin and weakens differentiation.",
+          "How small conversion improvements compound revenue (illustrative 381X scenario)."
+        ],
+        "observableSkills": [
+          "Translating technical software specifications aloud into plain owner outcomes without jargon.",
+          "Checking whether an observed operational issue actually recurs before pitching.",
+          "Responding calmly to a cheaper competitor mention by anchoring on business outcome and total cost of missed opportunities rather than cutting price."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Build a value bridge sheet",
+        "prompt": "Pick a real product or service (such as ANASORT's unified inbox, ANASORT's automated AI voice calling, business broadband, or commercial cleaning) and translate it into plain business value.",
+        "steps": [
+          "List four concrete features or capabilities of the offering.",
+          "Next to each feature, write the daily operational frustration it removes for a team.",
+          "Write the measurable outcome an owner cares about (revenue saved, hours recovered, errors reduced, or lower risk).",
+          "Name one realistic alternative or competitor a buyer might compare you with, and write one fair sentence explaining why your approach differs on value rather than price."
+        ],
+        "deliverable": "A four row feature to outcome value sheet.",
+        "currentFormat": "written"
+      },
+      "voicePlacement": {
+        "tier": "supporting_voice",
+        "stars": "★★",
+        "voiceSuitable": true,
+        "hybridPlacementRationale": "Written value bridge sheets build clarity, yet trainees routinely relapse into reciting software features or dropping price when an impatient owner pushes back aloud. Live voice practice tests whether the learner can speak plain business outcomes under pressure.",
+        "keepWrittenReason": null
+      },
+      "proposedVoiceScenario": {
+        "scenarioId": "VT-C01-L2-VALUE",
+        "title": "Translating Features Into Outcomes With a Price Conscious Clinic Director",
+        "category": "Sales",
+        "direction": "outbound",
+        "difficulty": "Foundational",
+        "recommendedDurationMinutes": 5,
+        "learnerRole": "ANASORT Junior Commercial Representative",
+        "aiCharacterRole": "Dr. Tunde Bello, Managing Director of a private physiotherapy clinic spending heavily on social ads",
+        "context": "Dr. Bello replied briefly to an email asking what ANASORT actually does and warning that he already pays for a basic chat widget that costs far less. He is pragmatic, short on time, and sceptical of software jargon. Unstated hidden fact: roughly one fifth of evening direct messages and overflow after hours calls go unanswered until the next afternoon, losing several paid patient bookings each month.",
+        "openingLine": "I have about five minutes before my next consultation. In plain English, what does ANASORT actually do differently from the cheap chat widget we already use?",
+        "characterPersonality": "Direct, practical, mildly impatient with buzzwords, respects commercial honesty and clear maths.",
+        "resistanceTriggers": [
+          "Learner recites technical terms like omnichannel webhook, CRM routing, or AI parameters without tying them to missed bookings.",
+          "Learner immediately offers a discount when Dr. Bello mentions the cheaper widget.",
+          "Learner exaggerates savings without testing whether Dr. Bello actually experiences evening enquiry loss."
+        ],
+        "informationGates": [
+          "Reveals the evening direct message lag only when learner asks how after hours enquiries are currently handled.",
+          "Reveals estimated monthly ad spend and average first booking value only when learner frames value in revenue or patient retention terms."
+        ],
+        "conditionsForSuccess": "Learner verifies current enquiry workflow first, translates at least two ANASORT capabilities cleanly through Feature, Capability, Problem solved, and Business outcome, refuses to discount unprompted, offers a fair differentiation against the cheaper widget, and agrees a brief concrete next step."
+      },
+      "assessmentFramework": {
+        "mode": "voice_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "Problem Check Before Explaining",
+            "weight": 20,
+            "minimumCriterionFloor": 50,
+            "measures": "Whether the learner verifies the clinic's actual evening and phone enquiry workflow before explaining features, instead of assuming a crisis.",
+            "evidenceCues": "Open question asking how enquiries after hours or during peak periods are picked up today."
+          },
+          {
+            "name": "Feature to Outcome Translation",
+            "weight": 30,
+            "minimumCriterionFloor": 60,
+            "measures": "Accuracy and clarity in walking from ANASORT capability to daily operational pain removed to measurable owner outcome (saved bookings, faster replies, fewer missed calls).",
+            "evidenceCues": "At least two plain language explanations free of unanchored technical jargon."
+          },
+          {
+            "name": "Value Differentiation Over Discounting",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Calm defence of value against the cheaper widget without attacking competitors unfairly or offering premature discounts.",
+            "evidenceCues": "Fair comparison explaining workflow ownership and captured bookings; zero unprompted price cuts."
+          },
+          {
+            "name": "Commercial Honesty and Realistic Impact",
+            "weight": 15,
+            "minimumCriterionFloor": 50,
+            "measures": "Using grounded, honest financial reasoning (linking recovered bookings rather than inventing guaranteed percentages or ROI multiples).",
+            "evidenceCues": "Conservative framing inviting the director to plug in his own patient booking numbers."
+          },
+          {
+            "name": "Clear Next Step Close",
+            "weight": 10,
+            "minimumCriterionFloor": null,
+            "measures": "Securing a specific, realistic low friction next step tailored to Dr. Bello's tight schedule.",
+            "evidenceCues": "Proposed dated action focused on reviewing real evening workflow rather than forcing a signup."
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "C01-L3",
+      "lessonNumber": 3,
+      "title": "Buyer Behaviour & Business Decision Making",
+      "estimatedReadMinutes": 16,
+      "learningObjective": "Analyse why business buyers act, balance rational proof with emotional confidence, navigate multi role buying committees and executive priorities, and guide customers accurately through their purchasing journey.",
+      "expectedOutcomes": [
+        "Spot the commercial gap driving a buyer forward and the fears or friction holding them back.",
+        "Explain why rational spreadsheets justify a deal while human confidence moves someone to sign.",
+        "Map the priorities and worries of four distinct stakeholders inside a B2B buying committee.",
+        "Align every conversation cleanly to the stage of the customer buying journey."
+      ],
+      "instructionalContentSummary": "Covers why buyers act and what stalls deals (75% view purchases as strategic opportunities), balancing rational proof with emotional confidence, four common voices inside a B2B buying committee (director/owner, finance lead, daily user, technical reviewer), top performer gaps (executive access 76% vs 51%, executive relationships 73% vs 49%, personal connection 62% vs 45%, lasting relationships 57% vs 35%), and the five stage buying journey (Recognise need, Explore options, Evaluate fit, Align and approve, Adopt and renew). Scenario features a three voice private academy evaluation call; case study shows helping a hesitant operations lead brief leadership calmly with a one page summary.",
+      "supportingSources": [
+        "10-essential-selling-skills-infographic.pdf (remote HTTP 200, personal connection and access benchmarks)",
+        "11-sales-skills-infographic.pdf (remote HTTP 200, lasting relationships gap)",
+        "5-sales-skills-infographic.pdf (remote HTTP 200, executive relationship benchmarks)"
+      ],
+      "linkedMethodologyIds": ["RG-QLF-01", "RG-EXC-01", "RG-PRS-01"],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "Interaction between rational ROI justification and emotional risk comfort.",
+          "Distinct concerns of four buying committee roles.",
+          "Five stage customer buying journey and honest depiction of next approval steps."
+        ],
+        "observableSkills": [
+          "Addressing multiple conflicting stakeholder worries inside a single live conversation without losing composure or ignoring quieter voices.",
+          "Depicting implementation, onboarding effort, and purchasing steps honestly to lower uncertainty.",
+          "Helping an internal contact prepare concise evidence for senior decision makers."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Create a buying committee map",
+        "prompt": "Think of a medium sized organisation buying a business service worth a full year contract and map the people who influence the decision.",
+        "steps": [
+          "List four distinct roles involved in the purchase (for example owner or director, finance lead, daily user, and technical reviewer).",
+          "For each role, write one rational question they will ask and one personal concern or risk they want to avoid.",
+          "Write one sentence explaining how you would describe the next step in the purchasing process honestly.",
+          "Note which stage of the buying journey each stakeholder cares about most."
+        ],
+        "deliverable": "A four role stakeholder decision table.",
+        "currentFormat": "written"
+      },
+      "voicePlacement": {
+        "tier": "supporting_voice",
+        "stars": "★★",
+        "voiceSuitable": true,
+        "hybridPlacementRationale": "Written stakeholder maps are great preparation, yet learners often answer only the loudest senior voice during real multi person calls and alienate daily users or finance reviewers. Live multi persona voice practice directly tests balanced tailoring and calm risk reduction.",
+        "keepWrittenReason": null
+      },
+      "proposedVoiceScenario": {
+        "scenarioId": "VT-C01-L3-COMMITTEE",
+        "title": "Balancing Three Voices Inside a Private School Evaluation Call",
+        "category": "Sales",
+        "direction": "inbound",
+        "difficulty": "Intermediate",
+        "recommendedDurationMinutes": 7,
+        "learnerRole": "ANASORT Sales Representative",
+        "aiCharacterRole": "Multi persona panel: Proprietor (Mrs. Adebayo, outcome focused), Admissions Officer (Chidi, fearful of intake week downtime), and Bursar (Mr. Yusuf, strict on predictable costs)",
+        "context": "A private academy requested a twenty minute call ahead of September intake to review ANASORT for parent enquiry handling. The Proprietor wants full class enrolment, Admissions fears complex switching before term starts, and the Bursar opposes surprise setup fees. Unstated dynamic: the Proprietor will not override Admissions if Chidi feels overwhelmed during intake week.",
+        "openingLine": "Thanks for joining us. Our priority is simple: we want every parent enquiry this term handled properly so our September classes fill up. Before you walk through anything, Chidi and Mr. Yusuf both have reservations you should hear.",
+        "characterPersonality": "Proprietor is brisk and goal driven; Admissions Officer is cautious and overworked; Bursar is calm, sceptical, and detail oriented.",
+        "resistanceTriggers": [
+          "Learner speaks exclusively to the Proprietor and brushes past Chidi's disruption fears.",
+          "Learner gives a vague IT assurance like It is super easy to set up without describing realistic transition steps.",
+          "Learner dodges the Bursar's question about fee predictability or adds unverified discounts."
+        ],
+        "informationGates": [
+          "Chidi reveals exact peak hour parent WhatsApp volume only when invited respectfully to explain what worries him most.",
+          "Mr. Yusuf reveals the board's exact approval window and need for a written one page fee summary only after pricing transparency is demonstrated."
+        ],
+        "conditionsForSuccess": "Learner acknowledges all three voices distinctly, addresses both rational proof (cost transparency, enrolment conversion) and emotional risk (safe guided setup avoiding intake week chaos), checks where the group stands on the buying journey, and confirms honest written next steps."
+      },
+      "assessmentFramework": {
+        "mode": "voice_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "Multi Stakeholder Acknowledgement",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Actively addressing and drawing out all three committee roles rather than speaking solely to the Proprietor.",
+            "evidenceCues": "Direct tailored responses naming concerns of Proprietor, Admissions Officer, and Bursar."
+          },
+          {
+            "name": "Rational Proof and Emotional Confidence Balance",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Pairing concrete commercial clarity (enrolment conversion, upfront fee transparency) with human reassurance reducing change anxiety.",
+            "evidenceCues": "Both measurable financial framing and low risk onboarding reassurance addressing intake week fear."
+          },
+          {
+            "name": "Honest Depiction of Purchasing and Setup Steps",
+            "weight": 20,
+            "minimumCriterionFloor": 50,
+            "measures": "Setting clear realistic expectations about rollout steps, timing, and written commercial review without overpromising.",
+            "evidenceCues": "Accurate description of guided onboarding, single branch or pilot option, and zero hidden fee ambiguity."
+          },
+          {
+            "name": "Buying Journey Alignment",
+            "weight": 15,
+            "minimumCriterionFloor": 50,
+            "measures": "Matching pace and call to action to the Evaluate fit / Align and approve stage rather than pushing prematurely for signature.",
+            "evidenceCues": "Checking decision timeline and offering appropriate materials (for example written fee sheet for finance review)."
+          },
+          {
+            "name": "Composure and Neutral Listening",
+            "weight": 15,
+            "minimumCriterionFloor": null,
+            "measures": "Maintaining calm structured facilitation when three stakeholders raise competing demands.",
+            "evidenceCues": "No interrupting, paraphrasing stakeholder concerns, and crisp transition back to agreed next step."
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "C01-L4",
+      "lessonNumber": 4,
+      "title": "Professional Conduct, Ethics & Compliance",
+      "estimatedReadMinutes": 14,
+      "learningObjective": "Apply clear workplace conduct, business etiquette, honesty, confidentiality, data protection, and ethical prospecting standards in everyday sales and assessment environments.",
+      "expectedOutcomes": [
+        "Practise the four ethical safeguards that protect buyer trust and company reputation.",
+        "Spot the difference between short term selling shortcuts and long term clean habits.",
+        "Handle private customer data, mistaken emails, and opt out requests cleanly and politely.",
+        "Distinguish the six sales assessment formats and explain why confidentiality keeps results honest."
+      ],
+      "instructionalContentSummary": "Covers four ethical safeguards, shortcuts that destroy trust vs clean habits that compound, protecting customer data and opt out rights during messaging and automated calling, and the six assessment types (Behavioural, 180 degree, Situational judgement, Self assessment, Knowledge based, 360 degree with benchmarking) plus why confidentiality stops posturing. Scenario covers accidentally receiving a rival's confidential quotation; case study covers never showing live patient messages during a clinic demo.",
+      "supportingSources": [
+        "getting-started-with-sales-skills-assessments.pdf (directly inspected, pp. 4, 5, and 9)"
+      ],
+      "linkedMethodologyIds": ["LEER-SUP-01"],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "Data protection duties during live demos and CRM notes.",
+          "Ethical handling of accidentally sent competitor files and opt out requests.",
+          "Six sales assessment types and confidentiality safeguards."
+        ],
+        "observableSkills": [
+          "Drafting polite opt out confirmations and transparent feature limitation replies.",
+          "Auditing daily habits for privacy leak points."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Audit your workplace conduct habits",
+        "prompt": "Review how you handle messages, notes, and prospect details in your current study or work routine.",
+        "steps": [
+          "Write down three places where customer or prospect data might accidentally leak (for example unlocked laptops, personal chat backups, or forwarded screenshots).",
+          "Next to each risk, write one simple daily habit that prevents it.",
+          "Draft a polite two sentence reply to a prospect who emails saying Please remove me from your list.",
+          "Write one sentence explaining how you would respond honestly when a buyer asks about a feature your product does not yet offer."
+        ],
+        "deliverable": "A short personal ethics and data protection checklist.",
+        "currentFormat": "written"
+      },
+      "voicePlacement": {
+        "tier": "written_only",
+        "stars": "☆",
+        "voiceSuitable": false,
+        "keepWrittenReason": "Data leak checklists, opt out email drafts, and written compliance habits are genuinely more thorough and auditable as written exercises. Ethical honesty during live calls is embedded directly as a cross cutting penalty rule inside all Voice Training rubrics rather than isolated as a separate voice roleplay.",
+        "optionalVerbalExtension": "Future compliance micro drills could test handling a buyer requesting live patient data on screen, kept optional outside core voice placement."
+      },
+      "proposedVoiceScenario": null,
+      "assessmentFramework": {
+        "mode": "written_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "Privacy Leak Risk Identification",
+            "weight": 30,
+            "measures": "Three realistic workplace data leak points paired with specific actionable daily prevention habits."
+          },
+          {
+            "name": "Opt Out Communication",
+            "weight": 25,
+            "measures": "Polite, brief two sentence removal confirmation honouring preference cleanly with zero guilt tripping or rebuttal."
+          },
+          {
+            "name": "Honest Feature Boundary Statement",
+            "weight": 25,
+            "measures": "Direct truthful reply acknowledging missing capability without inventing future delivery promises."
+          },
+          {
+            "name": "Assessment Integrity Awareness",
+            "weight": 20,
+            "measures": "Clear note reflecting how confidentiality reduces posturing and keeps development feedback honest."
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "C01-L5",
+      "lessonNumber": 5,
+      "title": "Sales Careers & Workplace Readiness",
+      "estimatedReadMinutes": 20,
+      "learningObjective": "Distinguish core B2B sales roles and measures, map personal development against validated competency models, and apply the Productivity Code habits to control time, defeat distraction, fuel energy, and recover fast at work.",
+      "expectedOutcomes": [
+        "Map the five stage B2B sales career ladder from SDR through sales leadership.",
+        "Balance daily lead measures inside your control against eventual lag results.",
+        "Read the Top Performing Seller Model and the Productivity Code Model as practical growth guides.",
+        "Apply TIME buckets, Sprints, habit loops, activation catalysts, and energy recovery habits daily."
+      ],
+      "instructionalContentSummary": "Covers the five stage B2B sales career ladder, lead vs lag indicators, Top Performing Seller competency model, full Productivity Code framework (3 Keys, 9 Habits, 4 element habit loop incl. Thought, When I Then I Will I, TIME buckets, distraction costs incl. 23 min 15 sec recovery, Sprints 20 to 90 min and Relays, XP Energy Triad, 3 2 1 Stop, micro change, commitment contracts), plus Course 01 wrap up showing the 11 skills gap map across 1,004 sellers and managers.",
+      "supportingSources": [
+        "unlocking-the-productivity-code.pdf (directly inspected, 42 pp.)",
+        "getting-started-with-sales-skills-assessments.pdf (directly inspected, pp. 2, 7, 12)",
+        "11-sales-skills-infographic.pdf (remote HTTP 200, Part 8 table)"
+      ],
+      "linkedMethodologyIds": ["RG-TER-01"],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "Five stage B2B career ladder and lead vs lag metric distinction.",
+          "TIME classification, habit loop elements, interruption recovery costs, and energy triad.",
+          "Eleven skills gap benchmark setting up Course 02 to Course 09."
+        ],
+        "observableSkills": [
+          "Logging actual minutes accurately, protecting morning GIA blocks, and defining accountable weekly goals."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Run your own two day TIME audit and morning plan",
+        "prompt": "Apply the Productivity Code habits directly to your upcoming week of study or sales work.",
+        "steps": [
+          "Track your actual minutes for two full days and label each block Treasured, Investment, Mandatory, or Empty.",
+          "Identify your single Greatest Impact Activity for the week and schedule it first in the morning for at least three days.",
+          "Write one clear When I, Then I rule to break your most common phone or browser distraction, and pair it with a morning Will I check.",
+          "Pick one accountability partner and list three written goals you will review together in seven days."
+        ],
+        "deliverable": "A two day TIME log, one distraction rule, and three written weekly goals.",
+        "currentFormat": "written"
+      },
+      "voicePlacement": {
+        "tier": "written_only",
+        "stars": "☆",
+        "voiceSuitable": false,
+        "keepWrittenReason": "Personal time tracking, distraction rule formulation, and written goal setting require actual self observation over two days on paper or spreadsheet. Turning this into a spoken simulation would weaken authenticity and miss the actual learning outcome.",
+        "optionalVerbalExtension": "Can serve as a brief check in conversation with an accountability partner or manager during onboarding."
+      },
+      "proposedVoiceScenario": null,
+      "assessmentFramework": {
+        "mode": "written_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "Actual Minute TIME Log",
+            "weight": 30,
+            "measures": "Two full days logged with actual minutes (not rough guesses) accurately labelled Treasured, Investment, Mandatory, or Empty."
+          },
+          {
+            "name": "Morning GIA Scheduling",
+            "weight": 25,
+            "measures": "Single Greatest Impact Activity identified clearly and calendar blocked first in the morning for at least three days."
+          },
+          {
+            "name": "When I Then I and Will I Rule",
+            "weight": 25,
+            "measures": "Specific trigger matched to replacement action interrupting a real distraction, paired with a morning Will I prompt."
+          },
+          {
+            "name": "Accountability Goals",
+            "weight": 20,
+            "measures": "Three concrete written goals paired with a named accountability partner and seven day review date."
+          }
+        ]
+      }
+    }
+  ]
+}

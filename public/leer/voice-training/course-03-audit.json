@@ -1,0 +1,527 @@
+{
+  "schemaVersion": "1.0.0",
+  "deliverable": "B",
+  "phase": "Phase 2C — Course 03 Audit",
+  "generatedDate": "2026-12-30",
+  "languageStandard": "British English",
+  "course": {
+    "courseId": "03",
+    "courseNumber": "Course 03",
+    "title": "Prospecting & Multichannel Outreach",
+    "version": "2.0",
+    "certificationTier": "Certification 2 · LEER Certified Sales Development Professional",
+    "objective": "Develop practical ability to initiate relevant business conversations with potential customers across telephone, email, LinkedIn, WhatsApp, and coordinated multichannel attraction campaigns grounded in real research and buyer value.",
+    "lessonCount": 5,
+    "voicePlacementSummary": {
+      "coreVoice": 1,
+      "supportingVoice": 1,
+      "writtenOnly": 3,
+      "coreLessonIds": ["C03-L2"],
+      "supportingLessonIds": ["C03-L1"],
+      "writtenOnlyLessonIds": ["C03-L3", "C03-L4", "C03-L5"]
+    },
+    "passThresholdPolicy": {
+      "voiceScenarioOverallPassmark": 75,
+      "existingViewerCertificateRuleUnchanged": true,
+      "note": "Course 03 voice training drills apply the 75% overall weighted pass threshold used across leer.anasort.com practical simulations."
+    }
+  },
+  "courseSourceAudit": [
+    {
+      "file": "4-steps-to-build-a-pipeline-that-converts.pdf",
+      "verificationStatus": "confirmedRemoteReferencedInCourseJson",
+      "location": "https://raw.githubusercontent.com/yusufdydx/ans/main/public/leer/resources/course-03/4-steps-to-build-a-pipeline-that-converts.pdf (HTTP 200)",
+      "keyContentVerified": "Confirmed live remotely. Specific references reflected in course-03.json: WAVE model (pp. 2 to 3), reluctance routines (p. 6), eight touch Attraction Campaign cadence (p. 11), Four Whys (pp. 13 to 16), six outreach angles (pp. 20 to 23), and Pipeline Quality Checklist (p. 32)."
+    },
+    {
+      "file": "5-sales-prospecting-myths-debunked.pdf",
+      "verificationStatus": "confirmedRemoteReferencedInCourseJson",
+      "location": "https://raw.githubusercontent.com/yusufdydx/ans/main/public/leer/resources/course-03/5-sales-prospecting-myths-debunked.pdf (HTTP 200)",
+      "keyContentVerified": "Confirmed live remotely. Specific 488 buyer study benchmarks reflected in course-03.json: 82% accept meetings overall (p. 3), 57% C level/VP prefer phone (p. 4), 63% influenced by offering value (p. 5), 69% influenced by primary research data (p. 6), and Top Performers converting in 5 touches vs 8 (p. 7)."
+    },
+    {
+      "file": "30-sales-prospecting-stats-infographic.pdf",
+      "verificationStatus": "confirmedRemoteReferencedInCourseJson",
+      "location": "https://raw.githubusercontent.com/yusufdydx/ans/main/public/leer/resources/course-03/30-sales-prospecting-stats-infographic.pdf (HTTP 200)",
+      "keyContentVerified": "Confirmed live remotely. Key metrics reflected in course-03.json including 69% accepting calls from new providers, 5% vs 31% bulk vs researched email effectiveness, and 66% not dedicating enough time to prospecting."
+    },
+    {
+      "file": "attraction-campaign-brief-template.docx",
+      "verificationStatus": "confirmedRemoteReferencedInCourseJson",
+      "location": "https://raw.githubusercontent.com/yusufdydx/ans/main/public/leer/resources/course-03/attraction-campaign-brief-template.docx (HTTP 200)",
+      "keyContentVerified": "Confirmed live remotely. Specific targets reflected in course-03.json: 15 to 30 second voicemail length, 3 to 4 word email subject, 50 to 125 word email body, and under 100 word LinkedIn message."
+    },
+    {
+      "file": "linkedin-for-sales-guide.pdf",
+      "verificationStatus": "confirmedRemoteReferencedInCourseJson",
+      "location": "https://raw.githubusercontent.com/yusufdydx/ans/main/public/leer/resources/course-03/linkedin-for-sales-guide.pdf (HTTP 200)",
+      "keyContentVerified": "Confirmed live remotely. Seniority acceptance data (p. 2), four step social selling cycle (pp. 3 to 20), buyer silent test (p. 4), 82% LinkedIn lookup stat, and up to 36x photo multiplier reflected in course-03.json."
+    },
+    {
+      "file": "the-5-ws-of-connecting-with-b2b-buyers.pdf",
+      "verificationStatus": "confirmedRemoteReferencedInCourseJson",
+      "location": "https://raw.githubusercontent.com/yusufdydx/ans/main/public/leer/resources/course-03/the-5-ws-of-connecting-with-b2b-buyers.pdf (HTTP 200)",
+      "keyContentVerified": "Confirmed live remotely as Course 03 buyer connection reference."
+    },
+    {
+      "file": "leer-course-03-key-metrics.pdf",
+      "verificationStatus": "confirmedRemoteReferencedInCourseJson",
+      "location": "https://raw.githubusercontent.com/yusufdydx/ans/main/public/leer/resources/course-03/leer-course-03-key-metrics.pdf (HTTP 200)",
+      "keyContentVerified": "Confirmed live remotely as Course 03 learner summary reference."
+    }
+  ],
+  "lessons": [
+    {
+      "lessonId": "C03-L1",
+      "lessonNumber": 1,
+      "title": "Prospecting Strategy & Preparation",
+      "estimatedReadMinutes": 17,
+      "learningObjective": "Build a disciplined, value led prospecting strategy by separating buyer reality from common myths, applying the four step WAVE model, structuring the Four Whys, and scheduling protected daily prospecting blocks.",
+      "expectedOutcomes": [
+        "Replace common prospecting myths with verified buyer openness data.",
+        "Plan a prospecting sequence using Winner's Mindset, Attraction Campaign, Value, and Execution.",
+        "Write a clear value hypothesis covering Why Act, Why Now, Why Us, and Why Trust.",
+        "Protect daily Investment Time so prospecting produces quality pipeline instead of busywork."
+      ],
+      "instructionalContentSummary": "Challenges prospecting myths using the 488 buyer study (82% accept meetings overall), presents the WAVE model (Winner's Mindset, Attraction Campaign, Value, Execution), compares Top Performers (5 touches vs 8; 66% report insufficient prospecting time), introduces the Four Whys (Why Act, Why Now, Why Us, Why Trust), and advocates protected morning focus blocks. Scenario shows Monday morning account prioritisation across dental clinics, logistics hubs, solo lawyers, and a bakery.",
+      "supportingSources": [
+        "4-steps-to-build-a-pipeline-that-converts.pdf (remote HTTP 200, WAVE pp. 2 to 3, reluctance p. 6, Four Whys pp. 13 to 16)",
+        "5-sales-prospecting-myths-debunked.pdf (remote HTTP 200, 82% accept meetings p. 3, 5 vs 8 touches p. 7)",
+        "30-sales-prospecting-stats-infographic.pdf (remote HTTP 200, 66% insufficient time)"
+      ],
+      "linkedMethodologyIds": ["RG-QLF-01", "RG-TER-01", "RG-INS-01"],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "WAVE prospecting model and Four Whys value logic.",
+          "Difference between high volume busywork and trigger based prioritisation.",
+          "Buyer openness benchmarks contradicting cold outreach myths."
+        ],
+        "observableSkills": [
+          "Defending account prioritisation decisions crisply aloud to a sales lead.",
+          "Articulating credible Why Act, Why Now, Why Us, and Why Trust hypotheses before dialling.",
+          "Committing to realistic protected focus blocks and outcome focused quality metrics."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Design your weekly WAVE prospecting sheet",
+        "prompt": "Pick five real B2B businesses you could approach responsibly this week and prepare them before sending any message.",
+        "steps": [
+          "List each company alongside one verified trigger event, such as a new branch, active hiring, or public expansion.",
+          "Write one sentence answering Why Act, Why Now, Why Us, and Why Trust for your top two accounts.",
+          "Choose three uninterrupted focus blocks on your weekly calendar, separating research from outreach writing.",
+          "Note one metric beyond message volume you will inspect on Friday, such as buyer replies or confirmed next steps."
+        ],
+        "deliverable": "A one page weekly prospecting plan covering five prioritised targets, completed Four Whys notes, and scheduled focus blocks.",
+        "currentFormat": "written"
+      },
+      "voicePlacement": {
+        "tier": "supporting_voice",
+        "stars": "★★",
+        "voiceSuitable": true,
+        "hybridPlacementRationale": "Written WAVE sheets capture the plan, yet learners often lapse back into volume excuses (I will send 80 messages today) during live manager coaching. A brief coaching check in call forces crisp spoken defence of account selection and Four Whys logic.",
+        "keepWrittenReason": null
+      },
+      "proposedVoiceScenario": {
+        "scenarioId": "VT-C03-L1-PLAN",
+        "title": "Monday Morning WAVE Prioritisation Check In With Your Sales Lead",
+        "category": "Sales",
+        "direction": "inbound",
+        "difficulty": "Foundational",
+        "recommendedDurationMinutes": 5,
+        "learnerRole": "ANASORT Business Development Representative",
+        "aiCharacterRole": "David Okafor, Sales Team Lead running weekly prospecting standups",
+        "context": "You bring a mixed Monday list of ten accounts (four multi branch dental clinics spending heavily on online ads, two logistics hubs hiring support staff, three solo lawyers, and one quiet local bakery). David challenges raw message volume habits and expects a crisp WAVE trigger rationale plus concrete Four Whys logic before approving your outreach sprint.",
+        "openingLine": "Good morning. We have five minutes before your sprint starts. Walk me through which accounts deserve your first block today and why you are parking the rest.",
+        "characterPersonality": "Supportive, sharp, allergic to vague busywork metrics, probes for real reasoning rather than slogans.",
+        "resistanceTriggers": [
+          "Learner tries to contact all ten accounts equally to hit an arbitrary daily message count.",
+          "Learner states generic benefits like We have great software instead of articulating Why Act and Why Now.",
+          "Learner skips protected focus blocks or promises only email send counts as Friday success."
+        ],
+        "informationGates": [
+          "Grants coaching approval and offers warm case study data only once learner isolates tier one trigger accounts and defends Why Now clearly.",
+          "Raises an added constraint (only 90 minutes available before afternoon client calls) if learner fails to separate research from outreach blocks."
+        ],
+        "conditionsForSuccess": "Learner separates the six high trigger accounts cleanly using WAVE, delivers a grounded Four Whys hypothesis for at least one tier one segment, schedules protected distraction free focus blocks, and names a quality focused Friday metric beyond message volume."
+      },
+      "assessmentFramework": {
+        "mode": "voice_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "Trigger Based Account Prioritisation",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Isolating the four ad spending clinics and two hiring logistics hubs above low urgency accounts with clear trigger reasoning.",
+            "evidenceCues": "Explicit tier one selection tied to growth pressure rather than treating all ten accounts identically."
+          },
+          {
+            "name": "Four Whys Value Logic",
+            "weight": 30,
+            "minimumCriterionFloor": 60,
+            "measures": "Clearly explaining Why Act, Why Now, Why Us, and Why Trust without retreating into generic product slogans.",
+            "evidenceCues": "Credible spoken reason why delaying carries operational cost plus concrete trust proof."
+          },
+          {
+            "name": "Protected Focus Block Planning",
+            "weight": 25,
+            "minimumCriterionFloor": 50,
+            "measures": "Separating research from outreach writing inside uninterrupted daily Investment Time blocks.",
+            "evidenceCues": "Specific calendar duration and clear rule protecting sprint focus."
+          },
+          {
+            "name": "Quality Over Volume Metrics",
+            "weight": 20,
+            "minimumCriterionFloor": null,
+            "measures": "Choosing outcome indicators (replies, qualified conversations, confirmed next steps) ahead of raw send volume.",
+            "evidenceCues": "Explicit Friday review metric beyond messages sent."
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "C03-L2",
+      "lessonNumber": 2,
+      "title": "Cold Calling & Telephone Prospecting",
+      "estimatedReadMinutes": 16,
+      "learningObjective": "Plan and lead calm, respectful outbound telephone calls by understanding verified channel preference data, opening with clarity, securing permission to continue, leaving tight voicemails, and booking clear next steps.",
+      "expectedOutcomes": [
+        "Explain why the telephone remains vital especially with senior executives and existing clients.",
+        "Compare how buyers prefer to be contacted against how sellers actually reach out.",
+        "Deliver a calm five step cold call opening that earns five to ten minutes of attention.",
+        "Leave concise fifteen to thirty second voicemails that reinforce your email research."
+      ],
+      "instructionalContentSummary": "Debunks the dead phone myth (57% of C level/VP prefer phone, 69% accepted calls from new providers in past 12 months, calling existing customers ranks #1 tactic), teaches a calm five step outbound call sequence designed to prove value within 5 to 10 minutes, four telephone etiquette habits, and timed 15 to 30 second voicemail delivery. Scenario shows a brisk Wednesday morning call with a clinic manager; case study emphasises pairing focused morning dials with short voicemails and compliant automated voice scheduling boundaries.",
+      "supportingSources": [
+        "5-sales-prospecting-myths-debunked.pdf (remote HTTP 200, p. 4 phone preferences)",
+        "30-sales-prospecting-stats-infographic.pdf (remote HTTP 200, 69% call acceptance)",
+        "attraction-campaign-brief-template.docx (remote HTTP 200, 15 to 30 second voicemail standard)"
+      ],
+      "linkedMethodologyIds": ["RG-INS-01", "RG-OBJ-01", "RG-EXC-01"],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "Senior buyer phone preference benchmarks and existing customer priority.",
+          "Five step calm cold call opening architecture.",
+          "Professional voicemail duration target (15 to 30 seconds) and respectful business hours etiquette."
+        ],
+        "observableSkills": [
+          "Opening a cold call transparently with name, firm, verified trigger, and polite time check.",
+          "Handling brisk early resistance (I only have a minute or Just send me an email) without pitching defensively or sounding robotic.",
+          "Asking one sharp low assumption question testing real operational relevance.",
+          "Converting brief interest into a calendar bound discovery slot with two time options rather than dragging out a full demo on the spot.",
+          "Exiting respectfully when timing genuinely fails."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Build and rehearse your one page telephone call card",
+        "prompt": "Prepare a natural call script and matching voicemail for one real target buyer without sounding scripted.",
+        "steps": [
+          "Write your plain two sentence opener stating your name, firm, verified trigger, and polite time check.",
+          "Draft two short open questions that test whether the issue matters right now.",
+          "Write a twenty second voicemail reading aloud with a timer to confirm it stays under thirty seconds.",
+          "Practise all three lines twice with a peer focusing purely on calm pace and clean pauses."
+        ],
+        "deliverable": "One concise call card containing an opener, two questions, a timed voicemail script, and a respectful exit line.",
+        "currentFormat": "written_and_rehearsed"
+      },
+      "voicePlacement": {
+        "tier": "core_voice",
+        "stars": "★★★",
+        "voiceSuitable": true,
+        "hybridPlacementRationale": "Cold calling is fundamentally a live spoken skill. Written call cards cannot teach vocal composure, clean pauses, handling sudden time pressure, recovering from Just send me an email, or booking a specific time slot naturally without sounding rehearsed.",
+        "keepWrittenReason": null
+      },
+      "proposedVoiceScenario": {
+        "scenarioId": "VT-C03-L2-COLDCALL",
+        "title": "Cold Calling a Busy Multi Branch Clinic Manager During Morning Handover",
+        "category": "Sales",
+        "direction": "outbound",
+        "difficulty": "Intermediate",
+        "recommendedDurationMinutes": 5,
+        "learnerRole": "ANASORT Business Development Representative",
+        "aiCharacterRole": "Ngozi Eze, Operations Manager at a growing two branch private dental clinic in Victoria Island",
+        "context": "You dial Ngozi at 10:15 AM Wednesday after confirming on the clinic's new webpage that it promotes instant WhatsApp booking across both branches alongside phone bookings. She picks up sounding rushed between patient handovers. Hidden facts: Monday mornings are chaotic because weekend WhatsApp messages pile up across two desk phones, and two recent patient complaints cited slow Monday confirmations. She initially brushes callers off with Just send me an email unless the opener earns relevance calmly.",
+        "openingLine": "Yes, hello, Ngozi speaking. I only have about a minute right now—what is this regarding?",
+        "characterPersonality": "Brisk, guarded against rehearsed pitches, polite if respected, warms up quickly when someone acknowledges her time and shows genuine homework.",
+        "resistanceTriggers": [
+          "Learner asks How are you today? with fake enthusiasm or delivers a long uninterrupted pitch before asking permission.",
+          "Learner claims to know for sure that her clinic is losing patients rather than asking neutrally.",
+          "Learner reacts defensively or caves instantaneously to Send me an email without briefly exploring relevance."
+        ],
+        "informationGates": [
+          "Confirms Monday morning weekend backlog only when learner pairs the verified WhatsApp booking page clue with a respectful open question.",
+          "Shares frustration over two recent patient complaints only after learner listens calmly and avoids launching straight into a feature demo."
+        ],
+        "conditionsForSuccess": "Learner delivers a crisp permission based opener naming the verified trigger, absorbs time pressure calmly, handles the initial brush off politely without pressure, asks one sharp non assumptive question uncovering Monday handover friction, proposes two concrete calendar slots for a focused fifteen minute follow up, and confirms agenda and email invite cleanly. Optional retry variant supports a 15 to 30 second voicemail drill."
+      },
+      "assessmentFramework": {
+        "mode": "voice_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "Permission Based Trigger Opener",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Opening calmly with name, company, verified webpage clue, and genuine respect for Ngozi's tight one minute window without rehearsed fluff.",
+            "evidenceCues": "Concise opening under twenty seconds acknowledging time constraint and stating specific public trigger."
+          },
+          {
+            "name": "Non Assumptive Relevance Question",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Asking a neutral open question testing whether weekend or shift handover message lag is actually an issue rather than lecturing about software features.",
+            "evidenceCues": "At least one calm diagnostic question grounded in clinic workflow; zero feature menu dumping."
+          },
+          {
+            "name": "Handling Time Pressure and Brush Off",
+            "weight": 20,
+            "minimumCriterionFloor": 50,
+            "measures": "Responding composedly to I only have a minute or Just send me an email without sounding pushy, needy, or collapsing immediately.",
+            "evidenceCues": "Calm acknowledgement of constraint plus one respectful clarifying line testing fit."
+          },
+          {
+            "name": "Calendar Bound Next Step Conversion",
+            "weight": 20,
+            "minimumCriterionFloor": 60,
+            "measures": "Converting brief confirmation into a focused fifteen minute follow up using two specific day/time options and clear agenda.",
+            "evidenceCues": "Specific proposed slots, confirmed time, and concise stated focus rather than open ended let us chat sometime."
+          },
+          {
+            "name": "Vocal Pacing, Listening and Exit Etiquette",
+            "weight": 10,
+            "minimumCriterionFloor": null,
+            "measures": "Natural conversational pace, zero interrupting, clean acknowledgement of Ngozi's words, and courteous wrap up.",
+            "evidenceCues": "References Ngozi's actual phrase (such as Monday morning backlog) when proposing the invite."
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "C03-L3",
+      "lessonNumber": 3,
+      "title": "Professional Email Prospecting",
+      "estimatedReadMinutes": 17,
+      "learningObjective": "Draft short, personalised B2B prospecting emails that respect inbox clutter by applying verified email effectiveness benchmarks, the Thirteen Golden Rules, six outreach angles, clean formatting, and responsible deliverability standards.",
+      "expectedOutcomes": [
+        "Explain why researched one to one emails vastly outperform generic bulk blasts.",
+        "Apply all Thirteen Golden Rules when writing subject lines, openings, bullets, and calls to action.",
+        "Match the right content offer and outreach angle to each buyer's awareness level.",
+        "Protect sender reputation, deliverability, and buyer consent in every email sequence."
+      ],
+      "instructionalContentSummary": "Contrasts bulk email blasts vs researched one to one notes (5% vs 31%), teaches the Thirteen Golden Rules (rule of three, numerals, short human wording), highest converting content (69% primary research data), six outreach angles (incl. First Step), length benchmarks (3 to 4 word subject, 50 to 125 word body), and sender reputation hygiene.",
+      "supportingSources": [
+        "30-sales-prospecting-stats-infographic.pdf (remote HTTP 200, 5% vs 31%)",
+        "5-sales-prospecting-myths-debunked.pdf (remote HTTP 200, 69% primary research data p. 6)",
+        "4-steps-to-build-a-pipeline-that-converts.pdf (remote HTTP 200, six outreach angles pp. 20 to 23)",
+        "attraction-campaign-brief-template.docx (remote HTTP 200, subject and word count targets)"
+      ],
+      "linkedMethodologyIds": ["LEER-SUP-02", "RG-STY-01"],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "Thirteen Golden Rules of prospecting email.",
+          "Six outreach angles and optimal email word count targets.",
+          "Domain reputation and deliverability safeguards."
+        ],
+        "observableSkills": [
+          "Editing bloated corporate copy down into concise human to human emails anchored in verified triggers."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Draft a three email value sequence for one target buyer",
+        "prompt": "Choose one real ICP company and write three brief follow up emails that never repeat the same pitch.",
+        "steps": [
+          "Email 1 (First contact): 3 to 4 word subject, verified trigger, three short bullets, and one soft question (under 110 words).",
+          "Email 2 (Value add follow up): Share one concrete benchmark, checklist, or brief observation (under 90 words).",
+          "Email 3 (Graceful close): Ask clearly for a simple yes/no or offer a lightweight resource link with zero pressure.",
+          "Run a final check against all Thirteen Golden Rules, readability, and plain British English."
+        ],
+        "deliverable": "Three linked plain text email drafts plus the exact research trigger that justified each line.",
+        "currentFormat": "written"
+      },
+      "voicePlacement": {
+        "tier": "written_only",
+        "stars": "☆",
+        "voiceSuitable": false,
+        "keepWrittenReason": "Email prospecting mastery hinges on written editing precision: subject line length, visual scannability, bullet rhythm, word count ceilings, and deliverability hygiene cannot be meaningfully tested via voice.",
+        "optionalVerbalExtension": null
+      },
+      "proposedVoiceScenario": null,
+      "assessmentFramework": {
+        "mode": "written_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "Brevity and Structural Targets",
+            "weight": 25,
+            "measures": "Email 1 subject 3 to 4 words and body under 110 words; Email 2 under 90 words; clean scannable formatting."
+          },
+          {
+            "name": "Thirteen Golden Rules Compliance",
+            "weight": 30,
+            "measures": "Verified trigger opening, rule of three or numerals, buyer focus, and single clear soft question."
+          },
+          {
+            "name": "Sequence Progression and Value Add",
+            "weight": 25,
+            "measures": "Each email delivers a distinct job (trigger, resource/benchmark, graceful yes/no close) without repeating pitches."
+          },
+          {
+            "name": "Plain Tone and Deliverability Ethics",
+            "weight": 20,
+            "measures": "Plain British English, zero spam language, honest claims, and zero pressure."
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "C03-L4",
+      "lessonNumber": 4,
+      "title": "LinkedIn & Social Prospecting",
+      "estimatedReadMinutes": 16,
+      "learningObjective": "Shift from passive social browsing to deliberate social selling by optimising your LinkedIn profile, understanding senior buyer connection rates, following four daily activities, joining targeted groups, and moving warm threads offline.",
+      "expectedOutcomes": [
+        "Explain why buyers check profiles before responding and apply seniority acceptance insights.",
+        "Run the four core LinkedIn social selling activities inside fifteen focused minutes daily.",
+        "Upgrade photo, banner, headline value formula, summary, and experience sections.",
+        "Write authentic personalised invites under 100 words that earn replies without pitching."
+      ],
+      "instructionalContentSummary": "Covers 82% buyer LinkedIn lookup benchmark, up to 36x photo multiplier, senior acceptance rates (Directors and VPs accept more readily when value is clear), four step social selling cycle, profile optimisation benchmarks, and the three silent questions every profile visitor asks.",
+      "supportingSources": [
+        "linkedin-for-sales-guide.pdf (remote HTTP 200, pp. 2 to 8, 21 to 22)"
+      ],
+      "linkedMethodologyIds": ["LEER-SUP-02"],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "Four daily LinkedIn social selling activities.",
+          "Buyer focused headline formula and three silent visitor questions.",
+          "Length limits and etiquette for personalised invitations."
+        ],
+        "observableSkills": [
+          "Auditing a digital storefront profile and crafting brief human connection notes without pitching."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Audit your LinkedIn profile and draft two personalised invites",
+        "prompt": "Score your own LinkedIn page as a sceptical B2B director would, then prepare two authentic outreach notes.",
+        "steps": [
+          "Check photo lighting, banner clarity, custom URL, headline value formula, buyer centred summary, and experience results.",
+          "Fix the two weakest elements immediately and note one past client you can thank and ask for a recommendation.",
+          "Identify two real target buyers and record one genuine commonality or recent post for each.",
+          "Draft a personalised connection note for each target under one hundred words with zero product pitching."
+        ],
+        "deliverable": "A completed profile audit checklist plus two tailored, human connection notes ready for review.",
+        "currentFormat": "written"
+      },
+      "voicePlacement": {
+        "tier": "written_only",
+        "stars": "☆",
+        "voiceSuitable": false,
+        "keepWrittenReason": "Profile optimisation and sub 100 word LinkedIn connection notes are inherently visual and written tasks best assessed directly against profile elements and written drafts.",
+        "optionalVerbalExtension": null
+      },
+      "proposedVoiceScenario": null,
+      "assessmentFramework": {
+        "mode": "written_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "Profile Storefront Audit",
+            "weight": 30,
+            "measures": "Honest evaluation of photo, banner, URL, headline value formula, summary, and results plus two concrete fixes."
+          },
+          {
+            "name": "Authenticity of Research Hooks",
+            "weight": 25,
+            "measures": "Genuine commonality or recent post referenced for both target buyers rather than fake compliments."
+          },
+          {
+            "name": "Invite Brevity and Non Pitch Discipline",
+            "weight": 30,
+            "measures": "Both notes stay under 100 words, read warmly and naturally, and contain zero premature product pitching."
+          },
+          {
+            "name": "Credibility Follow Through",
+            "weight": 15,
+            "measures": "Specific past contact identified for genuine gratitude and recommendation request."
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "C03-L5",
+      "lessonNumber": 5,
+      "title": "WhatsApp & Multichannel Communication",
+      "estimatedReadMinutes": 17,
+      "learningObjective": "Coordinate respectful multichannel attraction campaigns combining email, telephone, LinkedIn, and professional WhatsApp messaging while maintaining consistent messaging, consent discipline, voice note etiquette, and pipeline quality inspection.",
+      "expectedOutcomes": [
+        "Choose the best channel for each stage of a buyer conversation, including WhatsApp Business.",
+        "Apply concise messaging, working hours respect, voice note limits, and consent rules on WhatsApp.",
+        "Build a coordinated eight touch multichannel cadence where every touch adds fresh value.",
+        "Inspect campaign results beyond raw volume to ensure meetings turn into genuine pipeline."
+      ],
+      "instructionalContentSummary": "Covers smart channel selection, four WhatsApp Business discipline rules (incl. warm contacts only, working hours, approved templates outside 24 hour session window, voice notes under 45 seconds with short text summary), coordinated eight touch Attraction Campaign sequence (stopping immediately once meeting is secured), controllable factors winning meetings (63% offering value), and Pipeline Quality Checklist inspection.",
+      "supportingSources": [
+        "4-steps-to-build-a-pipeline-that-converts.pdf (remote HTTP 200, eight touch cadence p. 11, Pipeline Quality Checklist p. 32)",
+        "5-sales-prospecting-myths-debunked.pdf (remote HTTP 200, 63% offering value p. 5)",
+        "attraction-campaign-brief-template.docx (remote HTTP 200)"
+      ],
+      "linkedMethodologyIds": ["LEER-SUP-02", "RG-QLF-01"],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "WhatsApp Business consent rules, 24 hour template window, and 45 second voice note etiquette.",
+          "Coordinating email, phone, LinkedIn, and consented WhatsApp across eight non repetitive touches.",
+          "Inspecting pipeline quality beyond raw outreach volume."
+        ],
+        "observableSkills": [
+          "Designing a complete cohesive multichannel campaign brief with clear stop rules and quality checks."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Complete your one page Attraction Campaign Brief",
+        "prompt": "Using the downloadable Attraction Campaign Brief template inside Course 03 resources, map one coherent multichannel sequence for a real target segment.",
+        "steps": [
+          "Define your target profile (decision maker, influencer, firm size, geography, and sector) plus one verified trigger.",
+          "Write your core value offer answering Why Act and Why Now clearly.",
+          "Map six to eight touches mixing email, LinkedIn, phone, and consented WhatsApp where appropriate—each with a distinct job.",
+          "Define two quality checks you will inspect after the first booked meeting (confirmed need, stakeholders, next step)."
+        ],
+        "deliverable": "A finished one page Attraction Campaign Brief ready to execute ethically and measure weekly.",
+        "currentFormat": "written"
+      },
+      "voicePlacement": {
+        "tier": "written_only",
+        "stars": "☆",
+        "voiceSuitable": false,
+        "keepWrittenReason": "An Attraction Campaign Brief is a structured written orchestration document coordinating multiple channels, timing rules, consent boundaries, and post meeting quality checks. Voice drills test the live telephone touch inside C03-L2.",
+        "optionalVerbalExtension": "Future optional micro drill could practise a tight 30 to 40 second warm WhatsApp voice note summary."
+      },
+      "proposedVoiceScenario": null,
+      "assessmentFramework": {
+        "mode": "written_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "Target Profile and Trigger Clarity",
+            "weight": 20,
+            "measures": "Clear segment, decision maker and influencer roles, plus one verified buying trigger."
+          },
+          {
+            "name": "Core Value Offer Logic",
+            "weight": 25,
+            "measures": "Sharp written offer answering Why Act and Why Now credibly."
+          },
+          {
+            "name": "Coordinated Touch Sequence and Consent",
+            "weight": 35,
+            "measures": "Six to eight distinct non repetitive touches respecting WhatsApp consent rules, working hours, and immediate stop rule upon booking."
+          },
+          {
+            "name": "Post Meeting Quality Checks",
+            "weight": 20,
+            "measures": "Two concrete pipeline quality checks verifying genuine need, stakeholder access, and next steps."
+          }
+        ]
+      }
+    }
+  ]
+}

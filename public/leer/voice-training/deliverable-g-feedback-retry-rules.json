@@ -1,0 +1,137 @@
+{
+  "schemaVersion": "1.0.0",
+  "deliverable": "G",
+  "phase": "Phase 3 — Post Session Feedback, Retry & Coaching Rules",
+  "generatedDate": "2026-12-30",
+  "languageStandard": "British English",
+  "sourceAttributionNote": "Core debrief structure directly adapts RAIN Group's 60 Second Feedback protocol (one concrete strength plus one focused adjustment per round) from ai-sales-coaching-and-roleplay-checklist.pdf (RG-AIC-01). Extended coaching views, retry cooldowns, and spaced practice schedules are LEER Instructional Design Recommendations.",
+  "twoLayerFeedbackDesign": {
+    "layer1InstantDebrief": {
+      "name": "60 Second Feedback Headline (RG-AIC-01)",
+      "shownImmediatelyAfterCall": true,
+      "structure": [
+        {
+          "slot": "verdictBanner",
+          "content": "Overall score (0 to 100), band label, pass/retry status, and duration/turns completed."
+        },
+        {
+          "slot": "oneConcreteStrength",
+          "rule": "Exactly one specific, observable behaviour that worked well, citing the learner's exact quote and why it moved the buyer positively."
+        },
+        {
+          "slot": "oneFocusedAdjustment",
+          "rule": "Exactly one highest leverage change to make on the next round — never a laundry list of ten scattered criticisms — paired with a short Try Saying This model phrasing example."
+        }
+      ],
+      "wordLimit": 140,
+      "rationale": "Keeps cognitive load low so learners immediately retain and apply the single change that lifts Attempt 2 most sharply."
+    },
+    "layer2DetailedDiagnostic": {
+      "name": "Expandable Criterion Breakdown & Evidence Drawer",
+      "shownByDefault": "Collapsed behind a toggle (View Full Rubric Breakdown) so learners absorb the 60 Second Feedback first.",
+      "components": [
+        "Per criterion score, weight, floor status, verbatim quote, and one sentence rationale.",
+        "Unlocked versus Missed hidden information gates showing what remains to uncover on retry (without giving away the full script verbatim on failed first attempts).",
+        "Resistance trigger log citing the exact turn where character posture dropped and why.",
+        "Talk to listen ratio gauge compared against scenario target band.",
+        "Linked lesson revisit pointer (exact Course, Lesson, and section title)."
+      ]
+    }
+  },
+  "coachingToneGuardrails": [
+    {
+      "ruleId": "TONE-01",
+      "rule": "Coach the behaviour, never the person. Write On turn 3, pricing was offered before testing the real constraint rather than You were weak or You panicked."
+    },
+    {
+      "ruleId": "TONE-02",
+      "rule": "Zero empty praise or exaggerated hype. Avoid Amazing job or Super star on a 76% pass; stay candid, calm, specific, and encouraging."
+    },
+    {
+      "ruleId": "TONE-03",
+      "rule": "Always pair critique with one crisp, realistic British English example line the learner could plausibly speak aloud on their next attempt."
+    },
+    {
+      "ruleId": "TONE-04",
+      "rule": "Never mention internal prompt mechanics, numeric posture delta points, or backend scoring code in learner facing coaching copy."
+    }
+  ],
+  "retryAndAttemptPolicies": {
+    "practiceAndSupportingDrills": {
+      "maxOfficialAttemptsPerDay": null,
+      "unlimitedPracticeAllowed": true,
+      "cooldownBetweenRetriesSeconds": 30,
+      "hintEscalation": "After 2 consecutive misses, reveal one brief strategic preparation hint (for example Remember to check why before adjusting terms) before round 3."
+    },
+    "coreVoiceAssessments": {
+      "exampleIds": [
+        "C03-L2",
+        "C04-L2",
+        "C05-L2",
+        "C06-L2",
+        "C06-L4",
+        "C09-L5"
+      ],
+      "maxScoredAttemptsBeforeReview": 3,
+      "cooldownBetweenFailedAttemptsMinutes": 5,
+      "afterThirdFailAction": "Unlock mandatory quick review prompt pointing to the exact lesson section + 1 optional lower difficulty warm up drill before granting the next attempt batch.",
+      "incompleteSessionsExcludedFromLimit": true,
+      "rationale": "Encourages genuine reflection and targeted practice rather than blind rapid fire guessing."
+    },
+    "targetedMicroRetryMode": {
+      "enabled": true,
+      "description": "When a learner scores 60 to 74 or misses only one criterion floor, offer a focused 2 minute replay jumping straight to the pivotal turn (for example Turn 2 resistance or last minute closing wobble) to isolate and fix the single gap before retrying the full call.",
+      "countsAsFullPass": false,
+      "note": "Micro retries build muscle memory quickly; full scenario pass is still required for official course completion."
+    }
+  },
+  "deliberatePracticeCadence": {
+    "source": "RG-AIC-01 (ai-sales-coaching-and-roleplay-checklist.pdf)",
+    "recommendedSprintMinutes": 15,
+    "weeklyHabitPattern": [
+      "Day 1: Complete 1 full scenario (6 to 8 min) plus 60 Second Feedback review (1 min).",
+      "Day 2: Replay Attempt 2 applying the single focused adjustment (6 min).",
+      "Day 3: Optional peer or manager spot check comparing Attempt 1 vs Attempt 2 lift."
+    ],
+    "spacedRetentionCheck": "After passing a Core Voice scenario, recommend a voluntary 5 minute refresher drill 30 days later (higher resistance persona variant) to keep skills durable."
+  },
+  "improvementTrackingMetrics": {
+    "perLearnerDashboard": [
+      "Attempt 1 vs latest vs best score per scenario",
+      "Average pass lift between Attempt 1 and Attempt 2",
+      "Most frequent missed criterion across all calls (guides targeted coaching)",
+      "Talk to listen balance trend",
+      "Information gate unlock rate (%)"
+    ],
+    "cohortTrainerSummary": [
+      "Scenario pass rate on Attempt 1 vs Attempt 2+",
+      "Criteria with lowest cohort mean (signals curriculum or coaching focus area)",
+      "Triggered automatic caps count",
+      "Human QA override rate"
+    ]
+  },
+  "feedbackOutputJsonSchema": {
+    "requiredFields": [
+      "instant60SecondFeedback",
+      "detailedDiagnostic",
+      "retryGuidance"
+    ],
+    "instant60SecondFeedbackFields": [
+      "headlineVerdict",
+      "overallScore",
+      "bandLabel",
+      "passed",
+      "oneConcreteStrength",
+      "strengthQuote",
+      "oneFocusedAdjustment",
+      "modelNextTurnExample"
+    ],
+    "retryGuidanceFields": [
+      "retryEligible",
+      "cooldownSeconds",
+      "recommendedAction",
+      "suggestedMicroRetryTurnIndex",
+      "linkedLessonSection"
+    ]
+  }
+}

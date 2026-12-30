@@ -1,0 +1,577 @@
+{
+  "schemaVersion": "1.0.0",
+  "deliverable": "B",
+  "phase": "Phase 2I — Course 09 Audit",
+  "generatedDate": "2026-12-30",
+  "languageStandard": "British English",
+  "course": {
+    "courseId": "09",
+    "courseNumber": "Course 09",
+    "title": "Professional Sales Certification & Capstone",
+    "version": "1.0",
+    "certificationTier": "Certification 4 · LEER Certified Sales and Business Development Professional",
+    "objective": "Assess and certify learners' ability to independently execute the complete B2B sales and business development cycle — from market research and multichannel outreach through discovery, objection handling, commercial negotiation, CRM forecasting, account retention, sales playbooks, and simulated multi persona capstone evaluation.",
+    "lessonCount": 5,
+    "voicePlacementSummary": {
+      "coreVoice": 1,
+      "supportingVoice": 0,
+      "writtenOnly": 4,
+      "coreLessonIds": [
+        "C09-L5"
+      ],
+      "supportingLessonIds": [],
+      "writtenOnlyLessonIds": [
+        "C09-L1",
+        "C09-L2",
+        "C09-L3",
+        "C09-L4"
+      ]
+    },
+    "passThresholdPolicy": {
+      "voiceScenarioOverallPassmark": 75,
+      "existingViewerCertificateRuleUnchanged": true,
+      "note": "Course 09 voice training drills apply the 75% overall weighted pass threshold used across leer.anasort.com practical simulations."
+    }
+  },
+  "courseSourceAudit": [
+    {
+      "file": "your-guide-to-creating-a-sales-playbook.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-09/your-guide-to-creating-a-sales-playbook.pdf",
+      "pages": 25,
+      "keyContentVerified": "Ten section digital sales playbook architecture linking value propositions, ICPs, competitors, buying stages, qualification, objections, coaching, and continuous KPI governance."
+    },
+    {
+      "file": "the-sales-playbook-template.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-09/the-sales-playbook-template.pdf",
+      "pages": 4,
+      "keyContentVerified": "Structured fillable template mapping Sections 1 to 3 (value proposition, ICPs with disqualifiers, competitors) through Sections 9 and 10 (KPI tracking and review cadence)."
+    },
+    {
+      "file": "how-to-create-a-sales-playbook-checklist.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-09/how-to-create-a-sales-playbook-checklist.pdf",
+      "pages": 3,
+      "keyContentVerified": "Step by step verification checklist ensuring playbook adoption, executive sponsorship, field readiness, and ongoing updates."
+    },
+    {
+      "file": "the-ai-sales-coaching-revolution.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-09/the-ai-sales-coaching-revolution.pdf",
+      "pages": 22,
+      "keyContentVerified": "Multi persona AI roleplay coaching benchmarks, data resilience firm +22% average order value case (pp. 6, 12), multi stakeholder buying group stats, manager coaching time limits, and stopping no decision losses through realistic practice (p. 15)."
+    },
+    {
+      "file": "ai-sales-coaching-and-roleplay-checklist.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-09/ai-sales-coaching-and-roleplay-checklist.pdf",
+      "pages": 1,
+      "keyContentVerified": "Single page governance checklist covering 15 minute deliberate roleplay cadence, 60 Second Feedback protocol (one concrete strength plus one focused adjustment), and safe simulation practice rules."
+    },
+    {
+      "file": "getting-started-with-sales-skills-assessments.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-09/getting-started-with-sales-skills-assessments.pdf",
+      "pages": 18,
+      "keyContentVerified": "Competency assessment foundations, skill gap benchmarking, and financial impact justification (including 381X impact benchmark, p. 14)."
+    },
+    {
+      "file": "opportunity-management-handbook-for-sellers.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-09/opportunity-management-handbook-for-sellers.pdf",
+      "pages": 24,
+      "keyContentVerified": "Six element Sales Opportunity Plan, FAINT, CARE, 4 Whys, five ABCDE roles, buyer progress versus seller activity, and AI prep boundaries."
+    },
+    {
+      "file": "sales-managers-guide-to-opportunity-management.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-09/sales-managers-guide-to-opportunity-management.pdf",
+      "pages": 4,
+      "keyContentVerified": "Deal inspection, deal coaching, forecasting rhythm, and balanced evaluator questioning."
+    },
+    {
+      "file": "deal-inspection-guide.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-09/deal-inspection-guide.pdf",
+      "pages": 3,
+      "keyContentVerified": "Structured opportunity health, buyer proof, stakeholder coverage, and risk audit checklist."
+    },
+    {
+      "file": "how-to-handle-sales-objections.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-09/how-to-handle-sales-objections.pdf",
+      "pages": 13,
+      "keyContentVerified": "Four step objection handling process (LURC), NUT$ classification, six forms of money objections, and cost structure protection."
+    },
+    {
+      "file": "how-to-make-the-most-persuasive-sales-presentations.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-09/how-to-make-the-most-persuasive-sales-presentations.pdf",
+      "pages": 23,
+      "keyContentVerified": "Five component Convincing Story, five cases to drive change, dissatisfaction layering, and Learn Feel Do outcomes."
+    }
+  ],
+  "lessons": [
+    {
+      "lessonId": "C09-L1",
+      "lessonNumber": 1,
+      "title": "Market Research & Prospecting Assessment",
+      "estimatedReadMinutes": 19,
+      "learningObjective": "Demonstrate independent mastery of B2B industry selection, Ideal Customer Profile design, stakeholder mapping, contact data verification, and sales playbook documentation ready for capstone evaluation.",
+      "expectedOutcomes": [
+        "Build a structured Ideal Customer Profile grounded in verified operational triggers and explicit disqualifiers.",
+        "Research ten to twenty target organisations using public evidence and map key buying committee roles.",
+        "Compile a clean, verified prospect database free of bounces, stale titles, or unverified shortcuts.",
+        "Document market research standards inside the opening three sections of a digital sales playbook."
+      ],
+      "instructionalContentSummary": "Capstone Assessment 1 consolidating Courses 01 and 02 into a formal researched prospect database (15 to 20 verified target accounts, 2 named roles each, dated public trigger signal, neutral discovery hypothesis, explicit Disqualified tab holding 3 excluded accounts, ethics check) paired with Sections 1 to 3 of RAIN Group's Sales Playbook Template.",
+      "supportingSources": [
+        "your-guide-to-creating-a-sales-playbook.pdf (directly inspected, 25 pp.)",
+        "the-sales-playbook-template.pdf (directly inspected, 4 pp., Sections 1 to 3)",
+        "getting-started-with-sales-skills-assessments.pdf (directly inspected, 18 pp.)"
+      ],
+      "linkedMethodologyIds": [
+        "RG-PLY-01",
+        "RG-TER-01"
+      ],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "ICP disqualifier discipline versus padding a list with poor fit rows.",
+          "Ethical public sourcing and neutral discovery hypotheses rather than assumed crises.",
+          "Sales Playbook Template Sections 1 to 3 structure."
+        ],
+        "observableSkills": [
+          "Building a flat twelve column researched prospect database with explicit Disqualified tab.",
+          "Documenting two ICPs, value proposition, and two competitors concisely."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Complete Capstone Deliverable 1: Researched Prospect Database",
+        "prompt": "Produce your formal Assessment 1 submission targeting one real B2B sector suitable for ANASORT Unified Inbox (or an approved organisation).",
+        "steps": [
+          "Complete Sections 1, 2, and 3 of RAIN Group's Sales Playbook Template (value proposition, two ICPs with disqualifiers, two main competitors).",
+          "Build a flat twelve column spreadsheet containing fifteen to twenty verified target organisations and two named decision roles per account.",
+          "Attach a dated public trigger signal and one neutral discovery hypothesis (never an assumed crisis) to every row.",
+          "Include an explicit Disqualified tab holding three researched businesses you chose NOT to pursue and explaining why.",
+          "Run a final ethics check confirming 100% public, lawful sources with zero generic scraped blasts."
+        ],
+        "deliverable": "A researched, verified prospect database spreadsheet plus a one page ICP & competitor brief.",
+        "currentFormat": "written"
+      },
+      "voicePlacement": {
+        "tier": "written_only",
+        "stars": "☆",
+        "voiceSuitable": false,
+        "keepWrittenReason": "Capstone Deliverable 1 is a twelve column verified prospect spreadsheet, explicit Disqualified tab, lawful ethics audit, and Playbook Sections 1 to 3 brief requiring structured written grading rather than voice.",
+        "optionalVerbalExtension": null
+      },
+      "proposedVoiceScenario": null,
+      "assessmentFramework": {
+        "mode": "written_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "Playbook Sections 1 to 3 Completeness",
+            "weight": 25,
+            "measures": "Clear value proposition, two specific ICPs with explicit disqualifiers, and two realistic competitors."
+          },
+          {
+            "name": "Prospect Database Quality and Trigger Evidence",
+            "weight": 30,
+            "measures": "Fifteen to twenty clean verified rows with two named decision roles, dated public trigger, and neutral hypothesis."
+          },
+          {
+            "name": "Disqualification Discipline",
+            "weight": 25,
+            "measures": "Dedicated Disqualified tab justifying three excluded borderline accounts accurately against ICP rules."
+          },
+          {
+            "name": "Sourcing Ethics and Hygiene",
+            "weight": 20,
+            "measures": "Flat twelve column layout using 100% public lawful sources with zero generic scraped spam."
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "C09-L2",
+      "lessonNumber": 2,
+      "title": "Outreach & Sales Conversation Assessment",
+      "estimatedReadMinutes": 20,
+      "learningObjective": "Execute cohesive multichannel outreach (cold call, cold email, LinkedIn), conduct a structured discovery conversation using open and SPIN questions, apply BANT/FAINT qualification honestly, document crisp discovery notes, and practise deliberately using multi persona AI roleplay.",
+      "expectedOutcomes": [
+        "Produce a crisp, personalised cold call opener, cold email, and LinkedIn note free of hype or templates.",
+        "Lead a realistic simulated discovery meeting covering agenda setting, open questions, active listening, and SPIN impact.",
+        "Qualify buying authority, need, timeline, and budget cleanly without sounding like an interrogation.",
+        "Use deliberate 15 minute roleplay and feedback sprints to close conversation skill gaps before real buyer calls."
+      ],
+      "instructionalContentSummary": "Capstone Assessment 2 uniting Courses 03 and 04: multichannel outreach sequence, eight SPIN/FAINT discovery questions, two simulated discovery rounds improved via the 60 Second Feedback protocol (one concrete strength plus one focused adjustment), Discovery Recap separating verified statements from assumptions, and AI coaching governance.",
+      "supportingSources": [
+        "the-ai-sales-coaching-revolution.pdf (directly inspected, 22 pp., +22% AOV case, multi stakeholder stats)",
+        "ai-sales-coaching-and-roleplay-checklist.pdf (directly inspected, 1 p., 15m sprint and 60 Second Feedback)",
+        "opportunity-management-handbook-for-sellers.pdf (directly inspected, 24 pp., FAINT and buyer progress)"
+      ],
+      "linkedMethodologyIds": [
+        "RG-AIC-01",
+        "RG-QLF-01",
+        "RG-PLY-01"
+      ],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "Coherent multichannel outreach sequence free of hype or templates.",
+          "SPIN plus polite FAINT/BANT sequencing without asking budget in minute two.",
+          "15 minute roleplay sprint cadence and 60 Second Feedback protocol."
+        ],
+        "observableSkills": [
+          "Compiling an outreach sequence, eight discovery questions, and verified Discovery Recap.",
+          "Reflecting on concrete feedback between Attempt 1 and Attempt 2."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Complete Capstone Deliverable 2: Outreach & Discovery Pack",
+        "prompt": "Prepare your complete prospecting and live conversation portfolio for one target account drawn from Assessment 1.",
+        "steps": [
+          "Write a coherent outreach sequence: thirty second cold call opener, 85 word personalised email, and two sentence LinkedIn note.",
+          "Draft eight natural discovery questions covering Situation, Problem, Implication, and Need payoff (SPIN) plus polite FAINT/BANT checks.",
+          "Run two recorded or paired ten minute simulated discovery calls (aiming for a clear lift between Attempt 1 and Attempt 2 using 60 Second Feedback).",
+          "Complete a one page Discovery Recap clearly separating verified buyer statements from assumptions still needing validation.",
+          "Log one specific follow up email confirming agreed next steps, owners, and calendar date."
+        ],
+        "deliverable": "A complete multichannel outreach, qualification, and discovery summary pack ready for assessor grading.",
+        "currentFormat": "written"
+      },
+      "voicePlacement": {
+        "tier": "written_only",
+        "stars": "☆",
+        "voiceSuitable": false,
+        "keepWrittenReason": "Capstone Deliverable 2's written portfolio (outreach copy, eight drafted questions, Discovery Recap, and follow up email) is assessed in writing, while the live spoken cold call and discovery simulations are already covered thoroughly by Core Voice scenarios C03-L2 and C04-L2 without duplicating voice load here.",
+        "optionalVerbalExtension": "Links directly to completed voice evidence from VT-C03-L2-COLDCALL and VT-C04-L2-DISCOVERY rather than adding a duplicate standalone drill."
+      },
+      "proposedVoiceScenario": null,
+      "assessmentFramework": {
+        "mode": "written_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "Multichannel Outreach Craft",
+            "weight": 25,
+            "measures": "Cohesive 30 second opener, 85 word email, and two sentence LinkedIn note tailored to trigger with zero hype."
+          },
+          {
+            "name": "SPIN and Qualification Question Design",
+            "weight": 25,
+            "measures": "Eight natural open questions covering SPIN and polite FAINT/BANT checks without interrogation phrasing."
+          },
+          {
+            "name": "60 Second Feedback Iteration Evidence",
+            "weight": 25,
+            "measures": "Linked voice evidence or transcript notes showing one concrete strength and one measurable Attempt 2 improvement."
+          },
+          {
+            "name": "Discovery Recap and Next Step Precision",
+            "weight": 25,
+            "measures": "Clear split between verified buyer facts and unverified assumptions plus confirmed owner and calendar date."
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "C09-L3",
+      "lessonNumber": 3,
+      "title": "Objection Handling & Commercial Assessment",
+      "estimatedReadMinutes": 20,
+      "learningObjective": "Demonstrate calm mastery across multi persona objection handling, tailored value propositions, persuasive Convincing Story presentations, clear scope protected proposals, disciplined give and get negotiation, and verified closing commitments.",
+      "expectedOutcomes": [
+        "Handle Need, Urgency, Trust, and Money objections smoothly across different buyer personas (Finance, Ops, IT).",
+        "Present a customised value proposition using RAIN Group's Convincing Story and Learn, Feel, Do principles.",
+        "Draft a complete commercial proposal and quotation with crisp inclusions, exclusions, assumptions, and milestone pricing.",
+        "Execute a simulated commercial negotiation and close without reactive discounting or unverified verbal nods."
+      ],
+      "instructionalContentSummary": "Capstone Assessment 3 uniting Courses 05 and 06 into a full commercial engagement pack: tailored value proposition (Resonate, Differentiate, Substantiate), eight slide Convincing Story outline with pause questions, scope protected proposal PDF, private Negotiation Prep Sheet (target, walk away floor, four give/get trades, three persona objections), and closing handover check (illustrated by refusing free satellite weekend training nibbling).",
+      "supportingSources": [
+        "how-to-handle-sales-objections.pdf (directly inspected, 13 pp., LURC, NUT$, six money forms)",
+        "how-to-make-the-most-persuasive-sales-presentations.pdf (directly inspected, 23 pp., Convincing Story and Learn Feel Do)",
+        "the-ai-sales-coaching-revolution.pdf (directly inspected, p. 15, multi persona objection practice)"
+      ],
+      "linkedMethodologyIds": [
+        "RG-OBJ-01",
+        "RG-OBJ-02",
+        "RG-STY-01",
+        "RG-NEG-01",
+        "RG-AIC-01"
+      ],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "Resonate, Differentiate, and Substantiate tests across multi persona concerns.",
+          "Scope protection via explicit Exclusions and calm counters to last minute nibbling.",
+          "Give and get conditional negotiation prep sheet standards."
+        ],
+        "observableSkills": [
+          "Assembling a coherent proposal PDF, slide outline, value proposition, and private Negotiation Prep Sheet.",
+          "Cross referencing live spoken mastery already demonstrated in C05-L2, C06-L2, and C06-L4."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Complete Capstone Deliverable 3: Commercial Engagement Pack",
+        "prompt": "Build the full commercial engagement suite for one qualified target opportunity carried forward from Assessment 2.",
+        "steps": [
+          "Write a one page Customer Specific Value Proposition passing Resonate, Differentiate, and Substantiate tests.",
+          "Prepare an eight slide Convincing Story presentation outline including planned interactive pause questions.",
+          "Draft a clean commercial proposal and quotation PDF featuring explicit inclusions, exclusions, assumptions, payment milestones, and validity date.",
+          "Complete a private one page Negotiation Prep Sheet (target, walk away floor, four give and get trades, answers to three persona objections).",
+          "Record or simulate the commercial negotiation and closing check confirming final paperwork, signatories, and delivery handover."
+        ],
+        "deliverable": "A complete simulated commercial sales engagement pack ready for evaluator sign off.",
+        "currentFormat": "written"
+      },
+      "voicePlacement": {
+        "tier": "written_only",
+        "stars": "☆",
+        "voiceSuitable": false,
+        "keepWrittenReason": "Capstone Deliverable 3 evaluates the complete written commercial suite (value prop, slide plan, proposal PDF, Negotiation Prep Sheet). Live spoken objections, presentations, and negotiation are already assessed thoroughly via Core Voice scenarios C05-L2, C06-L2, and C06-L4.",
+        "optionalVerbalExtension": "Reuses verified voice scores from VT-C05-L2-OBJECTION-NEG, VT-C06-L2-PRESENTATION, and VT-C06-L4-NEGOTIATION rather than creating redundant drills."
+      },
+      "proposedVoiceScenario": null,
+      "assessmentFramework": {
+        "mode": "written_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "Value Proposition and Convincing Story Outline",
+            "weight": 25,
+            "measures": "Resonate, Differentiate, Substantiate pass plus eight slide outline with planned pause questions and Learn Feel Do targets."
+          },
+          {
+            "name": "Commercial Proposal and Scope Protection",
+            "weight": 25,
+            "measures": "Clear inclusions, exclusions, assumptions, milestone pricing, and validity date free of internal cost leakage."
+          },
+          {
+            "name": "Negotiation Prep Sheet Discipline",
+            "weight": 25,
+            "measures": "Defined target, walk away floor, four balanced give/get trades, and prepared responses across Finance, Ops, and IT."
+          },
+          {
+            "name": "Prior Voice Evidence and Close Verification",
+            "weight": 25,
+            "measures": "Consistent alignment with passed commercial voice drills covering signatories, paperwork, and handover."
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "C09-L4",
+      "lessonNumber": 4,
+      "title": "CRM, Reporting & Account Management Assessment",
+      "estimatedReadMinutes": 19,
+      "learningObjective": "Operate a clean CRM and sales pipeline portfolio, compute accurate conversion rates, margins, and weighted forecasts, produce crisp performance reports, execute structured onboarding handovers, and design proactive retention and expansion plans.",
+      "expectedOutcomes": [
+        "Build and maintain tidy CRM records free of duplicates, missing next steps, or subjective stage inflation.",
+        "Calculate conversion rates, gross margin impact, and honest weighted revenue forecasts with zero arithmetic errors.",
+        "Write a concise performance report diagnosing pipeline gaps, slippage, and clear recovery actions.",
+        "Deliver a complete customer handover pack paired with a proactive 90 day onboarding and retention plan."
+      ],
+      "instructionalContentSummary": "Capstone Assessment 4 uniting Courses 07 and 08 into an audit ready twelve deal CRM spreadsheet (duplicate trap resolved, whale separated), formula verified KPI and slippage adjusted forecast sheet, one page Sales Performance Report, Customer Handover Doc, 90 Day Onboarding & Retention Plan, Playbook Sections 9 and 10, and safe AI review prep boundaries.",
+      "supportingSources": [
+        "opportunity-management-handbook-for-sellers.pdf (directly inspected, 24 pp., AI governance and buyer verification)",
+        "sales-managers-guide-to-opportunity-management.pdf (directly inspected, 4 pp., forecast quality)",
+        "deal-inspection-guide.pdf (directly inspected, 3 pp.)",
+        "the-sales-playbook-template.pdf (directly inspected, 4 pp., Sections 9 and 10)"
+      ],
+      "linkedMethodologyIds": [
+        "RG-QLF-01",
+        "RG-SAM-01",
+        "RG-PLY-01",
+        "RG-AIC-01"
+      ],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "Twelve deal flat CRM design, duplicate resolution, and separating 3x whale deals.",
+          "Gross margin discount impact maths (10% price cut at 40% gross margin wipes out 25% of gross profit).",
+          "Day 30 adoption audit logic and safe anonymised AI prep rules."
+        ],
+        "observableSkills": [
+          "Delivering formula verified spreadsheets, honest shortfall commentary, handover briefs, and Playbook Sections 9 and 10."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Complete Capstone Deliverable 4: CRM & Operations Portfolio",
+        "prompt": "Build an audit ready twelve deal simulated CRM, forecasting, and account retention pack.",
+        "steps": [
+          "Create a clean flat CRM spreadsheet holding twelve simulated opportunities across Needs Discovery, Solution Crafting, Proposal, Won, and Stalled (including one duplicate trap resolved and one whale flagged separately).",
+          "Compute Lead to Meeting %, Win Rate %, Average Deal Size, Weighted Pipeline, Gross Margin %, and Slippage Adjusted Forecast using live formulas.",
+          "Write a concise one page Sales Performance Report stating score vs quota, biggest bottleneck, and three concrete fixes.",
+          "Draft a one page Customer Handover Document for one Won deal including exclusions, risks, and success KPIs.",
+          "Attach a 90 Day Onboarding & Retention Plan plus Playbook Sections 9 & 10 defining continuous KPI review cadence."
+        ],
+        "deliverable": "A complete CRM, formula verified forecast report, handover brief, and retention portfolio.",
+        "currentFormat": "written"
+      },
+      "voicePlacement": {
+        "tier": "written_only",
+        "stars": "☆",
+        "voiceSuitable": false,
+        "keepWrittenReason": "Capstone Deliverable 4 is a quantitative twelve deal CRM workbook, live formula forecast, written performance report, handover pack, and Playbook Sections 9 and 10 requiring exact numeric and structural inspection in written format.",
+        "optionalVerbalExtension": null
+      },
+      "proposedVoiceScenario": null,
+      "assessmentFramework": {
+        "mode": "written_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "Twelve Deal CRM Hygiene and Whale Isolation",
+            "weight": 25,
+            "measures": "Clean flat layout resolving duplicate trap, flagging 3x whale separately, and assigning stalled items properly."
+          },
+          {
+            "name": "Live Formula Accuracy",
+            "weight": 25,
+            "measures": "Error free formulas for conversion ratios, average deal size, weighted pipeline, gross margin, and slippage adjustment."
+          },
+          {
+            "name": "Performance Report Honesty and Fixes",
+            "weight": 25,
+            "measures": "Direct quota variance commentary naming biggest bottleneck and three concrete recovery actions."
+          },
+          {
+            "name": "Handover, 90 Day Plan and Playbook Sections 9 to 10",
+            "weight": 25,
+            "measures": "Complete Won deal handover brief, Day 30 adoption audit, and ongoing KPI review cadence."
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "C09-L5",
+      "lessonNumber": 5,
+      "title": "Final Professional Sales Simulation",
+      "estimatedReadMinutes": 22,
+      "learningObjective": "Independently execute and defend a complete end to end B2B sales and business development simulation — uniting research, outreach, discovery, qualification, objection handling, presentation, proposal, negotiation, closing, CRM reporting, Value Lab expansion thinking, and evaluator presentation.",
+      "expectedOutcomes": [
+        "Plan and deliver a complete end to end simulated ANASORT B2B sales engagement with minimal supervision.",
+        "Synthesise all nine courses into one cohesive portfolio spanning research through post sale handover and expansion.",
+        "Present commercial choices, trade offs, ethical judgements, and outcomes clearly to a certification evaluator.",
+        "Earn competency based LEER Certification 4 readiness with a concrete ongoing 90 day professional growth plan."
+      ],
+      "instructionalContentSummary": "Capstone culmination unifying all nine courses (15 lifecycle steps, five dated portfolio folders, 10 minute evaluator presentation + tough live Q&A curveball defence, and personal 90 day career & playbook plan). Exemplified by the evaluator curveball scenario testing why a candidate refused a reckless 20% discount against fixed £12,000 direct delivery cost and forecasted honestly into next quarter instead.",
+      "supportingSources": [
+        "the-ai-sales-coaching-revolution.pdf (directly inspected, 22 pp., multi persona assessment and readiness)",
+        "ai-sales-coaching-and-roleplay-checklist.pdf (directly inspected, 1 p., structured evaluation debrief)",
+        "getting-started-with-sales-skills-assessments.pdf (directly inspected, 18 pp., competency based certification)",
+        "your-guide-to-creating-a-sales-playbook.pdf (directly inspected, 25 pp., 90 day continuous improvement)",
+        "opportunity-management-handbook-for-sellers.pdf (directly inspected, 24 pp., Deal Inspection and buyer verification)",
+        "how-to-handle-sales-objections.pdf (directly inspected, 13 pp.)",
+        "how-to-make-the-most-persuasive-sales-presentations.pdf (directly inspected, 23 pp.)"
+      ],
+      "linkedMethodologyIds": [
+        "RG-AIC-01",
+        "RG-PLY-01",
+        "RG-QLF-01",
+        "RG-NEG-01",
+        "RG-STY-01",
+        "RG-OBJ-01",
+        "RG-SAM-01"
+      ],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "End to end synthesis across all nine courses for LEER Certification 4 readiness.",
+          "Ethical restraint: never forcing ANASORT onto a business lacking genuine operational pain.",
+          "Profit discipline (impact of 20% discount against £12,000 fixed delivery cost) and honest forecasting.",
+          "Continuous post graduation development using weekly practice sprints and Sales Playbook discipline."
+        ],
+        "observableSkills": [
+          "Opening concisely with verified portfolio results, target gap, and key commercial trade offs.",
+          "Defending pricing integrity, IT Approver gating, and slipped forecast honesty calmly under tough evaluator curveballs.",
+          "Reflecting openly on one genuine blind spot and naming a concrete 90 day skill sprint plan."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Submit Capstone Deliverable 5: Complete Final Sales Project",
+        "prompt": "Compile your complete independent end to end sales simulation portfolio ready for final evaluator grading.",
+        "steps": [
+          "Complete all 15 lifecycle steps from understanding ANASORT's offering and target ICP through CRM update and final performance report.",
+          "Organise every artefact inside one clean dated folder (01_Research, 02_Outreach_Discovery, 03_Commercial_Proposal, 04_CRM_Handover, 05_Evaluator_Deck).",
+          "Record or deliver a ten minute evaluator presentation followed by live commercial Q&A covering ethics, margin, and blind spots.",
+          "Finish a personal 90 Day Career & Playbook Plan naming your preferred specialist pathway and one weekly practice skill sprint.",
+          "Self score every row of the twelve programme completion criteria honestly before final sign off."
+        ],
+        "deliverable": "A complete professional sales project evaluated against LEER's Certification 4 competency framework.",
+        "currentFormat": "written"
+      },
+      "voicePlacement": {
+        "tier": "core_voice",
+        "stars": "★★★",
+        "voiceSuitable": true,
+        "hybridPlacementRationale": "The capstone evaluator defence is the defining real time voice examination of the entire nine course academy. Written portfolios alone cannot verify whether a candidate truly thinks like a certified commercial professional when pressed live on margin erosion, ethics, unengaged Approvers, honest forecasting, and personal blind spots.",
+        "keepWrittenReason": null
+      },
+      "proposedVoiceScenario": {
+        "scenarioId": "VT-C09-L5-CAPSTONE",
+        "title": "Certification 4 Capstone Evaluator Defence and Curveball Q&A",
+        "category": "Sales",
+        "direction": "outbound",
+        "difficulty": "Advanced",
+        "recommendedDurationMinutes": 10,
+        "learnerRole": "LEER Certification 4 Candidate (presenting final simulated territory portfolio)",
+        "aiCharacterRole": "Victoria Adeyemi, Senior Certification Evaluator and Commercial Director (fair, rigorous, incisive, allergic to fluff and excuses)",
+        "context": "Final ten minute oral capstone defence covering the candidate's simulated ANASORT territory portfolio (research, outreach, discovery, negotiation, CRM forecast, handover, and 90 day plan). One headline £24,000 multi branch clinic proposal (carrying £12,000 fixed direct delivery cost) slipped into next quarter, and one researched one chair practice was placed on the Disqualified tab. Victoria asks tough commercial, margin, stakeholder, ethical, and self reflection curveballs to verify genuine Certification 4 readiness. Hidden evaluation probes: (1) tests whether the candidate recognises that a reckless 20% discount (£4,800) would wipe out 40% of the £12,000 gross profit; (2) tests whether they caught that IT had not yet reviewed access permissions; (3) tests ethical restraint (walking away from a poor fit prospect who had cash but zero real pain); and (4) listens for an honest blind spot plus specific weekly practice sprint rather than boastful perfection.",
+        "openingLine": "Welcome to your Certification 4 defence. I have read your five folders, so skip the generic summary. Take ninety seconds to tell me why your headline £24,000 clinic deal slipped out of this quarter — and honestly, if you had pushed harder with a 20% discount on Friday, would we have closed it?",
+        "characterPersonality": "Demanding yet deeply fair executive evaluator. Cuts politely through rehearsed slogans, presses second order follow ups on arithmetic and ethics, and visibly respects calm commercial spine, honest ownership, and crisp structure.",
+        "resistanceTriggers": [
+          "Candidate says they should have offered the 20% discount just to pull revenue into the current quarter.",
+          "Candidate ignores the £12,000 fixed delivery cost or fails to recognise the IT Approver/Evaluator gap.",
+          "Candidate boasts they would pitch ANASORT to any business willing to pay regardless of operational pain.",
+          "Candidate claims to have zero weaknesses or gives vague clichés when asked about blind spots and next 90 days."
+        ],
+        "informationGates": [
+          "Moves from margin pressure into the ethical poor fit curveball (a wealthy one branch practice asking to buy now despite zero missed enquiry pain) only after the candidate defends holding price on the £24,000 deal using profit maths and the IT gate accurately.",
+          "Unlocks the final Value Lab expansion and self reflection pass check only when the candidate demonstrates honest ethical restraint on the poor fit prospect and outlines concrete buyer verified next steps for the slipped deal."
+        ],
+        "conditionsForSuccess": "Candidate delivers a crisp executive defence covering all commercial trade offs: protects gross margin (£12,000 fixed delivery cost vs 20% price cut), flags unengaged IT permissions check accurately, forecasts honestly into next quarter instead of wishing, refuses to force ANASORT onto a poor fit buyer lacking pain, outlines one realistic post win Value Lab expansion question, and names one genuine personal blind spot paired with a concrete weekly 15 minute roleplay sprint for the next 90 days."
+      },
+      "assessmentFramework": {
+        "mode": "voice_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "Profit Discipline and Pricing Defence",
+            "weight": 20,
+            "minimumCriterionFloor": 60,
+            "measures": "Defending rate integrity accurately against the £24,000 deal and £12,000 fixed delivery cost instead of endorsing a reckless 20% discount.",
+            "evidenceCues": "Calculates or states clearly that a 20% cut erodes roughly 40% of gross profit while leaving the IT blocker unresolved."
+          },
+          {
+            "name": "Honest Forecasting and Buying Group Rigor",
+            "weight": 20,
+            "minimumCriterionFloor": 60,
+            "measures": "Applying FAINT/ABCDE and Deal Inspection discipline to explain why the unreviewed IT access step kept the deal out of commit.",
+            "evidenceCues": "Names IT permissions gate, reciprocal next step, and honest next quarter forecast placement."
+          },
+          {
+            "name": "Commercial Ethics and ICP Restraint",
+            "weight": 20,
+            "minimumCriterionFloor": 60,
+            "measures": "Refusing to force ANASORT onto a cash rich but poor fit prospect lacking genuine operational pain.",
+            "evidenceCues": "Protects long term reputation and churn metrics by disqualifying honestly rather than chasing short term commission."
+          },
+          {
+            "name": "End to End Lifecycle Synthesis and Account Growth",
+            "weight": 20,
+            "minimumCriterionFloor": 60,
+            "measures": "Connecting research, discovery, commercial terms, handover quick wins, and proactive Value Lab expansion naturally.",
+            "evidenceCues": "Cohesive thread linking Courses 01 through 09 including one sharp post win How do we question."
+          },
+          {
+            "name": "Self Reflection, Blind Spots and 90 Day Sprint",
+            "weight": 20,
+            "minimumCriterionFloor": null,
+            "measures": "Naming one honest execution blind spot with zero defensiveness plus a concrete weekly 15 minute roleplay or playbook habit.",
+            "evidenceCues": "Specific personal development commitment grounded in feedback rather than boastful perfection."
+          }
+        ]
+      }
+    }
+  ]
+}

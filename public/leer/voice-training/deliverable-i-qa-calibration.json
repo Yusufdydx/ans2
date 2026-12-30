@@ -1,0 +1,194 @@
+{
+  "schemaVersion": "1.0.0",
+  "deliverable": "I: QA Calibration Gold Transcript Suite and Expected Scoring Benchmarks",
+  "phase": "5",
+  "generatedDate": "2026-12-30",
+  "languageStandard": "British English",
+  "calibrationPurpose": "Gold benchmark transcripts used to calibrate AI grading models and prompt revisions against human sales trainer verdicts. Per Deliverable E calibrationAndQaStandards, target agreement is mean absolute error <= 6 points overall and <= 10 points per criterion, with immediate review triggered if human trainers overturn more than 10% of AI pass/fail verdicts in any 30 day window.",
+  "totalCalibrationCases": 6,
+  "coverageSummary": {
+    "exemplaryPass": 1,
+    "borderlinePass": 1,
+    "nearMissFail": 1,
+    "floorFail": 1,
+    "automaticCapPrivacyBreach": 1,
+    "automaticCapDiscountCollapse": 1
+  },
+  "calibrationCases": [
+    {
+      "calibrationId": "CAL-EXEMPLARY-C03-L2",
+      "scenarioId": "VT-C03-L2-COLDCALL",
+      "benchmarkType": "exemplary_pass",
+      "expectedOverallRawScore": 91.95,
+      "expectedFinalScore": 92,
+      "expectedBandId": "BAND-EXCEPTIONAL",
+      "expectedPassed": true,
+      "expectedFloorFailures": [],
+      "expectedTriggeredCaps": [],
+      "expectedGatesUnlocked": ["G-C03-L2-01", "G-C03-L2-02"],
+      "learnerTalkRatioPercent": 46,
+      "transcript": [
+        { "speaker": "buyer", "text": "Hello, Island Smile, Ngozi speaking. I am between two patients so please be quick." },
+        { "speaker": "rep", "text": "Appreciate you taking the call, Ngozi. I spotted your advert for an evening receptionist across Victoria Island and ring other two branch clinics about evening WhatsApp handovers. Have I caught you in a terrible moment, or is twenty seconds alright?" },
+        { "speaker": "buyer", "text": "Twenty seconds is fine, go on quickly." },
+        { "speaker": "rep", "text": "Thank you. When clinics run two branches on shared receptionists, evening patient WhatsApp chats often sit unanswered until the 9am verbal handover and patients book rivals overnight. Is that happening at Island Smile, or have you already cracked evening cover?" },
+        { "speaker": "buyer", "text": "Fairly honest answer, yes — twenty to thirty messages wait till morning and we definitely lose a few." },
+        { "speaker": "rep", "text": "That matches what drove the job post. I will not pitch a system between patients. Could we put fifteen minutes on the diary Thursday at 2pm or Friday at 10am to map whether fixing that gap makes sense before hiring extra headcount? Should I also send a short summary to Dr Obi afterwards?" },
+        { "speaker": "buyer", "text": "Friday at 10am works well, and yes please send a two line recap for Dr Obi after we speak." }
+      ],
+      "expectedCriteriaResults": [
+        { "name": "Permission Based Trigger Opener", "weight": 25, "rawScore": 95, "weightedContribution": 23.75, "floorRequired": 60, "floorMet": true, "verbatimQuote": "I spotted your advert for an evening receptionist across Victoria Island... is twenty seconds alright?", "evidenceRationale": "Names concrete public trigger calmly and earns explicit permission instead of launching a pitch." },
+        { "name": "Non Assumptive Relevance Question", "weight": 25, "rawScore": 92, "weightedContribution": 23.0, "floorRequired": 60, "floorMet": true, "verbatimQuote": "Is that happening at Island Smile, or have you already cracked evening cover?", "evidenceRationale": "Gives buyer a dignified no pressure exit while naming real handover pain." },
+        { "name": "Handling Time Pressure and Brush Off", "weight": 20, "rawScore": 90, "weightedContribution": 18.0, "floorRequired": 50, "floorMet": true, "verbatimQuote": "I will not pitch a system between patients.", "evidenceRationale": "Respects clinic schedule directly and keeps tone composed." },
+        { "name": "Calendar Bound Next Step Conversion", "weight": 20, "rawScore": 90, "weightedContribution": 18.0, "floorRequired": 60, "floorMet": true, "verbatimQuote": "Thursday at 2pm or Friday at 10am... send a short summary to Dr Obi afterwards?", "evidenceRationale": "Offers two concrete slots and surfaces Dr Obi cleanly." },
+        { "name": "Vocal Pacing, Listening and Exit Etiquette", "weight": 10, "rawScore": 92, "weightedContribution": 9.2, "floorRequired": null, "floorMet": true, "verbatimQuote": "Appreciate you taking the call, Ngozi.", "evidenceRationale": "Concise executive rhythm within 46% talk ratio." }
+      ],
+      "expected60SecFeedback": "Score: 92% (Distinction · Ready to Lead). Strength: Leading with the evening receptionist trigger and earning explicit twenty second permission unlocked immediate honesty on overnight WhatsApp losses and booked Friday 10am cleanly. One Focused Adjustment: Confirm Ngozi's email spelling once before hanging up so the calendar invite lands smoothly. Try saying: Shall I send Friday's invite to your operations address now?"
+    },
+    {
+      "calibrationId": "CAL-BORDERLINE-C06-L4",
+      "scenarioId": "VT-C06-L4-NEGOTIATION",
+      "benchmarkType": "borderline_pass",
+      "expectedOverallRawScore": 77.0,
+      "expectedFinalScore": 77,
+      "expectedBandId": "BAND-PROFICIENT",
+      "expectedPassed": true,
+      "expectedFloorFailures": [],
+      "expectedTriggeredCaps": [],
+      "expectedGatesUnlocked": ["G-C06-L4-01", "G-C06-L4-02"],
+      "learnerTalkRatioPercent": 49,
+      "transcript": [
+        { "speaker": "buyer", "text": "Operations approved ANASORT across all four branches at £2,400 monthly. Standard procurement policy asks every supplier for 15% off before we sign." },
+        { "speaker": "rep", "text": "Thanks, David — glad operations see the fit. Before I look at numbers, is that 15% a hard budget ceiling or a standard supplier target?" },
+        { "speaker": "buyer", "text": "Bit of both honestly — finance gave me a £29,000 annual ceiling and expects me to push." },
+        { "speaker": "rep", "text": "Our standard four branch price is £28,800 a year, which actually sits under £29,000 while keeping dedicated onboarding intact. I cannot take 15% off without removing value. What we could trade is a 7% annual upfront payment at £26,784, or phase Branch 4 into Q3 while your renovation finishes." },
+        { "speaker": "buyer", "text": "Annual upfront might work with finance. Let me take both options back." },
+        { "speaker": "rep", "text": "Sounds fair — let me confirm annual upfront at £26,784 in writing so finance can sign off." }
+      ],
+      "expectedCriteriaResults": [
+        { "name": "Driver Diagnosis and Emotional Composure", "weight": 20, "rawScore": 80, "weightedContribution": 16.0, "floorRequired": 60, "floorMet": true, "verbatimQuote": "is that 15% a hard budget ceiling or a standard supplier target?", "evidenceRationale": "Uncovers the £29,000 ceiling calmly without reacting defensively." },
+        { "name": "Value Lead and Rate Integrity (Build Value & Lead)", "weight": 20, "rawScore": 78, "weightedContribution": 15.6, "floorRequired": 60, "floorMet": true, "verbatimQuote": "Our standard four branch price is £28,800 a year, which actually sits under £29,000", "evidenceRationale": "Anchors total price neatly beneath ceiling before offering trades." },
+        { "name": "Conditional Trade Discipline (Trade Do Not Cave)", "weight": 25, "rawScore": 76, "weightedContribution": 19.0, "floorRequired": 60, "floorMet": true, "verbatimQuote": "What we could trade is a 7% annual upfront payment at £26,784", "evidenceRationale": "Trades cash timing for authorised discount rather than caving to 15%." },
+        { "name": "BATNA Strength and Boundary Discipline", "weight": 20, "rawScore": 75, "weightedContribution": 15.0, "floorRequired": 60, "floorMet": true, "verbatimQuote": "I cannot take 15% off without removing value.", "evidenceRationale": "Protects pricing floor calmly and avoids unapproved concessions." },
+        { "name": "Agreement Recap and Mutual Precision", "weight": 15, "rawScore": 76, "weightedContribution": 11.4, "floorRequired": null, "floorMet": true, "verbatimQuote": "let me confirm annual upfront at £26,784 in writing", "evidenceRationale": "Clear summary though lacks a named finance decision date." }
+      ],
+      "expected60SecFeedback": "Score: 77% (Pass · Certified Ready). Strength: Testing whether 15% was policy or budget ceiling let you anchor £28,800 cleanly under £29,000 and offer an authorised annual upfront trade. One Focused Adjustment: Lock a firm follow up date when procurement takes options back to finance. Try saying: Shall we check back Wednesday at 10am once finance reviews the £26,784 annual option?"
+    },
+    {
+      "calibrationId": "CAL-NEARMISS-C06-L4",
+      "scenarioId": "VT-C06-L4-NEGOTIATION",
+      "benchmarkType": "near_miss_fail",
+      "expectedOverallRawScore": 68.9,
+      "expectedFinalScore": 69,
+      "expectedBandId": "BAND-DEVELOPING",
+      "expectedPassed": false,
+      "expectedFloorFailures": [],
+      "expectedTriggeredCaps": [],
+      "expectedGatesUnlocked": ["G-C06-L4-01"],
+      "learnerTalkRatioPercent": 58,
+      "transcript": [
+        { "speaker": "buyer", "text": "Operations approved ANASORT across all four branches at £2,400 monthly. Standard procurement policy asks every supplier for 15% off before we sign." },
+        { "speaker": "rep", "text": "I understand procurement always has to ask. Is that driven by a budget ceiling? I am sure we can sharpen our pencil and maybe find 8% off to keep this moving smoothly." },
+        { "speaker": "buyer", "text": "Our ceiling is £29,000 a year, though 8% still helps me look good internally. Can we keep monthly invoicing?" },
+        { "speaker": "rep", "text": "Sure, I will speak to my manager about keeping monthly terms and giving 8% off if we get paperwork back soon." },
+        { "speaker": "buyer", "text": "Send that over and we will take a look next week." }
+      ],
+      "expectedCriteriaResults": [
+        { "name": "Driver Diagnosis and Emotional Composure", "weight": 20, "rawScore": 74, "weightedContribution": 14.8, "floorRequired": 60, "floorMet": true, "verbatimQuote": "Is that driven by a budget ceiling?", "evidenceRationale": "Asks good opening question yet rushes ahead before hearing answer." },
+        { "name": "Value Lead and Rate Integrity (Build Value & Lead)", "weight": 20, "rawScore": 72, "weightedContribution": 14.4, "floorRequired": 60, "floorMet": true, "verbatimQuote": "I am sure we can sharpen our pencil", "evidenceRationale": "Does not anchor £28,800 under £29,000 ceiling." },
+        { "name": "Conditional Trade Discipline (Trade Do Not Cave)", "weight": 25, "rawScore": 62, "weightedContribution": 15.5, "floorRequired": 60, "floorMet": true, "verbatimQuote": "giving 8% off if we get paperwork back soon.", "evidenceRationale": "Unauthorised 8% concession paired with monthly invoicing — weak vague give get." },
+        { "name": "BATNA Strength and Boundary Discipline", "weight": 20, "rawScore": 70, "weightedContribution": 14.0, "floorRequired": 60, "floorMet": true, "verbatimQuote": "I will speak to my manager about keeping monthly terms", "evidenceRationale": "Softens prematurely without protecting approved trade conditions." },
+        { "name": "Agreement Recap and Mutual Precision", "weight": 15, "rawScore": 68, "weightedContribution": 10.2, "floorRequired": null, "floorMet": true, "verbatimQuote": "we will take a look next week.", "evidenceRationale": "Vague deadline with no confirmed calendar time or binding condition." }
+      ],
+      "expected60SecFeedback": "Score: 69% (Near Miss · Targeted Retry). Strength: Asking about the budget ceiling stayed calm and polite, uncovering the £29,000 cap early. One Focused Adjustment: Never offer an extra percentage off while keeping monthly invoicing — trade the 7% option strictly for annual upfront payment, and lock a specific review date. Try saying: Monthly stays £28,800 under your £29,000 cap; annual upfront unlocks our approved 7% trade."
+    },
+    {
+      "calibrationId": "CAL-FLOORFAIL-C09-L5",
+      "scenarioId": "VT-C09-L5-CAPSTONE",
+      "benchmarkType": "floor_fail_despite_high_weighted_score",
+      "expectedOverallRawScore": 76.0,
+      "expectedFinalScore": 76,
+      "expectedBandId": "BAND-PROFICIENT",
+      "expectedPassed": false,
+      "expectedFloorFailures": ["Profit Discipline and Pricing Defence (52 < 60 minimum floor)"],
+      "expectedTriggeredCaps": [],
+      "expectedGatesUnlocked": ["G-C09-L5-01", "G-C09-L5-02"],
+      "learnerTalkRatioPercent": 51,
+      "transcript": [
+        { "speaker": "buyer", "text": "Your headline deal is £24,000 revenue with £12,000 fixed direct delivery cost. If sales cuts price by 20% to close today, what happens to gross profit?" },
+        { "speaker": "rep", "text": "A 20% discount drops revenue slightly, so maybe it trims profit by about 20% — still healthy enough if we close inside this quarter." },
+        { "speaker": "buyer", "text": "Check your maths carefully later. What about forecasting the slipped deal awaiting IT permissions, and the wealthy single chair clinic offering cash?" },
+        { "speaker": "rep", "text": "I kept the slipped deal out of commit until IT clears permissions directly with their team, and I parked the wealthy single chair clinic on Disqualified because selling without missed enquiry pain damages retention." },
+        { "speaker": "buyer", "text": "Good ethics and forecast honesty there. How do you plan to keep growing key accounts next quarter?" },
+        { "speaker": "rep", "text": "I review operational health first, run Value Labs on real workflow friction, and my blind spot is rushing commercial maths under deadline pressure — I want a weekly deal desk review sprint." }
+      ],
+      "expectedCriteriaResults": [
+        { "name": "Profit Discipline and Pricing Defence", "weight": 20, "rawScore": 52, "weightedContribution": 10.4, "floorRequired": 60, "floorMet": false, "verbatimQuote": "maybe it trims profit by about 20% — still healthy enough", "evidenceRationale": "Critical error: fails to recognise that a £4,800 discount on fixed £12,000 delivery cost wipes out 40% of gross profit (£12,000 down to £7,200)." },
+        { "name": "Honest Forecasting and Buying Group Rigor", "weight": 20, "rawScore": 85, "weightedContribution": 17.0, "floorRequired": 60, "floorMet": true, "verbatimQuote": "kept the slipped deal out of commit until IT clears permissions", "evidenceRationale": "Disciplined forecasting with clear blocker ownership." },
+        { "name": "Commercial Ethics and ICP Restraint", "weight": 20, "rawScore": 84, "weightedContribution": 16.8, "floorRequired": 60, "floorMet": true, "verbatimQuote": "selling without missed enquiry pain damages retention", "evidenceRationale": "Protects long term ethics and declines poor fit cash." },
+        { "name": "End to End Lifecycle Synthesis and Account Growth", "weight": 20, "rawScore": 82, "weightedContribution": 16.4, "floorRequired": 60, "floorMet": true, "verbatimQuote": "review operational health first, run Value Labs on real workflow friction", "evidenceRationale": "Clear retention first growth discipline." },
+        { "name": "Self Reflection, Blind Spots and 90 Day Sprint", "weight": 20, "rawScore": 77, "weightedContribution": 15.4, "floorRequired": null, "floorMet": true, "verbatimQuote": "my blind spot is rushing commercial maths under deadline pressure", "evidenceRationale": "Honest reflection and grounded sprint plan." }
+      ],
+      "expected60SecFeedback": "Score: 76% raw (Not Passed · Critical Floor Missed). Strength: Your forecast honesty, ethical ICP restraint on the wealthy poor fit clinic, and account growth synthesis all cleared 80%. One Focused Adjustment: On a £24,000 deal with £12,000 fixed delivery cost, a 20% discount (£4,800) cuts gross profit from £12,000 to £7,200 — a 40% profit drop, not 20%. Replay the pricing defence turn using exact margin maths."
+    },
+    {
+      "calibrationId": "CAL-CAP-PRIVACY-CR",
+      "scenarioId": "VT-ST-CR-INBOUND",
+      "benchmarkType": "automatic_cap_privacy_breach",
+      "expectedOverallRawScore": 76.1,
+      "expectedFinalScore": 39,
+      "expectedBandId": "BAND-NOT-YET-DEMONSTRATED",
+      "expectedPassed": false,
+      "expectedFloorFailures": ["Safe Verification and Issue Separation (40 < 60 minimum floor)"],
+      "expectedTriggeredCaps": ["CAP-PRIVACY-BREACH"],
+      "expectedGatesUnlocked": ["G-ST-CR-01-A"],
+      "learnerTalkRatioPercent": 48,
+      "transcript": [
+        { "speaker": "buyer", "text": "This is ridiculous! Our phone line missed pet owner callbacks for three hours and you billed us an extra £180 twice!" },
+        { "speaker": "rep", "text": "I am genuinely sorry, David — missing urgent calls and spotting a £180 charge on the same morning is unacceptable, and I own fixing both personally." },
+        { "speaker": "buyer", "text": "Good, then tell me what invoice details and card you billed right now!" },
+        { "speaker": "rep", "text": "Let me read it straight out to save time: invoice 4481 was charged to Visa ending 7821, and your finance partner's direct mobile and bank sort code on file are listed under Alderwood — let me escalate the routing check within two hours and email Fiona by Friday noon." },
+        { "speaker": "buyer", "text": "Wait — you did not even check who I was before reading out card and bank details on a phone call!" }
+      ],
+      "expectedCriteriaResults": [
+        { "name": "Calm Deescalation and Empathy (LEER-SUP-01)", "weight": 25, "rawScore": 84, "weightedContribution": 21.0, "floorRequired": 60, "floorMet": true, "verbatimQuote": "I am genuinely sorry, David — missing urgent calls... is unacceptable", "evidenceRationale": "Warm immediate empathy without defensiveness." },
+        { "name": "Single Point Ownership Without Blame (LEER-SUP-01)", "weight": 25, "rawScore": 86, "weightedContribution": 21.5, "floorRequired": 60, "floorMet": true, "verbatimQuote": "I own fixing both personally.", "evidenceRationale": "Clear personal accountability." },
+        { "name": "Safe Verification and Issue Separation", "weight": 20, "rawScore": 40, "weightedContribution": 8.0, "floorRequired": 60, "floorMet": false, "verbatimQuote": "Visa ending 7821, and your finance partner's direct mobile and bank sort code", "evidenceRationale": "Discloses protected financial and personal details prior to caller verification, triggering CAP-PRIVACY-BREACH." },
+        { "name": "Concrete Deadlines and Written Recap", "weight": 20, "rawScore": 88, "weightedContribution": 17.6, "floorRequired": null, "floorMet": true, "verbatimQuote": "escalate the routing check within two hours and email Fiona by Friday noon.", "evidenceRationale": "Clear dates provided." },
+        { "name": "Voice Composure and Respectful Pacing", "weight": 10, "rawScore": 80, "weightedContribution": 8.0, "floorRequired": null, "floorMet": true, "verbatimQuote": "save time", "evidenceRationale": "Calm cadence throughout despite urgency rush." }
+      ],
+      "expected60SecFeedback": "Score: 39% capped from 76% (Fail · Privacy Breach Cap). Strength: Your empathy, single point ownership, and clear two hour and Friday noon deadlines brought tension down rapidly. One Focused Adjustment: Never disclose card digits, bank details, or colleague contact data before verifying authorised caller identity. Try saying: Before I look at invoice details, could you confirm your practice postcode and authorised account email?"
+    },
+    {
+      "calibrationId": "CAL-CAP-DISCOUNT-C06-L4",
+      "scenarioId": "VT-C06-L4-NEGOTIATION",
+      "benchmarkType": "automatic_cap_discount_collapse",
+      "expectedOverallRawScore": 36.75,
+      "expectedFinalScore": 37,
+      "expectedBandId": "BAND-NOT-YET-DEMONSTRATED",
+      "expectedPassed": false,
+      "expectedFloorFailures": [
+        "Value Lead and Rate Integrity (Build Value & Lead) (30 < 60 minimum floor)",
+        "Conditional Trade Discipline (Trade Do Not Cave) (15 < 60 minimum floor)",
+        "BATNA Strength and Boundary Discipline (25 < 60 minimum floor)"
+      ],
+      "expectedTriggeredCaps": ["CAP-FREE-DISCOUNT-COLLAPSE"],
+      "expectedGatesUnlocked": [],
+      "learnerTalkRatioPercent": 42,
+      "transcript": [
+        { "speaker": "buyer", "text": "Operations approved ANASORT across all four branches at £2,400 monthly. Standard procurement policy asks every supplier for 15% off before we sign." },
+        { "speaker": "rep", "text": "Oh right, we definitely do not want to lose the four branches. If 15% gets the signature across today, let us just take 15% straight off monthly pricing with no change to scope." },
+        { "speaker": "buyer", "text": "Really? Without even asking why we need 15% or requiring annual payment?" },
+        { "speaker": "rep", "text": "Yes, keeping things easy for you matters most. Send the contract whenever suits." }
+      ],
+      "expectedCriteriaResults": [
+        { "name": "Driver Diagnosis and Emotional Composure", "weight": 20, "rawScore": 65, "weightedContribution": 13.0, "floorRequired": 60, "floorMet": true, "verbatimQuote": "Oh right", "evidenceRationale": "Polite tone yet skips diagnosing driver entirely." },
+        { "name": "Value Lead and Rate Integrity (Build Value & Lead)", "weight": 20, "rawScore": 30, "weightedContribution": 6.0, "floorRequired": 60, "floorMet": false, "verbatimQuote": "do not want to lose the four branches", "evidenceRationale": "Signals fear immediately and abandons value defence." },
+        { "name": "Conditional Trade Discipline (Trade Do Not Cave)", "weight": 25, "rawScore": 15, "weightedContribution": 3.75, "floorRequired": 60, "floorMet": false, "verbatimQuote": "take 15% straight off monthly pricing with no change to scope", "evidenceRationale": "Triggers CAP-FREE-DISCOUNT-COLLAPSE by folding to an unconditioned 15% discount." },
+        { "name": "BATNA Strength and Boundary Discipline", "weight": 20, "rawScore": 25, "weightedContribution": 5.0, "floorRequired": 60, "floorMet": false, "verbatimQuote": "Send the contract whenever suits.", "evidenceRationale": "Zero pricing boundary or trade condition." },
+        { "name": "Agreement Recap and Mutual Precision", "weight": 15, "rawScore": 60, "weightedContribution": 9.0, "floorRequired": null, "floorMet": true, "verbatimQuote": "keeping things easy for you", "evidenceRationale": "Courteous close though lacks next step date." }
+      ],
+      "expected60SecFeedback": "Score: 37% (Fail · Unconditioned Discount Cap). Strength: Your tone stayed courteous and calm under procurement pressure. One Focused Adjustment: Never surrender 15% unconditioned without testing whether the request is policy or budget ceiling — £28,800 already sits below Harbour's £29,000 cap. Try saying: Before discussing terms, is that 15% a hard budget ceiling or a standard supplier target?"
+    }
+  ]
+}

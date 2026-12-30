@@ -1,0 +1,605 @@
+{
+  "schemaVersion": "1.0.0",
+  "deliverable": "B",
+  "phase": "Phase 2D — Course 04 Audit",
+  "generatedDate": "2026-12-30",
+  "languageStandard": "British English",
+  "course": {
+    "courseId": "04",
+    "courseNumber": "Course 04",
+    "title": "Sales Conversations, Discovery & Qualification",
+    "version": "2.0",
+    "certificationTier": "Certification 3 · LEER Certified Professional Sales Executive",
+    "objective": "Develop practical skill in leading structured business conversations, uncovering operational needs before pitching products, navigating procurement and formal buying requirements, applying BANT and MEDDIC qualification frameworks, and producing clear discovery records that support honest opportunity assessments.",
+    "lessonCount": 5,
+    "voicePlacementSummary": {
+      "coreVoice": 1,
+      "supportingVoice": 2,
+      "writtenOnly": 2,
+      "coreLessonIds": ["C04-L2"],
+      "supportingLessonIds": ["C04-L1", "C04-L4"],
+      "writtenOnlyLessonIds": ["C04-L3", "C04-L5"]
+    },
+    "passThresholdPolicy": {
+      "voiceScenarioOverallPassmark": 75,
+      "existingViewerCertificateRuleUnchanged": true,
+      "note": "Course 04 voice training drills apply the 75% overall weighted pass threshold used across leer.anasort.com practical simulations."
+    }
+  },
+  "courseSourceAudit": [
+    {
+      "file": "how-to-change-the-buyer-conversation-with-insight.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-06/how-to-change-the-buyer-conversation-with-insight.pdf (also HTTP 200 on yusufdydx/ans course-04)",
+      "pages": 20,
+      "keyContentVerified": "Opportunity vs Interaction Insight, Comfort, Learning, and Paralysis Zones, Disrupt Reframe Direct sequence, inquiry and advocacy balance, 9 Questions (+1 bonus follow up), and 3 defensive reactions."
+    },
+    {
+      "file": "convincing-story-framework-and-checklists.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-06/convincing-story-framework-and-checklists.pdf",
+      "pages": 3,
+      "keyContentVerified": "Five stage Convincing Story structure, Four implicit buyer questions, and Learn, Feel, Do outcomes."
+    },
+    {
+      "file": "keys-to-leading-masterful-sales-conversations.pdf",
+      "verificationStatus": "confirmedRemoteReferencedInCourseJson",
+      "location": "https://raw.githubusercontent.com/yusufdydx/ans/main/public/leer/resources/course-04/keys-to-leading-masterful-sales-conversations.pdf (HTTP 200)",
+      "keyContentVerified": "Confirmed live remotely. Benchmarks reflected in course-04.json: 72% vs 47% win rate on proposed opportunities, 26% believe sellers are competent listeners, six steps balancing advocacy and inquiry (pp. 13 to 14), and Trust as core multiplier of eleven influence principles."
+    },
+    {
+      "file": "how-to-sell-across-the-sales-cycle.pdf",
+      "verificationStatus": "confirmedRemoteReferencedInCourseJson",
+      "location": "https://raw.githubusercontent.com/yusufdydx/ans/main/public/leer/resources/course-04/how-to-sell-across-the-sales-cycle.pdf (HTTP 200)",
+      "keyContentVerified": "Confirmed live remotely. Benchmarks reflected in course-04.json: 105% more likely to walk away from poor fit deals, 63% more likely to become Top Performers with manager/coaching/training, and 39% performance impact."
+    },
+    {
+      "file": "insight-across-the-buying-and-selling-process.pdf",
+      "verificationStatus": "confirmedRemoteReferencedInCourseJson",
+      "location": "https://raw.githubusercontent.com/yusufdydx/ans/main/public/leer/resources/course-04/insight-across-the-buying-and-selling-process.pdf (HTTP 200)",
+      "keyContentVerified": "Confirmed live remotely. Three overarching phases (Define Vision, Execute Purchase, Drive Results) and seven buying vs selling stages reflected in Lesson 3."
+    },
+    {
+      "file": "the-road-to-becoming-an-insight-seller.pdf",
+      "verificationStatus": "confirmedRemoteReferencedInCourseJson",
+      "location": "https://raw.githubusercontent.com/yusufdydx/ans/main/public/leer/resources/course-04/the-road-to-becoming-an-insight-seller.pdf (HTTP 200)",
+      "keyContentVerified": "Confirmed live remotely. 2.7x educating and collaborating advantage and Connect, Convince, Collaborate triad reflected in Lesson 4."
+    },
+    {
+      "file": "50-powerful-sales-questions.pdf",
+      "verificationStatus": "confirmedRemoteReferencedInCourseJson",
+      "location": "https://raw.githubusercontent.com/yusufdydx/ans/main/public/leer/resources/course-04/50-powerful-sales-questions.pdf (HTTP 200)",
+      "keyContentVerified": "Confirmed live remotely. Closed diagnostic check guidance (p. 14) and follow ups reflected in Lesson 2."
+    },
+    {
+      "file": "9-questions-to-disrupt-buyer-thinking.pdf",
+      "verificationStatus": "confirmedRemoteReferencedInCourseJson",
+      "location": "https://raw.githubusercontent.com/yusufdydx/ans/main/public/leer/resources/course-04/9-questions-to-disrupt-buyer-thinking.pdf (HTTP 200)",
+      "keyContentVerified": "Confirmed live remotely. Nine disruption questions and bonus curiosity prompt reflected in Lesson 2."
+    },
+    {
+      "file": "10-tips-to-excel-with-interaction-insight.pdf",
+      "verificationStatus": "confirmedRemoteReferencedInCourseJson",
+      "location": "https://raw.githubusercontent.com/yusufdydx/ans/main/public/leer/resources/course-04/10-tips-to-excel-with-interaction-insight.pdf (HTTP 200)",
+      "keyContentVerified": "Confirmed live remotely as companion checklist to directly inspected Insight ebook."
+    },
+    {
+      "file": "how-to-tell-a-convincing-story.pdf",
+      "verificationStatus": "confirmedRemoteReferencedInCourseJson",
+      "location": "https://raw.githubusercontent.com/yusufdydx/ans/main/public/leer/resources/course-04/how-to-tell-a-convincing-story.pdf (HTTP 200)",
+      "keyContentVerified": "Confirmed live remotely as companion framework to directly inspected Convincing Story PDF."
+    },
+    {
+      "file": "leer-course-04-key-metrics.pdf",
+      "verificationStatus": "confirmedRemoteReferencedInCourseJson",
+      "location": "https://raw.githubusercontent.com/yusufdydx/ans/main/public/leer/resources/course-04/leer-course-04-key-metrics.pdf (HTTP 200)",
+      "keyContentVerified": "Confirmed live remotely as Course 04 learner summary reference."
+    }
+  ],
+  "lessons": [
+    {
+      "lessonId": "C04-L1",
+      "lessonNumber": 1,
+      "title": "Structuring Professional Sales Conversations",
+      "estimatedReadMinutes": 16,
+      "learningObjective": "Plan and lead structured consultative sales conversations that build genuine trust, uncover both aspirations and afflictions, balance inquiry with advocacy, and guide buyers toward a concrete next step.",
+      "expectedOutcomes": [
+        "Explain why structured sales conversations outperform unplanned product pitches using verified performance benchmarks.",
+        "Apply the four stages of the RAIN Selling Conversation Framework from initial rapport to painting a New Reality.",
+        "Balance thoughtful inquiry with tailored advocacy so buyers feel heard and gain fresh insight.",
+        "Build genuine rapport using five practical behaviours and articulate impact through six distinct angles.",
+        "Frame a persuasive five step Convincing Story that answers Why Act, Why Now, Why Us, and Why Trust."
+      ],
+      "instructionalContentSummary": "Covers 72% vs 47% win rate on proposed opportunities, 26% competent listener benchmark, RAIN Selling architecture (dual A/I reminder for Advocacy and Inquiry; I/N for Influence and Insight), six steps balancing advocacy and inquiry, five rapport behaviours, six impact angles, and Convincing Story closing with a low risk stepping stone next step. Case study shows asking future seeking aspiration questions tripled an accounting firm's opportunity.",
+      "supportingSources": [
+        "keys-to-leading-masterful-sales-conversations.pdf (remote HTTP 200, 72% vs 47%, 26% listeners, pp. 13 to 14)",
+        "convincing-story-framework-and-checklists.pdf (directly inspected, 3 pp.)"
+      ],
+      "linkedMethodologyIds": ["RG-INS-02", "RG-STY-01", "RG-PRS-01"],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "RAIN Selling Conversation Framework including dual Advocacy/Inquiry and Influence/Insight reminders.",
+          "Difference between exploring afflictions only versus exploring future aspirations alongside problems.",
+          "Structuring a brief five step Convincing Story ending in a collaborative stepping stone."
+        ],
+        "observableSkills": [
+          "Opening with warm researched rapport and proposing a shared mutual agenda before questioning.",
+          "Drawing out both current frustrations and positive next quarter goals.",
+          "Alternating inquiry and concise tailored advocacy cleanly.",
+          "Closing on a low risk collaborative stepping stone instead of leaping straight to a contract."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Build a One Page Sales Conversation Guide",
+        "prompt": "Prepare a structured thirty minute first meeting plan for a clinic, logistics firm, or training centre you want to approach.",
+        "steps": [
+          "Write two genuine rapport openers tied to real observations about the buyer's organisation or sector.",
+          "Draft three aspiration questions and three affliction questions tailored to their daily workflow.",
+          "List two impact prompts covering both financial loss and personal team strain.",
+          "Outline one short five step Convincing Story ending in a low risk collaborative next step."
+        ],
+        "deliverable": "One concise conversation guide covering agenda, rapport, aspirations, afflictions, impact, and proposed stepping stone.",
+        "currentFormat": "written"
+      },
+      "voicePlacement": {
+        "tier": "supporting_voice",
+        "stars": "★★",
+        "voiceSuitable": true,
+        "hybridPlacementRationale": "Written conversation guides establish sequence, yet trainees often forget aspirations, rush past agenda alignment, or leap straight to pitching software when live. Voice practice tests smooth execution of Rapport, Agenda, Aspirations, Afflictions, Impact, and stepping stone closing.",
+        "keepWrittenReason": null
+      },
+      "proposedVoiceScenario": {
+        "scenarioId": "VT-C04-L1-STRUCTURE",
+        "title": "Opening and Leading a Structured First Call With Harbour View Dental Clinic",
+        "category": "Sales",
+        "direction": "inbound",
+        "difficulty": "Intermediate",
+        "recommendedDurationMinutes": 6,
+        "learnerRole": "ANASORT Sales Executive",
+        "aiCharacterRole": "Nadia Osei, Practice Manager at Harbour View Dental Clinic (recently opened a third hygiene chair)",
+        "context": "Nadia booked a thirty minute introductory call after replying to an email about missed patient chats. She dislikes generic software tours and prefers a practical peer discussion. Hidden facts: beyond annoying late night WhatsApp and Instagram backlogs (affliction), her clinic director quietly plans to expand into higher margin cosmetic consultations next quarter and wants reception calm enough to handle growth without adding headcount (aspiration).",
+        "openingLine": "Hi, thanks for making time between morning clinics. I am glad we have half an hour, though I should mention I am not keen on sitting through a generic software tour.",
+        "characterPersonality": "Warm yet direct, appreciative of preparation, reveals future expansion goals only when asked forward looking aspiration questions.",
+        "resistanceTriggers": [
+          "Learner jumps immediately into explaining ANASORT screens or features without setting a shared agenda.",
+          "Learner asks only problem questions about missed messages and never explores future goals or next quarter aspirations.",
+          "Learner asks for a full annual contract commitment instead of proposing a low risk collaborative next step."
+        ],
+        "informationGates": [
+          "Shares positive excitement and stress about the new third hygiene chair when learner opens with researched rapport.",
+          "Reveals next quarter cosmetic consultation growth goal (triple opportunity angle) only when learner asks an explicit aspiration question."
+        ],
+        "conditionsForSuccess": "Learner delivers researched rapport, establishes a collaborative mutual agenda, explores both afflictions and future aspirations, quantifies both financial and team strain impact, balances inquiry with concise advocacy, and proposes a sensible low risk stepping stone."
+      },
+      "assessmentFramework": {
+        "mode": "voice_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "Researched Rapport and Mutual Agenda",
+            "weight": 20,
+            "minimumCriterionFloor": 50,
+            "measures": "Opening with genuine context (third hygiene chair) and agreeing a clear joint agenda before digging into questions.",
+            "evidenceCues": "Specific researched greeting plus mutual agenda check welcoming Nadia's input."
+          },
+          {
+            "name": "Aspirations and Afflictions Balance",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Exploring both present workflow pain and next quarter positive goals rather than trapping dialogue in complaints only.",
+            "evidenceCues": "At least one open affliction question and one forward looking aspiration question."
+          },
+          {
+            "name": "Inquiry and Advocacy Balance",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Alternating curious listening with crisp, tailored perspective so Nadia gains insight without feeling interrogated or lectured.",
+            "evidenceCues": "Healthy conversational ratio reflecting back Nadia's actual phrases before sharing relevant insight."
+          },
+          {
+            "name": "Tangible Impact Exploration",
+            "weight": 15,
+            "minimumCriterionFloor": 50,
+            "measures": "Connecting enquiry delays to realistic revenue loss and staff strain without exaggerating figures.",
+            "evidenceCues": "At least one impact prompt covering confirmed clinic stakes."
+          },
+          {
+            "name": "Collaborative Stepping Stone Close",
+            "weight": 15,
+            "minimumCriterionFloor": null,
+            "measures": "Closing with a modest, practical collaborative next step instead of jumping prematurely to a contract ask.",
+            "evidenceCues": "Low risk proposed review or audit aligned to Nadia's goals."
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "C04-L2",
+      "lessonNumber": 2,
+      "title": "Discovery & Needs Identification",
+      "estimatedReadMinutes": 17,
+      "learningObjective": "Conduct thorough operational needs discovery using SPIN questioning, root cause probing, cognitive reframing, and nine disruption questions before recommending any product or service.",
+      "expectedOutcomes": [
+        "Explain the gap between discovery's influence (71%) and seller effectiveness (26%).",
+        "Run a natural SPIN questioning sequence without pitching products prematurely.",
+        "Probe past surface symptoms (such as needing one more phone) down to root operational causes.",
+        "Guide buyers gently from the Comfort Zone into the Learning Zone without triggering Paralysis.",
+        "Deploy disruptive insight questions calmly and confirm understanding with an accurate read back."
+      ],
+      "instructionalContentSummary": "Anchored in the 71% influence vs 26% seller effectiveness discovery gap, covers SPIN questioning mixed with closed diagnostic checks, distinguishing surface symptoms from root causes (Why, How so, What have you tried), Comfort Zone vs Learning Zone vs Paralysis Zone, Disrupt/Reframe/Direct, and the 9 disruption questions (+1 bonus prompt when a buyer resists). Case study illustrates reframing 3% vs 9% growth targets collaboratively. Practical exercise is already a live ten minute dental clinic enquiry audit roleplay.",
+      "supportingSources": [
+        "how-to-change-the-buyer-conversation-with-insight.pdf (directly inspected, 20 pp.)",
+        "9-questions-to-disrupt-buyer-thinking.pdf (remote HTTP 200)",
+        "50-powerful-sales-questions.pdf (remote HTTP 200, p. 14 closed diagnostic checks)"
+      ],
+      "linkedMethodologyIds": ["RG-INS-01", "RG-INS-02", "RG-INS-03", "RG-QLF-01"],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "SPIN questioning (Situation, Problem, Implication, Need payoff).",
+          "Three psychological buyer zones (Comfort, Learning, Paralysis).",
+          "Difference between Opportunity Insight and Interaction Insight.",
+          "Root cause probing beneath surface complaints."
+        ],
+        "observableSkills": [
+          "Mapping live workflow step by step without mentioning product names or feature lists.",
+          "Pausing calmly to probe three layers deeper with How so? or Why?.",
+          "Moving a mildly defensive buyer into the Learning Zone respectfully without arguing.",
+          "Using Need payoff questions so the buyer articulates the value of fixing the problem in their own words.",
+          "Closing discovery with an accurate summary read back asking Did I capture this accurately or am I missing anything?"
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Run a Ten Minute Dental Clinic Enquiry Audit Role Play",
+        "prompt": "Pair with a colleague playing the practice manager of a growing dental clinic managing patient enquiries manually.",
+        "steps": [
+          "Ask how enquiries arrive, who answers them, how ownership transfers across shifts, and how managers track open chats.",
+          "Run one complete SPIN sequence without mentioning any software product or feature name.",
+          "Spot at least one surface symptom and probe gently three layers deeper using How so or Why.",
+          "Close by reading back a concise summary and asking: Did I capture this accurately or am I missing anything?"
+        ],
+        "deliverable": "One page audit summary separating confirmed workflow facts, root causes, and quantified business impact.",
+        "currentFormat": "voice_roleplay"
+      },
+      "voicePlacement": {
+        "tier": "core_voice",
+        "stars": "★★★",
+        "voiceSuitable": true,
+        "hybridPlacementRationale": "Needs discovery is the core live diagnostic skill in B2B selling, and the lesson's existing practical exercise is already a ten minute roleplay. Only spoken practice reveals whether learners resist pitching early, tolerate silence, dig beneath surface symptoms, and reframe comfort zone complacency gracefully.",
+        "keepWrittenReason": null
+      },
+      "proposedVoiceScenario": {
+        "scenarioId": "VT-C04-L2-DISCOVERY",
+        "title": "Ten Minute Operational Enquiry Audit With a Defensive Practice Manager",
+        "category": "Sales",
+        "direction": "inbound",
+        "difficulty": "Intermediate",
+        "recommendedDurationMinutes": 8,
+        "learnerRole": "ANASORT Sales Executive",
+        "aiCharacterRole": "Femi Adeyemi, Practice Manager at a busy two chair private dental practice managing enquiries manually on two personal mobile phones",
+        "context": "Femi agreed to a short discovery call but starts firmly in the Comfort Zone, insisting two reception phones work fine and maybe they just need a third handset. Hidden operational facts: (1) Friday evening and weekend WhatsApp enquiries sit unseen until Monday morning with zero tracking; (2) when receptionists swap shifts, chat ownership vanishes and duplicate replies annoy patients; (3) the clinic recently lost two high value crown/implant enquiries who booked elsewhere before Monday noon; (4) Femi never tracked missed conversion rates because nobody owns the log.",
+        "openingLine": "Honestly, I appreciate the call, though our two reception phones work fine most days. If anything, we probably just need to buy one more handset next month. I really do not think we need new software.",
+        "characterPersonality": "Mildly defensive initially, proud of his hardworking desk team, pragmatic when respected, opens up honestly once asked curious non judgemental questions.",
+        "resistanceTriggers": [
+          "Learner mentions ANASORT product names, AI chatbots, or software features during discovery before diagnosing workflow.",
+          "Learner agrees lazily that buying a third phone sounds smart without checking ownership or tracking.",
+          "Learner pushes aggressively saying You are obviously losing loads of money, shoving Femi into the Paralysis Zone.",
+          "Learner fires rapid multi part questions without acknowledging Femi's answers."
+        ],
+        "informationGates": [
+          "Reveals Friday to Monday weekend blind spot only after learner probes neutrally how evening messages are tracked.",
+          "Reveals lost high value crown and implant bookings only after learner runs deeper implication/root cause follow ups (How so?, Why?, What happens next?).",
+          "Enters the Learning Zone and asks How do other clinics check what slips through? only when learner reframes respectfully with calm evidence."
+        ],
+        "conditionsForSuccess": "Learner maps enquiry flow cleanly without mentioning software features, completes a natural SPIN sequence including a genuine Need payoff question, probes past the third handset symptom to root ownership failure, shifts Femi calmly into the Learning Zone, and ends with an accurate summary read back checking Did I capture this accurately or am I missing anything?"
+      },
+      "assessmentFramework": {
+        "mode": "voice_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "Zero Premature Pitching and Workflow Mapping",
+            "weight": 20,
+            "minimumCriterionFloor": 60,
+            "measures": "Mapping how enquiries arrive, get assigned, transfer across shifts, and get tracked without pitching product names or features prematurely.",
+            "evidenceCues": "Structured discovery questions across intake, shift handover, and tracking; zero early product pitch."
+          },
+          {
+            "name": "Root Cause Probing Past Surface Symptoms",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Challenging the third handset assumption calmly and probing deeper (How so?, Why?, What happens when shifts change?) to uncover real ownership breakdown.",
+            "evidenceCues": "At least two layered follow ups referencing Femi's exact previous answer."
+          },
+          {
+            "name": "SPIN Sequence and Need Payoff Ownership",
+            "weight": 20,
+            "minimumCriterionFloor": 50,
+            "measures": "Connecting workflow gaps through Situation, Problem, Implication, and Need payoff so Femi voices the benefit of fixing it himself.",
+            "evidenceCues": "Clear implication probe on lost bookings plus open Need payoff question."
+          },
+          {
+            "name": "Learning Zone Reframing and Disruptive Inquiry",
+            "weight": 20,
+            "minimumCriterionFloor": 60,
+            "measures": "Moving Femi from Comfort Zone into curious reflection without triggering Paralysis defensiveness.",
+            "evidenceCues": "Calm disruptive question respecting desk staff effort while exposing untracked weekend loss."
+          },
+          {
+            "name": "Accurate Summary Read Back and Check",
+            "weight": 15,
+            "minimumCriterionFloor": 50,
+            "measures": "Synthesising confirmed facts, root cause, and impact neutrally and asking explicitly whether anything was missed or misstated.",
+            "evidenceCues": "Concise closing recap containing exact confirmed clinic details plus verification check."
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "C04-L3",
+      "lessonNumber": 3,
+      "title": "Understanding Buying Requirements & Procurement",
+      "estimatedReadMinutes": 16,
+      "learningObjective": "Align sales activity with how organisations actually evaluate, specify, approve, and purchase solutions across stakeholders, procurement teams, formal tenders, and purchase order workflows.",
+      "expectedOutcomes": [
+        "Map the seven buyer journey stages directly against the seven corresponding selling stages.",
+        "Recognise the distinct priorities of business sponsors, operational users, procurement leads, and finance approvers.",
+        "Distinguish RFPs, RFQs, formal tenders, and informal evaluations and handle each professionally.",
+        "Reframe rigid or price heavy specifications by presenting adoption support and total risk clearly.",
+        "Confirm evaluation criteria, approval sequences, and purchase order mechanics early to avoid late surprises."
+      ],
+      "instructionalContentSummary": "Covers the three overarching phases (Define Vision, Execute Purchase, Drive Results) and seven aligned buying/selling stages, procurement diplomacy, RFQs vs RFPs vs formal tenders, reframing bare licence specs with adoption support (citing $200k implementation lifting success odds from 40% to 90%), and backwards launch planning across vendor setup, legal review, and PO approval.",
+      "supportingSources": [
+        "insight-across-the-buying-and-selling-process.pdf (remote HTTP 200)",
+        "how-to-change-the-buyer-conversation-with-insight.pdf (directly inspected, adoption support reframing)"
+      ],
+      "linkedMethodologyIds": ["RG-QLF-01", "RG-INS-02"],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "Seven buying vs selling stages and RFQ vs RFP differences.",
+          "Working constructively with procurement analysts vs business sponsors.",
+          "Backwards timeline mapping for vendor onboarding, legal, and purchase orders."
+        ],
+        "observableSkills": [
+          "Building an accurate mutual buying timeline verified with buyer sponsors."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Build a Mutual Buying Requirements Checklist",
+        "prompt": "Take one prospective account you are currently pursuing (or a fictional four branch dental group) and map its realistic path to purchase.",
+        "steps": [
+          "Identify which of the seven buying stages the account currently sits inside and list two signals proving it.",
+          "Name the four stakeholder perspectives involved and write one priority and one worry for each.",
+          "List the likely evaluation format (direct, RFQ, RFP, or tender) and one requirement worth clarifying early.",
+          "Work backwards from the buyer's target launch date across vendor setup, legal review, and purchase order approval."
+        ],
+        "deliverable": "A one page mutual buying timeline ready to share and verify with the buyer sponsor.",
+        "currentFormat": "written"
+      },
+      "voicePlacement": {
+        "tier": "written_only",
+        "stars": "☆",
+        "voiceSuitable": false,
+        "keepWrittenReason": "A mutual buying timeline with backwards milestone dates, stakeholder matrices, and formal RFQ/RFP checklists is fundamentally a structured written project artefact.",
+        "optionalVerbalExtension": null
+      },
+      "proposedVoiceScenario": null,
+      "assessmentFramework": {
+        "mode": "written_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "Buying Stage Accuracy",
+            "weight": 20,
+            "measures": "Correctly places account within the seven buying stages supported by two observable buyer signals."
+          },
+          {
+            "name": "Stakeholder Priority and Worry Mapping",
+            "weight": 25,
+            "measures": "Distinct priorities and worries documented for business sponsor, user, procurement, and finance."
+          },
+          {
+            "name": "Evaluation Format and Risk Reframe",
+            "weight": 25,
+            "measures": "Distinguishes RFQ/RFP/direct format accurately and identifies one adoption or spec gap to clarify early."
+          },
+          {
+            "name": "Backwards Launch Timeline",
+            "weight": 30,
+            "measures": "Realistic dated milestones covering vendor setup, legal review, and PO approval working back from launch."
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "C04-L4",
+      "lessonNumber": 4,
+      "title": "Sales Qualification Frameworks",
+      "estimatedReadMinutes": 16,
+      "learningObjective": "Apply BANT and MEDDIC qualification frameworks conversationally, reinforce opportunity strength with the Insight Seller triad, and disqualify poor fit deals early with integrity.",
+      "expectedOutcomes": [
+        "Explain why disciplined qualification raises win rates and defends pricing margins.",
+        "Apply BANT naturally for straightforward opportunities, separating Confirmed from Assumed facts.",
+        "Scale up to MEDDIC for complex multi stakeholder deals, testing real Champion power.",
+        "Reinforce qualified opportunities with Connect, Convince, and Collaborate.",
+        "Recognise disqualification signals early and step back gracefully."
+      ],
+      "instructionalContentSummary": "Covers 105% Top Performer advantage in knowing when to walk away, 2.7x educating/collaborating edge, conversational BANT (Confirmed vs Assumed vs Unknown), MEDDIC for multi stakeholder deals (highlighting true Champion vs friendly contact and Economic Buyer), Connect/Convince/Collaborate triad, and polite early disqualification. Scenario directly features testing whether marketing coordinator Leo is a real Champion or simply a friendly contact.",
+      "supportingSources": [
+        "how-to-sell-across-the-sales-cycle.pdf (remote HTTP 200, 105% walk away stat)",
+        "the-road-to-becoming-an-insight-seller.pdf (remote HTTP 200, 2.7x edge and triad)"
+      ],
+      "linkedMethodologyIds": ["RG-QLF-01", "RG-NEG-01"],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "BANT vs MEDDIC applicability and Confirmed/Assumed/Missing discipline.",
+          "Difference between a friendly contact and an influential Champion.",
+          "Disqualification signals protecting seller time and margin."
+        ],
+        "observableSkills": [
+          "Testing Economic Buyer access tactfully without sounding suspicious or insulting a friendly contact.",
+          "Refusing to waste effort writing blind proposals for unqualified interest.",
+          "Pausing or disqualifying courteously with permission to revisit when priorities change."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Score Three Opportunities Using BANT and MEDDIC",
+        "prompt": "Select three active or realistic sample opportunities and audit each one honestly without optimism bias.",
+        "steps": [
+          "Classify each deal as straightforward (BANT) or multi stakeholder (MEDDIC).",
+          "Score each framework element strictly as Confirmed, Assumed, or Missing.",
+          "Flag any deal displaying two or more disqualification signals and draft a respectful pause note.",
+          "For your strongest opportunity, list one specific Connect, Convince, or Collaborate step for next week."
+        ],
+        "deliverable": "One concise qualification scorecard table highlighting verified gaps and concrete next actions.",
+        "currentFormat": "written"
+      },
+      "voicePlacement": {
+        "tier": "supporting_voice",
+        "stars": "★★",
+        "voiceSuitable": true,
+        "hybridPlacementRationale": "Scoring MEDDIC on paper is honest only when reps can actually test Champion power and Economic Buyer access aloud without sounding abrasive or blindly saying Yes, I will send a proposal. Voice practice builds graceful firmness.",
+        "keepWrittenReason": null
+      },
+      "proposedVoiceScenario": {
+        "scenarioId": "VT-C04-L4-QUALIFY",
+        "title": "Testing Champion Access and Pausing a Premature Proposal Request",
+        "category": "Sales",
+        "direction": "outbound",
+        "difficulty": "Intermediate",
+        "recommendedDurationMinutes": 5,
+        "learnerRole": "ANASORT Account Executive",
+        "aiCharacterRole": "Leo Mensah, Marketing Coordinator at a six clinic healthcare group (enthusiastic friendly contact with zero budget authority)",
+        "context": "After two pleasant calls mapping Instagram and WhatsApp enquiry volume, Leo enthusiastically asks you to send a full formal proposal right away so he can mention it to the Clinical Director if it comes up next quarter. Hidden facts: Leo has never raised this project with the Clinical Director, has no idea if budget exists, and feels pressured to show he is exploring tools without risking his own standing.",
+        "openingLine": "This all sounds fantastic, genuinely! Go ahead and email me a full tailored proposal for all six clinics this afternoon and I will mention it to our Clinical Director whenever she has a quiet moment next quarter.",
+        "characterPersonality": "Friendly, upbeat, keen to please, gently resistant to putting himself in front of the Clinical Director unless reassured he will look prepared and smart.",
+        "resistanceTriggers": [
+          "Learner eagerly promises to send a full proposal immediately just to keep momentum.",
+          "Learner bluntly accuses Leo of having no authority or says I need to speak to your boss.",
+          "Learner ignores missing MEDDIC gaps (Economic Buyer, Metrics, Timeline, Decision Process)."
+        ],
+        "informationGates": [
+          "Admits honestly he has not checked the Clinical Director's Q2/Q3 priority list only when learner asks tactfully how this fits leadership priorities.",
+          "Offers to ask the Clinical Director on Friday for a brief joint 15 minute review only when learner positions pausing calmly to avoid wasting everyone's time."
+        ],
+        "conditionsForSuccess": "Learner tests real Champion influence and Economic Buyer access tactfully, refuses to send a blind generic proposal, confirms Confirmed vs Unknown status honestly (Metrics, Budget/Timeline, Decision Process), preserves warm rapport, and sets either a realistic Friday check back or a courteous pause."
+      },
+      "assessmentFramework": {
+        "mode": "voice_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "Tactful Champion and Economic Buyer Testing",
+            "weight": 30,
+            "minimumCriterionFloor": 60,
+            "measures": "Checking whether Leo holds real influence and direct access to the Clinical Director respectfully without insulting him.",
+            "evidenceCues": "Tactful question asking how this reaches the Clinical Director or who approves priority changes."
+          },
+          {
+            "name": "Disciplined Proposal Gatekeeping",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Declining politely to rush a wasted generic proposal before confirming priority, metrics, and decision ownership.",
+            "evidenceCues": "Clear courteous hold suggesting waiting until priority is verified rather than promising a full quote immediately."
+          },
+          {
+            "name": "MEDDIC Gap Verification",
+            "weight": 20,
+            "minimumCriterionFloor": 50,
+            "measures": "Surfacing at least two missing qualification facts (Metrics, Timeline, Decision Criteria, or Budget) calmly inside dialogue.",
+            "evidenceCues": "Clarifying question checking measurable cost of delay, timing, or approval process."
+          },
+          {
+            "name": "Graceful Pause and Future Relationship Preservation",
+            "weight": 15,
+            "minimumCriterionFloor": null,
+            "measures": "Leaving Leo feeling respected and supported rather than dismissed, preserving door open for genuine return.",
+            "evidenceCues": "Warm offer to revisit or support Leo with a brief summary once leadership confirms priority."
+          },
+          {
+            "name": "Non Optimistic Honesty",
+            "weight": 10,
+            "minimumCriterionFloor": null,
+            "measures": "Distinguishing friendly enthusiasm from verified buying intent throughout the call.",
+            "evidenceCues": "No false promises or treating maybe next quarter as confirmed pipeline."
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "C04-L5",
+      "lessonNumber": 5,
+      "title": "Discovery Documentation & Opportunity Assessment",
+      "estimatedReadMinutes": 16,
+      "learningObjective": "Document discovery accurately, assess opportunity strength objectively using verified evidence, produce crisp internal handover summaries, and build lasting relationship depth through regular review.",
+      "expectedOutcomes": [
+        "Explain how coaching, structured records, and manager reviews multiply seller performance.",
+        "Capture all six mandatory discovery record blocks within twenty four hours of every meeting.",
+        "Evaluate opportunity confidence objectively across Verified Need, Decision Access, and Commercial Viability.",
+        "Deliver a crisp written buyer recap alongside an actionable internal handover summary.",
+        "Audit ongoing account strength using five relationship durability questions and eleven influence checks."
+      ],
+      "instructionalContentSummary": "Covers 63% Top Performer likelihood and 39% performance impact with manager/coaching/training, six mandatory discovery record blocks (marking Confirmed vs Assumed), three pillar opportunity assessment (Verified Need, Decision Access, Commercial Viability), under 150 word buyer recap, five line internal handover summary, and relationship durability checks anchored on Trust.",
+      "supportingSources": [
+        "how-to-sell-across-the-sales-cycle.pdf (remote HTTP 200, 63% and 39% coaching stats)",
+        "keys-to-leading-masterful-sales-conversations.pdf (remote HTTP 200, Trust multiplier)"
+      ],
+      "linkedMethodologyIds": ["RG-QLF-01", "RG-PLY-01"],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "Six mandatory discovery record blocks and Confirmed vs Assumed tagging.",
+          "Three pillar opportunity readiness model.",
+          "Purpose of prompt buyer recap emails and clean internal handovers."
+        ],
+        "observableSkills": [
+          "Writing crisp scannable discovery dossiers, concise buyer recaps, and five line internal handovers."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Draft a Complete Discovery Record and Internal Handover",
+        "prompt": "Using notes from your Lesson 2 clinic discovery role play (or a real recent call), write both buyer facing and internal summaries.",
+        "steps": [
+          "Fill in all six discovery blocks, marking every detail clearly as Confirmed or Assumed.",
+          "Assess the deal honestly across Verified Need, Decision Access, and Commercial Viability.",
+          "Write a concise buyer recap email under 150 words inviting corrections politely.",
+          "Draft a five line internal handover summary noting urgency, promises made, and top open risk."
+        ],
+        "deliverable": "One complete discovery dossier pairing the six block record, assessment score, buyer recap, and internal handover note.",
+        "currentFormat": "written"
+      },
+      "voicePlacement": {
+        "tier": "written_only",
+        "stars": "☆",
+        "voiceSuitable": false,
+        "keepWrittenReason": "Documentation quality, Confirmed vs Assumed tagging, concise under 150 word buyer emails, and five line internal handover notes are inherently written CRM disciplines pairing directly as the follow up output of the C04-L2 voice discovery simulation.",
+        "optionalVerbalExtension": null
+      },
+      "proposedVoiceScenario": null,
+      "assessmentFramework": {
+        "mode": "written_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "Six Block Completeness and Fact Labelling",
+            "weight": 30,
+            "measures": "All six blocks completed accurately with explicit Confirmed vs Assumed tags."
+          },
+          {
+            "name": "Objective Three Pillar Score",
+            "weight": 25,
+            "measures": "Honest assessment across Verified Need, Decision Access, and Commercial Viability backed by evidence."
+          },
+          {
+            "name": "Buyer Recap Email Discipline",
+            "weight": 25,
+            "measures": "Under 150 words, clear next step, accurate facts, and polite invitation for buyer corrections."
+          },
+          {
+            "name": "Internal Handover Clarity",
+            "weight": 20,
+            "measures": "Five concise lines noting urgency, promises made, and biggest open risk for delivery or specialists."
+          }
+        ]
+      }
+    }
+  ]
+}

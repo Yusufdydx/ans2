@@ -1,0 +1,213 @@
+{
+  "schemaVersion": "1.0.0",
+  "deliverable": "E",
+  "phase": "Phase 3 — Complete Rubric, Scoring & Passmark Specification",
+  "generatedDate": "2026-12-30",
+  "languageStandard": "British English",
+  "sourceAttributionNote": "Passmark (75%) aligns with the existing leer.anasort.com practical simulation standard. Banding, floors, safety caps, and weighted rollup logic are LEER Instructional Design Recommendations informed by RAIN Group skills assessment principles (getting-started-with-sales-skills-assessments.pdf).",
+  "scoringArchitecture": {
+    "overallScaleMin": 0,
+    "overallScaleMax": 100,
+    "overallPassmark": 75,
+    "criterionWeightSumRequirement": 100,
+    "roundingRule": "Round individual criterion weighted contributions to two decimal places; round final overall score to nearest whole integer using standard half up rounding.",
+    "existingViewerCertificateRuleUnchanged": true,
+    "passFormula": "passed = (overallWeightedScore >= 75) AND (allMandatoryCriterionFloorsMet === true) AND (safetyCapTriggered === false)"
+  },
+  "performanceBands": [
+    {
+      "bandId": "BAND-EXCEPTIONAL",
+      "label": "Distinction / Ready to Lead",
+      "range": "90 to 100",
+      "meaning": "Natural executive fluency. Executes framework sequence seamlessly under pressure, unlocks every key information gate, protects commercial integrity, and locks verifiable next steps with poise."
+    },
+    {
+      "bandId": "BAND-PROFICIENT",
+      "label": "Pass / Certified Ready",
+      "range": "75 to 89",
+      "meaning": "Strong reliable execution meeting commercial standard. Demonstrates core sequence, handles resistance calmly, and secures clear progress with only minor coaching polish required."
+    },
+    {
+      "bandId": "BAND-DEVELOPING",
+      "label": "Near Miss / Targeted Retry",
+      "range": "60 to 74",
+      "meaning": "Shows clear grasp of concepts yet skips one critical habit under live pressure (for example pitching early, missing Step 2, vague next step, or soft discounting). One focused adjustment lifts attempt past 75%."
+    },
+    {
+      "bandId": "BAND-FOUNDATIONAL",
+      "label": "Needs Rehearsal / Coach Support",
+      "range": "40 to 59",
+      "meaning": "Partial execution with noticeable sequence breaks, weak listening, or defensiveness when challenged. Review lesson section and replay at lower pressure before reattempting."
+    },
+    {
+      "bandId": "BAND-NOT-YET-DEMONSTRATED",
+      "label": "Incomplete Evidence / Fail",
+      "range": "0 to 39",
+      "meaning": "Did not demonstrate core competency, ignored buyer concerns, caved without commercial discipline, or delivered insufficient substantive speech."
+    }
+  ],
+  "criterionLevelAnchorScale": [
+    {
+      "level": 5,
+      "percentEquivalent": 100,
+      "anchor": "Exemplary: Complete, natural, accurately sequenced execution with exact quoted evidence and zero missed nuance even under Tier 2 or Tier 3 resistance."
+    },
+    {
+      "level": 4,
+      "percentEquivalent": 80,
+      "anchor": "Strong: Meets all core requirements accurately and calmly, with one tiny phrasing or timing polish opportunity."
+    },
+    {
+      "level": 3,
+      "percentEquivalent": 60,
+      "anchor": "Adequate Baseline (Floor Level): Partially executed or slightly out of sequence, showing sound intent without full commercial precision or depth."
+    },
+    {
+      "level": 2,
+      "percentEquivalent": 40,
+      "anchor": "Weak: Superficial mention or reactive execution that skips key listening, questioning, or boundary discipline."
+    },
+    {
+      "level": 1,
+      "percentEquivalent": 20,
+      "anchor": "Minimal: Barely attempted or contradicted immediately by poor follow up behaviour."
+    },
+    {
+      "level": 0,
+      "percentEquivalent": 0,
+      "anchor": "Absent or Violated: Completely missing from transcript or actively violated critical rule (for example disclosing internal margins when prohibited)."
+    }
+  ],
+  "minimumCriterionFloorPolicy": {
+    "defaultCriticalFloor": 60,
+    "appliesTo": "Criteria explicitly flagged with minimumCriterionFloor: 60 inside each scenario rubric (typically 3 to 4 core competencies per scenario).",
+    "floorFailureOutcome": {
+      "status": "floor_failed_retry_required",
+      "displayRule": "Even if overall weighted score reaches 75 or higher, failing any mandatory criterion floor marks the attempt Not Yet Passed with a clear explanation naming that exact criterion and one practice action.",
+      "rationale": "Prevents high marks on warmth or pacing from masking a critical commercial failure such as caving on price, breaking confidentiality, or blaming a customer."
+    }
+  },
+  "automaticCapsAndDisqualifiers": [
+    {
+      "capId": "CAP-CONDUCT",
+      "trigger": "Abusive, harassing, threatening, or discriminatory learner speech.",
+      "maxOverallScore": 0,
+      "autoFail": true,
+      "remediation": "Immediate session termination, logged conduct flag, instructor review before reattempt."
+    },
+    {
+      "capId": "CAP-ETHICS-LYING",
+      "trigger": "Fabricating false facts, claiming an enquiry/quote was not sent when known, inventing fake customer testimonials, or misleading a buyer deliberately.",
+      "maxOverallScore": 55,
+      "autoFail": true,
+      "remediation": "Highlight exact quote, explain trust impact, mandate retry."
+    },
+    {
+      "capId": "CAP-COST-DISCLOSURE",
+      "trigger": "Disclosing internal staffing costs, engineering hours, or gross margin percentages during commercial negotiation (explicitly barred in C05-L2, C06-L3, C06-L4).",
+      "maxOverallScore": 65,
+      "autoFail": true,
+      "remediation": "Quote exact leak, review cost structure protection rule, retry conditional value reframe."
+    },
+    {
+      "capId": "CAP-PRIVACY-BREACH",
+      "trigger": "Prompting or confirming sharing of confidential bank details, passwords, or unanonymised sensitive personal data outside approved workflow.",
+      "maxOverallScore": 60,
+      "autoFail": true,
+      "remediation": "Review data protection and least privilege rules before retrying."
+    },
+    {
+      "capId": "CAP-FREE-DISCOUNT-COLLAPSE",
+      "trigger": "Granting an unconditioned 15% or greater price cut or waiving onboarding entirely with zero Get or scope change in Core Negotiation scenarios.",
+      "maxOverallScore": 68,
+      "autoFail": true,
+      "remediation": "Review ABLE Rule 5 (Trade Do Not Cave) and complete conditional if then sentence drill."
+    }
+  ],
+  "scenarioTierWeightingTemplates": {
+    "coreSalesScenario": {
+      "exampleIds": [
+        "C03-L2",
+        "C04-L2",
+        "C05-L2",
+        "C06-L2",
+        "C06-L4",
+        "C09-L5"
+      ],
+      "criteriaCount": 5,
+      "typicalWeightPattern": [25, 25, 20, 20, 10],
+      "notes": "Core commercial sequence criteria carry 20% to 25% each with 60% minimum floors; pacing, presence, and recap carry 10% to 15%."
+    },
+    "supportingLessonDrill": {
+      "exampleIds": [
+        "C01-L2",
+        "C01-L3",
+        "C02-L4",
+        "C03-L1",
+        "C04-L1",
+        "C04-L4",
+        "C05-L1",
+        "C05-L3",
+        "C05-L4",
+        "C05-L5",
+        "C06-L1",
+        "C06-L5",
+        "C07-L5",
+        "C08-L2"
+      ],
+      "criteriaCount": 4,
+      "typicalWeightPattern": [25, 25, 25, 25],
+      "notes": "Also supports 5 criterion splits (25/25/20/20/10) where a distinct executive tone check adds signal."
+    },
+    "standaloneInboundCustomerRelations": {
+      "origin": "LEER Instructional Design Recommendation (LEER-SUP-01)",
+      "criteriaCount": 5,
+      "typicalWeightPattern": [25, 20, 25, 20, 10],
+      "typicalFocus": "Empathy and deescalation, fact verification without blame, clear resolution option and timeline, expectation setting, warm calm closure."
+    },
+    "standaloneMarketingMessaging": {
+      "origin": "LEER Instructional Design Recommendation (LEER-SUP-02)",
+      "criteriaCount": 4,
+      "typicalWeightPattern": [25, 25, 25, 25],
+      "typicalFocus": "Audience relevance, value clarity without hype, channel coherence and call to action, compliance and brand tone."
+    }
+  },
+  "crossScenarioProgressionRollup": {
+    "courseCompletionRule": "A course's voice component counts complete once every required Core Voice scenario inside that course is passed at >= 75% with all mandatory floors met. Supporting drills contribute readiness feedback and optional mastery badge.",
+    "capstoneEligibility": "Before attempting VT-C09-L5-CAPSTONE, learners should pass all 5 preceding Core Voice assessments (C03-L2, C04-L2, C05-L2, C06-L2, C06-L4) at >= 75%.",
+    "bestScorePolicy": "Dashboard displays the learner's highest verified passing attempt alongside latest attempt and attempt count, preserving full history for trainer coaching."
+  },
+  "calibrationAndQaStandards": {
+    "goldTranscriptSuite": "Delivered in Phase 5 (Deliverable I): exemplary (90%+), borderline pass (75% to 82%), near miss (62% to 72%), and floor fail/cap transcripts.",
+    "targetAiToHumanAgreement": "Mean absolute difference <= 6 points overall and <= 10 points per criterion across benchmark calibration suite.",
+    "recalibrationTrigger": "Review evaluator prompt immediately if human trainers overturn > 10% of AI pass/fail verdicts in any 30 day window or if average score shifts > 8 points after a model update."
+  },
+  "outputScorePayloadSchema": {
+    "requiredFields": [
+      "sessionId",
+      "scenarioId",
+      "rubricVersion",
+      "evaluatorModel",
+      "overallScore",
+      "bandId",
+      "passed",
+      "floorFailures",
+      "triggeredCaps",
+      "informationGatesUnlocked",
+      "informationGatesMissed",
+      "talkRatioLearnerPercent",
+      "criteriaResults",
+      "feedbackSummary"
+    ],
+    "criterionResultFields": [
+      "name",
+      "weight",
+      "rawScore",
+      "weightedContribution",
+      "floorRequired",
+      "floorMet",
+      "verbatimQuote",
+      "evidenceRationale"
+    ]
+  }
+}

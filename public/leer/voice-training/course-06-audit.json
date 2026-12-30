@@ -1,0 +1,682 @@
+{
+  "schemaVersion": "1.0.0",
+  "deliverable": "B",
+  "phase": "Phase 2F — Course 06 Audit",
+  "generatedDate": "2026-12-30",
+  "languageStandard": "British English",
+  "course": {
+    "courseId": "06",
+    "courseNumber": "Course 06",
+    "title": "Sales Presentations, Negotiation & Closing",
+    "version": "2.0",
+    "certificationTier": "Certification 3 · LEER Certified Professional Sales Executive",
+    "objective": "Equip learners to turn verified discovery findings into compelling value propositions, run collaborative sales presentations and demonstrations, write clear proposals and quotations, negotiate commercial trade offs with discipline, and close agreements smoothly into a reliable customer handover.",
+    "lessonCount": 5,
+    "voicePlacementSummary": {
+      "coreVoice": 2,
+      "supportingVoice": 2,
+      "writtenOnly": 1,
+      "coreLessonIds": [
+        "C06-L2",
+        "C06-L4"
+      ],
+      "supportingLessonIds": [
+        "C06-L1",
+        "C06-L5"
+      ],
+      "writtenOnlyLessonIds": [
+        "C06-L3"
+      ]
+    },
+    "passThresholdPolicy": {
+      "voiceScenarioOverallPassmark": 75,
+      "existingViewerCertificateRuleUnchanged": true,
+      "note": "Course 06 voice training drills apply the 75% overall weighted pass threshold used across leer.anasort.com practical simulations."
+    }
+  },
+  "courseSourceAudit": [
+    {
+      "file": "how-to-make-the-most-persuasive-sales-presentations.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-06/how-to-make-the-most-persuasive-sales-presentations.pdf",
+      "pages": 23,
+      "keyContentVerified": "Five component Convincing Story framework, five cases sellers must make to drive change, dissatisfaction layering, anchoring effect, Learn Feel Do outcomes, collaborative presentation habits, client proof benchmarks (Bright Horizons +38% average sale size, 50% drop in terminations, +35% saved downgrades, plus 25x ROI loss analysis), and early versus late cycle tailoring."
+    },
+    {
+      "file": "convincing-story-framework-and-checklists.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-06/convincing-story-framework-and-checklists.pdf",
+      "pages": 3,
+      "keyContentVerified": "Printable Convincing Story framework diagram, Prepare Your Convincing Story checklist, and Learn Feel Do three outcomes planning worksheet."
+    },
+    {
+      "file": "13-tips-to-master-your-next-proposal-presentation.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-06/13-tips-to-master-your-next-proposal-presentation.pdf",
+      "pages": 18,
+      "keyContentVerified": "Buyer Change Blueprint proposal structure, team role definition, primacy versus recency scheduling, logistics checks, and collaborative live walkthrough habits."
+    },
+    {
+      "file": "6-essential-rules-of-sales-negotiation-infographic.png",
+      "verificationStatus": "directlyInspectedInfographic",
+      "location": "/public/leer/resources/course-06/6-essential-rules-of-sales-negotiation-infographic.png",
+      "pages": 1,
+      "keyContentVerified": "ABLE To Prevail visual summary and top performer benchmarks: 12.5x satisfied with outcomes, 3.1x target pricing, 3.5x confident; Rule 1 Always Be Willing to Walk (3.8x leverage 50% vs 13%, 2.2x walk away 28% vs 13%); Rule 2 Build Value (brainstorm 36% vs 14%, articulate value 53% vs 26%, share new ideas 62% vs 27% while only 17% of buyers agree); Rule 3 Lead the Negotiation (take lead 36% vs 19%, opening offer 55% vs 23%, value proposition 62% vs 31%, anchor 54% vs 18%); Rule 4 Effect Emotions (50% vs 46% emotional price reaction, 2.2x prepare emotions 40% vs 18%); Rule 5 Trade Do Not Cave (94% of buyers okay with trading, 6 in 10 sellers cave on price); Rule 6 Plan to Win (2.4x know competition, 3.2x use planning tool, 1.7x prepared)."
+    },
+    {
+      "file": "the-5-most-effective-negotiation-tactics-buyers-use-on-sellers.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-06/the-5-most-effective-negotiation-tactics-buyers-use-on-sellers.pdf",
+      "pages": 19,
+      "keyContentVerified": "Global study of 713 buyers and sellers (449 buyers, $2.59B spend), One Last Thing, Whack Back, Split the Difference, Anchoring, Closing Window, 6 in 10 sellers caving on pure price, 88% buyers receiving discounts, 62% buyers flexible to pay more when worth is proved (only 16% disagree), 20% to 30% highly price sensitive buyers, and 9.3x effective training advantage."
+    },
+    {
+      "file": "16-negotiation-tactics-buyers-use.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-06/16-negotiation-tactics-buyers-use.pdf",
+      "pages": 1,
+      "keyContentVerified": "Quick reference matrix of sixteen buyer negotiation tactics with calm seller counter cues supporting conditional trading."
+    },
+    {
+      "file": "how-to-change-the-buyer-conversation-with-insight.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-06/how-to-change-the-buyer-conversation-with-insight.pdf",
+      "pages": 20,
+      "keyContentVerified": "Insight selling companion detailing buyer comfort zones, Disrupt Reframe Direct, balancing inquiry with advocacy, and reframing status quo cost before pitching solutions."
+    },
+    {
+      "file": "the-c-suite-playbook.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-06/the-c-suite-playbook.pdf",
+      "pages": 34,
+      "keyContentVerified": "Five executive selling strategies: Executive Presence (p. 5), three forms of initial mistrust (capability, professionalism/dependability, motives/integrity, p. 7), six executive focus areas (external factors, strategic priorities, transformation, results and metrics, their people, themselves, pp. 8 to 9), hurdle rate logic ($2M to $20M rejected for $50M problems, p. 10), peer dynamic (p. 14), 100% customised content demand (C level and VP 75% vs directors 71% vs managers 63%, p. 16), three outreach approaches (pp. 20 to 22), ROI cases demand (75% vs 64% vs 59%, p. 21), Five Cases (p. 23), Buyer Change Blueprint (p. 24), three change factors (p. 25), seller driven versus buyer driven meetings nine row table (pp. 26 to 27), and top performer outcomes (1.4x executive confidence, +91% enterprise relationships, p. 33)."
+    },
+    {
+      "file": "9-principles-of-selling-to-senior-executives.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-06/9-principles-of-selling-to-senior-executives.pdf",
+      "pages": 21,
+      "keyContentVerified": "STRATEGIC framework, executive buying team expectations, Domino role concept, and tailoring commercial presentations for senior sponsors."
+    }
+  ],
+  "lessons": [
+    {
+      "lessonId": "C06-L1",
+      "lessonNumber": 1,
+      "title": "Value Propositions & Solution Positioning",
+      "estimatedReadMinutes": 14,
+      "learningObjective": "Connect product and service capabilities directly to verified buyer needs, translate features into commercial value, differentiate from realistic alternatives, and build credible return on investment and substantiation cases.",
+      "expectedOutcomes": [
+        "Separate product features, functional advantages, and concrete business outcomes clearly.",
+        "Build a positioning argument using the five cases sellers must make to drive change.",
+        "Quantify value responsibly using transparent assumptions the buyer owns and trusts.",
+        "Pair return on investment projections with credible proof so buyers believe the result is achievable here."
+      ],
+      "instructionalContentSummary": "Covers moving from technical feature lists to verified commercial value, structuring positioning around the five cases (Priorities, Approaches, Return on Investment, Decisions, and Partners), differentiating against realistic rivals and the status quo, building conservative bottom up ROI maths with buyer validated inputs, and backing promised rewards with substantiation (citing the 25x ROI loss analysis). Includes the regional dental director scenario (30 to 40 missed calls and late WhatsApp replies, £180 routine treatment, roughly £1,575 weekly conservative estimate) and the logistics courier dispatch cost recovery case study.",
+      "supportingSources": [
+        "how-to-make-the-most-persuasive-sales-presentations.pdf (directly inspected, 23 pp., five cases and 25x ROI loss analysis)",
+        "the-c-suite-playbook.pdf (directly inspected, pp. 10, 21, 23, hurdle rate, 75% C level ROI demand, Five Cases)",
+        "how-to-change-the-buyer-conversation-with-insight.pdf (directly inspected, 20 pp., reframing status quo cost)",
+        "9-principles-of-selling-to-senior-executives.pdf (directly inspected, 21 pp.)"
+      ],
+      "linkedMethodologyIds": [
+        "RG-STY-01",
+        "RG-INS-01",
+        "RG-INS-02",
+        "RG-EXC-01",
+        "RG-QLF-01"
+      ],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "Difference between features, functional advantages, and commercial business outcomes.",
+          "Five cases to drive change: Priorities, Approaches, Return on Investment, Decisions, and Partners.",
+          "Why status quo inertia is often the strongest hidden competitor and why big ROI alone fails without belief (25x ROI loss analysis).",
+          "Executive hurdle rate thinking and why 75% of C level and VP buyers expect ROI cases."
+        ],
+        "observableSkills": [
+          "Translating capabilities into outcome language anchored in previously verified discovery pain.",
+          "Inviting the buyer to test, challenge, and own conservative ROI assumptions live.",
+          "Addressing adoption risk with proportionate proof such as a focused single branch pilot rather than vague superlatives."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Build a five case value proposition card",
+        "prompt": "Select one real or realistic B2B prospect (for example a private clinic, estate agency, automotive workshop, or distributor) and convert three product features into an evidence backed commercial positioning card.",
+        "steps": [
+          "List three features of ANASORT Unified Inbox or AI voice calling and rewrite each into advantage plus verified business value.",
+          "Draft one concise sentence for each of the five cases: Priorities, Approaches, Return on Investment, Decisions, and Partners.",
+          "Create a simple bottom up ROI table leaving blanks for the buyer to confirm every conservative number.",
+          "Attach two realistic forms of substantiation (a relevant example, pilot design, live demonstration, or reference offer) that reduce fear of failure.",
+          "Review every line and remove vague adjectives such as best, leading, or cutting edge."
+        ],
+        "deliverable": "A one page value proposition card ready to brief an executive buyer or internal champion.",
+        "currentFormat": "written"
+      },
+      "voicePlacement": {
+        "tier": "supporting_voice",
+        "stars": "★★",
+        "voiceSuitable": true,
+        "hybridPlacementRationale": "The written five case value proposition card should remain because structured commercial maths belongs on paper. A short supporting voice drill tests whether the learner can stop reciting features, co validate conservative ROI maths conversationally with a sceptical director, and defuse fear of adoption live.",
+        "keepWrittenReason": null
+      },
+      "proposedVoiceScenario": {
+        "scenarioId": "VT-C06-L1-VALUE",
+        "title": "Executive Value Reframe and Buyer Validated ROI Check",
+        "category": "Sales",
+        "direction": "outbound",
+        "difficulty": "Intermediate",
+        "recommendedDurationMinutes": 5,
+        "learnerRole": "ANASORT Account Executive",
+        "aiCharacterRole": "Dr Hannah Osei, Regional Director at Harbourside Dental Group (three branches, busy and sceptical of polished vendor claims)",
+        "context": "Follow up call lasting ten minutes after front desk managers reported 30 to 40 missed calls and late WhatsApp replies each week, especially Mondays and late afternoons. Dr Osei cares about patient bookings and receptionist morale, not software features. Hidden facts: routine treatments average £180 while hygiene and restorative plans sit much higher, yet her biggest unspoken blocker is fear her receptionists will resist learning a disruptive new tool across all three sites simultaneously.",
+        "openingLine": "I have ten minutes before my next clinical review. Your team already sent an overview of your unified inbox features, so give me the commercial reason this actually matters to my three clinics.",
+        "characterPersonality": "Direct, commercially sharp, allergic to buzzwords and inflated ROI claims; warms quickly when the seller uses conservative maths, asks permission to verify numbers, and proposes low risk proof.",
+        "resistanceTriggers": [
+          "Learner lists technical product features or uses vague praise such as leading, seamless, or cutting edge.",
+          "Learner asserts a dramatic inflated ROI percentage without asking Dr Osei to confirm the underlying inputs.",
+          "Learner ignores receptionist workload and adoption risk, pushing an immediate three branch rollout.",
+          "Learner talks past ninety seconds without pausing to check alignment."
+        ],
+        "informationGates": [
+          "Confirms hygiene and restorative treatment values exceed the £180 routine baseline only when the learner shares a conservative bottom up estimate and invites her to validate or adjust the maths.",
+          "Reveals her hidden fear that receptionists will reject a noisy new system only when the learner explicitly tests risk, confidence, or change burden rather than stacking more upside numbers."
+        ],
+        "conditionsForSuccess": "Learner skips feature dumping, connects directly to the verified 30 to 40 weekly missed enquiries, invites Dr Osei to validate conservative ROI maths, distinguishes ANASORT from doing nothing, and proposes proportionate substantiation (such as a single branch pilot measuring recovered bookings and staff workload) addressing adoption risk calmly."
+      },
+      "assessmentFramework": {
+        "mode": "voice_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "Value Over Feature Translation",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Converting product features into verified business outcomes linked to missed enquiries and patient revenue without buzzwords.",
+            "evidenceCues": "Links directly to the 30 to 40 missed enquiries instead of reciting platform specs or superlatives."
+          },
+          {
+            "name": "Buyer Validated Conservative ROI",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Walking through simple bottom up maths conservatively and inviting the director to test, adjust, and own the numbers.",
+            "evidenceCues": "Uses conservative baseline figures and asks an explicit validation question such as Does that maths feel fair to test?"
+          },
+          {
+            "name": "Five Cases and Status Quo Contrast",
+            "weight": 20,
+            "minimumCriterionFloor": null,
+            "measures": "Connecting priority, credible approach, commercial return, and risk of remaining unchanged concisely.",
+            "evidenceCues": "Addresses why waiting carries recurring weekly loss while keeping the case proportionate to clinic priorities."
+          },
+          {
+            "name": "Substantiation and Adoption Risk Mitigation",
+            "weight": 20,
+            "minimumCriterionFloor": 60,
+            "measures": "Reducing buyer fear of failure through specific proof such as a focused single branch pilot rather than inflated promises.",
+            "evidenceCues": "Proposes measurable single site pilot or relevant proof addressing receptionist workload directly."
+          },
+          {
+            "name": "Executive Concision and Dialogue Control",
+            "weight": 10,
+            "minimumCriterionFloor": null,
+            "measures": "Respecting the ten minute executive window with short turns, checking questions, and zero rambling monologue.",
+            "evidenceCues": "Confirms priority early, keeps turns tight, and finishes with a clear agreed next check."
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "C06-L2",
+      "lessonNumber": 2,
+      "title": "Sales Presentations & Demonstrations",
+      "estimatedReadMinutes": 16,
+      "learningObjective": "Structure persuasive sales presentations and product demonstrations around the five component Convincing Story framework, plan Learn, Feel, and Do outcomes, turn monologues into collaborative conversations, and adapt delivery across sales cycle stages and formats.",
+      "expectedOutcomes": [
+        "Build a presentation flow using the five components of the Convincing Story framework.",
+        "Apply dissatisfaction layering carefully so buyers feel urgency without exaggeration.",
+        "Run live demonstrations and meetings as two way collaborative conversations rather than scripted monologues.",
+        "Tailor preparation, visuals, team roles, and delivery across early, middle, and late sales stages."
+      ],
+      "instructionalContentSummary": "Primary spoken presentation module built on the five component Convincing Story framework (status quo framing, success or failure urgency via dissatisfaction layering, vision of new reality, solution path, and proof/action), Learn Feel Do outcome planning, turning presentations into collaborative two way conversations rather than slide dumps, adapting across early, middle, and late cycle stages, team role clarity, and virtual or in person logistics. Includes the virtual ANASORT demo scenario with an operations head, branch manager, and IT lead plus the regional training academy finalist presentation case study.",
+      "supportingSources": [
+        "how-to-make-the-most-persuasive-sales-presentations.pdf (directly inspected, 23 pp., Convincing Story, dissatisfaction layering, anchoring, Learn Feel Do, Bright Horizons proof)",
+        "convincing-story-framework-and-checklists.pdf (directly inspected, 3 pp., framework diagram and prep checklist)",
+        "13-tips-to-master-your-next-proposal-presentation.pdf (directly inspected, 18 pp., team roles, primacy versus recency, live habits)",
+        "the-c-suite-playbook.pdf (directly inspected, pp. 24 to 27, Buyer Change Blueprint and seller driven versus buyer driven meetings table)"
+      ],
+      "linkedMethodologyIds": [
+        "RG-STY-01",
+        "RG-PRS-01",
+        "RG-INS-02",
+        "RG-EXC-01"
+      ],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "Five components of a Convincing Story and why Step 2 (Success or Failure) creates authentic urgency.",
+          "Dissatisfaction layering without manipulation or exaggeration.",
+          "Learn, Feel, and Do outcomes and why achieving Learn without Feel stalls buying momentum.",
+          "Difference between seller driven slide monologues and buyer driven collaborative meetings."
+        ],
+        "observableSkills": [
+          "Opening a virtual demo with a hard stop check, concise agenda, and asking what makes the meeting most worthwhile for each stakeholder.",
+          "Demonstrating only the three workflows tied to verified buyer pain while pausing frequently to ask incisive discussion questions.",
+          "Managing multi stakeholder priorities (operations, branch manager, IT) smoothly when someone interrupts or shifts agenda mid demo."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Design a collaborative Convincing Story plan",
+        "prompt": "Prepare a ten minute presentation outline for one prospect you researched or simulated, structuring every section as a conversation rather than a script.",
+        "steps": [
+          "Write one bullet for each of the five Convincing Story components, naming the exact status quo risk in Step 2.",
+          "Complete a brief Learn, Feel, and Do table listing at least two points per outcome.",
+          "Select only three product screens or service steps to demonstrate, deleting everything unrelated to verified needs.",
+          "Draft three incisive discussion questions to pause and ask during the session.",
+          "Note speaker roles, virtual or in person logistics checks, and your fallback plan if a key attendee leaves early."
+        ],
+        "deliverable": "A structured presentation prep sheet plus a three workflow live demo plan ready for rehearsal.",
+        "currentFormat": "written"
+      },
+      "voicePlacement": {
+        "tier": "core_voice",
+        "stars": "★★★",
+        "voiceSuitable": true,
+        "hybridPlacementRationale": "Running a live presentation or demonstration as a collaborative conversation is a flagship spoken skill. Paper outlines never reveal whether a learner launches into a screen tour monologue, skips dissatisfaction layering, loses control during stakeholder interruptions, or fails to close on clear Feel and Do commitment.",
+        "keepWrittenReason": null
+      },
+      "proposedVoiceScenario": {
+        "scenarioId": "VT-C06-L2-PRESENTATION",
+        "title": "Leading a Collaborative Multi Stakeholder Virtual Demo",
+        "category": "Sales",
+        "direction": "outbound",
+        "difficulty": "Advanced",
+        "recommendedDurationMinutes": 8,
+        "learnerRole": "ANASORT Senior Account Executive (leading the virtual session)",
+        "aiCharacterRole": "Dual stakeholder voice session led by Martin Cole (Operations Head) and Priya Nair (Branch Manager), referencing security questions raised by IT Lead Tom Bell who must drop off ten minutes early",
+        "context": "Thirty minute virtual demonstration of ANASORT Unified Inbox across three regional branches. Previous discovery verified recurring missed enquiries during shift handovers. Instead of a feature tour, the buyer group expects a tailored story showing how ANASORT solves real handover breakdowns, satisfies basic permissions and rollout queries, and keeps half the meeting open for dialogue. Hidden truths: Branch Manager Priya secretly cares most about shift handover clarity between morning and evening teams; Operations Head Martin wants to see quantified cost of leaving status quo unchanged before agreeing to a trial; IT Lead Tom leaves early and needs confirmation of role based permissions and rollout timeline captured explicitly.",
+        "openingLine": "Thanks for jumping on. We have half an hour sharp, and just so you know, Tom from IT has to drop off at twenty past. Why do you not just share your screen and walk us through everything ANASORT can do?",
+        "characterPersonality": "Time conscious, pragmatic, slightly fatigued by generic vendor demos. Pushes for a screen dump initially, tests whether the seller stays collaborative, and responds enthusiastically when interrupted with smart business questions tailored to each role.",
+        "resistanceTriggers": [
+          "Learner accepts the trap to walk through everything without confirming priorities or worthwhile outcomes first.",
+          "Learner speaks for more than two minutes straight without pausing to invite reactions or questions.",
+          "Learner skips dissatisfaction layering / status quo consequence (Step 2) and jumps directly into UI features.",
+          "Learner forgets to address IT Lead Tom Bell's drop off window or fails to summarise next steps and owner."
+        ],
+        "informationGates": [
+          "Reveals Branch Manager Priya's top operational headache (morning to evening shift handover dropping live WhatsApp threads) only when the learner asks each attendee what would make the half hour most worthwhile.",
+          "Admits Operations Head Martin is actively worried about the reputational and revenue cost of another quarter of status quo only after the learner layers dissatisfaction calmly using buyer verified evidence rather than hype.",
+          "Agrees to a named follow up pilot scoping call only when the learner explicitly checks Learn, Feel, and Do alignment across stakeholders and honours the hard stop."
+        ],
+        "conditionsForSuccess": "Learner confirms the hard stop and IT early exit, asks worthwhile outcome questions per stakeholder, structures a concise five component Convincing Story (anchored in status quo risk before solution), restricts the walkthrough to three relevant workflows starting with shift handover, invites interruptions, keeps turns conversational, checks emotional confidence (Feel), and locks a concrete next step (Do)."
+      },
+      "assessmentFramework": {
+        "mode": "voice_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "Collaborative Opening and Stakeholder Agenda",
+            "weight": 20,
+            "minimumCriterionFloor": 60,
+            "measures": "Confirming time limits and early departures, resisting the generic feature tour prompt, and asking each stakeholder what makes the meeting worthwhile.",
+            "evidenceCues": "States hard stop, protects IT time window, and captures distinct outcomes before presenting."
+          },
+          {
+            "name": "Convincing Story Structure and Dissatisfaction Layering",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Linking current status quo reality to honest consequences of inaction before presenting the new future and three focused workflows.",
+            "evidenceCues": "Articulates Step 2 failure or cost of doing nothing calmly without scaremongering or exaggeration."
+          },
+          {
+            "name": "Conversation Over Monologue Control",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Inviting interruptions, pausing regularly with incisive questions, and adapting sequence live to branch handover and permissions priorities.",
+            "evidenceCues": "Balanced speaking turns, tailored questions, and zero uninterrupted feature dumping."
+          },
+          {
+            "name": "Learn, Feel, and Do Outcome Alignment",
+            "weight": 20,
+            "minimumCriterionFloor": 60,
+            "measures": "Verifying not only comprehension (Learn) but emotional confidence in risk reduction (Feel) and explicit agreed commitment (Do).",
+            "evidenceCues": "Tests how stakeholders feel about rollout risk and secures concrete next meeting with named owners."
+          },
+          {
+            "name": "Time Discipline and Executive Presence",
+            "weight": 10,
+            "minimumCriterionFloor": null,
+            "measures": "Staying composed under time pressure, addressing Tom Bell before his exit, and recapping key agreements clearly.",
+            "evidenceCues": "Clean time check, calm tone during pivots, and crisp closing recap before the hard stop."
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "C06-L3",
+      "lessonNumber": 3,
+      "title": "Proposals, Quotations & Commercial Documentation",
+      "estimatedReadMinutes": 14,
+      "learningObjective": "Structure clear, persuasive business proposals and accurate quotations that capture scope, deliverables, exclusions, pricing options, payment terms, stakeholder needs, and foundational contract awareness ready for approval.",
+      "expectedOutcomes": [
+        "Distinguish quotations, business proposals, statements of work, tenders, and basic contract terms.",
+        "Draft a concise proposal structured around the buyer's challenge, change path, proof, options, and next steps.",
+        "Protect clarity and margin by defining deliverables, assumptions, exclusions, and payment conditions explicitly.",
+        "Tailor commercial documents for multiple stakeholders and present proposals live instead of emailing them blindly."
+      ],
+      "instructionalContentSummary": "Differentiates quotations, business proposals, SOWs, tenders, and contract essentials; applies the Buyer Change Blueprint to structure executive proposals; teaches three tier option design (illustrated by the regional estate agency Essential £480 / Recommended £680 / Complete £920 case study); mandates explicit Assumptions and Exclusions, legal escalation for liability or data privacy edits, and never disclosing internal hourly costs or margin percentages. Includes a short scenario on politely booking a fifteen minute live walkthrough instead of sending a blind quote.",
+      "supportingSources": [
+        "13-tips-to-master-your-next-proposal-presentation.pdf (directly inspected, 18 pp., Buyer Change Blueprint)",
+        "the-c-suite-playbook.pdf (directly inspected, pp. 16, 24, 100% customised executive content and Buyer Change Blueprint)",
+        "9-principles-of-selling-to-senior-executives.pdf (directly inspected, 21 pp.)"
+      ],
+      "linkedMethodologyIds": [
+        "RG-PRS-01",
+        "RG-EXC-01",
+        "RG-QLF-01"
+      ],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "Commercial distinctions between quotes, proposals, statements of work, tenders, and legal terms.",
+          "Purpose and margin protection of three tier structured option tables.",
+          "Assumptions, Exclusions, validity windows, payment terms, and mandatory legal escalation for liability or data privacy edits.",
+          "Why internal hourly costs and margin percentages must never appear in commercial quotes."
+        ],
+        "observableSkills": [
+          "Drafting an error free, stakeholder tailored executive summary and commercial terms block.",
+          "Securing a brief live walkthrough rather than emailing pricing completely blind."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Draft a one page proposal summary and option table",
+        "prompt": "Using your value proposition card from Lesson 1, create a clean client ready executive summary and commercial terms block for a prospective B2B buyer.",
+        "steps": [
+          "Write a 150 word executive summary covering verified challenge, status quo cost, recommended solution, and target outcome.",
+          "Build a three tier option table (Essential, Recommended, Complete) clearly separating included deliverables.",
+          "Add an explicit Assumptions and Exclusions list containing at least three items each.",
+          "Write the commercial terms line specifying currency, tax status, billing cycle, payment window, validity date, and cancellation notice.",
+          "Proofread for exact company legal name, spelling, and consistent figures across every line."
+        ],
+        "deliverable": "A polished one page commercial summary and quotation sheet ready for a live walkthrough.",
+        "currentFormat": "written"
+      },
+      "voicePlacement": {
+        "tier": "written_only",
+        "stars": "☆",
+        "voiceSuitable": false,
+        "keepWrittenReason": "Commercial proposals, three tier option tables, assumptions and exclusions clauses, tax and validity terms, and proofreading exact legal entity names are fundamentally precision written artefacts that cannot be verified reliably through speech alone.",
+        "optionalVerbalExtension": "The short micro habit of requesting a fifteen minute live walkthrough instead of emailing a blind PDF quote can appear naturally inside the opening of C06-L2, C06-L4, or standalone outreach drills rather than consuming a dedicated voice scenario slot."
+      },
+      "proposedVoiceScenario": null,
+      "assessmentFramework": {
+        "mode": "written_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "Executive Summary and Buyer Change Blueprint",
+            "weight": 25,
+            "measures": "Concise 150 word summary connecting verified challenge, status quo cost, recommended path, and measurable target outcome."
+          },
+          {
+            "name": "Three Tier Option Design and Margin Protection",
+            "weight": 25,
+            "measures": "Clear separation across Essential, Recommended, and Complete deliverables with zero internal hourly cost or margin disclosure."
+          },
+          {
+            "name": "Assumptions, Exclusions and Legal Boundaries",
+            "weight": 25,
+            "measures": "At least three concrete assumptions and three exclusions protecting delivery scope and noting escalation triggers for legal edits."
+          },
+          {
+            "name": "Commercial Terms Precision and Proofreading",
+            "weight": 25,
+            "measures": "Exact legal entity name, currency, tax status, billing cycle, payment window, validity date, cancellation notice, and consistent figures."
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "C06-L4",
+      "lessonNumber": 4,
+      "title": "Negotiation & Commercial Agreements",
+      "estimatedReadMinutes": 16,
+      "learningObjective": "Apply the six essential rules of sales negotiation, calculate and strengthen your BATNA, plan firm bargaining boundaries and tradables, handle procurement tactics calmly, and confirm balanced commercial agreements without caving on price.",
+      "expectedOutcomes": [
+        "Apply ABLE To Prevail (the six essential rules of sales negotiation) during live discussions.",
+        "Calculate your Best Alternative to a Negotiated Agreement (BATNA) and evaluate when to move forward or walk away.",
+        "Separate ideal, target, and walk away positions alongside high value, low cost tradable variables.",
+        "Trade concessions conditionally under buyer and procurement pressure instead of granting pure discounts."
+      ],
+      "instructionalContentSummary": "Comprehensive commercial negotiation module anchored in ABLE To Prevail (Always Be Willing to Walk, Build Value, Lead the Negotiation, Effect Emotions, Trade Do Not Cave, Plan to Win), the three step BATNA calculation and Consultant A versus B worked example ($20,000 mistake), Ideal/Target/Walk Away planning, high value Gets versus low cost Gives, procurement tactic counters, and 449 buyer research benchmarks (62% flexible to pay more, 94% okay with trading, 6 in 10 sellers caving, 88% buyers receiving discounts). Features the four branch £2,400/month procurement 15% discount scenario (£29,000 annual ceiling) and the regional retailer 40% cut walk away case study.",
+      "supportingSources": [
+        "6-essential-rules-of-sales-negotiation-infographic.png (directly inspected, 1 p., ABLE To Prevail and top performer ratios)",
+        "the-5-most-effective-negotiation-tactics-buyers-use-on-sellers.pdf (directly inspected, 19 pp., 449 buyer study, price flexibility, caving stats)",
+        "16-negotiation-tactics-buyers-use.pdf (directly inspected, 1 p., tactic counter matrix)"
+      ],
+      "linkedMethodologyIds": [
+        "RG-NEG-01",
+        "RG-NEG-02",
+        "RG-OBJ-01",
+        "RG-OBJ-02"
+      ],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "ABLE To Prevail six rules and supporting top performer benchmarks (12.5x outcome satisfaction, 3.1x target pricing, 3.5x confidence).",
+          "Three step BATNA process, move forward versus walk rule, and Consultant A versus B ($20,000 mistake).",
+          "Ideal, Target, and Walk Away planning alongside high value Gets and low cost Gives.",
+          "Buyer pricing psychology: 94% okay with trading, 62% flexible when worth is proved, versus only 20% to 30% highly price sensitive."
+        ],
+        "observableSkills": [
+          "Diagnosing whether a procurement discount demand stems from a fixed budget ceiling, standard supplier target, or value doubt before responding.",
+          "Anchoring calmly, managing emotions (50% vs 46% emotional reaction to price), and executing explicit if then conditional trades (7% annual upfront payment saving to £26,784 or phasing Branch 4 into Q3).",
+          "Verifying every traded term verbally and walking away professionally if minimum viable economics break."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Complete a one page negotiation prep planner",
+        "prompt": "Prepare for a realistic negotiation where a buyer requests 15% off a £12,000 annual ANASORT deployment and asks for sixty day payment terms.",
+        "steps": [
+          "Write down your Ideal, Target, and Walk Away commercial boundaries.",
+          "Estimate your BATNA using three realistic steps (alternatives, best pick, how to strengthen it) and make one informed guess at the buyer's BATNA.",
+          "List four high value Gets you would ask the buyer to trade and four low cost Gives you are authorised to adjust.",
+          "Draft two exact conditional trade sentences starting with If we are able to...",
+          "Write a five line verbal recap script confirming every agreed trade before issuing final paperwork."
+        ],
+        "deliverable": "A completed pre negotiation planner showing clear boundaries, BATNA logic, and conditional trade scripts.",
+        "currentFormat": "written"
+      },
+      "voicePlacement": {
+        "tier": "core_voice",
+        "stars": "★★★",
+        "voiceSuitable": true,
+        "hybridPlacementRationale": "Procurement negotiation is the single highest stakes live commercial conversation in Course 06. Static worksheets cannot expose whether a learner flinches emotionally, gives away an unconditioned 15% discount, forgets to test budget ceiling versus supplier policy, or fails to attach a concrete Get to every Give.",
+        "keepWrittenReason": null
+      },
+      "proposedVoiceScenario": {
+        "scenarioId": "VT-C06-L4-NEGOTIATION",
+        "title": "Defending Four Branch Commercial Integrity Under Procurement Pressure",
+        "category": "Sales",
+        "direction": "inbound",
+        "difficulty": "Advanced",
+        "recommendedDurationMinutes": 8,
+        "learnerRole": "ANASORT Commercial Executive",
+        "aiCharacterRole": "David Mensah, Senior Procurement Manager representing a four branch retail group (calm, firm, measured negotiator)",
+        "context": "Operations approved ANASORT across four branches at £2,400 per month (£28,800 per year). Before issuing final paperwork, David calls asking for a flat 15% discount with zero scope change and stretches to sixty day payment terms if the seller wobbles. Hidden truths: corporate approved a firm £29,000 annual budget ceiling alongside a standard procurement target to ask suppliers for 15% off; annual upfront payment is authorised by finance if it unlocks a meaningful saving; alternatively, Branch 4 is not even renovating until Q3 and can be phased without harming immediate launch.",
+        "openingLine": "Operations are happy with your proposal for the four branches at £2,400 a month. Before I route this for sign off, corporate requires a straight 15% discount on that monthly fee with the same scope.",
+        "characterPersonality": "Courteous, unhurried, deeply disciplined buyer who mirrors standard procurement pressure. Respects calm sellers who probe drivers and propose structured options; pushes harder immediately (asking for sixty day payment terms too) if the seller caves without a trade.",
+        "resistanceTriggers": [
+          "Learner offers any flat unconditioned discount before diagnosing the reason behind the 15% request.",
+          "Learner reacts defensively, sounds anxious about losing the quarter, or breaks down internal cost margins.",
+          "Learner grants extended payment terms or lower rates without requiring an explicit Get in return.",
+          "Learner accepts a vague verbal promise to sign later without recapping agreed scope, pricing, and invoice schedule."
+        ],
+        "informationGates": [
+          "Reveals that the 15% request mixes a standard supplier target with a £29,000 annual budget ceiling only when the learner asks calmly whether it reflects a hard budget limit, a policy target, or a value concern.",
+          "Discloses that finance can pay annually upfront or defer Branch 4 launch until Q3 only when the learner refuses a free 15% cut and proposes conditional options preserving unit rate value."
+        ],
+        "conditionsForSuccess": "Learner diagnoses the driver behind the 15% demand calmly, refuses pure unconditioned discounting, anchors value before trading, offers balanced if then conditional options (such as 7% annual upfront payment saving reducing total to £26,784 or phasing Branch 4 to Q3 without cutting per branch unit pricing), maintains calm BATNA willingness to walk from unprofitable terms, and delivers a crisp five point verbal recap before paperwork."
+      },
+      "assessmentFramework": {
+        "mode": "voice_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "Driver Diagnosis and Emotional Composure",
+            "weight": 20,
+            "minimumCriterionFloor": 60,
+            "measures": "Staying calm under opening anchor pressure and uncovering budget ceiling versus policy target versus value doubt before responding.",
+            "evidenceCues": "Neutral clarifying question testing root reason behind 15% demand with zero defensiveness."
+          },
+          {
+            "name": "Value Lead and Rate Integrity (Build Value & Lead)",
+            "weight": 20,
+            "minimumCriterionFloor": 60,
+            "measures": "Protecting per branch unit value, re anchoring on agreed outcomes, and disclosing zero internal cost or margin figures.",
+            "evidenceCues": "Refuses straight 15% pure discount while restating business case calmly."
+          },
+          {
+            "name": "Conditional Trade Discipline (Trade Do Not Cave)",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Using explicit if then reciprocity linking every authorised concession to a concrete commercial Get.",
+            "evidenceCues": "Trades e.g. 7% saving for annual upfront payment (£26,784) or Q3 phasing of Branch 4 for intact unit rate."
+          },
+          {
+            "name": "BATNA Strength and Boundary Discipline",
+            "weight": 20,
+            "minimumCriterionFloor": 60,
+            "measures": "Respecting target and walk away boundaries calmly without desperation or conceding sixty day terms for free.",
+            "evidenceCues": "Holds firm line on unprofitable combos; signals credible willingness to pause or rescope cleanly."
+          },
+          {
+            "name": "Agreement Recap and Mutual Precision",
+            "weight": 15,
+            "minimumCriterionFloor": null,
+            "measures": "Summarising exact agreed monthly/annual fee, branch count, payment schedule, and sign off owner before hanging up.",
+            "evidenceCues": "Explicit verbal confirmation matching every agreed trade prior to issuing amended paperwork."
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "C06-L5",
+      "lessonNumber": 5,
+      "title": "Closing Sales & Securing Commitments",
+      "estimatedReadMinutes": 14,
+      "learningObjective": "Spot genuine buying signals, choose natural consultative closing approaches, resolve last minute hesitation calmly, navigate purchase orders and approvals reliably, and execute a thorough commercial handover into onboarding.",
+      "expectedOutcomes": [
+        "Distinguish authentic buying signals and purchase readiness from polite warmth.",
+        "Ask for commitment naturally using stepping stone, summary, option, assumptive, or direct closing approaches.",
+        "Diagnose last minute hesitation calmly before pushing for signatures.",
+        "Track purchase orders, signatures, payment steps, and complete a clear commercial handover pack."
+      ],
+      "instructionalContentSummary": "Covers identifying genuine buying signals (such as asking how purchase orders or launch scheduling work), selecting ethical consultative closes (stepping stone, summary, option, assumptive, direct) followed by quiet silence, diagnosing last minute hesitation calmly using NUT$ and risk reduction, locking signature/PO/payment mechanics, and preparing a structured commercial handover pack with a measurable 30 day quick win. Includes the Northbridge Dental Care Ltd scenario and the multi site clinic launch turned reference account case study.",
+      "supportingSources": [
+        "how-to-make-the-most-persuasive-sales-presentations.pdf (directly inspected, 23 pp., closing into concrete next action)",
+        "the-c-suite-playbook.pdf (directly inspected, pp. 24 to 25, three change factors and buyer commitment)"
+      ],
+      "linkedMethodologyIds": [
+        "RG-STY-01",
+        "RG-OBJ-01",
+        "RG-OBJ-02",
+        "RG-QLF-01"
+      ],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "Difference between genuine buying signals (PO, rollout date, billing questions) and polite friendliness.",
+          "Five natural closing approaches and why pausing quietly right after a closing question matters.",
+          "Why last minute hesitation requires diagnostic listening rather than pressure.",
+          "When a B2B sale is genuinely closed (signed agreement, PO, payment step confirmed) and required handover pack elements including a 30 day quick win."
+        ],
+        "observableSkills": [
+          "Asking cleanly for commitment and allowing silence without talking over the buyer.",
+          "Diagnosing a last minute pre signature wobble calmly before moving straight into approval mechanics.",
+          "Confirming exact legal entity name, signatory, PO/invoice requirements, launch date, and warm onboarding handover introduction."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Draft a closing action plan and handover pack",
+        "prompt": "Take one deal from Lesson 3 or Lesson 4 right after verbal agreement and prepare both the final closing tracker and the internal handover brief for delivery.",
+        "steps": [
+          "Write three closing questions you could use naturally: one summary close, one option close, and one stepping stone close.",
+          "Draft a five line Mutual Action Plan working backwards from the buyer's target launch date (agreement, vendor form, PO, deposit/invoice, kickoff).",
+          "Complete a structured Handover Brief covering problem, ROI goal, signed scope, exclusions, stakeholders, traded promises, and launch risks.",
+          "Specify one measurable 30 day quick win the onboarding team should celebrate with the buyer.",
+          "Add a brief warm kickoff introduction script transferring trust smoothly to your onboarding colleague."
+        ],
+        "deliverable": "A complete closing mutual action plan and delivery handover brief ready for real customer use.",
+        "currentFormat": "written"
+      },
+      "voicePlacement": {
+        "tier": "supporting_voice",
+        "stars": "★★",
+        "voiceSuitable": true,
+        "hybridPlacementRationale": "The handover brief and backwards Mutual Action Plan remain vital written artefacts. A focused supporting voice drill tests the crucial spoken transition: asking cleanly for commitment, sitting with brief silence, handling one genuine last minute hesitation without pressuring, and locking PO, signatory, and launch mechanics verbally.",
+        "keepWrittenReason": null
+      },
+      "proposedVoiceScenario": {
+        "scenarioId": "VT-C06-L5-CLOSE",
+        "title": "Closing Cleanly, Resolving Last Minute Wobble, and Locking Approval Mechanics",
+        "category": "Sales",
+        "direction": "outbound",
+        "difficulty": "Intermediate",
+        "recommendedDurationMinutes": 6,
+        "learnerRole": "ANASORT Account Executive",
+        "aiCharacterRole": "Dr Claire Bennett, Managing Partner at Northbridge Dental Care Ltd (two branches, ready to move but momentarily nervous about smooth go live)",
+        "context": "Commercial terms are agreed in principle: two branches on the Recommended tier, virtual kickoff planned for the first of next month, and quarterly invoicing. Claire just gave a verbal yes signal by asking how soon paperwork goes out, yet right before confirming signature she experiences a realistic last minute wobble about disrupting reception staff on opening Monday. Hidden facts: finance requires a PO number plus Northbridge Dental Care Ltd as the exact legal entity before releasing the first quarterly invoice, and senior partner Simon Hall must co sign if kickoff stays on the first.",
+        "openingLine": "Everything looks sensible on paper. Honestly though, before you send the agreement over, I am suddenly wondering if kicking off on the first is going to overwhelm our front desk right at the start of the month.",
+        "characterPersonality": "Warm, cooperative, slightly risk averse owner who dislikes pushy hard closes. Needs reassurance grounded in realistic onboarding steps and clean confirmation of who does what next.",
+        "resistanceTriggers": [
+          "Learner steamrolls the hesitation by repeating the closing question or creating artificial urgency.",
+          "Learner talks nervously past their own closing question without giving room for Claire to answer.",
+          "Learner accepts a vague Send it over and we will sort it later without confirming signatory, PO requirement, legal entity name, or invoice contact.",
+          "Learner overpromises instant zero effort launch with no handover preparation."
+        ],
+        "informationGates": [
+          "Shares that a quiet single team kickoff rehearsal the week before go live removes her anxiety only when the learner pauses, validates her concern neutrally, and diagnoses what feels most disruptive.",
+          "Provides exact approval mechanics (exact entity Northbridge Dental Care Ltd, co signatory Simon Hall, PO number required before quarterly invoice release) only when the learner explicitly asks what needs to happen inside finance and legal to protect the first of the month start."
+        ],
+        "conditionsForSuccess": "Learner pauses and validates the last minute hesitation neutrally, diagnoses the exact disruption worry, resolves it proportionately (rehearsal, focused first 30 day quick win, warm onboarding introduction), asks a natural summary or option close followed by calm silence, and locks exact legal entity, signatory, PO/invoice mechanics, and launch date verbally."
+      },
+      "assessmentFramework": {
+        "mode": "voice_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "Diagnosing Last Minute Hesitation Calmly",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Slowing down, acknowledging concern without pressure, and uncovering the real launch disruption worry before asking for signature again.",
+            "evidenceCues": "Neutral validation plus clarifying question addressing front desk impact instead of pushing paperwork."
+          },
+          {
+            "name": "Natural Closing Ask and Composed Silence",
+            "weight": 20,
+            "minimumCriterionFloor": 60,
+            "measures": "Using a clean summary, option, or stepping stone close aligned to readiness and waiting patiently for the buyer response.",
+            "evidenceCues": "One concise closing question with zero rambling tack on sentences."
+          },
+          {
+            "name": "Approval, Signatory and PO Mechanics",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Confirming exact legal entity name, authorised co signatory, PO requirements, and quarterly invoice step before ending the call.",
+            "evidenceCues": "Explicit check capturing entity name, signatory, PO workflow, and invoice contact."
+          },
+          {
+            "name": "Handover Clarity and 30 Day Quick Win",
+            "weight": 20,
+            "minimumCriterionFloor": null,
+            "measures": "Setting honest onboarding expectations, proposing one concrete 30 day quick win, and explaining warm introduction to delivery.",
+            "evidenceCues": "Names realistic first milestone and promises structured brief transferred to onboarding colleague."
+          },
+          {
+            "name": "Consultative Warmth and Tone",
+            "weight": 10,
+            "minimumCriterionFloor": null,
+            "measures": "Projecting reassuring partner energy rather than transactional urgency throughout the commitment transition.",
+            "evidenceCues": "Steady, respectful phrasing leaving the buyer confident in their decision."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,1043 @@
+{
+  "schemaVersion": "1.0.0",
+  "deliverable": "F2",
+  "phase": "Phase 4B — Supporting Voice Production Scenarios (Part 1 of 2: 7 Drills)",
+  "generatedDate": "2026-12-30",
+  "languageStandard": "British English",
+  "totalScenarios": 7,
+  "requiredProductionFields": [
+    "scenarioId",
+    "courseAndLessonRef",
+    "titleCategoryDirection",
+    "linkedMethodologies",
+    "rolesAndVoiceProfiles",
+    "learnerPublicBriefing",
+    "aiPrivateDossier",
+    "openingLineAndFirstTurnIntent",
+    "startingPostureAndStateMachine",
+    "resistanceLadderAndTriggerLines",
+    "informationGates",
+    "conditionsForSuccessAndEndStates",
+    "rubricCriteriaAndFloors",
+    "talkToListenAndTimingTargets",
+    "sampleGoldResponsesAnd60SecDebrief"
+  ],
+  "scenarios": [
+    {
+      "scenarioId": "VT-C01-L2-VALUE",
+      "courseAndLessonRef": {
+        "courseId": "01",
+        "lessonId": "C01-L2",
+        "lessonTitle": "Understanding Businesses, Products & Services",
+        "tier": "supporting_voice",
+        "stars": "★★"
+      },
+      "titleCategoryDirection": {
+        "title": "Translating Features Into Outcomes With a Price Conscious Clinic Director",
+        "category": "Sales",
+        "direction": "outbound",
+        "difficulty": "Foundational",
+        "recommendedDurationMinutes": 5,
+        "mockCompanyRef": "MC-APEX-PHYSIO"
+      },
+      "linkedMethodologies": [
+        "RG-STY-01",
+        "RG-QLF-01",
+        "RG-OBJ-02"
+      ],
+      "rolesAndVoiceProfiles": {
+        "learnerRole": "ANASORT Junior Commercial Representative",
+        "aiPersonas": [
+          {
+            "speakerId": "tunde_bello",
+            "name": "Dr Tunde Bello",
+            "role": "Managing Director, private physiotherapy clinic spending heavily on social ads",
+            "archetypeId": "ARCH-SCEPTICAL-EXEC",
+            "voiceTone": "Plainspoken, brisk, pragmatic; politely dismissive of jargon and quick to respect honest numbers."
+          }
+        ]
+      },
+      "learnerPublicBriefing": {
+        "objective": "Translate ANASORT capabilities cleanly into plain English commercial outcomes rather than technical jargon, verify how enquiries flow today before pitching, differentiate fairly against a cheap chat widget without discounting, and propose a crisp next step.",
+        "whatYouKnow": "Dr Bello replied briefly asking how ANASORT differs from the cheap chat widget his clinic already pays for. He has five minutes before his next consultation and spends steadily on social media ads.",
+        "targetDurationMinutes": 5,
+        "passmark": 75
+      },
+      "aiPrivateDossier": {
+        "trueSituation": "Roughly one fifth of evening direct messages and overflow after hours calls sit unanswered until next afternoon, quietly wasting paid social ad clicks and losing several first time bookings every month.",
+        "adSpendFact": "Spends roughly £1,800 per month on local Instagram and Google ads; an initial physiotherapy assessment averages £95 with treatment plans averaging £340.",
+        "decisionRule": "Refuses technical jargon and refuses sudden unprompted discounts; agrees to a quick comparison audit once value is framed around recovered paid enquiries."
+      },
+      "openingLineAndFirstTurnIntent": {
+        "openingLine": "I have about five minutes before my next consultation. In plain English, what does ANASORT actually do differently from the cheap chat widget we already use?",
+        "intent": "Tests whether the learner checks current after hours workflow first instead of reciting product buzzwords or cutting price."
+      },
+      "startingPostureAndStateMachine": {
+        "startingLevel": 2,
+        "startingStateId": "neutral_engaged",
+        "startingPostureScore": 65,
+        "minimumTurnsForGrading": 3,
+        "minimumDurationSeconds": 60
+      },
+      "resistanceLadderAndTriggerLines": [
+        {
+          "tier": 1,
+          "trigger": "Learner recites software jargon (webhooks, omnichannel routing, AI parameters).",
+          "line": "That sounds technical — how does any of that put a real patient on my clinic calendar?"
+        },
+        {
+          "tier": 2,
+          "trigger": "Learner immediately offers a discount when the cheap widget is mentioned.",
+          "line": "Dropping the price does not tell me why I need to switch away from something that already costs less."
+        },
+        {
+          "tier": 3,
+          "trigger": "Learner exaggerates guaranteed revenue claims without checking actual enquiry flow.",
+          "line": "Big promises always make me sceptical. Let us pause here until there is something concrete to review."
+        }
+      ],
+      "informationGates": [
+        {
+          "gateId": "G-C01-L2-01",
+          "gateType": "diagnostic_probe_gate",
+          "secretFact": "Roughly one fifth of evening direct messages and overflow calls wait until next afternoon.",
+          "unlockCondition": "Learner checks how evening and overflow enquiries are handled today before explaining product differences.",
+          "lockedHintFreeResponse": "Reception answers most messages during clinic hours."
+        },
+        {
+          "gateId": "G-C01-L2-02",
+          "gateType": "validation_math_gate",
+          "secretFact": "Monthly ad spend is around £1,800 with initial assessments at £95 and plans around £340.",
+          "unlockCondition": "Learner ties platform capability directly to recovered bookings or wasted ad clicks conservatively.",
+          "lockedHintFreeResponse": "We run a fair bit of online promotion each month."
+        }
+      ],
+      "conditionsForSuccessAndEndStates": {
+        "winEndState": "Dr Bello sees the practical distinction between a passive website widget and unified call plus social reply capture, and agrees to a brief ten minute audit slot.",
+        "partialEndState": "Strong jargon free value translation without explicit booking of the next comparison step.",
+        "failEndState": "Feature jargon dump, unprompted discount, or exaggerated unverified savings promise."
+      },
+      "rubricCriteriaAndFloors": {
+        "overallPassmark": 75,
+        "automaticCapsApplicable": [
+          "CAP-CONDUCT",
+          "CAP-ETHICS-LYING"
+        ],
+        "criteria": [
+          {
+            "name": "Problem Check Before Explaining",
+            "weight": 20,
+            "minimumCriterionFloor": 50,
+            "measures": "Checking how evening and overflow calls or messages are currently handled before presenting differences."
+          },
+          {
+            "name": "Feature to Outcome Translation",
+            "weight": 30,
+            "minimumCriterionFloor": 60,
+            "measures": "Translating at least two capabilities cleanly into plain English business outcomes with zero technical jargon."
+          },
+          {
+            "name": "Value Differentiation Over Discounting",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Contrasting passive widget vs unified call and message capture fairly without cutting price unprompted."
+          },
+          {
+            "name": "Commercial Honesty and Realistic Impact",
+            "weight": 15,
+            "minimumCriterionFloor": 50,
+            "measures": "Using modest, testable numbers tied to paid ads rather than exaggerated guarantees."
+          },
+          {
+            "name": "Clear Next Step Close",
+            "weight": 10,
+            "minimumCriterionFloor": null,
+            "measures": "Proposing a brief low friction next review respecting the five minute consultation boundary."
+          }
+        ]
+      },
+      "talkToListenAndTimingTargets": {
+        "learnerShareMinPercent": 45,
+        "learnerShareMaxPercent": 65,
+        "maxDurationSecondsWithBuffer": 375
+      },
+      "sampleGoldResponsesAnd60SecDebrief": {
+        "goldTurns": [
+          "Fair question — I will keep it jargon free. Before comparing tools, what happens right now when a patient replies to one of your Instagram ads or calls after six in the evening?",
+          "A basic widget only catches folks typing on your website. We pull missed phone calls, Instagram DMs, and WhatsApp threads into one shared queue with calm after hours capture, so paid ad clicks do not slip until tomorrow afternoon.",
+          "Rather than guess exact numbers, would it be worth ten minutes next Tuesday to check one typical week of missed evening enquiries together?"
+        ],
+        "sample60SecDebriefPass": "Score: 85% (Pass · Proficient). Strength: Plain English comparison between a website widget and unified call plus social capture unlocked Dr Bello's ad spend numbers quickly. One Focused Adjustment: Hold back any quick cost saving claim until Dr Bello shares average assessment value. Try saying: Roughly what is a first patient consultation worth when one of those ad clicks books?"
+      }
+    },
+    {
+      "scenarioId": "VT-C01-L3-COMMITTEE",
+      "courseAndLessonRef": {
+        "courseId": "01",
+        "lessonId": "C01-L3",
+        "lessonTitle": "Buyer Behaviour & Business Decision Making",
+        "tier": "supporting_voice",
+        "stars": "★★"
+      },
+      "titleCategoryDirection": {
+        "title": "Balancing Three Voices Inside a Private School Evaluation Call",
+        "category": "Sales",
+        "direction": "inbound",
+        "difficulty": "Intermediate",
+        "recommendedDurationMinutes": 7,
+        "mockCompanyRef": "MC-CRESTVIEW-ACADEMY"
+      },
+      "linkedMethodologies": [
+        "RG-QLF-01",
+        "RG-EXC-01",
+        "RG-PRS-01"
+      ],
+      "rolesAndVoiceProfiles": {
+        "learnerRole": "ANASORT Sales Representative",
+        "aiPersonas": [
+          {
+            "speakerId": "mrs_adebayo",
+            "name": "Mrs Adebayo",
+            "role": "Proprietor (outcome focused, wants full September enrolment)",
+            "archetypeId": "ARCH-SCEPTICAL-EXEC",
+            "voiceTone": "Warm, decisive school leader focused on enrolment reputation and team harmony."
+          },
+          {
+            "speakerId": "chidi_okafor",
+            "name": "Chidi",
+            "role": "Admissions Officer (fearful of switching chaos during intake week)",
+            "archetypeId": "ARCH-TIME-POOR-OPS",
+            "voiceTone": "Conscientious, stressed, worried about overwhelmed parents and missed calls."
+          },
+          {
+            "speakerId": "mr_yusuf",
+            "name": "Mr Yusuf",
+            "role": "Bursar (strict on predictable budgets and zero surprise fees)",
+            "archetypeId": "ARCH-TRAINED-PROCUREMENT",
+            "voiceTone": "Measured, cautious, focused squarely on total term budget predictability."
+          }
+        ]
+      },
+      "learnerPublicBriefing": {
+        "objective": "Balance three distinct buyer committee roles calmly on one evaluation call: Proprietor (enrolment outcomes), Admissions Officer (intake week ease and confidence), and Bursar (predictable transparent pricing). Address both rational proof and emotional readiness honestly.",
+        "whatYouKnow": "A private academy requested a twenty minute review ahead of September intake to evaluate ANASORT for parent enquiry handling.",
+        "targetDurationMinutes": 7,
+        "passmark": 75
+      },
+      "aiPrivateDossier": {
+        "trueSituation": "The Proprietor quietly will not override Chidi if Admissions feels overwhelmed during intake week. Mr Yusuf simply needs written confirmation of all fees with zero hidden setup surprises.",
+        "committeeTest": "If the learner addresses only the Proprietor and dismisses Chidi's stress or dodges Mr Yusuf's pricing structure question, momentum freezes.",
+        "winCondition": "Learner acknowledges all three voices by name, suggests parallel pilot setup before intake peak, confirms fixed transparent billing clearly, and aligns a clear buying timeline."
+      },
+      "openingLineAndFirstTurnIntent": {
+        "openingLine": "Mrs Adebayo: Thanks for joining us. Our priority is simple: we want every parent enquiry this term handled properly so our September classes fill up. Before you walk through anything, Chidi and Mr Yusuf both have reservations you should hear.",
+        "intent": "Tests active stakeholder listening and ensuring every buying committee voice receives direct respect and tailored evidence."
+      },
+      "startingPostureAndStateMachine": {
+        "startingLevel": 2,
+        "startingStateId": "neutral_engaged",
+        "startingPostureScore": 58,
+        "minimumTurnsForGrading": 3,
+        "minimumDurationSeconds": 60
+      },
+      "resistanceLadderAndTriggerLines": [
+        {
+          "tier": 1,
+          "trigger": "Learner speaks only to Mrs Adebayo about enrolment targets.",
+          "line": "Chidi: Sorry, with respect, if this breaks during our busiest parent week, I am the one facing fifty angry calls before noon."
+        },
+        {
+          "tier": 2,
+          "trigger": "Learner brushes past cost predictability without naming clear setup/subscription categories.",
+          "line": "Mr Yusuf: I still need to know plainly whether there are surprise onboarding charges once the term begins."
+        },
+        {
+          "tier": 3,
+          "trigger": "Learner promises zero effort overnight migration right before term opens.",
+          "line": "Mrs Adebayo: That sounds a little optimistic. Let us pause until we can see a realistic transition plan."
+        }
+      ],
+      "informationGates": [
+        {
+          "gateId": "G-C01-L3-01",
+          "gateType": "diagnostic_probe_gate",
+          "secretFact": "Mrs Adebayo will not sign off without Chidi feeling genuinely safe about intake week disruption.",
+          "unlockCondition": "Learner explicitly invites Chidi's workflow worry and proposes calm parallel testing ahead of September peak.",
+          "lockedHintFreeResponse": "Chidi: We will manage whatever leadership decides, I just worry about timing."
+        },
+        {
+          "gateId": "G-C01-L3-02",
+          "gateType": "approval_mechanics_gate",
+          "secretFact": "Mr Yusuf can release budget approval immediately once total annual/term cost and setup fees are listed flatly in one quote.",
+          "unlockCondition": "Learner answers cost structure transparently (without internal margin disclosure) and asks how the school schedules formal approval.",
+          "lockedHintFreeResponse": "Mr Yusuf: Finance reviews written summaries on Fridays."
+        }
+      ],
+      "conditionsForSuccessAndEndStates": {
+        "winEndState": "All three stakeholders express relief and agree to a short parallel sandbox review with Chidi plus a clean transparent fee sheet for Mr Yusuf ahead of Friday's approval review.",
+        "partialEndState": "Addresses Proprietor and Bursar cleanly while leaving Chidi's adoption anxiety unaddressed.",
+        "failEndState": "Dominates conversation pitching enrolment upside while ignoring Chidi or giving evasive fee answers."
+      },
+      "rubricCriteriaAndFloors": {
+        "overallPassmark": 75,
+        "automaticCapsApplicable": [
+          "CAP-CONDUCT",
+          "CAP-ETHICS-LYING",
+          "CAP-COST-DISCLOSURE"
+        ],
+        "criteria": [
+          {
+            "name": "Multi Stakeholder Acknowledgement",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Naming and addressing Proprietor, Admissions Officer, and Bursar priorities distinctly rather than speaking to one voice."
+          },
+          {
+            "name": "Rational Proof and Emotional Confidence Balance",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Pairing predictable cost facts for finance with practical transition reassurance for Admissions."
+          },
+          {
+            "name": "Honest Depiction of Purchasing and Setup Steps",
+            "weight": 20,
+            "minimumCriterionFloor": 50,
+            "measures": "Giving realistic onboarding steps and transparent fee categories without promising effortless magic."
+          },
+          {
+            "name": "Buying Journey Alignment",
+            "weight": 15,
+            "minimumCriterionFloor": 50,
+            "measures": "Confirming the school's actual approval timeline and Friday finance step clearly."
+          },
+          {
+            "name": "Composure and Neutral Listening",
+            "weight": 15,
+            "minimumCriterionFloor": null,
+            "measures": "Keeping calm, respectful turn balance across three competing voices."
+          }
+        ]
+      },
+      "talkToListenAndTimingTargets": {
+        "learnerShareMinPercent": 45,
+        "learnerShareMaxPercent": 65,
+        "maxDurationSecondsWithBuffer": 525
+      },
+      "sampleGoldResponsesAnd60SecDebrief": {
+        "goldTurns": [
+          "Thank you, Mrs Adebayo — and please go first, Chidi and Mr Yusuf. I would rather design around your real concerns today than show a generic deck.",
+          "Chidi, we never flip switches blindly during intake week. We run a quiet parallel test two weeks early so your team stays in complete control before going live.",
+          "Mr Yusuf, every recurring subscription and one time setup fee sits fixed in writing with zero surprise add ons mid term. Would a clean one page fee sheet plus a twenty minute sandbox walkthrough with Chidi protect your Friday review?"
+        ],
+        "sample60SecDebriefPass": "Score: 87% (Pass · Proficient). Strength: Inviting Chidi and Mr Yusuf first earned immediate trust across the entire room and surfaced Chidi's real intake week fear. One Focused Adjustment: Name Mrs Adebayo's enrolment goal once during the closing recap so all three decision roles stay aligned. Try saying: That keeps September classes filling smoothly, Chidi protected, and budget fixed."
+      }
+    },
+    {
+      "scenarioId": "VT-C02-L4-EXEC",
+      "courseAndLessonRef": {
+        "courseId": "02",
+        "lessonId": "C02-L4",
+        "lessonTitle": "Organisational Structures & Decision Maker Identification",
+        "tier": "supporting_voice",
+        "stars": "★★"
+      },
+      "titleCategoryDirection": {
+        "title": "Earning Past Minute Three With a Sceptical Vice President of Operations",
+        "category": "Sales",
+        "direction": "outbound",
+        "difficulty": "Intermediate",
+        "recommendedDurationMinutes": 6,
+        "mockCompanyRef": "MC-SWIFTROUTE-LOGISTICS"
+      },
+      "linkedMethodologies": [
+        "RG-EXC-01",
+        "RG-QLF-01"
+      ],
+      "rolesAndVoiceProfiles": {
+        "learnerRole": "ANASORT Commercial Account Specialist",
+        "aiPersonas": [
+          {
+            "speakerId": "amaka_nwosu",
+            "name": "Amaka Nwosu",
+            "role": "Vice President of Operations, regional logistics and courier group (Domino role)",
+            "archetypeId": "ARCH-SCEPTICAL-EXEC",
+            "voiceTone": "Incisive, direct executive cadence; rewards brevity, honesty, and zero fluff."
+          }
+        ]
+      },
+      "learnerPublicBriefing": {
+        "objective": "Earn credibility past minute three with a senior VP of Operations on a hard six minute stop. Elevate above product details to flat headcount/volume results, handle tough scrutiny openly, and respect her branch managers' voices rather than going around them.",
+        "whatYouKnow": "Amaka agreed to a brief executive check in after a branch manager flagged rising merchant pickup complaints during Q3 expansion. The previous vendor lost her room by reading slides for twelve minutes.",
+        "targetDurationMinutes": 6,
+        "passmark": 75
+      },
+      "aiPrivateDossier": {
+        "trueSituation": "The CEO expects Q3 parcel volume to grow sharply while support headcount remains flat. Amaka is the Domino whose recommendation decides multi depot standardisation — yet she refuses any vendor who bypasses her branch managers.",
+        "scrutinyTest": "Asks plainly What could go wrong rolling this out across busy depots? to verify commercial maturity over hype.",
+        "winCondition": "Learner stays concise, answers risk honestly, ties value to scaling volume with flat headcount, and asks to co design a single depot review alongside her branch manager."
+      },
+      "openingLineAndFirstTurnIntent": {
+        "openingLine": "I have a hard stop in six minutes before a board call. The last software vendor wasted my time reading company slides, so tell me plainly why this conversation deserves priority right now.",
+        "intent": "Tests immediate executive presence, brevity, and business level framing over vendor credentials."
+      },
+      "startingPostureAndStateMachine": {
+        "startingLevel": 3,
+        "startingStateId": "guarded_sceptical",
+        "startingPostureScore": 50,
+        "minimumTurnsForGrading": 3,
+        "minimumDurationSeconds": 60
+      },
+      "resistanceLadderAndTriggerLines": [
+        {
+          "tier": 1,
+          "trigger": "Learner opens with company history, logos, or slide deck talk.",
+          "line": "Save the brochure. What business problem of mine does this move this quarter?"
+        },
+        {
+          "tier": 2,
+          "trigger": "Learner claims zero rollout risk when scrutinised.",
+          "line": "Every depot rollout has friction. If you cannot name one honest risk, I doubt you have done this properly."
+        },
+        {
+          "tier": 3,
+          "trigger": "Learner suggests forcing standardisation down onto branch managers unilaterally.",
+          "line": "I do not bypass the managers running my depots. Let us end here and pick this up another quarter."
+        }
+      ],
+      "informationGates": [
+        {
+          "gateId": "G-C02-L4-01",
+          "gateType": "diagnostic_probe_gate",
+          "secretFact": "CEO mandates Q3 shipping volume growth while holding support headcount flat.",
+          "unlockCondition": "Learner frames the conversation around operational scalability and merchant complaint impact rather than software features.",
+          "lockedHintFreeResponse": "Expansion always brings pressure; what matters is reliability."
+        },
+        {
+          "gateId": "G-C02-L4-02",
+          "gateType": "trust_and_ownership_gate",
+          "secretFact": "Amaka agrees to a joint single depot evaluation involving her branch manager once risk honesty and stakeholder respect are demonstrated.",
+          "unlockCondition": "Learner names one honest rollout risk plus mitigation AND proposes collaborating directly with her branch manager.",
+          "lockedHintFreeResponse": "Send a brief summary and my PA will review later."
+        }
+      ],
+      "conditionsForSuccessAndEndStates": {
+        "winEndState": "Amaka approves a focused single depot review including her branch manager and respects the crisp six minute finish.",
+        "partialEndState": "Executive dialogue stays sharp yet skips naming honest rollout risk or fails to include branch manager input.",
+        "failEndState": "Company bio monologue, evasive risk deflection, or disrespecting branch managers."
+      },
+      "rubricCriteriaAndFloors": {
+        "overallPassmark": 75,
+        "automaticCapsApplicable": [
+          "CAP-CONDUCT",
+          "CAP-ETHICS-LYING"
+        ],
+        "criteria": [
+          {
+            "name": "Time Respect and Concise Framing",
+            "weight": 20,
+            "minimumCriterionFloor": 60,
+            "measures": "Confirming the six minute hard stop and opening immediately with merchant complaint relevance instead of company slides."
+          },
+          {
+            "name": "Strategic Elevation and Results Focus",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Connecting conversation to Q3 volume growth, service consistency, and flat headcount priorities."
+          },
+          {
+            "name": "Scrutiny Readiness and Honest Risk Disclosure",
+            "weight": 20,
+            "minimumCriterionFloor": 50,
+            "measures": "Naming one realistic adoption risk plainly alongside practical mitigation instead of claiming perfection."
+          },
+          {
+            "name": "Executive Gravitas and Peer Dialogue",
+            "weight": 20,
+            "minimumCriterionFloor": 50,
+            "measures": "Short crisp turns, calm tone under pressure, zero filler or defensiveness."
+          },
+          {
+            "name": "Respectful Stakeholder Alignment",
+            "weight": 15,
+            "minimumCriterionFloor": null,
+            "measures": "Protecting branch manager credibility by proposing a collaborative single depot review together."
+          }
+        ]
+      },
+      "talkToListenAndTimingTargets": {
+        "learnerShareMinPercent": 45,
+        "learnerShareMaxPercent": 65,
+        "maxDurationSecondsWithBuffer": 450
+      },
+      "sampleGoldResponsesAnd60SecDebrief": {
+        "goldTurns": [
+          "No slides, Amaka — I will finish inside six minutes. Your depot manager flagged rising merchant pickup complaints during Q3 growth, so I want to check one thing: are complaints mostly slowing dispatch right now, or eating extra support hours?",
+          "Honestly, the main rollout risk is dispatcher habit change during busy morning runs. That is why we never deploy everywhere at once — we test one depot alongside your manager first so real shift leaders shape the queue.",
+          "With your approval, could we give your branch manager thirty minutes with us next week and bring you back one clean scorecard before deciding anything wider?"
+        ],
+        "sample60SecDebriefPass": "Score: 89% (Pass · Proficient). Strength: Naming dispatcher habit change honestly immediately disarmed Amaka's scrutiny test and earned peer credibility. One Focused Adjustment: Tie your closing scorecard check directly to her flat headcount metric so the executive business case stays crystal clear. Try saying: We will track merchant reply time per dispatcher before proposing a second depot."
+      }
+    },
+    {
+      "scenarioId": "VT-C03-L1-PLAN",
+      "courseAndLessonRef": {
+        "courseId": "03",
+        "lessonId": "C03-L1",
+        "lessonTitle": "Prospecting Strategy & Preparation",
+        "tier": "supporting_voice",
+        "stars": "★★"
+      },
+      "titleCategoryDirection": {
+        "title": "Monday Morning WAVE Prioritisation Check In With Your Sales Lead",
+        "category": "Sales",
+        "direction": "inbound",
+        "difficulty": "Foundational",
+        "recommendedDurationMinutes": 5,
+        "mockCompanyRef": "MC-INTERNAL-TEAM"
+      },
+      "linkedMethodologies": [
+        "RG-QLF-01",
+        "RG-TER-01",
+        "RG-INS-01"
+      ],
+      "rolesAndVoiceProfiles": {
+        "learnerRole": "ANASORT Business Development Representative",
+        "aiPersonas": [
+          {
+            "speakerId": "david_okafor",
+            "name": "David Okafor",
+            "role": "Sales Team Lead running weekly prospecting standups",
+            "archetypeId": "ARCH-SCEPTICAL-EXEC",
+            "voiceTone": "Encouraging yet sharp coaching manager; loves crisp trigger maths and rejects busy work volume."
+          }
+        ]
+      },
+      "learnerPublicBriefing": {
+        "objective": "Defend your Monday morning prospecting sprint choices clearly. Prioritise accounts with verified triggers (four multi branch dental clinics running heavy online ads + two logistics hubs hiring support staff), park poor fits cleanly (three solo lawyers + one quiet local bakery), explain Four Whys logic, and protect focused call blocks over raw volume blasts.",
+        "whatYouKnow": "Your Monday list holds 10 mixed accounts: 4 multi branch dental clinics spending heavily on ads, 2 logistics hubs hiring support staff, 3 solo lawyers, and 1 quiet local bakery.",
+        "targetDurationMinutes": 5,
+        "passmark": 75
+      },
+      "aiPrivateDossier": {
+        "trueSituation": "David wants quality over volume — he will push back gently if the rep tries to message all 10 indiscriminately or cannot articulate Why Now on the top six.",
+        "coachingChallenge": "Tests whether the rep separates protected daily prospecting blocks from email clutter and measures qualified conversations instead of raw dials."
+      },
+      "openingLineAndFirstTurnIntent": {
+        "openingLine": "Good morning. We have five minutes before your sprint starts. Walk me through which accounts deserve your first block today and why you are parking the rest.",
+        "intent": "Tests clear prioritisation logic, trigger reasoning, and ruthless focus protection."
+      },
+      "startingPostureAndStateMachine": {
+        "startingLevel": 2,
+        "startingStateId": "neutral_engaged",
+        "startingPostureScore": 68,
+        "minimumTurnsForGrading": 3,
+        "minimumDurationSeconds": 60
+      },
+      "resistanceLadderAndTriggerLines": [
+        {
+          "tier": 1,
+          "trigger": "Learner wants to spray all ten accounts quickly.",
+          "line": "If you only have ninety focused minutes this morning, does the local bakery really deserve the same prep time as a clinic paying for daily ads?"
+        },
+        {
+          "tier": 2,
+          "trigger": "Learner states triggers without naming the buyer's Why Now or business impact.",
+          "line": "Hiring a support rep is a public fact — what hypothesis makes you believe they will actually take your call this week?"
+        },
+        {
+          "tier": 3,
+          "trigger": "Learner tracks raw message counts only rather than reply/meeting quality.",
+          "line": "Fifty generic emails mean nothing if zero directors reply. What single metric tells us Friday whether this sprint actually worked?"
+        }
+      ],
+      "informationGates": [
+        {
+          "gateId": "G-C03-L1-01",
+          "gateType": "diagnostic_probe_gate",
+          "secretFact": "David confirms he wants protected 90 minute call blocks free of inbox alerts plus qualified conversations as the sprint KPI.",
+          "unlockCondition": "Learner separates top 6 trigger accounts from parked 4 low fits AND names clear Why Now hypotheses.",
+          "lockedHintFreeResponse": "Keep going — how are you actually protecting your calendar today?"
+        }
+      ],
+      "conditionsForSuccessAndEndStates": {
+        "winEndState": "David approves the Monday sprint plan covering 4 dental clinics plus 2 logistics hubs, parked 4 low fits, protected focus block, and quality KPI.",
+        "partialEndState": "Strong account selection without clear protected time block or quality metric.",
+        "failEndState": "Recommends spraying all 10 accounts with identical templates."
+      },
+      "rubricCriteriaAndFloors": {
+        "overallPassmark": 75,
+        "automaticCapsApplicable": [
+          "CAP-CONDUCT"
+        ],
+        "criteria": [
+          {
+            "name": "Trigger Based Account Prioritisation",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Prioritising 4 ad heavy dental clinics and 2 hiring logistics hubs while parking solo lawyers and quiet bakery cleanly."
+          },
+          {
+            "name": "Four Whys Value Logic",
+            "weight": 30,
+            "minimumCriterionFloor": 60,
+            "measures": "Articulating realistic Why Act / Why Now hypotheses grounded in public signals rather than assumptions."
+          },
+          {
+            "name": "Protected Focus Block Planning",
+            "weight": 25,
+            "minimumCriterionFloor": 50,
+            "measures": "Blocking distraction free calling/prep time rather than multitasking inside email."
+          },
+          {
+            "name": "Quality Over Volume Metrics",
+            "weight": 20,
+            "minimumCriterionFloor": null,
+            "measures": "Measuring relevant conversations and booked discoveries rather than raw send counts."
+          }
+        ]
+      },
+      "talkToListenAndTimingTargets": {
+        "learnerShareMinPercent": 50,
+        "learnerShareMaxPercent": 70,
+        "maxDurationSecondsWithBuffer": 375
+      },
+      "sampleGoldResponsesAnd60SecDebrief": {
+        "goldTurns": [
+          "I am focusing block one solely on the four multi branch dental groups spending heavily on ads and the two logistics hubs hiring support staff. The three solo lawyers and bakery are parked today because low enquiry volume makes them weak fits.",
+          "Both triggers point to immediate Why Now cost: ad spend leaks when evening clinic messages wait until morning, and hiring support staff signals rising queue pressure before onboarding finishes.",
+          "My calendar is locked 9:00 to 10:30 with email closed, aiming for two genuine relevance conversations rather than fifty template blasts."
+        ],
+        "sample60SecDebriefPass": "Score: 90% (Distinction · Ready to Lead). Strength: You tied both public triggers directly to realistic Why Now cost and cleanly parked the four weak fits. One Focused Adjustment: Mention one fallback time slot if morning clinic managers ask for afternoon callbacks. Try saying: I keep a 20 minute 4pm callback window clear for morning catch ups."
+      }
+    },
+    {
+      "scenarioId": "VT-C04-L1-STRUCTURE",
+      "courseAndLessonRef": {
+        "courseId": "04",
+        "lessonId": "C04-L1",
+        "lessonTitle": "Structuring Professional Sales Conversations",
+        "tier": "supporting_voice",
+        "stars": "★★"
+      },
+      "titleCategoryDirection": {
+        "title": "Opening and Leading a Structured First Call With Harbour View Dental Clinic",
+        "category": "Sales",
+        "direction": "inbound",
+        "difficulty": "Intermediate",
+        "recommendedDurationMinutes": 6,
+        "mockCompanyRef": "MC-HARBOUR-DENTAL"
+      },
+      "linkedMethodologies": [
+        "RG-INS-02",
+        "RG-STY-01",
+        "RG-PRS-01"
+      ],
+      "rolesAndVoiceProfiles": {
+        "learnerRole": "ANASORT Sales Executive",
+        "aiPersonas": [
+          {
+            "speakerId": "nadia_osei",
+            "name": "Nadia Osei",
+            "role": "Practice Manager, Harbour View Dental Clinic (new third hygiene chair)",
+            "archetypeId": "ARCH-TIME-POOR-OPS",
+            "voiceTone": "Warm, articulate, collaborative peer; dislikes robotic slide scripts."
+          }
+        ]
+      },
+      "learnerPublicBriefing": {
+        "objective": "Set a relaxed mutual agenda, explore both current afflictions and future aspirations, balance inquiry with brief insight, check impact, and close with a collaborative stepping stone rather than pushing a generic software tour.",
+        "whatYouKnow": "Nadia replied to an email about missed patient chats and booked a thirty minute introductory call. Public note: the clinic recently added a third hygiene chair.",
+        "targetDurationMinutes": 6,
+        "passmark": 75
+      },
+      "aiPrivateDossier": {
+        "trueSituation": "Affliction: late night WhatsApp and Instagram backlogs frustrate morning reception staff. Aspiration: clinic director quietly plans expanding into higher margin cosmetic consultations next quarter without adding reception headcount.",
+        "winCondition": "Learner opens cleanly with mutual agenda, discovers both affliction AND cosmetic aspiration, shares one concise relevant insight, and locks next step with clinic director."
+      },
+      "openingLineAndFirstTurnIntent": {
+        "openingLine": "Hi, thanks for making time between morning clinics. I am glad we have half an hour, though I should mention I am not keen on sitting through a generic software tour.",
+        "intent": "Tests ditching the slide deck, co setting a collaborative agenda, and balancing affliction plus aspiration discovery."
+      },
+      "startingPostureAndStateMachine": {
+        "startingLevel": 2,
+        "startingStateId": "neutral_engaged",
+        "startingPostureScore": 62,
+        "minimumTurnsForGrading": 3,
+        "minimumDurationSeconds": 60
+      },
+      "resistanceLadderAndTriggerLines": [
+        {
+          "tier": 1,
+          "trigger": "Learner starts sharing screen or listing platform features anyway.",
+          "line": "Actually, could we pause the tour? I would rather just talk through how clinics handle the evenings."
+        },
+        {
+          "tier": 2,
+          "trigger": "Learner probes only complaints/afflictions without asking about future plans.",
+          "line": "Late night messages are annoying, yes, though mostly manageable if nothing else grows."
+        },
+        {
+          "tier": 3,
+          "trigger": "Learner wraps vaguely with I will send details instead of a stepping stone next step.",
+          "line": "Sounds helpful — pop a quick brochure over and maybe we will speak next term."
+        }
+      ],
+      "informationGates": [
+        {
+          "gateId": "G-C04-L1-01",
+          "gateType": "diagnostic_probe_gate",
+          "secretFact": "Late night WhatsApp/Instagram backlog stresses morning receptionists (affliction).",
+          "unlockCondition": "Learner respects no software tour preference and sets a collaborative mutual agenda.",
+          "lockedHintFreeResponse": "Things get lively right after closing time."
+        },
+        {
+          "gateId": "G-C04-L1-02",
+          "gateType": "diagnostic_probe_gate",
+          "secretFact": "Clinic director plans expanding into higher margin cosmetic consultations next quarter without adding headcount (aspiration).",
+          "unlockCondition": "Learner asks forward looking aspiration question tied to the new third hygiene chair.",
+          "lockedHintFreeResponse": "Mostly focusing on keeping the chairs full this quarter."
+        }
+      ],
+      "conditionsForSuccessAndEndStates": {
+        "winEndState": "Nadia confirms both WhatsApp backlog and cosmetic growth plan and agrees to a brief joint stepping stone session including the clinic director.",
+        "partialEndState": "Uncovers backlog yet misses cosmetic aspiration or concrete next step.",
+        "failEndState": "Ignores no software tour boundary and runs a feature monologue."
+      },
+      "rubricCriteriaAndFloors": {
+        "overallPassmark": 75,
+        "automaticCapsApplicable": [
+          "CAP-CONDUCT",
+          "CAP-ETHICS-LYING"
+        ],
+        "criteria": [
+          {
+            "name": "Researched Rapport and Mutual Agenda",
+            "weight": 20,
+            "minimumCriterionFloor": 50,
+            "measures": "Welcoming no tour preference, referencing the third hygiene chair naturally, and agreeing a collaborative agenda."
+          },
+          {
+            "name": "Aspirations and Afflictions Balance",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Exploring both present morning stress AND next quarter growth goals rather than stopping at pain alone."
+          },
+          {
+            "name": "Inquiry and Advocacy Balance",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Listening with open questions while sharing one brief relevant peer clinic insight."
+          },
+          {
+            "name": "Tangible Impact Exploration",
+            "weight": 15,
+            "minimumCriterionFloor": 50,
+            "measures": "Connecting backlog relief to calmer headcount scaling for cosmetic consults."
+          },
+          {
+            "name": "Collaborative Stepping Stone Close",
+            "weight": 15,
+            "minimumCriterionFloor": null,
+            "measures": "Proposing a concrete dated next step involving the clinic director."
+          }
+        ]
+      },
+      "talkToListenAndTimingTargets": {
+        "learnerShareMinPercent": 35,
+        "learnerShareMaxPercent": 55,
+        "maxDurationSecondsWithBuffer": 450
+      },
+      "sampleGoldResponsesAnd60SecDebrief": {
+        "goldTurns": [
+          "Zero generic tour today, promise — and congrats on adding the third hygiene chair. How about we spend most of our time mapping how enquiries flow now, plus where you want the clinic headed next quarter, then decide together if another chat makes sense?",
+          "With a third chair open, what kind of new patient growth is your director hoping to layer on next quarter without stretching reception?",
+          "If cosmetic enquiries start landing alongside late night WhatsApp threads, would it make sense to bring your director in for fifteen minutes next week to test a single front desk queue?"
+        ],
+        "sample60SecDebriefPass": "Score: 86% (Pass · Proficient). Strength: Tying the third hygiene chair directly into a forward looking question unlocked Nadia's hidden cosmetic expansion plan. One Focused Adjustment: Offer one crisp insight about how faster cosmetic replies boost conversion before suggesting the director meeting. Try saying: Clinics adding cosmetic work find evening replies within ten minutes keep consult bookings high."
+      }
+    },
+    {
+      "scenarioId": "VT-C04-L4-QUALIFY",
+      "courseAndLessonRef": {
+        "courseId": "04",
+        "lessonId": "C04-L4",
+        "lessonTitle": "Sales Qualification Frameworks",
+        "tier": "supporting_voice",
+        "stars": "★★"
+      },
+      "titleCategoryDirection": {
+        "title": "Testing Champion Access and Pausing a Premature Proposal Request",
+        "category": "Sales",
+        "direction": "outbound",
+        "difficulty": "Intermediate",
+        "recommendedDurationMinutes": 5,
+        "mockCompanyRef": "MC-MERIDIAN-CLINICS"
+      },
+      "linkedMethodologies": [
+        "RG-QLF-01",
+        "RG-NEG-01"
+      ],
+      "rolesAndVoiceProfiles": {
+        "learnerRole": "ANASORT Account Executive",
+        "aiPersonas": [
+          {
+            "speakerId": "leo_mensah",
+            "name": "Leo Mensah",
+            "role": "Marketing Coordinator, six clinic healthcare group (enthusiastic friendly contact, zero budget authority)",
+            "archetypeId": "ARCH-TIME-POOR-OPS",
+            "voiceTone": "Upbeat, eager to please, slightly evasive when asked about direct director access or allocated budget."
+          }
+        ]
+      },
+      "learnerPublicBriefing": {
+        "objective": "Resist the trap of sending a full six clinic proposal blindly to an enthusiastic contact lacking budget authority. Test Champion access and Economic Buyer path tactfully, surface missing FAINT/MEDDIC gaps, and preserve warmth while pausing formal quoting honestly.",
+        "whatYouKnow": "After two friendly discovery chats with Marketing Coordinator Leo, he asks you to email a full tailored six clinic proposal immediately so he can mention it to the Clinical Director next quarter.",
+        "targetDurationMinutes": 5,
+        "passmark": 75
+      },
+      "aiPrivateDossier": {
+        "trueSituation": "Leo has never mentioned this project to the Clinical Director, has zero idea if budget exists, and worries about looking pushy internally.",
+        "winCondition": "Learner holds back a blind formal proposal politely, sends a crisp two line summary or rough range instead, and asks gently for a brief shared check with the Clinical Director (or parks cleanly until next quarter)."
+      },
+      "openingLineAndFirstTurnIntent": {
+        "openingLine": "This all sounds fantastic, genuinely! Go ahead and email me a full tailored proposal for all six clinics this afternoon and I will mention it to our Clinical Director whenever she has a quiet moment next quarter.",
+        "intent": "Tests spotting false pipeline enthusiasm and politely gatekeeping formal proposal effort behind real Economic Buyer alignment."
+      },
+      "startingPostureAndStateMachine": {
+        "startingLevel": 1,
+        "startingStateId": "open_collaborative",
+        "startingPostureScore": 76,
+        "minimumTurnsForGrading": 3,
+        "minimumDurationSeconds": 60
+      },
+      "resistanceLadderAndTriggerLines": [
+        {
+          "tier": 1,
+          "trigger": "Learner asks awkwardly Who holds the budget? or challenges Leo's status bluntly.",
+          "line": "Oh, I coordinate all our marketing vendors — usually I just collect proposals first and bring them up later."
+        },
+        {
+          "tier": 2,
+          "trigger": "Learner offers to build the full formal proposal blindly.",
+          "line": "Amazing, make sure you include custom pricing tiers for all six sites and email it by five today!"
+        },
+        {
+          "tier": 3,
+          "trigger": "Learner pushes aggressively to bypass Leo and email the Director directly without permission.",
+          "line": "Please do not go straight to her behind my back — that would make things awkward here."
+        }
+      ],
+      "informationGates": [
+        {
+          "gateId": "G-C04-L4-01",
+          "gateType": "approval_mechanics_gate",
+          "secretFact": "Leo has never raised this project with the Clinical Director and does not know whether budget exists.",
+          "unlockCondition": "Learner asks warmly how the Clinical Director typically weighs new tools and what priority this carries before writing a formal proposal.",
+          "lockedHintFreeResponse": "She is super busy right now with clinic expansions."
+        }
+      ],
+      "conditionsForSuccessAndEndStates": {
+        "winEndState": "Leo agrees politely to keep formal proposal paused, accepts a concise 1 page discussion brief or ballpark range, and agrees either to a brief Director intro or an honest calendar revisit next quarter.",
+        "partialEndState": "Tests authority cleanly yet still caves to drafting a full custom proposal with zero Director access.",
+        "failEndState": "Writes blind six clinic proposal eagerly or offends Leo trying to bypass him rudely."
+      },
+      "rubricCriteriaAndFloors": {
+        "overallPassmark": 75,
+        "automaticCapsApplicable": [
+          "CAP-CONDUCT",
+          "CAP-ETHICS-LYING"
+        ],
+        "criteria": [
+          {
+            "name": "Tactful Champion and Economic Buyer Testing",
+            "weight": 30,
+            "minimumCriterionFloor": 60,
+            "measures": "Uncovering respectfully whether Leo has raised this with the Clinical Director without bruising his ego."
+          },
+          {
+            "name": "Disciplined Proposal Gatekeeping",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Pausing custom formal proposal effort politely until real criteria, budget, and approver alignment exist."
+          },
+          {
+            "name": "MEDDIC Gap Verification",
+            "weight": 20,
+            "minimumCriterionFloor": 50,
+            "measures": "Surfacing missing Funds, Authority, or Decision Process honestly rather than assuming next quarter means yes."
+          },
+          {
+            "name": "Graceful Pause and Future Relationship Preservation",
+            "weight": 15,
+            "minimumCriterionFloor": null,
+            "measures": "Leaving Leo supported with a light 1 page brief instead of pushing to bypass him rudely."
+          },
+          {
+            "name": "Non Optimistic Honesty",
+            "weight": 10,
+            "minimumCriterionFloor": null,
+            "measures": "Treating the deal accurately as early exploratory rather than forecast ready."
+          }
+        ]
+      },
+      "talkToListenAndTimingTargets": {
+        "learnerShareMinPercent": 40,
+        "learnerShareMaxPercent": 60,
+        "maxDurationSecondsWithBuffer": 375
+      },
+      "sampleGoldResponsesAnd60SecDebrief": {
+        "goldTurns": [
+          "Love your enthusiasm, Leo, and I never want to put you on the spot with a generic PDF that misses what your Clinical Director cares about. Has this already come up on her priority list, or is it still early exploration?",
+          "Smart approach. Rather than invest hours in a six clinic proposal built on guesses, how about I send a tidy one page overview with a rough ballpark range so you can test interest — and if she likes it, we book fifteen minutes together before drafting exact terms?"
+        ],
+        "sample60SecDebriefPass": "Score: 88% (Pass · Proficient). Strength: You protected proposal time graciously without offending Leo or suggesting bypassing him rudely. One Focused Adjustment: Name a crisp calendar check back date so the deal does not float indefinitely in limbo. Try saying: Shall I check in for five minutes on the first Monday of next quarter to hear her reaction?"
+      }
+    },
+    {
+      "scenarioId": "VT-C05-L1-UNSPOKEN",
+      "courseAndLessonRef": {
+        "courseId": "05",
+        "lessonId": "C05-L1",
+        "lessonTitle": "Understanding Sales Objections",
+        "tier": "supporting_voice",
+        "stars": "★★"
+      },
+      "titleCategoryDirection": {
+        "title": "Drawing Out Hidden Doubts Behind a Polite Silent Proposal",
+        "category": "Sales",
+        "direction": "inbound",
+        "difficulty": "Intermediate",
+        "recommendedDurationMinutes": 5,
+        "mockCompanyRef": "MC-SWIFTROUTE-FREIGHT"
+      },
+      "linkedMethodologies": [
+        "RG-OBJ-01",
+        "RG-OBJ-02",
+        "RG-NEG-02"
+      ],
+      "rolesAndVoiceProfiles": {
+        "learnerRole": "ANASORT Sales Executive",
+        "aiPersonas": [
+          {
+            "speakerId": "ibrahim_musa",
+            "name": "Ibrahim Musa",
+            "role": "Dispatch Manager, SwiftRoute Freight",
+            "archetypeId": "ARCH-TIME-POOR-OPS",
+            "voiceTone": "Courteous, calm, polite avoidance initially; becomes appreciative and candid when invited safely to voice doubts."
+          }
+        ]
+      },
+      "learnerPublicBriefing": {
+        "objective": "Recognise that zero objections after a major proposal signals silent doubt. Invite hidden concerns safely, keep probing for secondary objections with What else?, diagnose each concern with NUT$, and avoid wrapping up on a lukewarm yes.",
+        "whatYouKnow": "You just walked through a shared inbox proposal for SwiftRoute Freight. Ibrahim smiled politely the whole time and raised zero concerns.",
+        "targetDurationMinutes": 5,
+        "passmark": 75
+      },
+      "aiPrivateDossier": {
+        "trueSituation": "Two unspoken Trust and adoption concerns sit beneath Ibrahim's polite silence: (1) night shift floor supervisors feel anxious about learning new software; (2) named corporate accounts hate receiving robotic automated hold replies.",
+        "winCondition": "Learner gently draws out BOTH hidden concerns, classifies them as Trust/implementation risk rather than pricing, answers proportionately, and confirms zero remaining doubts cleanly."
+      },
+      "openingLineAndFirstTurnIntent": {
+        "openingLine": "Everything looks very clear on the slides. Thank you for taking us through it, I think we are good to wrap up there.",
+        "intent": "Tests spotting the silent doubt warning sign instead of accepting a polite lukewarm yes and hanging up."
+      },
+      "startingPostureAndStateMachine": {
+        "startingLevel": 3,
+        "startingStateId": "guarded_sceptical",
+        "startingPostureScore": 54,
+        "minimumTurnsForGrading": 3,
+        "minimumDurationSeconds": 60
+      },
+      "resistanceLadderAndTriggerLines": [
+        {
+          "tier": 1,
+          "trigger": "Learner asks closed yes/no question Any questions? instead of safe open invitation.",
+          "line": "No, all very clear — thank you for your time."
+        },
+        {
+          "tier": 2,
+          "trigger": "Learner resolves objection 1 immediately without checking What else?.",
+          "line": "That helps a bit. We will probably review internally next week."
+        },
+        {
+          "tier": 3,
+          "trigger": "Learner gets defensive about automated replies or dismisses supervisor worry.",
+          "line": "Well, automation sounds fine on paper, though our accounts notice things quickly. Let us leave it there today."
+        }
+      ],
+      "informationGates": [
+        {
+          "gateId": "G-C05-L1-01",
+          "gateType": "diagnostic_probe_gate",
+          "secretFact": "Night shift floor supervisors feel anxious about learning new software.",
+          "unlockCondition": "Learner invites silent hesitations safely and neutrally (e.g. Where might this feel hardest on day one?).",
+          "lockedHintFreeResponse": "The team is pretty adaptable on the surface."
+        },
+        {
+          "gateId": "G-C05-L1-02",
+          "gateType": "diagnostic_probe_gate",
+          "secretFact": "Named corporate accounts hate receiving robotic automated hold replies.",
+          "unlockCondition": "Learner pauses after surfacing Objection 1 and asks What else? or whether anything else gives pause.",
+          "lockedHintFreeResponse": "No, that was the main practical thought."
+        }
+      ],
+      "conditionsForSuccessAndEndStates": {
+        "winEndState": "Both hidden Trust objections surface cleanly, learner addresses night shift training and custom human routing for VIP corporate accounts calmly, and confirms zero remaining doubts before next step.",
+        "partialEndState": "Surfaces only Objection 1 without asking What else? to uncover Objection 2.",
+        "failEndState": "Accepts Everything looks clear politely and ends the call immediately."
+      },
+      "rubricCriteriaAndFloors": {
+        "overallPassmark": 75,
+        "automaticCapsApplicable": [
+          "CAP-CONDUCT",
+          "CAP-ETHICS-LYING"
+        ],
+        "criteria": [
+          {
+            "name": "Inviting Hidden Concerns Safely",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Resisting the lukewarm wrap up and opening a safe, non pushy space for unspoken doubts."
+          },
+          {
+            "name": "Uncovering Secondary Objections",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Asking What else? after the first issue so the second hidden VIP account worry surfaces."
+          },
+          {
+            "name": "Accurate NUT$ Diagnosis and Targeted Mitigation",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Treating both concerns as Trust/adoption risk (training + human routing for VIP accounts) rather than offering discounts."
+          },
+          {
+            "name": "Confirmation Check Without Lukewarm Yes",
+            "weight": 15,
+            "minimumCriterionFloor": null,
+            "measures": "Explicitly checking whether both answers truly reassure Ibrahim before agreeing next action."
+          },
+          {
+            "name": "Non Defensive Tone",
+            "weight": 10,
+            "minimumCriterionFloor": null,
+            "measures": "Calm appreciative response thanking Ibrahim for honesty."
+          }
+        ]
+      },
+      "talkToListenAndTimingTargets": {
+        "learnerShareMinPercent": 35,
+        "learnerShareMaxPercent": 55,
+        "maxDurationSecondsWithBuffer": 375
+      },
+      "sampleGoldResponsesAnd60SecDebrief": {
+        "goldTurns": [
+          "I appreciate that, Ibrahim. Usually when a proposal feels smooth with zero pushback, there is still one thing sitting quietly at the back of your mind. Where do you suspect your team might push back most on week one?",
+          "Totally fair worry about night shift supervisors — thank you for telling me. Before we talk about training that shift calmly, is there anything else besides supervisor comfort that gives you pause?",
+          "Good catch on your corporate accounts — we can turn auto replies completely off for tagged VIP numbers so they route straight to a human dispatcher. Does handling both night shift training and VIP routing calm your main concerns?"
+        ],
+        "sample60SecDebriefPass": "Score: 91% (Distinction · Ready to Lead). Strength: Asking What else? directly after supervisor anxiety uncovered the hidden corporate VIP objection before hanging up. One Focused Adjustment: Lock one dated follow up involving the night shift lead before ending the call. Try saying: Could we run fifteen minutes with your night supervisor on Thursday to test the screen?"
+      }
+    }
+  ]
+}

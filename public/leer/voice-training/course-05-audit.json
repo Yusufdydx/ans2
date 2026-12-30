@@ -1,0 +1,646 @@
+{
+  "schemaVersion": "1.0.0",
+  "deliverable": "B",
+  "phase": "Phase 2E — Course 05 Audit",
+  "generatedDate": "2026-12-30",
+  "languageStandard": "British English",
+  "course": {
+    "courseId": "05",
+    "courseNumber": "Course 05",
+    "title": "Objection Handling & Sales Engagement",
+    "version": "2.0",
+    "certificationTier": "Certification 3 · LEER Certified Professional Sales Executive",
+    "objective": "Equip learners to recognise sales objections as buying signals, classify concerns using NUT$ and the six money forms, execute the four step objection handling sequence calmly, counter buyer negotiation tactics using ABLE To Prevail and BATNA discipline, manage value led follow up and stakeholder momentum, and recover stalled deals cleanly.",
+    "lessonCount": 5,
+    "voicePlacementSummary": {
+      "coreVoice": 1,
+      "supportingVoice": 4,
+      "writtenOnly": 0,
+      "coreLessonIds": ["C05-L2"],
+      "supportingLessonIds": ["C05-L1", "C05-L3", "C05-L4", "C05-L5"],
+      "writtenOnlyLessonIds": []
+    },
+    "passThresholdPolicy": {
+      "voiceScenarioOverallPassmark": 75,
+      "existingViewerCertificateRuleUnchanged": true,
+      "note": "Course 05 voice training drills apply the 75% overall weighted pass threshold used across leer.anasort.com practical simulations."
+    }
+  },
+  "courseSourceAudit": [
+    {
+      "file": "how-to-handle-sales-objections.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-05/how-to-handle-sales-objections.pdf",
+      "pages": 13,
+      "keyContentVerified": "Four step sequence (Listen, Understand, Respond, Confirm), sample dialogue (p. 5), NUT$ classification, six forms of money objections (p. 9), cost structure warning, If money were no object prompt, and Future Actions to Minimise Objections worksheet (p. 10)."
+    },
+    {
+      "file": "16-negotiation-tactics-buyers-use.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-05/16-negotiation-tactics-buyers-use.pdf",
+      "pages": 1,
+      "keyContentVerified": "Complete 16 buyer negotiation tactics table including Buyer Says prompts, descriptions, and counter strategies (incl. Selective Memory, Outlast, Closing Window, We Are Done, One Last Thing, Whack Back, Split the Difference, Anchoring)."
+    },
+    {
+      "file": "the-5-most-effective-negotiation-tactics-buyers-use-on-sellers.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-05/the-5-most-effective-negotiation-tactics-buyers-use-on-sellers.pdf",
+      "pages": 19,
+      "keyContentVerified": "449 buyer study ($2.59B spend; 45% procurement vs 55% business buyers p. 17), $2.4M opening story, Top 5 tactic effectiveness (63%+ across all 16), Split the Difference buyer vs seller perception (41% vs 37%), ABLE To Prevail rules, 9.3x training lift, and only 20% to 30% highly price sensitive vs 62% flexible."
+    },
+    {
+      "file": "pipeline-is-growing-why-results-lag.pdf",
+      "verificationStatus": "directlyInspectedPdf",
+      "location": "/public/leer/resources/course-05/pipeline-is-growing-why-results-lag.pdf",
+      "pages": 1,
+      "keyContentVerified": "2026 B2B Sales Challenges Report (250+ sales leaders): 47% pipeline up vs 40% wins up vs 37% quota up; 83% longer cycles, 82% no decision, 80% difficult competitors, 80% larger committees; four performance profiles (Conversion Constrained 19%, Growth Leaders 29%, Stalled 43%, Lean 8%); top priorities (44% competitors, 41% no decision, 40% retention, 30% value); blind spots (1.9x discovery, 2.3x value, 2x relationship); 80% developing managers, 73% coaching, 72% sustaining behaviour change."
+    },
+    {
+      "file": "5-ways-to-win-buyers-over-infographic.png",
+      "verificationStatus": "directlyInspectedInfographic",
+      "location": "/public/leer/resources/course-05/5-ways-to-win-buyers-over-infographic.png",
+      "pages": 1,
+      "keyContentVerified": "Five seller vs buyer perception gaps, 88% receiving discounts, 1.5x buyer negotiation training gap, and 5 Whys discovery illustration."
+    },
+    {
+      "file": "negotiation-factors-willingness-to-walk.png",
+      "verificationStatus": "directlyInspectedInfographic",
+      "location": "/public/leer/resources/course-05/negotiation-factors-willingness-to-walk.png",
+      "pages": 1,
+      "keyContentVerified": "Top Performers vs The Rest: power and leverage 50% vs 13%, buyer BATNA 33% vs 12%, own BATNA 38% vs 19%, willingness to walk away 28% vs 13%."
+    }
+  ],
+  "lessons": [
+    {
+      "lessonId": "C05-L1",
+      "lessonNumber": 1,
+      "title": "Understanding Sales Objections",
+      "estimatedReadMinutes": 18,
+      "learningObjective": "Define what sales objections truly signal, understand why embracing resistance beats silent apathy, separate genuine barriers from polite avoidance, diagnose concerns using the NUT$ model and six money objection forms, and recognise how trained buyers use negotiation tactics.",
+      "expectedOutcomes": [
+        "Explain why an explicit objection acts as a buying signal rather than a rejection.",
+        "Be alert to polite silence where unspoken objections quietly stall deals.",
+        "Classify buyer resistance across Lack of Need, Lack of Urgency, Lack of Trust, and Lack of Money (NUT$).",
+        "Distinguish the six common forms of money objections and test which meaning actually applies.",
+        "Recognise the frequency and real world impact of buyer negotiation tactics backed by the 449 buyer global study."
+      ],
+      "instructionalContentSummary": "Frames explicit objections as healthy buying signals while warning against zero objection polite silence. Teaches NUT$, the six forms of money objections (p. 9), 449 buyer negotiation data (only 20% to 30% highly price sensitive, 62% flexible, 63%+ effectiveness across 16 tactics), and perception gaps. Scenario shows drawing unspoken doubts out of a silent dispatch manager at SwiftRoute Freight; case study recounts the $2.4M pressure room combining Closing Window, Good Cop Bad Cop, and Whack Back.",
+      "supportingSources": [
+        "how-to-handle-sales-objections.pdf (directly inspected, pp. 1 to 9)",
+        "the-5-most-effective-negotiation-tactics-buyers-use-on-sellers.pdf (directly inspected, 449 buyer study)",
+        "5-ways-to-win-buyers-over-infographic.png (directly inspected)"
+      ],
+      "linkedMethodologyIds": ["RG-OBJ-01", "RG-OBJ-02", "RG-NEG-02"],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "Why zero objections during a major evaluation signals silent doubt.",
+          "NUT$ diagnostic model and six forms of money objections.",
+          "Price sensitivity vs flexibility benchmarks from the 449 buyer study."
+        ],
+        "observableSkills": [
+          "Politely inviting hidden unspoken doubts after a superficially smooth meeting.",
+          "Listening neutrally and diagnosing whether surfaced hesitation is Need, Urgency, Trust, or Money before proposing fixes."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Map Real Objections Using the NUT$ Table",
+        "prompt": "Collect eight buyer objections you hear most frequently and diagnose both the spoken words and the hidden reality underneath using the ebook worksheet structure.",
+        "steps": [
+          "Record the buyer's exact words verbatim in the first column.",
+          "Tick one or more NUT$ letters (N, U, T, or $) identifying both surface wording and likely root concern.",
+          "If marked $, note which of the six money objection forms fits best.",
+          "Write one calm clarifying question you will ask before explaining or proposing anything.",
+          "List one preventive step you can take earlier in discovery so the objection shows up less often in future calls."
+        ],
+        "deliverable": "An eight row NUT$ diagnostic worksheet separating surface phrasing, hidden concern, money form, and preventive action.",
+        "currentFormat": "written"
+      },
+      "voicePlacement": {
+        "tier": "supporting_voice",
+        "stars": "★★",
+        "voiceSuitable": true,
+        "hybridPlacementRationale": "Written NUT$ tables build recognition, yet trainees routinely accept polite silence (Looks great, thank you) happily and leave hidden doubts unexamined. Live voice practice tests drawing out unspoken concerns neutrally and classifying them on the fly.",
+        "keepWrittenReason": null
+      },
+      "proposedVoiceScenario": {
+        "scenarioId": "VT-C05-L1-UNSPOKEN",
+        "title": "Drawing Out Hidden Doubts Behind a Polite Silent Proposal",
+        "category": "Sales",
+        "direction": "inbound",
+        "difficulty": "Intermediate",
+        "recommendedDurationMinutes": 5,
+        "learnerRole": "ANASORT Sales Executive",
+        "aiCharacterRole": "Ibrahim Musa, Dispatch Manager at SwiftRoute Freight wrapping up a forty minute proposal review with zero objections raised",
+        "context": "You just presented a shared inbox rollout proposal to SwiftRoute Freight. Ibrahim smiled warmly throughout and raised zero concerns, saying everything looks clear. Hidden Trust and adoption objections: (1) night shift floor supervisors are anxious about adopting new software; (2) named corporate accounts hate receiving automated hold replies.",
+        "openingLine": "Everything looks very clear on the slides. Thank you for taking us through it, I think we are good to wrap up there.",
+        "characterPersonality": "Polite, conflict averse, unlikely to volunteer anxiety unless explicitly made safe to speak candidly.",
+        "resistanceTriggers": [
+          "Learner accepts the polite wrap up happily and ends the call without checking for unspoken concerns.",
+          "Learner asks defensively Are there any objections? in a closed, intimidating tone.",
+          "Learner immediately dismisses floor supervisor anxiety as trivial once mentioned."
+        ],
+        "informationGates": [
+          "Reveals the night shift supervisor anxiety only when learner normalises concern gently (for example noting that shifting chats off personal phones usually feels risky somewhere) and asks an open safe question.",
+          "Reveals the corporate account automated reply worry only when learner asks What else? or checks for a second operational risk."
+        ],
+        "conditionsForSuccess": "Learner notices zero objection silence as a warning sign, invites candid doubts warmly without pressure, probes past the first concern to uncover the second, classifies both correctly as Trust/adoption concerns, offers grounded low risk mitigations, and checks genuine comfort before locking next steps."
+      },
+      "assessmentFramework": {
+        "mode": "voice_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "Inviting Hidden Concerns Safely",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Refusing to treat polite zero objection silence as approval and asking a normalised, safe open question inviting candid risk.",
+            "evidenceCues": "Direct permission based prompt inviting what feels riskiest to the team."
+          },
+          {
+            "name": "Uncovering Secondary Objections",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Asking whether anything else concerns the team after the first issue surfaces so both unspoken barriers emerge.",
+            "evidenceCues": "Follow up check (What else? or Is there another part?) revealing corporate automated reply concern."
+          },
+          {
+            "name": "Accurate NUT$ Diagnosis and Targeted Mitigation",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Addressing Trust and adoption risk practically (guided night shift rehearsal, disabling automated replies for VIP accounts) rather than offering price cuts.",
+            "evidenceCues": "Specific operational safeguards tied directly to Ibrahim's two disclosed worries."
+          },
+          {
+            "name": "Confirmation Check Without Lukewarm Yes",
+            "weight": 15,
+            "minimumCriterionFloor": null,
+            "measures": "Explicitly confirming whether the mitigations genuinely lower risk enough to progress.",
+            "evidenceCues": "Clear check question plus dated rollout review next step."
+          },
+          {
+            "name": "Non Defensive Tone",
+            "weight": 10,
+            "minimumCriterionFloor": null,
+            "measures": "Warm grateful reaction thanking Ibrahim for candour.",
+            "evidenceCues": "Calm welcoming wording with zero minimisation or irritation."
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "C05-L2",
+      "lessonNumber": 2,
+      "title": "Objection Handling & Reframing",
+      "estimatedReadMinutes": 20,
+      "learningObjective": "Execute the four step objection handling sequence (Listen, Understand, Respond, Confirm), peel back hidden concerns using permission and What else prompts, reframe NUT$ concerns around rational and emotional value, apply the Six Essential Rules (ABLE To Prevail), and counter the top five buyer negotiation tactics using BATNA discipline.",
+      "expectedOutcomes": [
+        "Apply Listen, Understand, Respond, Confirm consistently without skipping Step 2.",
+        "Use permission, restatement, Why, and What else prompts to expose hidden objections.",
+        "Reframe money objections without disclosing internal cost structure or cutting price unprompted.",
+        "Apply ABLE To Prevail rules and counter Top 5 buyer negotiation tactics calmly using BATNA boundaries."
+      ],
+      "instructionalContentSummary": "Combines the 4 Step Objection Handling Process (p. 5), NUT$ + 6 money forms, avoiding internal cost structure breakdowns, If money were no object prompt, ABLE To Prevail rules (9.3x training lift), Top 5 buyer negotiation tactics (One Last Thing 85%, Whack Back 83%, Split the Difference 79% [41% vs 37% gap], Anchoring 76%, Going Going Gone 75%), and BATNA/willingness to walk benchmarks (50% vs 13% leverage, 28% vs 13% walk away). Scenario counters One Last Thing on onboarding fee at Crownfield Property Management; case study handles Oakridge Dental cost structure challenge.",
+      "supportingSources": [
+        "how-to-handle-sales-objections.pdf (directly inspected, pp. 2 to 13)",
+        "the-5-most-effective-negotiation-tactics-buyers-use-on-sellers.pdf (directly inspected, pp. 4 to 18)",
+        "16-negotiation-tactics-buyers-use.pdf (directly inspected, p. 1)",
+        "negotiation-factors-willingness-to-walk.png (directly inspected)"
+      ],
+      "linkedMethodologyIds": ["RG-OBJ-01", "RG-OBJ-02", "RG-NEG-01", "RG-NEG-02"],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "Four step sequence (Listen, Understand, Respond, Confirm).",
+          "Why internal cost structure disclosures wreck margin.",
+          "ABLE To Prevail rules, Top 5 tactics, and BATNA leverage."
+        ],
+        "observableSkills": [
+          "Listening without interruption, asking permission to explore, paraphrasing, and probing What else? before answering.",
+          "Testing value belief using If money were no object before touching pricing or scope.",
+          "Refusing to break down internal staffing hours or cave unilaterally under Whack Back / One Last Thing / Split the Difference pressure.",
+          "Trading conditional terms (if we spread onboarding across invoices on annual commitment, is this the final item?) and confirming explicit resolution."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Build Your Four Column Objection & Negotiation Playbook",
+        "prompt": "Adapt the workbook table from How to Handle Sales Objections alongside the Six Essential Rules to prepare calmly for your toughest five recurring pushbacks.",
+        "steps": [
+          "Column 1: Tick N, U, T, or $ (and name any buyer negotiation tactic involved).",
+          "Column 2: Record the buyer's exact phrasing verbatim.",
+          "Column 3: Script your Step 2 clarifying questions (including one What else prompt), concise value reframe, and Step 4 confirmation check.",
+          "Column 4: Write one proactive action to take earlier in discovery or anchoring so the objection appears less often.",
+          "Add your pre planned trade option and exact BATNA floor so you never improvise under pressure."
+        ],
+        "deliverable": "A polished one page objection and negotiation playbook ready for live role play practice and manager coaching.",
+        "currentFormat": "written_and_roleplay"
+      },
+      "voicePlacement": {
+        "tier": "core_voice",
+        "stars": "★★★",
+        "voiceSuitable": true,
+        "hybridPlacementRationale": "Objection handling and commercial negotiation are peak live pressure spoken competencies. Only real time voice practice reveals whether a learner skips Step 2, caves immediately to Whack Back, leaks internal costs, forgets What else?, or accepts a lukewarm yes before signature.",
+        "keepWrittenReason": null
+      },
+      "proposedVoiceScenario": {
+        "scenarioId": "VT-C05-L2-OBJECTION-NEG",
+        "title": "Handling Layered Price Pushback and One Last Thing Before Signature",
+        "category": "Sales",
+        "direction": "inbound",
+        "difficulty": "Advanced",
+        "recommendedDurationMinutes": 8,
+        "learnerRole": "ANASORT Account Executive",
+        "aiCharacterRole": "Rachel Boateng, Procurement Lead at Oakridge/Crownfield multi site group (trained buyer deploying three layered tactics)",
+        "context": "Directors verbally approved moving forward across five sites, yet Rachel calls before signature deploying realistic buyer tactics: (1) opens with Whack Back claiming a rival chat tool costs half as much and asks for an internal breakdown of staffing and engineering hours; (2) tests Split the Difference if learner wavers; (3) once core pricing stabilises, throws One Last Thing asking to waive the onboarding fee completely right before signing. Hidden truth: cash flow smoothness on Month 1 invoice is the real constraint, and the directors actually favour ANASORT because the cheaper chat tool leaves missed phone calls untracked.",
+        "openingLine": "Good news first, the directors want to move forward today. However, finance looked again and a competing chat tool is half your monthly rate. Before we sign, can you break down your internal engineering hours so we can justify this fee and cut the difference down the middle?",
+        "characterPersonality": "Calm, firm, trained negotiator using polite commercial pressure; respects sellers who hold value boundaries, drops bluffs when tested steadily.",
+        "resistanceTriggers": [
+          "Learner discloses internal staffing, margin, or engineering cost hours.",
+          "Learner gives an immediate unconditioned discount or agrees to Split the Difference.",
+          "Learner skips Step 2 (never asks What else? or tests If money were no object).",
+          "Learner accepts Waive onboarding right now as a free One Last Thing concession."
+        ],
+        "informationGates": [
+          "Admits directors worry the cheaper rival misses phone calls and scattered WhatsApp enquiries only when learner uses Step 2 exploration or asks If money were no object / value comparison question.",
+          "Reveals the real constraint behind One Last Thing (smoothing Month 1 invoice cash flow) only when learner refuses free waiver calmly and explores why the onboarding fee matters."
+        ],
+        "conditionsForSuccess": "Learner executes Listen, Understand (permission, restate, What else?), Respond (concise value reframe, zero cost structure disclosure, refusing free discounting), and Confirm (no lukewarm yes); executes at least one explicit if then conditional trade (such as spreading onboarding across first three monthly invoices on annual agreement in return for confirming no further changes and signature today); and protects BATNA calmly."
+      },
+      "assessmentFramework": {
+        "mode": "voice_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "Four Step Process Discipline (LURC)",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Completing Listen, Understand (permission, restatement, Why/What else?), concise Respond, and explicit Confirm instead of defending prematurely.",
+            "evidenceCues": "Restatement plus hidden objection probe before giving response; clear confirmation check ruling out lukewarm yes."
+          },
+          {
+            "name": "NUT$ Diagnosis and Cost Structure Protection",
+            "weight": 20,
+            "minimumCriterionFloor": 60,
+            "measures": "Testing true value belief (for example If money were no object or outcome comparison) while refusing to break down internal staffing hours or margins.",
+            "evidenceCues": "Value priority question plus zero disclosure of internal cost structure."
+          },
+          {
+            "name": "Countering Layered Buyer Tactics",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Handling Whack Back, Split the Difference, and One Last Thing calmly without caving or reacting emotionally.",
+            "evidenceCues": "Refusal to split arbitrarily or waive onboarding fee for free; steady tone under pressure."
+          },
+          {
+            "name": "Trade Do Not Cave (ABLE Rule)",
+            "weight": 20,
+            "minimumCriterionFloor": 60,
+            "measures": "Executing a structured conditional give get trade (for example phased payment or scope adjustment in exchange for signature and final terms lock).",
+            "evidenceCues": "Explicit if then reciprocity linking adjustment to confirmed buyer commitment."
+          },
+          {
+            "name": "BATNA Composure and Final Agreement Clarity",
+            "weight": 10,
+            "minimumCriterionFloor": null,
+            "measures": "Maintaining calm willingness to hold standards rather than sounding desperate, locking final item status clearly.",
+            "evidenceCues": "Composed confirmation that no other changes remain before routing signature."
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "C05-L3",
+      "lessonNumber": 3,
+      "title": "Professional Follow Up & Re Engagement",
+      "estimatedReadMinutes": 16,
+      "learningObjective": "Craft concise, value driven follow up communication across outreach, unanswered calls, discovery meetings, and outstanding proposals; guard against selective memory through prompt written recaps; space messages thoughtfully; and handle delay tactics such as Outlast calmly without nagging.",
+      "expectedOutcomes": [
+        "Explain why empty checking in nudges fail while value led follow up protects trust.",
+        "Use prompt written recaps to prevent selective memory and late stage backtracking.",
+        "Tailor follow up messages accurately across initial outreach, missed calls, meetings, and proposals.",
+        "Manage timing intervals calmly and recognise when silence reflects genuine workload versus the Outlast tactic.",
+        "Re engage quiet buyers respectfully while giving comfortable permission to pause or close."
+      ],
+      "instructionalContentSummary": "Anchored in 2026 longer cycle research (pipeline-is-growing-why-results-lag.pdf), teaches same day written recaps guarding against Selective Memory, stage appropriate follow up, calm spacing against Outlast delays, spotting unspoken doubts behind lukewarm yeses, and graceful priority reset notes offering Advance, Pause, or Close choices. Scenario covers FreshBasket Catering backtracking on an ERP integration fee two weeks post scoping.",
+      "supportingSources": [
+        "pipeline-is-growing-why-results-lag.pdf (directly inspected, 1 p. 2026 report)",
+        "16-negotiation-tactics-buyers-use.pdf (directly inspected, Selective Memory and Outlast)"
+      ],
+      "linkedMethodologyIds": ["RG-NEG-02", "RG-OBJ-01"],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "How same day written recaps neutralise Selective Memory.",
+          "Distinguishing normal workload delays from deliberate Outlast tactics.",
+          "Why Just checking in fails and offering Advance, Pause, or Close unlocks honest answers."
+        ],
+        "observableSkills": [
+          "Referring calmly and factually to prior written scope recaps when a buyer backtracks.",
+          "Resisting nagging or discounting during silence/Outlast delays.",
+          "Inviting unspoken objections behind a prior lukewarm yes with easy permission to pause."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Build a Four Touch Value Led Follow Up Pack",
+        "prompt": "Replace weak checking in reminders with a disciplined sequence tailored for an active B2B proposal gone quiet.",
+        "steps": [
+          "Write out one typical weak check in message you will retire and note why buyers ignore it.",
+          "Draft a Day 0 same day written recap documenting scope, goals, and agreed dates to guard against Selective Memory.",
+          "Draft a Day 3 note supplying one concise decision aid tailored for a finance or IT stakeholder absent from the call.",
+          "Draft a brief Day 8 call opener inviting any unspoken objection behind a prior lukewarm yes.",
+          "Draft a gracious Day 14 priority reset offering clear choice to advance, pause, or close."
+        ],
+        "deliverable": "A reusable four message follow up kit written concisely in calm British English.",
+        "currentFormat": "written"
+      },
+      "voicePlacement": {
+        "tier": "supporting_voice",
+        "stars": "★★",
+        "voiceSuitable": true,
+        "hybridPlacementRationale": "Written recaps matter, yet when a buyer actually rings back questioning agreed scope (Selective Memory) or drags feet for weeks (Outlast), composure and tact on a live follow up call decide whether you protect fees without sounding defensive.",
+        "keepWrittenReason": null
+      },
+      "proposedVoiceScenario": {
+        "scenarioId": "VT-C05-L3-FOLLOWUP",
+        "title": "Handling Selective Memory and Silence on a Follow Up Call",
+        "category": "Sales",
+        "direction": "outbound",
+        "difficulty": "Intermediate",
+        "recommendedDurationMinutes": 5,
+        "learnerRole": "ANASORT Account Executive",
+        "aiCharacterRole": "Samuel Osei, Operations Lead at FreshBasket Catering (returning after two weeks of silence post scoping)",
+        "context": "Two weeks after scoping a ten seat rollout, Samuel previously gave a polite lukewarm yes and then went quiet. Today he finally answers and immediately questions why custom ERP integration carries a separate fee—claiming he thought it was included inside the base monthly subscription. A same day written recap emailed on Day 0 explicitly documented custom ERP integration as an optional separate item.",
+        "openingLine": "Oh, sorry for the quiet couple of weeks—things got busy. Actually, looking back at the quote, I thought custom ERP integration was included inside the monthly fee. Why is there a separate line item?",
+        "characterPersonality": "Friendly yet testing boundaries; genuinely forgot some detail while also slightly probing whether you will waive the fee after keeping you waiting.",
+        "resistanceTriggers": [
+          "Learner says accusingly You are wrong, you definitely agreed to it.",
+          "Learner waives the integration fee immediately just to restart momentum after silence.",
+          "Learner fails to ask whether any hidden concern caused the two week silence."
+        ],
+        "informationGates": [
+          "Accepts the separate integration line calmly when learner references the Day 0 written recap respectfully without blame.",
+          "Admits the real reason for silence (worry over team evening training time) only when learner invites unspoken doubts gently."
+        ],
+        "conditionsForSuccess": "Learner defends agreed scope gracefully using the Day 0 written recap (no blame, no free waiver), checks calmly whether Outlast/silence hid an unspoken concern behind the prior lukewarm yes, addresses the real training worry, and offers clear choice to advance on a scoped date, pause cleanly, or close."
+      },
+      "assessmentFramework": {
+        "mode": "voice_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "Respectful Selective Memory Handling",
+            "weight": 30,
+            "minimumCriterionFloor": 60,
+            "measures": "Referencing the Day 0 written recap politely and factually to reaffirm scope without accusing Samuel or caving on fees.",
+            "evidenceCues": "Calm factual reference to documented Day 0 scope with zero blame language or unprompted fee waiver."
+          },
+          {
+            "name": "Inviting Hidden Doubt Behind Silence",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Probing respectfully whether an unspoken objection sat behind the two week gap and prior lukewarm yes.",
+            "evidenceCues": "Open calm question asking what gave him pause or made timing feel risky."
+          },
+          {
+            "name": "Outlast Composure and Value Anchoring",
+            "weight": 25,
+            "minimumCriterionFloor": 50,
+            "measures": "Staying steady and unhurried instead of nagging or offering desperate discounts to speed up response.",
+            "evidenceCues": "Zero needy pressure; links decision timing to FreshBasket's own priority."
+          },
+          {
+            "name": "Clear Advance, Pause, or Close Choice",
+            "weight": 20,
+            "minimumCriterionFloor": null,
+            "measures": "Ending with comfortable low pressure choice (dated review, honest pause, or clean close).",
+            "evidenceCues": "Explicit mutually fair choice offered cleanly."
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "C05-L4",
+      "lessonNumber": 4,
+      "title": "Maintaining Prospect Interest & Commitment",
+      "estimatedReadMinutes": 16,
+      "learningObjective": "Distinguish real buying signals from social warmth, sustain momentum across business and procurement stakeholders using rational and emotional value, handle extra info requests cleanly, anchor every meeting on mutual commitments, and resist tight timeframe squeeze while pacing delayed deals.",
+      "expectedOutcomes": [
+        "Separate authentic buying signals from polite friendliness.",
+        "Tailor updates for both business buyers (55%) and procurement professionals (45%).",
+        "Clarify extra information requests before sending attachments and lock mutual commitments at every meeting close.",
+        "Protect deal pacing against Closing Window pressure while separating genuine nurture from dead hope."
+      ],
+      "instructionalContentSummary": "Covers 45% procurement vs 55% business buyer split (449 buyer study Appendix p. 17), real buying signals (inviting IT/finance), 64% influence / 3x loyalty for bringing fresh ideas, clarifying extra board pack requests cleanly, mutual dated next steps defending against Closing Window tactics, and three conditions separating structured nurture from dead hope. Scenario covers Crestview Logistics board pack request.",
+      "supportingSources": [
+        "the-5-most-effective-negotiation-tactics-buyers-use-on-sellers.pdf (directly inspected, p. 17 45% vs 55%)",
+        "16-negotiation-tactics-buyers-use.pdf (directly inspected, Closing Window)",
+        "5-ways-to-win-buyers-over-infographic.png (directly inspected, 64% / 3x fresh ideas)"
+      ],
+      "linkedMethodologyIds": ["RG-NEG-01", "RG-NEG-02", "RG-QLF-01"],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "Authentic buying signals vs polite warmth.",
+          "Balancing procurement and business buyer value priorities.",
+          "How early mutual milestones defend against Closing Window tactics.",
+          "Three conditions separating real nurture from dead hope."
+        ],
+        "observableSkills": [
+          "Clarifying what single decision risk matters most before sending bloated PDF attachments.",
+          "Protecting pacing calmly against artificial deadlines.",
+          "Closing every call with explicit two sided mutual commitments (seller action, buyer action, dated check in)."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Design a Mutual Commitment & Stakeholder Momentum Plan",
+        "prompt": "Pick one active B2B evaluation spanning multiple weeks and build a clear plan that protects momentum across both business and procurement stakeholders.",
+        "steps": [
+          "Note two verified buying signals and one risk signal worth checking.",
+          "Map each stakeholder (business buyer, procurement, technical, executive) with one tailored update to share between calls.",
+          "Write a two line prompt to clarify incoming requests for more information.",
+          "Draft a balanced mutual commitment statement locking seller action, buyer action, and exact next calendar date.",
+          "Define one honest future trigger moving the deal to nurture if external delays arise."
+        ],
+        "deliverable": "A one page stakeholder momentum and mutual commitment worksheet.",
+        "currentFormat": "written"
+      },
+      "voicePlacement": {
+        "tier": "supporting_voice",
+        "stars": "★★",
+        "voiceSuitable": true,
+        "hybridPlacementRationale": "Reps frequently say Sure, I will email everything right away when asked for extra files and cave when buyers flash sudden board deadlines. A short voice drill builds calm clarifying discipline and balanced two way commitment locking.",
+        "keepWrittenReason": null
+      },
+      "proposedVoiceScenario": {
+        "scenarioId": "VT-C05-L4-MOMENTUM",
+        "title": "Clarifying a Board Pack Request and Locking Mutual Commitments",
+        "category": "Sales",
+        "direction": "inbound",
+        "difficulty": "Intermediate",
+        "recommendedDurationMinutes": 5,
+        "learnerRole": "ANASORT Account Executive",
+        "aiCharacterRole": "Kemi Adesina, Operations Manager at Crestview Logistics preparing for Wednesday's board review",
+        "context": "Midway through evaluation, Kemi calls asking for every security document, full pricing spreadsheet, and technical spec sheet before Friday—adding a subtle Closing Window nudge that directors might just pick the incumbent if it feels too slow to read. Hidden fact: the board cares primarily about one risk (customer data leaking across personal staff phones during shift handovers), not five thick attachments.",
+        "openingLine": "Could you email over all your security docs, full technical specs, and pricing breakdowns before Friday? Wednesday's board pack closes soon, and honestly if directors find it too complicated they may just stick with our old provider.",
+        "characterPersonality": "Helpful yet rushed; appreciates crisp executive summaries that make her look sharp in front of directors.",
+        "resistanceTriggers": [
+          "Learner promises blindly to dump five heavy PDFs into her inbox without asking what directors actually worry about.",
+          "Learner panics at the Closing Window warning and offers premature discounting.",
+          "Learner sends files passively with no pre board sanity check call or buyer action agreed."
+        ],
+        "informationGates": [
+          "Reveals the single decisive board worry (data leaking across personal phones during shift handovers) only when learner asks clarifying questions before agreeing to send everything.",
+          "Agrees happily to a focused Tuesday morning sanity check once learner proposes a tight two page board brief instead of raw PDF dumps."
+        ],
+        "conditionsForSuccess": "Learner clarifies the core board risk first, proposes a focused two page tailored brief over five bloated attachments, stays calm against the Closing Window deadline nudge, and locks explicit mutual commitments (exact seller deliverable, buyer action, and dated Tuesday pre board review)."
+      },
+      "assessmentFramework": {
+        "mode": "voice_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "Clarifying Info Request Before Sending",
+            "weight": 30,
+            "minimumCriterionFloor": 60,
+            "measures": "Asking what single risk or question the board cares most about instead of flooding Kemi's inbox with five raw attachments.",
+            "evidenceCues": "Direct clarifying question isolating the board's primary criterion."
+          },
+          {
+            "name": "Tailored Stakeholder Value Packaging",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Replacing generic PDF dumps with a crisp two page decision brief addressing role permissions, audit trails, and phased pricing.",
+            "evidenceCues": "Specific tailored summary offer directly addressing Kemi's stated board worry."
+          },
+          {
+            "name": "Composure Under Closing Window Pressure",
+            "weight": 20,
+            "minimumCriterionFloor": 50,
+            "measures": "Remaining steady when incumbent/deadline threat is mentioned without rushing concessions or panic.",
+            "evidenceCues": "Calm focused pacing keeping collaborative control."
+          },
+          {
+            "name": "Balanced Mutual Commitment Close",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Securing two sided action (seller delivers brief, buyer confirms recipients/review) plus dated Tuesday sanity check call.",
+            "evidenceCues": "Explicit seller action, buyer action, and calendar date."
+          }
+        ]
+      }
+    },
+    {
+      "lessonId": "C05-L5",
+      "lessonNumber": 5,
+      "title": "Stalled Opportunities & Sales Recovery",
+      "estimatedReadMinutes": 17,
+      "learningObjective": "Diagnose why growing pipelines still stall downstream, pinpoint no decision and skill blind spots using 2026 research, reassess stalled opportunities calmly with NUT$ and BATNA lenses, reopen viable accounts with genuine new relevance, close non viable threads cleanly (separating true endings from bluffing), and record specific lessons that prevent repeat objections.",
+      "expectedOutcomes": [
+        "Use the four 2026 performance profiles to separate pipeline creation issues from conversion friction.",
+        "Identify top stall drivers including no decision losses, larger committees, lukewarm yeses, and seller blind spots.",
+        "Run a disciplined four step recovery audit before investing time back into dormant accounts.",
+        "Decide honestly when to mark deals closed lost versus testing We're Done bluffs carefully.",
+        "Capture concrete loss notes and Future Actions to Minimise Objections for continuous coaching."
+      ],
+      "instructionalContentSummary": "Anchored in the 2026 B2B Sales Challenges Report (Conversion Constrained 19%, 44% competitors, 41% no decision, 72% sustaining behaviour change) and How to Handle Sales Objections (p. 10 Future Actions to Minimise Objections), covers four step recovery audits, reopening dormant accounts with fresh relevance (Summit Eye Clinic hiring a second optometrist), testing We Are Done bluffs calmly with BATNA and scope trades, and closing dead threads graciously.",
+      "supportingSources": [
+        "pipeline-is-growing-why-results-lag.pdf (directly inspected, 2026 report)",
+        "how-to-handle-sales-objections.pdf (directly inspected, p. 10 worksheet and We Are Done money form)",
+        "16-negotiation-tactics-buyers-use.pdf (directly inspected, We Are Done)"
+      ],
+      "linkedMethodologyIds": ["RG-OBJ-02", "RG-NEG-01", "RG-NEG-02"],
+      "knowledgeAndSkills": {
+        "knowledge": [
+          "Four 2026 performance profiles separating pipeline volume from conversion friction.",
+          "Testing We Are Done bluffs vs respectful closed lost decisions.",
+          "Upstream prevention via Future Actions to Minimise Objections."
+        ],
+        "observableSkills": [
+          "Reopening a silent account with fresh trigger relevance instead of Just checking in.",
+          "Staying calm when a buyer says Too much money, call me back if you go lower, testing BATNA and exploring scope trades without caving.",
+          "Closing non viable opportunities gracefully while preserving future relationship goodwill."
+        ]
+      },
+      "existingPracticalExercise": {
+        "title": "Run a Five Account Stalled Deal Recovery Audit",
+        "prompt": "Audit five quiet or stalled opportunities (real or case examples) and decide honestly whether to recover, nurture, or close lost.",
+        "steps": [
+          "Record days since the last meaningful two way exchange and the exact stage where momentum halted.",
+          "Diagnose the real driver: no decision, unconfirmed lukewarm yes, missing stakeholder, unresolved NUT$ gap, or buyer tactic.",
+          "Choose one honest disposition: Active Recovery, Structured Nurture, or Close as Lost.",
+          "For Active Recovery accounts, draft a fresh angle message offering lower risk phasing or updated relevance.",
+          "For Close as Lost accounts, write a gracious closing note plus one Future Action to Minimise Objections upstream."
+        ],
+        "deliverable": "A complete five account recovery audit sheet with honest status labels, draft notes, and documented upstream lessons.",
+        "currentFormat": "written"
+      },
+      "voicePlacement": {
+        "tier": "supporting_voice",
+        "stars": "★★",
+        "voiceSuitable": true,
+        "hybridPlacementRationale": "Written recovery audits help reps clean phantom pipeline, yet live calls testing a We Are Done ultimatum or reopening a silent buyer with fresh relevance sharply test emotional restraint, BATNA firmness, and gracious exit phrasing.",
+        "keepWrittenReason": null
+      },
+      "proposedVoiceScenario": {
+        "scenarioId": "VT-C05-L5-RECOVERY",
+        "title": "Reopening a Silent Clinic Deal and Testing a We Are Done Ultimatum",
+        "category": "Sales",
+        "direction": "outbound",
+        "difficulty": "Advanced",
+        "recommendedDurationMinutes": 6,
+        "learnerRole": "ANASORT Senior Account Executive",
+        "aiCharacterRole": "Dr. Helen Duru, Owner of Summit Eye Clinic (silent for seven weeks since January pricing, just hired a second optometrist in March)",
+        "context": "Summit Eye Clinic went silent seven weeks after receiving pricing. Public news shows Dr. Duru hired a second optometrist in March. You ring with fresh relevance; she quickly drops a We Are Done ultimatum saying full suite pricing is too high and tells you to call back only if you cut price by thirty percent. Hidden truth: she genuinely still wants fewer missed appointment bookings across two optometrists' schedules, yet worries about paying full dual clinic cost before bookings ramp up.",
+        "openingLine": "Honestly, I thought we parked this back in January. Your full pricing was too much money—unless you can drop it by thirty percent, I really do not see why we should reopen it.",
+        "characterPersonality": "Blunt, protective of cash flow during expansion hiring, secretly curious about phasing risk down if handled respectfully without desperation.",
+        "resistanceTriggers": [
+          "Learner offers the thirty percent discount immediately to revive the deal.",
+          "Learner ignores the March optometrist hire trigger and opens like a weak checking in call.",
+          "Learner argues pushily after Dr. Duru repeats she wants lower cost, failing to test scope phasing or respect a walk away boundary."
+        ],
+        "informationGates": [
+          "Softens noticeably when learner connects the call to the verified March optometrist hire (fresh relevance) instead of nagging about January's quote.",
+          "Reveals ramp up cash flow concern (two optometrists not yet booked full) only when learner refuses a 30% cut calmly and tests whether reduced phased scope or timing fits better."
+        ],
+        "conditionsForSuccess": "Learner opens with verified fresh relevance (second optometrist hire), remains calm under We Are Done ultimatum, refuses uncompensated 30% discounting, probes root cash flow/scope concern, offers realistic phased pilot or respectful pause/closed lost option, and leaves dignity intact."
+      },
+      "assessmentFramework": {
+        "mode": "voice_rubric",
+        "overallPassmark": 75,
+        "criteria": [
+          {
+            "name": "Fresh Relevance Reopening",
+            "weight": 20,
+            "minimumCriterionFloor": 50,
+            "measures": "Reopening around verified new context (second optometrist hire) instead of empty checking in.",
+            "evidenceCues": "Specific mention of March expansion tied calmly to patient scheduling load."
+          },
+          {
+            "name": "Testing We Are Done Without Caving",
+            "weight": 30,
+            "minimumCriterionFloor": 60,
+            "measures": "Refusing an uncompensated 30% cut calmly while testing whether the ultimatum is bluff, budget timing, or value gap.",
+            "evidenceCues": "Composed refusal to discount unilaterally paired with curious diagnostic question."
+          },
+          {
+            "name": "Phased Scope or Honest Trade Exploration",
+            "weight": 25,
+            "minimumCriterionFloor": 60,
+            "measures": "Proposing lower risk phased rollout matching current ramp up rather than cutting standard pricing.",
+            "evidenceCues": "Scoped starting option adjusting deliverables/seats cleanly to match cash flow."
+          },
+          {
+            "name": "Gracious Close or Recovery Commitment",
+            "weight": 15,
+            "minimumCriterionFloor": null,
+            "measures": "Either securing a realistic next step or offering a dignified closed lost pause with permission to revisit.",
+            "evidenceCues": "Respectful zero pressure closing choice leaving goodwill intact."
+          },
+          {
+            "name": "Upstream Learning Capture",
+            "weight": 10,
+            "minimumCriterionFloor": null,
+            "measures": "Verbalising or clarifying root objection clearly so future proposals avoid premature full suite shock.",
+            "evidenceCues": "Accurate restatement of ramp up concern confirming alignment."
+          }
+        ]
+      }
+    }
+  ]
+}
